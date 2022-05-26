@@ -16,7 +16,7 @@ After it's successful, you will get a working registry now
 ```
 az extension remove -n azure-cli-ml
 az extension remove -n ml
-az extension add -n ml -y
+az extension add --source https://azuremlsdktestpypi.blob.core.windows.net/wheels/azureml-v2-cli-e2e-test/63720761/ml-0.0.63720761-py3-none-any.whl --pip-extra-index-urls https://azuremlsdktestpypi.azureedge.net/azureml-v2-cli-e2e-test/63720761 --yes
 
 // activate the private feature enable it through environment variable:
 // <for Powershell>
