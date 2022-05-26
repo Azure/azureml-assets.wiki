@@ -6,7 +6,7 @@ This tutorial wiki is intending to get you started with org registry. By end of 
 
 # Step 1 - Create Registry using bicep file
 * Download this folder: https://msdata.visualstudio.com/Vienna/_git/vienna?path=/src/azureml-api/tools/CreateAzureMLRegistry/V1&version=GC528f7371739da8045678bbfd3e52cd2e1d04194a
-* Modify the contoso.sh script to point to your own workspace.
+* Modify the contoso.sh script to point to your own subscription and resource group.
 * Modify contosoml.json to your own registry name
 * Run the shell script
 After it's successful, you will get a working registry now
