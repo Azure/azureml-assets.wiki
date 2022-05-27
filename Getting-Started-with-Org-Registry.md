@@ -5,6 +5,10 @@ This tutorial wiki is intending to get you started with org registry. By end of 
 * A successful job run with the assets
 
 # Step 1 - Create Registry using bicep file
+Pre-req:
+* Please send your subscription to [Registry Channel](https://teams.microsoft.com/l/channel/19%3a0a6f47f273f84290bb4e651582345a24%40thread.tacv2/Registries%2520(was%2520Feeds)?groupId=9afd1b1e-79ba-4975-9d50-912f53962917&tenantId=72f988bf-86f1-41af-91ab-2d7cd011db47) to get whitelisted first. And tag Fahd Kamal
+
+After it's whitelisted, then
 * Download this folder: https://msdata.visualstudio.com/Vienna/_git/vienna?path=/src/azureml-api/tools/CreateAzureMLRegistry/V1&version=GC528f7371739da8045678bbfd3e52cd2e1d04194a
 * Modify the contoso.sh script to point to your own subscription and resource group.
 * Modify contosoml.json to your own registry name
