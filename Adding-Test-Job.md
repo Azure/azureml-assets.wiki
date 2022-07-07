@@ -10,7 +10,15 @@ Your team should have a folder to include all files you upload to the repository
 
 2. **create or update `tests.yml` in your team's folder**
 
-`tests.yml` is an imperative concept in the test framework. It indicates the files/folders needed for test jobs and the process of running test jobs. 
+`tests.yml` is an imperative concept in the test framework. It indicates the files/folders needed for test jobs and the process of running test jobs. The schema of the `tests.yml` is attached below. If you need to execute some scripts before submitting jobs like generating data, and some scripts after the jobs are completed, you can have pre or/and post jobs. They will be executed accordingly, and for now, we only support python scripts without any arguments. If you need workspace information in your pre/post scripts, you can retrieve it from env vars:
+```python
+subscription_id = os.environ.get('subscription_id')
+resource_group = os.environ.get('resource_group')
+workspace = os.environ.get('workspace')
+```
+If you want to have pre/post scripts for the whole test group, you could also add them to the pre/post under test groups.
+
+**Important!** You should put all paths of files/folders needed for your test jobs in `includes`, otherwise test jobs will not find those files to submit.
 ```YML
 #schema 
  test_group_name:
