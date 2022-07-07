@@ -6,7 +6,7 @@ There are two steps to adding test jobs: 1. **upload test-jobs-related files**, 
 
 1. **upload test-jobs-related files**
 
-Your team should have a folder to include all files you upload to the repository, e.g. training team has a `training` folder. Under this folder, you could have many different groups (also called test_group), e.g. training team has a `general` group and a `vision` group. Under a group folder, you should have a `component` folder and a `job` folder (or other folders you might have). Under the job folder, you should include all test-job-related files for this group.
+Your team should have a folder to include all files you upload to the repository, e.g. training team has a `training` folder. Under this folder, you could have many different groups (also called test_group), e.g. training team has a `general` group and a `vision` group. Under a group folder, you should have a `component` folder and a `job` folder (or other folders you might have). Under the job folder, you should include all test-job-related files for this group. Since our `.gitignore` will ignore `data` folder in this repo, please rename your `data` folder to `resources`. Remember to modify your test jobs and pre/post scripts accordingly with this name change of `data` folder.
 
 2. **create or update `tests.yml` in your team's folder**
 
