@@ -108,4 +108,4 @@ The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/wo
    * It's manually versioned and hasn't been released yet
 5. Commits changes to the release branch
 
-Environments are released weekly from the contents of the release branch. As part of the release process an `environment/<name>/<version>` tag is added to the repo for reference.
+Environments are released weekly from the contents of the release branch. As part of the release process an `environment/<name>/<version>` tag is added to the repo for reference. These steps occur outside of GitHub and involve building and publishing the Docker image, and then creating the environment in the azureml registry.
