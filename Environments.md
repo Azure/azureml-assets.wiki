@@ -95,6 +95,17 @@ Tag | Resolves to
 `{{image.dockerfile.path}}`|Path to the Dockerfile, relative to the Docker build context root
 `{{image.publish.hostname}}`|Hostname of the container registry to which the image will be published
 
-Note that some of the tags above are common to all assets and some are environment-specific.
+Note that some of the tags above are common to all assets and some are environment specific.
 
 # Releasing an environment
+The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/workflows/assets-release.yaml) runs each time a PR merges to the main branch. The workflow performs the following actions:
+
+1. Searches the main branch for `asset.yaml` files
+2. Compares each asset against the contents of release branch to identify whether it's new, updated, or unchanged
+3. Adds new assets to the release branch
+4. Updates changed assets, if one of the following is true:
+   * The asset is auto versioned
+   * It's manually versioned and hasn't been released yet
+5. Commits changes to the release branch
+
+Environments are released weekly from the contents of the release branch. As part of the release process an `environment/<name>/<version>` tag is added to the repo for reference.
