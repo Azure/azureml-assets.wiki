@@ -19,6 +19,13 @@ workspace = os.environ.get('workspace')
 If you want to have pre/post scripts for the whole test group, you could also add them to the pre/post under test groups.
 
 **Important!** You should put all paths of files/folders needed for your test jobs in `includes`, otherwise test jobs will not find those files to submit.
+
+# Test coverage check
+When you submit a PR to add assets or test jobs, it will automatically run a test coverage check to make sure all assets you want to publish later should be covered by test jobs. 
+
+![Re-enable tensorboard trace handler for pytorch _ 1 11 0 by jfomhover · Pull Request #158 · Azure_azureml-assets and 10 more pages - Work - Microsoft​ Edge 7_29_2022 3_33_13 PM](https://user-images.githubusercontent.com/40655746/181855243-de31e9a0-3b63-408c-af9f-2bd8b0bea8db.png)
+
+Open the details of this check, you can see a `Check test coverage` task, and inside you can see a warning telling you which assets are not covered by test jobs. You also need to, if it has not been done yet, add your team's folder to  // todo
 ```YML
 #schema 
  test_group_name:
