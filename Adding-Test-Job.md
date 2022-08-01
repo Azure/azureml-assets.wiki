@@ -25,7 +25,9 @@ When you submit a PR to add assets or test jobs, it will automatically run a tes
 
 ![Re-enable tensorboard trace handler for pytorch _ 1 11 0 by jfomhover · Pull Request #158 · Azure_azureml-assets and 10 more pages - Work - Microsoft​ Edge 7_29_2022 3_33_13 PM](https://user-images.githubusercontent.com/40655746/181855243-de31e9a0-3b63-408c-af9f-2bd8b0bea8db.png)
 
-Open the details of this check, you can see a `Check test coverage` task, and inside you can see a warning telling you which assets are not covered by test jobs. You also need to, if it has not been done yet, add your team's folder to  // todo
+Open the details of this check, you can see a `Check test coverage` task, and inside you can see a warning telling you which assets are not covered by test jobs. You also need to, if it has not been done yet, add your team's folder to main-to-release [workflow](https://github.com/Azure/azureml-assets/blob/8eacca48ff358ebd3a4ae88005f799a4868bb387/.github/workflows/assets-release.yaml#L207) and [assets-validation](https://github.com/Azure/azureml-assets/blob/8eacca48ff358ebd3a4ae88005f799a4868bb387/.github/workflows/assets-validation.yaml#L56). Please refer to how training team did. 
+
+If your PR is including any test jobs, please always request an approval from [Chuyuan](https://github.com/quchuyuan)
 ```YML
 #schema 
  test_group_name:
