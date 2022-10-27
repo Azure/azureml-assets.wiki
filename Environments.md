@@ -1,3 +1,6 @@
+# Examples
+Please refer to [training/general/src/environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments)
+
 # Creating an environment
 Go to your team's directory in the repo and create a new directory for your environment with these contents:
 ```
