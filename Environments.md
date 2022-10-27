@@ -1,8 +1,7 @@
-# Examples
-Please refer to [training/general/src/environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments)
-
 # Creating an environment
-Go to your team's directory in the repo and create a new directory for your environment with these contents:
+Some examples are located under [training/general/src/environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments).
+
+To get started, go to your team's directory in the repo and create a new directory for your environment with these contents:
 ```
 my_env/               # Name should match environment name
 ├── asset.yaml        # Asset config file
