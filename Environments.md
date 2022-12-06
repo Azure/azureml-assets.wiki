@@ -1,7 +1,50 @@
 # Creating an environment
 Some examples are located under [training/general/src/environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments).
 
-To get started, go to your team's directory in the repo and create a new directory for your environment with these contents:
+### Environment name
+#### Current environment naming convention
+Your environment will need a meaningful name that will help customers find it. The current naming convention is:
+
+`<framework>-<framework-version>-<os><os-version>-py<python-version>-{cpu|gpu}[-inference]`
+
+Field | Description | Examples
+------|-------------|---------
+`framework` | Machine learning framework supported by the environment | pytorch, sklearn, tensorflow
+`framework-version` | Framework version, major and minor values only | 1.1, 11.1, 2.8
+`os` | Operating system | ubuntu
+`os-version` | Operating system version | 20.04
+`python-version` | Python version, major and minor values only, no period | 38 (for Python 3.8)
+`cpu\|gpu` | Whether the environment includes GPU support, or CPU only | cpu, gpu
+`-inference` | Suffix to indicate whether the environment supports AzureML inferencing use | -inference
+
+Full examples:
+* pytorch-1.11-ubuntu20.04-py38-cuda11-gpu
+* sklearn-1.1-ubuntu20.04-py38-cpu
+* tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu
+
+Additional recommendations related to environment names:
+* Don't include "azureml". It's inherent in its use and provides no value.
+* Use only alphanumerics, underscores, hyphens, and periods.
+* Use lowercase letters.
+
+#### Simplified environment naming convention
+There above naming convention may be simplified soon, which may result in something more like this:
+
+`<framework>-<framework-version>[<gpu-driver><gpu-driver-version>-gpu]`
+
+Field | Description | Examples
+------|-------------|---------
+`framework` | Machine learning framework supported by the environment | pytorch, sklearn, tensorflow
+`framework-version` | Framework version, major and minor values only | 1.1, 11.1, 2.8
+`gpu-driver` | GPU driver | cuda
+`gpu-driver-version` | GPU driver version, major and minor values only | 11.6
+
+Full examples:
+* pytorch-1.9 (CPU version)
+* pytorch-1.9-cuda11.6-gpu
+
+### Environment files
+Go to your team's directory in the repo and create a new directory for your environment with these contents:
 ```
 my_env/               # Name should match environment name
 ├── asset.yaml        # Asset config file
@@ -46,6 +89,8 @@ image:                          # Image configuration
     location: mcr               # Location to which the image will be published. Must be set to mcr.
     visibility: public          # Visibility of published image. Options are public, internal, staging, or unlisted.
 ```
+
+Note that the image name will need to be [registered with MCR](https://github.com/microsoft/mcr) before the environment is added to azureml-assets. Otherwise, the environment will fail to create in any registry. The image name should largely match the environment name and be prefixed with `azureml/curated/`.
 
 #### Template tags
 The following template tags are supported:
