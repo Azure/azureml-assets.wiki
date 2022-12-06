@@ -28,7 +28,7 @@ Additional recommendations related to environment names:
 * Use lowercase letters.
 
 #### Simplified environment naming convention
-There above naming convention may be simplified soon, which may result in something more like this:
+The above naming convention may be simplified soon to something like this:
 
 `<framework>-<framework-version>[<gpu-driver><gpu-driver-version>-gpu]`
 
