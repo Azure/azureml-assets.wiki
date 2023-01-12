@@ -1,7 +1,7 @@
 # General
 These conventions apply to all assets, regardless of type. Names must:
 
-* Start with a lowercase letter.
+* Start with a letter.
 * Use only lowercase letters, numbers, dashes, and periods.
 * Be up to or below 255 characters long.
 * Not include prefixes like "azureml" or "microsoft". Registries containing these assets will already provide this information.
