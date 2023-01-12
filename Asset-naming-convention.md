@@ -13,7 +13,7 @@ Examples of **valid** asset names:
 Name | Notes
 -----|------
 tremendous-transform | Starts with a letter, uses lowercase letters and a dash
-pytorch-1.9-cuda11.6-gpu | Version numbers refer to pytorch and CUDA, not the asset itself
+pytorch-1.9-cuda11.6-gpu | Version numbers refer to PyTorch and CUDA, not the asset itself
 
 Examples of **invalid** asset names:
 Name | Issue
