@@ -9,13 +9,13 @@ These conventions apply to all assets, regardless of type. Names must:
 * Not include the type of asset as a suffix (examples: "component" or "environment"). The asset type is already clearly represented via CLI, SDK, and UI.
 * Not include a version number of the asset. Versions of included packages and frameworks are okay though.
 
-Examples of valid asset names:
+Examples of **valid** asset names:
 Name | Notes
 -----|------
 tremendous-transform | Starts with a letter, uses lowercase letters and a dash
 pytorch-1.9-cuda11.6-gpu | Version numbers refer to pytorch and CUDA, not the asset itself
 
-Examples of invalid asset names:
+Examples of **invalid** asset names:
 Name | Issue
 -----|------
 microsoft_master_transform | Uses underscores instead of dashes
