@@ -7,6 +7,9 @@ These conventions apply to all assets, regardless of type. Names must:
 * Not include prefixes like "azureml" or "microsoft". Registries containing these assets will already provide this information.
 * Not include the type of asset as a suffix (examples: "component" or "environment"). The asset type is already clearly represented via CLI, SDK, and UI.
 
+# Components
+If you have a lot of related components, consider using a prefix to help group them. For example: forecast-preprocessing, forecast-threat-model, etc.
+
 # Environments
 ## Current environment naming convention
 Your environment will need a meaningful name that will make it easy to find. The current naming convention is:
