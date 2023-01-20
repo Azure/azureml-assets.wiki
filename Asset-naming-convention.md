@@ -28,28 +28,7 @@ pattern-detect-2.0 | Asset version should be in its version, not its name
 If you have a lot of related components, consider using a prefix to help group them. For example: forecast-preprocessing, forecast-threat-model, etc.
 
 # Environments
-## Current environment naming convention
-Your environment will need a meaningful name that will make it easy to find. The current naming convention is:
-
-`<framework>-<framework-version>-<os><os-version>-py<python-version>-{cpu|gpu}[-inference]`
-
-Field | Description | Examples
-------|-------------|---------
-`framework` | Machine learning framework supported by the environment | pytorch, sklearn, tensorflow
-`framework-version` | Framework version, major and minor values only | 1.1, 11.1, 2.8
-`os` | Operating system | ubuntu
-`os-version` | Operating system version | 20.04
-`python-version` | Python version, major and minor values only, no period | 38 (for Python 3.8)
-`cpu\|gpu` | Whether the environment includes GPU support, or CPU only | cpu, gpu
-`-inference` | Suffix to indicate whether the environment supports AzureML inferencing use | -inference
-
-Examples:
-* pytorch-1.11-ubuntu20.04-py38-cuda11-gpu
-* sklearn-1.1-ubuntu20.04-py38-cpu
-* tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu
-
-## Simplified environment naming convention
-The above naming convention may be simplified soon to something like this:
+Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below:
 
 `<framework>-<framework-version>[<gpu-driver><gpu-driver-version>-gpu]`
 
