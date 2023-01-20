@@ -122,7 +122,7 @@ Environments are released as needed from the contents of the release branch. As 
 When an environment is no longer needed, follow the steps below to deprecate it:
 
 1. Create a PR to modify the environment in the main branch:
-   * Add the following to the beginning of the environment's description: *DEPRECATED: Please use <recommended replacement environment> instead.*
+   * Add the following to the beginning of the environment's description: *DEPRECATED: Please use \<recommended replacement environment\> instead.*
    * Add a *deprecated* tag with an empty value
    * Add a *delete-on* tag with the value of the date (YYYY-MM-DD) that it should removed from the UI, ideally 3-6 months from the current date
 2. After the PR is merged, release the updated environment
