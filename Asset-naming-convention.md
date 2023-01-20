@@ -44,4 +44,10 @@ Examples:
 * pytorch-1.9-cuda11.6-gpu
 
 ## Docker image names
-To keep them easy to maintain, Docker image names should match the name of their associated environment. For example, an environment named pytorch-1.9-cuda11.6-gpu would have a Docker image name of azureml/curated/pytorch-1.9-cuda11.6-gpu.
+To keep them easy to maintain, Docker image names should match the name of their associated environment.
+
+Examples:
+Environment Name | Docker Image Name
+-----------------|------------------
+pytorch-1.9 | azureml/curated/pytorch-1.9
+pytorch-1.9-cuda11.6-gpu | azureml/curated/pytorch-1.9-cuda11.6-gpu
