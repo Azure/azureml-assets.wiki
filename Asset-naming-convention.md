@@ -39,6 +39,10 @@ Field | Description | Examples
 `gpu-driver` | GPU driver | cuda
 `gpu-driver-version` | GPU driver version, major and minor values only | 11.6
 
+Notes:
+* Environments without a `-gpu` suffix are CPU-only
+* Environments with an `-inference` suffix provide inferencing support
+
 Examples:
 * pytorch-1.9 (CPU version)
 * pytorch-1.9-cuda11.6-gpu
