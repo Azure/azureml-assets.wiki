@@ -30,12 +30,13 @@ If you have a lot of related components, consider using a prefix to help group t
 # Environments
 Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below:
 
-`<framework>-<framework-version>[-<gpu-driver><gpu-driver-version>-gpu][-inference]`
+`<framework>-<framework-version>[-py<python-version>][-<gpu-driver><gpu-driver-version>-gpu][-inference]`
 
 Field | Description | Examples
 ------|-------------|---------
 `framework` | Machine learning framework supported by the environment | pytorch, sklearn, tensorflow
 `framework-version` | Framework version, major and minor values only | 1.1, 11.1, 2.8
+`python-version` | Python version, major and minor values only, no period. Use only when absolutely required. | 38 (for Python 3.8)
 `gpu-driver` | GPU driver | cuda
 `gpu-driver-version` | GPU driver version, major and minor values only | 11.6
 
