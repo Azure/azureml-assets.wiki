@@ -45,7 +45,7 @@ Field | Description | Examples
 Notes:
 * Environments are assumed to be based on Ubuntu unless `-os<os-version>` is included
 * For a GPU environment, use either `-<gpu-driver><gpu-driver-version>` or `-gpu`, not both
-  * `-gpu` is only used when GPU driver isn't important
+  * `-gpu` is only used when the GPU driver name and version aren't important
 * Environments without a GPU driver or `-gpu` suffix are CPU-only
 * Environments with an `-inference` suffix provide inferencing support
 * In general, use fewer fields in the name to minimize maintenance costs. Otherwise, you'll spend time deprecating environments that are locked to a specific OS or Python version that have reached end-of-life, or other situations where a required update would invalidate the environment's name.
