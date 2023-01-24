@@ -30,23 +30,32 @@ If you have a lot of related components, consider using a prefix to help group t
 # Environments
 Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below:
 
-`<framework>-<framework-version>[-py<python-version>][-<gpu-driver><gpu-driver-version>-gpu][-inference]`
+`<framework>-<framework-version>[-<os><os-version>][-py<python-version>][{-<gpu-driver><gpu-driver-version>|-gpu}][-inference]`
 
 Field | Description | Examples
 ------|-------------|---------
 `framework` | Machine learning framework supported by the environment | pytorch, sklearn, tensorflow
 `framework-version` | Framework version, major and minor values only | 1.1, 11.1, 2.8
+`os` | Operating system, specified only when *not* Ubuntu. | centos, debian, win
+`os-version` | Operating system version | 9, 11, 2022
 `python-version` | Python version, major and minor values only, no period. Use only when absolutely required. | 38 (for Python 3.8)
 `gpu-driver` | GPU driver | cuda
 `gpu-driver-version` | GPU driver version, major and minor values only | 11.6
 
 Notes:
-* Environments without a `-gpu` suffix are CPU-only
+* Environments are assumed to be based on Ubuntu unless `-os<os-version>` is included
+* For a GPU environment, use either `-<gpu-driver><gpu-driver-version>` or `-gpu`, not both
+  * `-gpu` is only used when GPU driver isn't important
+* Environments without a GPU driver or `-gpu` suffix are CPU-only
 * Environments with an `-inference` suffix provide inferencing support
+* In general, use fewer fields in the name to minimize maintenance costs. Otherwise, you'll spend time deprecating environments that are locked to a specific OS or Python version that have reached end-of-life, or other situations where a required update would invalidate the environment's name.
 
 Examples:
 * pytorch-1.9 (CPU version)
-* pytorch-1.9-cuda11.6-gpu
+* pytorch-1.9-cuda11.6
+* pytorch-1.9-gpu
+* pytorch-1.9-py38-gpu-inference
+* pytorch-1.9-win2022-py38
 
 ## Docker image names
 To keep them easy to maintain, Docker image names should match the name of their associated environment.
@@ -55,4 +64,4 @@ Examples:
 Environment Name | Docker Image Name
 -----------------|------------------
 pytorch-1.9 | azureml/curated/pytorch-1.9
-pytorch-1.9-cuda11.6-gpu | azureml/curated/pytorch-1.9-cuda11.6-gpu
+pytorch-1.9-cuda11.6 | azureml/curated/pytorch-1.9-cuda11.6
