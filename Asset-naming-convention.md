@@ -30,7 +30,7 @@ If you have a lot of related components, consider using a prefix to help group t
 # Environments
 Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below:
 
-`<framework>-<framework-version>[<gpu-driver><gpu-driver-version>-gpu][-inference]`
+`<framework>-<framework-version>[-<gpu-driver><gpu-driver-version>-gpu][-inference]`
 
 Field | Description | Examples
 ------|-------------|---------
