@@ -42,7 +42,10 @@ Field | Description | Examples
 `gpu-driver` | GPU driver | cuda
 `gpu-driver-version` | GPU driver version, major and minor values only | 11.6
 
-Notes:
+[[images/env-naming-rr.svg|diagram]]
+[image source](https://tabatkins.github.io/railroad-diagrams/generator.html#Diagram(%0A%20%20Choice(0%2C%0A%20%20%20%20NonTerminal('pytorch')%2C%0A%20%20%20%20NonTerminal('sklearn')%2C%0A%20%20%20%20NonTerminal('tensorflow')%2C%0A%20%20%20%20NonTerminal('...')%0A%20%20)%2C%0A%20%20'-'%2C%0A%20%20'%3Cframework-version%3E'%2C%0A%20%20Optional(Sequence(%0A%20%20%20%20'-'%2C%0A%20%20%20%20Choice(0%2C%0A%20%20%20%20%20%20NonTerminal('centos')%2C%0A%20%20%20%20%20%20NonTerminal('debian')%2C%0A%20%20%20%20%20%20NonTerminal('win')%2C%0A%20%20%20%20%20%20NonTerminal('...')%0A%20%20%20%20)%2C%0A%20%20%20%20'%3Cos-version%3E'%0A%20%20)%2C%20'skip')%2C%0A%20%20Optional(Sequence(%0A%20%20%20%20'-py'%2C%0A%20%20%20%20Choice(0%2C%0A%20%20%20%20%20%20NonTerminal('38')%2C%0A%20%20%20%20%20%20NonTerminal('39')%2C%0A%20%20%20%20%20%20NonTerminal('310')%2C%0A%20%20%20%20%20%20NonTerminal('...')%0A%20%20%20%20)%0A%20%20)%2C%20'skip')%2C%0A%20%20Optional(Sequence(%0A%20%20%20%20'-'%2C%0A%20%20%20%20Choice(0%2C%0A%20%20%20%20%20%20Sequence(%0A%20%20%20%20%20%20%20%20Choice(0%2C%0A%20%20%20%20%20%20%20%20%20%20NonTerminal('cuda')%2C%0A%20%20%20%20%20%20%20%20%20%20NonTerminal('nccl')%0A%20%20%20%20%20%20%20%20)%2C%0A%20%20%20%20%20%20%20%20'%3Cgpu-driver-version%3E'%0A%20%20%20%20%20%20)%2C%0A%20%20%20%20%20%20NonTerminal('gpu')%0A%20%20%20%20)%0A%20%20)%2C%20'skip')%2C%0A%20%20Optional('-inference'%2C%20'skip')%0A))
+
+### Notes
 * Environments are assumed to be based on Ubuntu unless `-os<os-version>` is included
 * For a GPU environment, use either `-<gpu-driver><gpu-driver-version>` or `-gpu`, not both
   * `-gpu` is only used when the GPU driver name and version aren't important
@@ -50,7 +53,7 @@ Notes:
 * Environments with an `-inference` suffix provide inferencing support
 * In general, use fewer fields in the name to minimize maintenance costs. Otherwise, you'll spend time deprecating environments that are locked to a specific OS or Python version that have reached end-of-life, or other situations where a required update would invalidate the environment's name.
 
-Examples:
+### Examples
 * pytorch-1.9 (CPU version)
 * pytorch-1.9-cuda11.6
 * pytorch-1.9-gpu
