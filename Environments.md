@@ -61,6 +61,7 @@ Tag | Normally used in | Resolves to | Example
 `{{latest-image-tag}}`|`Dockerfile`|Either an image tag that with the same digest as `latest`, or the digest itself if a tag is not found|`FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:{{latest-image-tag}}`
 `{{latest-image-tag:<some_regex>}}`|`Dockerfile`|The most recent (descending lexicographical sort) tag that matches the provided regular expression|`FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110:{{latest-image-tag:monthly\.\d{6}}}`
 `{{latest-pypi-version}}`|`requirements.txt` or `conda_dependencies.yaml`|The latest version of a package in PyPI|`azureml-core=={{latest-pypi-version}}`
+`{{latest-pypi-version:pre}}`|`requirements.txt` or `conda_dependencies.yaml`|The latest version of a package in PyPI, including prerelease ones|`azureml-core=={{latest-pypi-version:pre}}`
 
 Any of the above tags are resolved if they appear in any of the files listed in an environment config's `template_files` property.
 
