@@ -28,7 +28,7 @@ pattern-detect-2.0 | Asset version should be in its version, not its name
 If you have a lot of related components, consider using a prefix to help group them. For example: forecast-preprocessing, forecast-threat-model, etc.
 
 # Environments
-Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below:
+Your environment will need a meaningful name that will make it easy to find. Follow the naming convention below for framework-based environments:
 
 `<framework>-<framework-version>[-<os><os-version>][-py<python-version>][{-<gpu-driver><gpu-driver-version>|-gpu}][-inference]`
 
@@ -52,6 +52,7 @@ Field | Description | Examples
 * Environments without a GPU driver or `-gpu` suffix are CPU-only
 * Environments with an `-inference` suffix provide inferencing support
 * In general, use fewer fields in the name to minimize maintenance costs. Otherwise, you'll spend time deprecating environments that are locked to a specific OS or Python version that have reached end-of-life, or other situations where a required update would invalidate the environment's name.
+* If your environment *isn't* focused on a particular framework, choose a simple name and use the fields above as needed. Consider using a project-specific prefix to group multiple environments.
 
 ### Examples
 * pytorch-1.9 (CPU version)
@@ -59,6 +60,7 @@ Field | Description | Examples
 * pytorch-1.9-gpu
 * pytorch-1.9-py38-gpu-inference
 * pytorch-1.9-win2022-py38
+* myproject-indexer
 
 ## Docker image names
 To keep them easy to maintain, Docker image names should match the name of their associated environment.
