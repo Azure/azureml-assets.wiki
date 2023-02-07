@@ -101,6 +101,7 @@ Tag | Resolves to
 `{{asset.repo.commit_hash}}`|Git commit hash of the commit being released
 `{{asset.repo.url}}`|Git URL for this respository
 `{{image.name}}`|Name of the environment's Docker image
+`{{image.context.path}}`|Path to the Docker build context, relative to the spec file
 `{{image.dockerfile.path}}`|Path to the Dockerfile, relative to the Docker build context root
 `{{image.publish.hostname}}`|Hostname of the container registry to which the image will be published
 
