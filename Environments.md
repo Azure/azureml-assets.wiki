@@ -91,6 +91,7 @@ tags:
   Preview: ""
 ```
 
+#### Template tags
 Spec files associated with assets in this repository may contain the following template tags:
 
 Tag | Resolves to
@@ -106,6 +107,24 @@ Tag | Resolves to
 `{{image.publish.hostname}}`|Hostname of the container registry to which the image will be published
 
 Note that some of the tags above are common to all assets and some are environment specific.
+
+#### Asset tags
+The `tags` dictionary contains a list of asset tag names/values that are displayed in the UI. Empty values result in just the tag name being shown. Asset tags that apply to environments are:
+Name | Example value | Description | Required
+-----|---------------|-------------|---------
+Cuda | 11.1.1 | CUDA version |
+CuDnn | 8.0.5.39 | cuDNN version |
+DeepSpeed | 0.7.3 | DeepSpeed version |
+Inferencing | \<empty\> | Supports AzureML inferencing |
+Nccl | 2.8.4 | NCCL version |
+OnnxRuntime | 1.12 | ONNX Runtime version |
+OpenMpi | 4.1.0 | Open MPI version |
+OS | Ubuntu20.04 | Operating system name and version | X
+Preview | \<empty\> | Public preview |
+Python | 3.9 | Python version | X
+PyTorch | 1.12 | PyTorch version |
+ScikitLearn | 1.1 | Scikit-learn version |
+TensorFlow | 2.8 | TensorFlow version |
 
 # Releasing an environment
 The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/workflows/assets-release.yaml) runs each time a PR merges to the main branch. The workflow performs the following actions:
