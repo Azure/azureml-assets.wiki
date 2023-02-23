@@ -126,6 +126,25 @@ PyTorch | 1.12 | PyTorch version |
 ScikitLearn | 1.1 | Scikit-learn version |
 TensorFlow | 2.8 | TensorFlow version |
 
+# Testing environment image builds
+To test your environment image builds locally, you can do something like the following:
+
+```bash
+cd <build_context_dir>
+docker build . --file <dockerfile>
+```
+
+This isn't going to work if you're using [template tags](#template-tags) (and you should). An approach that handles template tags is:
+
+```bash
+cd <azureml-assets_repo>
+pip install -e scripts/azureml-assets
+cp -r <build_context_dir> /tmp/context
+scripts/azureml-assets/azureml/assets/environment/pin_versions.py -i /tmp/context/<dockerfile>
+# Repeat the above step for other files you need to update
+docker build /tmp/context --file <dockerfile>
+```
+
 # Releasing an environment
 The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/workflows/assets-release.yaml) runs each time a PR merges to the main branch. The workflow performs the following actions:
 
