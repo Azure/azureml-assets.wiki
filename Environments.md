@@ -21,7 +21,7 @@ The asset config file provides configuration that is common to all types of asse
 ```yaml
 name: my_env                    # Asset name. If omitted, will be read from spec's name property.
 version: auto                   # Asset version. If omitted, will be read from spec's version property. "auto" means automatic 1-up versioning.
-type: environment               # Asset type. Must be code, component, environment, or model.
+type: environment               # Asset type. Must be data, component, environment, or model.
 spec: spec.yaml                 # Spec file, relative to asset config file
 extra_config: environment.yaml  # Environment config file, relative to asset config file
 release_paths:                  # Optional, used to include additional dirs/files during release
