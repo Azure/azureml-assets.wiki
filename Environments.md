@@ -164,7 +164,6 @@ When an environment is no longer needed, follow the steps below to deprecate it:
 1. Create a PR to modify the environment in the main branch:
    * Add the following to the beginning of the environment's description: *DEPRECATED: Please use \<recommended replacement environment\> instead.*
    * Add a *Deprecated* tag with an empty value
-   * Add a *DeleteOn* tag with the value of the date (YYYY-MM-DD) that it should removed from the UI, ideally 3-6 months from the current date
 2. After the PR is merged, release the updated environment
 3. Create a PR to remove the environment from the main branch, and do the same for the release branch as well
-4. When the *DeleteOn* date, archive the environment, which removes it from display by the UI/SDK/CLI, but doesn't break anyone still using it
+4. Sometime later, we'll archive the environment, which removes it from display by the UI/SDK/CLI, but doesn't break anyone still using it
