@@ -8,10 +8,10 @@ There are four types of assets: Components, Models, Environments and Datasets
 
 Select asset documentation you are interested in
 
-* [Components][components]
-* [Environments][environments]
-* [Models][models]
+* [Components][components-docs]
+* [Environments][environments-docs]
+* [Models][models-docs]
 
-[components]: https://github.com/Azure/azureml-assets/wiki/components
-[environments]: https://github.com/Azure/azureml-assets/wiki//environments
-[models]: https://github.com/Azure/azureml-assets/wiki/models
+[components-docs]: https://github.com/Azure/azureml-assets/wiki/components-documentation
+[environments-docs]: https://github.com/Azure/azureml-assets/wiki/environments-documentation
+[models-docs]: https://github.com/Azure/azureml-assets/wiki/models-documentation
