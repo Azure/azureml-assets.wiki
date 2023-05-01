@@ -6,7 +6,7 @@
 
 **Description**: Environment used by Model Management components
 
-**Version**: 6
+**Version**: 7
 
 ### YAML Syntax 
 

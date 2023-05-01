@@ -6,7 +6,7 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 5
+**Version**: 6
 
 ### YAML Syntax 
 
