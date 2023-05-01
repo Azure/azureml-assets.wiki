@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 

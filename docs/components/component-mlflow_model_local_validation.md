@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 

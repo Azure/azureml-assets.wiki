@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 

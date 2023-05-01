@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_finetune) to learn more.
 

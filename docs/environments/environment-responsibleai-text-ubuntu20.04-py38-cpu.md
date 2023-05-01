@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: AzureML Responsible AI Text environment.
 

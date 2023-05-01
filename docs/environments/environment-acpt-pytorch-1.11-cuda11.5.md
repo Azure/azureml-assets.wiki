@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
 

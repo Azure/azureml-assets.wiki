@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Generate predictions on a given mlflow model for supported tasks.
 

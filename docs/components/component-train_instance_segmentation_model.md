@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
 

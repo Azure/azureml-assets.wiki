@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Calculate model performance metics, given ground truth and prediction data.
 

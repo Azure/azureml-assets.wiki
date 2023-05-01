@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Component converts Huggingface models to MLFlow model packaging format
 

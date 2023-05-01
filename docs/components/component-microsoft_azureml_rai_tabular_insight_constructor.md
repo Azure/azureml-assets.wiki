@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 

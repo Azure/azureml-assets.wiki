@@ -2,7 +2,7 @@
 
 ### README file 
 
-### Component Overview 
+### Overview 
 
 **Description**: Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
