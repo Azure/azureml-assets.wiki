@@ -1,10 +1,10 @@
-## Question Answering Model Import
+## Token Classification Model Import
 
 ### README file 
 
 ### Overview 
 
-**Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more.
+**Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
 **Version**: 0.0.2
 
@@ -18,9 +18,9 @@ huggingface id
 
 NOTE The pytorch_model_path or mlflow_model_path takes precedence over huggingface_id
 
-| Name           | Description                                                                                                                                                                                                                                                                                                                                               | Type   | Default | Optional | Enum |
-| -------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| huggingface_id | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=question-answering&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. | string |         | True     |      |
+| Name           | Description                                                                                                                                                                                                                                                                                                                                                 | Type   | Default | Optional | Enum |
+| -------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| huggingface_id | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=token-classification&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. | string |         | True     |      |
 
 PyTorch model as input This is nothing but huggingface model folder. Here's the link to the example model folder - [bert-base-uncased](https://huggingface.co/bert-base-uncased/tree/main). Additionally, the model folder **MUST** contain the file `finetune_args.json` with *model_name_or_path* as one of the keys of the dictionary
 
@@ -51,4 +51,3 @@ MLflow model as an input This is also a huggingface model folder expect that the
 azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ### Compute Specifications 
-
