@@ -4,7 +4,7 @@ These conventions apply to all assets, regardless of type. Names must:
 * Start with a letter.
 * Use only lowercase letters, numbers, dashes, and periods.
 * Be up to 255 characters long.
-* Use dashes to separate words.
+* Use dashes to separate words. Underscores are currently used for components due to an SDK limitation.
 * Not include prefixes like "azureml" or "microsoft". Registries containing these assets will already provide this information.
 * Not include the type of asset as a suffix (examples: "component" or "environment"). The asset type is already clearly represented via CLI, SDK, and UI.
 * Not include a version number of the asset. Versions of included packages and frameworks are okay though.
