@@ -4,7 +4,6 @@
 
 ***
 
-- [Jean-Baptiste-camembert-ner](model-Jean-Baptiste-camembert-ner)
 - [bert-base-cased](model-bert-base-cased)
 - [bert-base-uncased](model-bert-base-uncased)
 - [bert-large-cased](model-bert-large-cased)
@@ -24,6 +23,7 @@
 - [gpt2](model-gpt2)
 - [gpt2-large](model-gpt2-large)
 - [gpt2-medium](model-gpt2-medium)
+- [Jean-Baptiste-camembert-ner](model-Jean-Baptiste-camembert-ner)
 - [microsoft-deberta-base](model-microsoft-deberta-base)
 - [microsoft-deberta-base-mnli](model-microsoft-deberta-base-mnli)
 - [microsoft-deberta-large](model-microsoft-deberta-large)

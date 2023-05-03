@@ -6,7 +6,7 @@ rai_text_insights
 
 ### Version
 
-0.0.2.preview
+0.0.3.preview
 
 ### Type
 
@@ -14,7 +14,7 @@ command
 
 ### Environment 
 
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/10
+azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/16
 
 ## Inputs 
 
@@ -23,7 +23,6 @@ azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cp
 | task_type                     |             | string       |         |          | ['text_classification', 'multilabel_text_classification'] |
 | model_input                   |             | mlflow_model |         | False    |                                                           |
 | model_info                    |             | string       |         | False    |                                                           |
-| train_dataset                 |             | mltable      |         |          |                                                           |
 | test_dataset                  |             | mltable      |         |          |                                                           |
 | target_column_name            |             | string       |         |          |                                                           |
 | maximum_rows_for_test_dataset |             | integer      | 5000    |          |                                                           |
@@ -31,6 +30,7 @@ azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cp
 | enable_explanation            |             | boolean      | True    |          |                                                           |
 | enable_error_analysis         |             | boolean      | True    |          |                                                           |
 | use_model_dependency          |             | boolean      | False   |          |                                                           |
+| use_conda                     |             | boolean      | False   |          |                                                           |
 
 ## Outputs 
 
