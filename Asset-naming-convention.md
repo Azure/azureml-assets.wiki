@@ -18,9 +18,9 @@ pytorch-1.9-cuda11.6-gpu | Version numbers refer to PyTorch and CUDA, not the as
 Examples of **invalid** asset names:
 Name | Issue
 -----|------
-microsoft_master_transform | Uses underscores instead of dashes
-awesome-component | Ends with "component"
-fastsupertransform | Should use dashes to separate words, but doesn't
+microsoft-master-transform | Stars with "microsoft" prefix
+awesome_component | Ends with "component"
+fastsupertransform | Words aren't separated by dashes
 1-amazing-sort | Doesn't start with a letter
 pattern-detect-2.0 | Asset version should be in its version, not its name
 
