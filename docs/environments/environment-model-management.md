@@ -1,25 +1,13 @@
 ## model-management
 
-### README file 
+### Name
 
-### Overview 
+model-management
 
-**Description**: Environment used by Model Management components
+### Version
 
-**Version**: 7
+7
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+Environment used by Model Management components

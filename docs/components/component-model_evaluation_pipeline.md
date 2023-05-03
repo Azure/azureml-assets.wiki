@@ -1,16 +1,20 @@
 ## Model Evaluation Pipeline
 
-### README file 
+### Name
 
-### Overview 
+model_evaluation_pipeline
 
-**Description**: Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
+### Version
 
-**Version**: 0.0.4
+0.0.4
 
-**Type**: pipeline
+### Type
 
-### YAML Syntax 
+pipeline
+
+### Description 
+
+Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
 ## Inputs 
 
@@ -40,13 +44,3 @@ compute metrics
 | Name              | Description                              | Type       |
 | ----------------- | ---------------------------------------- | ---------- |
 | evaluation_result | Output dir to save the evaluation result | uri_folder |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

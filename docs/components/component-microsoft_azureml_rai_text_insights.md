@@ -1,14 +1,20 @@
 ## RAI Text Insights
 
-### README file 
+### Name
 
-### Overview 
+microsoft_azureml_rai_text_insights
 
-**Version**: 0.0.3.preview
+### Version
 
-**Type**: command
+0.0.3.preview
 
-### YAML Syntax 
+### Type
+
+command
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/15
 
 ## Inputs 
 
@@ -33,14 +39,6 @@
 | dashboard |             | path |
 | ux_json   |             | path |
 
-### Parameters 
-
 ### Code
 
 ../src
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/15
-
-### Compute Specifications 

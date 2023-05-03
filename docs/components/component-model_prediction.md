@@ -1,14 +1,20 @@
 ## Model Prediction
 
-### README file 
+### Name
 
-### Overview 
+model_prediction
 
-**Description**: Generate predictions on a given mlflow model for supported tasks.
+### Version
 
-**Version**: 0.0.4
+0.0.4
 
-### YAML Syntax 
+### Description 
+
+Generate predictions on a given mlflow model for supported tasks.
+
+### Environment 
+
+azureml://registries/azureml/environments/model-evaluation/versions/5
 
 ## Inputs 
 
@@ -41,13 +47,3 @@ ADDED TO ACCOMMODATE CURRENT DESIGNER
 | prediction_probabilities_mltable |             | mltable  |
 | ground_truth                     |             | uri_file |
 | ground_truth_mltable             |             | mltable  |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-azureml://registries/azureml/environments/model-evaluation/versions/5
-
-### Compute Specifications 

@@ -1,16 +1,20 @@
 ## OpenAI Completions Finetune Pipeline
 
-### README file 
+### Name
 
-### Overview 
+openai_completions_finetune_pipeline
 
-**Description**: Pipeline component for OpenAI finetuning workflow
+### Version
 
-**Version**: 0.0.1
+0.0.1
 
-**Type**: pipeline
+### Type
 
-### YAML Syntax 
+pipeline
+
+### Description 
+
+Pipeline component for OpenAI finetuning workflow
 
 ## Inputs 
 
@@ -25,13 +29,3 @@
 | Name         | Description       | Type       |
 | ------------ | ----------------- | ---------- |
 | output_model | output model path | uri_folder |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

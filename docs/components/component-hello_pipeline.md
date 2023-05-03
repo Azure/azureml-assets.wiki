@@ -1,29 +1,19 @@
 ## Hello World from Pipeline
 
-### README file 
+### Name
 
-### Overview 
+hello_pipeline
 
-**Version**: 0.0.2
+### Version
 
-**Type**: pipeline
+0.0.2
 
-### YAML Syntax 
+### Type
+
+pipeline
 
 ## Inputs 
 
 | Name    | Description | Type   | Default                    | Optional | Enum |
 | ------- | ----------- | ------ | -------------------------- | -------- | ---- |
 | message |             | string | Hello, Pipeline Component! |          |      |
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

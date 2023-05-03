@@ -1,16 +1,24 @@
 ## Feature importance
 
-### README file 
+### Name
 
-### Overview 
+feature_importance
 
-**Description**: Feature importance using model monitoring.
+### Version
 
-**Version**: 0.0.2
+0.0.2
 
-**Type**: command
+### Type
 
-### YAML Syntax 
+command
+
+### Description 
+
+Feature importance using model monitoring.
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
 
 ## Inputs 
 
@@ -24,14 +32,6 @@
 | ----------------------- | ----------- | ------- |
 | feature_importance_data |             | mltable |
 
-### Parameters 
-
 ### Code
 
 ../src/
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
-
-### Compute Specifications 

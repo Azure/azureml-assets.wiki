@@ -1,25 +1,13 @@
 ## lightgbm-3.3
 
-### README file 
+### Name
 
-### Overview 
+lightgbm-3.3
 
-**Description**: An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
+### Version
 
-**Version**: 3
+3
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.

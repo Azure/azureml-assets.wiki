@@ -1,25 +1,13 @@
 ## acft-hf-nlp-gpu
 
-### README file 
+### Name
 
-### Overview 
+acft-hf-nlp-gpu
 
-**Description**: Environment used by Hugging Face NLP Finetune components
+### Version
 
-**Version**: 6
+6
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+Environment used by Hugging Face NLP Finetune components
