@@ -1,23 +1,31 @@
 ## export_data_database (Preview)
 
-### Name
+### README file 
 
-export_data_database
+### Overview 
 
-### Version
+**Description**: Component that export data from uri_file data asset to database within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
 
-0.0.1
+**Version**: 0.0.1
 
-### Type
+**Type**: data_transfer
 
-data_transfer
-
-### Description 
-
-Component that export data from uri_file data asset to database within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
+### YAML Syntax 
 
 ## Inputs 
 
 | Name   | Description | Type     | Default | Optional | Enum |
 | ------ | ----------- | -------- | ------- | -------- | ---- |
 | source |             | uri_file |         |          |      |
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

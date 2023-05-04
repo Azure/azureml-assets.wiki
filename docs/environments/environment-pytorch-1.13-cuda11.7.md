@@ -1,13 +1,25 @@
 ## pytorch-1.13-cuda11.7
 
-### Name
+### README file 
 
-pytorch-1.13-cuda11.7
+### Overview 
 
-### Version
+**Description**: Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
 
-1
+**Version**: 1
 
-### Description 
+### YAML Syntax 
 
-Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

@@ -1,24 +1,16 @@
 ## Translation Model Import
 
-### Name
+### README file 
 
-translation_model_import
+### Overview 
 
-### Version
+**Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
 
-0.0.2
+**Version**: 0.0.2
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
-
-### Environment 
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
+### YAML Syntax 
 
 ## Inputs 
 
@@ -48,6 +40,14 @@ MLflow model as an input This is also a huggingface model folder expect that the
 | ---------- | --------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | Path to output directory which contains the component metadata and the model artifacts folder | uri_folder |
 
+### Parameters 
+
 ### Code
 
 ../../../src/model_selector
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
+
+### Compute Specifications 

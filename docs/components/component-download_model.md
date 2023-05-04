@@ -1,24 +1,16 @@
 ## Download model
 
-### Name
+### README file 
 
-download_model
+### Overview 
 
-### Version
+**Description**: Downloads a publicly available model
 
-0.0.3
+**Version**: 0.0.3
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Downloads a publicly available model
-
-### Environment 
-
-azureml://registries/azureml/environments/model-management/versions/6
+### YAML Syntax 
 
 ## Inputs 
 
@@ -34,6 +26,14 @@ azureml://registries/azureml/environments/model-management/versions/6
 | model_download_metadata | File name to which model download details will be written. File would contain details that could be useful for model registration in forms of model tags and properties | uri_file   |
 | model_output            | Path to the dowloaded model                                                                                                                                             | uri_folder |
 
+### Parameters 
+
 ### Code
 
 ../../src/
+
+### Environment 
+
+azureml://registries/azureml/environments/model-management/versions/6
+
+### Compute Specifications 

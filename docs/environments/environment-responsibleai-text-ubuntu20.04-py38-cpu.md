@@ -1,13 +1,25 @@
 ## responsibleai-text-ubuntu20.04-py38-cpu
 
-### Name
+### README file 
 
-responsibleai-text-ubuntu20.04-py38-cpu
+### Overview 
 
-### Version
+**Description**: AzureML Responsible AI Text environment.
 
-16
+**Version**: 16
 
-### Description 
+### YAML Syntax 
 
-AzureML Responsible AI Text environment.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

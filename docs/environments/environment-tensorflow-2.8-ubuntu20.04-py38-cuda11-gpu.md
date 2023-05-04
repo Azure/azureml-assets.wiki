@@ -1,13 +1,25 @@
 ## tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu
 
-### Name
+### README file 
 
-tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu
+### Overview 
 
-### Version
+**Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-18
+**Version**: 18
 
-### Description 
+### YAML Syntax 
 
-An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

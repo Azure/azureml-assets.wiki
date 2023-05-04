@@ -1,24 +1,16 @@
 ## Generate rai insight score card (Public preview)
 
-### Name
+### README file 
 
-microsoft_azureml_rai_tabular_score_card
+### Overview 
 
-### Version
+**Description**: Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
-0.7.0
+**Version**: 0.7.0
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+### YAML Syntax 
 
 ## Inputs 
 
@@ -34,6 +26,14 @@ azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/ver
 | --------- | ----------- | ---- |
 | scorecard |             | path |
 
+### Parameters 
+
 ### Code
 
 ../src/
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+
+### Compute Specifications 

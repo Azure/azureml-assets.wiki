@@ -1,13 +1,25 @@
 ## tensorflow-2.8-cuda11
 
-### Name
+### README file 
 
-tensorflow-2.8-cuda11
+### Overview 
 
-### Version
+**Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-7
+**Version**: 7
 
-### Description 
+### YAML Syntax 
 
-An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

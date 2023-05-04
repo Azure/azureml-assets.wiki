@@ -1,13 +1,25 @@
 ## minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference
 
-### Name
+### README file 
 
-minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference
+### Overview 
 
-### Version
+**Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
 
-11
+**Version**: 11
 
-### Description 
+### YAML Syntax 
 
-AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

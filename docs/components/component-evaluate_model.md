@@ -1,20 +1,14 @@
 ## Evaluate Model
 
-### Name
+### README file 
 
-evaluate_model
+### Overview 
 
-### Version
+**Description**: Evaluate MLFlow models for supported task types.
 
-0.0.4
+**Version**: 0.0.4
 
-### Description 
-
-Evaluate MLFlow models for supported task types.
-
-### Environment 
-
-azureml://registries/azureml/environments/model-evaluation/versions/5
+### YAML Syntax 
 
 ## Inputs 
 
@@ -37,3 +31,13 @@ azureml://registries/azureml/environments/model-evaluation/versions/5
 | Name              | Description | Type       |
 | ----------------- | ----------- | ---------- |
 | evaluation_result |             | uri_folder |
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+azureml://registries/azureml/environments/model-evaluation/versions/5
+
+### Compute Specifications 

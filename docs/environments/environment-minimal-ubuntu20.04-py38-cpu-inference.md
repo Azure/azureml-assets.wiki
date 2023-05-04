@@ -1,13 +1,25 @@
 ## minimal-ubuntu20.04-py38-cpu-inference
 
-### Name
+### README file 
 
-minimal-ubuntu20.04-py38-cpu-inference
+### Overview 
 
-### Version
+**Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
 
-10
+**Version**: 10
 
-### Description 
+### YAML Syntax 
 
-AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

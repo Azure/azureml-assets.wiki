@@ -1,24 +1,16 @@
 ## MLFlow model local validaton
 
-### Name
+### README file 
 
-mlflow_model_local_validaton
+### Overview 
 
-### Version
+**Description**: Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
-0.0.1
+**Version**: 0.0.1
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
-
-### Environment 
-
-azureml:model-management:1
+### YAML Syntax 
 
 ## Inputs 
 
@@ -34,6 +26,14 @@ azureml:model-management:1
 | ------------------ | ---------------------------------------------------------------------------------------------------------------- | ---------- |
 | mlflow_output_path | Validated input model. Here input model is used to block further steps in pipeline job if local validation fails | uri_folder |
 
+### Parameters 
+
 ### Code
 
 ../../src/
+
+### Environment 
+
+azureml:model-management:1
+
+### Compute Specifications 

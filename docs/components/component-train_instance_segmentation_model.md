@@ -1,24 +1,16 @@
 ## Train Instance Segmentation Model (Private Preview)
 
-### Name
+### README file 
 
-train_instance_segmentation_model
+### Overview 
 
-### Version
+**Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
 
-0.0.3
+**Version**: 0.0.3
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
-
-### Environment 
-
-azureml:AzureML-AutoML-DNN-Vision-GPU:110
+### YAML Syntax 
 
 ## Inputs 
 
@@ -71,6 +63,14 @@ azureml:AzureML-AutoML-DNN-Vision-GPU:110
 | mlflow_model_folder  | Trained MLFlow model.  | mlflow_model |
 | pytorch_model_folder | Trained Pytorch model. | custom_model |
 
+### Parameters 
+
 ### Code
 
 ../src
+
+### Environment 
+
+azureml:AzureML-AutoML-DNN-Vision-GPU:110
+
+### Compute Specifications 

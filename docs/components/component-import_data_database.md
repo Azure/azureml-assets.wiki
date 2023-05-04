@@ -1,23 +1,31 @@
 ## import_data_database (Preview)
 
-### Name
+### README file 
 
-import_data_database
+### Overview 
 
-### Version
+**Description**: Component that import data from database as mltable data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
 
-0.0.1
+**Version**: 0.0.1
 
-### Type
+**Type**: data_transfer
 
-data_transfer
+### YAML Syntax 
 
-### Description 
-
-Component that import data from database as mltable data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
+## Inputs 
 
 ## Outputs 
 
 | Name | Description | Type    |
 | ---- | ----------- | ------- |
 | sink |             | mltable |
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 
