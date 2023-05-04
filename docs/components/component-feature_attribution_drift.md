@@ -1,16 +1,24 @@
 ## feature_attribution_drift
 
-### README file 
+### Name
 
-### Overview 
+feature_attribution_drift
 
-**Description**: Feature attribution drift drift using model monitoring.
+### Version
 
-**Version**: 0.0.1
+0.0.1
 
-**Type**: command
+### Type
 
-### YAML Syntax 
+command
+
+### Description 
+
+Feature attribution drift drift using model monitoring.
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/10
 
 ## Inputs 
 
@@ -25,14 +33,6 @@
 | ------------------------------------- | ----------- | ------- |
 | normalized_discounted_cumulative_gain |             | mltable |
 
-### Parameters 
-
 ### Code
 
 ./
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/10
-
-### Compute Specifications 

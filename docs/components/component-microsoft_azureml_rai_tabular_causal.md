@@ -1,16 +1,24 @@
 ## Add Causal to RAI Insights Dashboard
 
-### README file 
+### Name
 
-### Overview 
+microsoft_azureml_rai_tabular_causal
 
-**Description**: Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+### Version
 
-**Version**: 0.7.0
+0.7.0
 
-**Type**: command
+### Type
 
-### YAML Syntax 
+command
+
+### Description 
+
+Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
 
 ## Inputs 
 
@@ -48,14 +56,6 @@ Float or JSON encoded list of floats
 | ------ | ----------- | ---- |
 | causal |             | path |
 
-### Parameters 
-
 ### Code
 
 ../src/
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
-
-### Compute Specifications 

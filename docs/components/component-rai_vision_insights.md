@@ -1,14 +1,20 @@
 ## RAI Vision Insights
 
-### README file 
+### Name
 
-### Overview 
+rai_vision_insights
 
-**Version**: 0.0.3.preview
+### Version
 
-**Type**: command
+0.0.3.preview
 
-### YAML Syntax 
+### Type
+
+command
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/17
 
 ## Inputs 
 
@@ -41,14 +47,6 @@
 | dashboard |             | path |
 | ux_json   |             | path |
 
-### Parameters 
-
 ### Code
 
 ../src
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/17
-
-### Compute Specifications 

@@ -1,14 +1,20 @@
 ## Hello World from Command
 
-### README file 
+### Name
 
-### Overview 
+hello_command
 
-**Version**: 0.0.1
+### Version
 
-**Type**: command
+0.0.1
 
-### YAML Syntax 
+### Type
+
+command
+
+### Environment 
+
+azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versions/6
 
 ## Inputs 
 
@@ -16,16 +22,6 @@
 | ------- | ----------- | ------ | ------------------------- | -------- | ---- |
 | message |             | string | Hello, Command Component! |          |      |
 
-## Outputs 
-
-### Parameters 
-
 ### Code
 
 ../src
-
-### Environment 
-
-azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versions/6
-
-### Compute Specifications 

@@ -1,27 +1,21 @@
 ## Hello_Python_World
 
-### README file 
+### Name
 
-### Overview 
+sample_component
 
-**Version**: 0.0.1
+### Version
 
-**Type**: command
+0.0.1
 
-### YAML Syntax 
+### Type
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-../src
+command
 
 ### Environment 
 
 azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versions/6
 
-### Compute Specifications 
+### Code
+
+../src

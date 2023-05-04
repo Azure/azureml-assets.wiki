@@ -1,25 +1,13 @@
 ## mldesigner
 
-### README file 
+### Name
 
-### Overview 
+mldesigner
 
-**Description**: CPU based environment for pipelines (ML Designer).
+### Version
 
-**Version**: 6
+6
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+CPU based environment for pipelines (ML Designer).

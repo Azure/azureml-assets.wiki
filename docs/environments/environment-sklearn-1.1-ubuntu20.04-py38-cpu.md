@@ -1,25 +1,13 @@
 ## sklearn-1.1-ubuntu20.04-py38-cpu
 
-### README file 
+### Name
 
-### Overview 
+sklearn-1.1-ubuntu20.04-py38-cpu
 
-**Description**: An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
+### Version
 
-**Version**: 17
+17
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.

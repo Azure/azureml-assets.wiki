@@ -1,25 +1,13 @@
 ## data-labeling
 
-### README file 
+### Name
 
-### Overview 
+data-labeling
 
-**Description**: CPU based environment for AML Data Labeling.
+### Version
 
-**Version**: 2
+2
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+CPU based environment for AML Data Labeling.

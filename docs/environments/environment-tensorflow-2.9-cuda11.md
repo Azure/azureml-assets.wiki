@@ -1,25 +1,13 @@
 ## tensorflow-2.9-cuda11
 
-### README file 
+### Name
 
-### Overview 
+tensorflow-2.9-cuda11
 
-**Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+### Version
 
-**Version**: 7
+7
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.

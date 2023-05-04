@@ -1,25 +1,13 @@
 ## tensorflow-2.9-ubuntu20.04-py38-cuda11-gpu
 
-### README file 
+### Name
 
-### Overview 
+tensorflow-2.9-ubuntu20.04-py38-cuda11-gpu
 
-**Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+### Version
 
-**Version**: 17
+17
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.

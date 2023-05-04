@@ -1,16 +1,20 @@
 ## Translation Pipeline
 
-### README file 
+### Name
 
-### Overview 
+translation_pipeline
 
-**Description**: Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
+### Version
 
-**Version**: 0.0.2
+0.0.2
 
-**Type**: pipeline
+### Type
 
-### YAML Syntax 
+pipeline
+
+### Description 
+
+Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
 
 ## Inputs 
 
@@ -105,13 +109,3 @@ Model Evaluation parameters
 | pytorch_model_folder | output folder containing _best_ model as defined by _metric_for_best_model_. Along with the best model, output folder contains checkpoints saved after every evaluation which is defined by the _evaluation_strategy_. Each checkpoint contains the model weight(s), config, tokenizer, optimzer, scheduler and random number states. | uri_folder   |
 | mlflow_model_folder  | output folder containing _best_ finetuned model in mlflow format.                                                                                                                                                                                                                                                                     | mlflow_model |
 | evaluation_result    | Test Data Evaluation Results                                                                                                                                                                                                                                                                                                          | uri_folder   |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

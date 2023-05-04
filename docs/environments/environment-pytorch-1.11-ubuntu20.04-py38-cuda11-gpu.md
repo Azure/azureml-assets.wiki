@@ -1,25 +1,13 @@
 ## pytorch-1.11-ubuntu20.04-py38-cuda11-gpu
 
-### README file 
+### Name
 
-### Overview 
+pytorch-1.11-ubuntu20.04-py38-cuda11-gpu
 
-**Description**: DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
+### Version
 
-**Version**: 18
+18
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.

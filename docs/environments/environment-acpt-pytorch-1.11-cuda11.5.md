@@ -1,25 +1,13 @@
 ## acpt-pytorch-1.11-cuda11.5
 
-### README file 
+### Name
 
-### Overview 
+acpt-pytorch-1.11-cuda11.5
 
-**Description**: DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
+### Version
 
-**Version**: 4
+4
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.

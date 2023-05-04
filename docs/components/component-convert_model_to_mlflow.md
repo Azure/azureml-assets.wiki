@@ -1,16 +1,24 @@
 ## Convert Hugging face models to MLFlow
 
-### README file 
+### Name
 
-### Overview 
+convert_model_to_mlflow
 
-**Description**: Component converts Huggingface models to MLFlow model packaging format
+### Version
 
-**Version**: 0.0.3
+0.0.4
 
-**Type**: command
+### Type
 
-### YAML Syntax 
+command
+
+### Description 
+
+Component converts Huggingface models to MLFlow model packaging format
+
+### Environment 
+
+azureml://registries/azureml/environments/model-management/versions/6
 
 ## Inputs 
 
@@ -29,14 +37,6 @@
 | mlflow_model_folder   | Output path for the converted MLFlow model.           | mlflow_model |
 | model_import_job_path | JSON file containing model job path for model lineage | uri_file     |
 
-### Parameters 
-
 ### Code
 
 ../../src/
-
-### Environment 
-
-azureml://registries/azureml/environments/model-management/versions/6
-
-### Compute Specifications 

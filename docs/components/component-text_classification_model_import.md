@@ -1,16 +1,24 @@
 ## Text Classification Model Import
 
-### README file 
+### Name
 
-### Overview 
+text_classification_model_import
 
-**Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
+### Version
 
-**Version**: 0.0.2
+0.0.2
 
-**Type**: command
+### Type
 
-### YAML Syntax 
+command
+
+### Description 
+
+Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ## Inputs 
 
@@ -40,14 +48,6 @@ MLflow model as an input This is also a huggingface model folder expect that the
 | ---------- | --------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | Path to output directory which contains the component metadata and the model artifacts folder | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../../src/model_selector
-
-### Environment 
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
-
-### Compute Specifications 

@@ -1,25 +1,13 @@
 ## model-evaluation
 
-### README file 
+### Name
 
-### Overview 
+model-evaluation
 
-**Description**: Environment for evaluating mlflow models.
+### Version
 
-**Version**: 6
+6
 
-### YAML Syntax 
+### Description 
 
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+Environment for evaluating mlflow models.
