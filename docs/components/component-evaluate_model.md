@@ -1,14 +1,20 @@
 ## Evaluate Model
 
-## Overview 
+### Name
 
-**Description**: Evaluate MLFlow models for supported task types.
+evaluate_model
 
-**Version**: 0.0.5
+### Version
 
-### Tags 
+0.0.5
 
-`type : evaluation`  `sub_type : evaluate_model`  `Preview` 
+### Description 
+
+Evaluate MLFlow models for supported task types.
+
+### Environment 
+
+azureml://registries/azureml/environments/model-evaluation/versions/5
 
 ## Inputs 
 
@@ -31,7 +37,3 @@
 | Name              | Description | Type       |
 | ----------------- | ----------- | ---------- |
 | evaluation_result |             | uri_folder |
-
-### Environment
-
-azureml://registries/azureml/environments/model-evaluation/versions/5

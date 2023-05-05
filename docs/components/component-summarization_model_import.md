@@ -1,12 +1,24 @@
 ## Summarization Model Import
 
-## Overview 
+### Name
 
-**Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
+summarization_model_import
 
-**Version**: 0.0.2
+### Version
 
-**Type**: command
+0.0.2
+
+### Type
+
+command
+
+### Description 
+
+Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ## Inputs 
 
@@ -39,7 +51,3 @@ MLflow model as an input This is also a huggingface model folder expect that the
 ### Code
 
 ../../../src/model_selector
-
-### Environment
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5

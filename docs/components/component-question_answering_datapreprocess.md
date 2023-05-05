@@ -1,12 +1,24 @@
 ## Question Answering DataPreProcess
 
-## Overview 
+### Name
 
-**Description**: Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
+question_answering_datapreprocess
 
-**Version**: 0.0.2
+### Version
 
-**Type**: command
+0.0.2
+
+### Type
+
+command
+
+### Description 
+
+Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ## Inputs 
 
@@ -56,7 +68,3 @@ Model input
 ### Code
 
 ../../../src/preprocess
-
-### Environment
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5

@@ -1,11 +1,17 @@
 ## AutoML Image Instance Segmentation (Preview)
 
-## Overview 
+### Name
 
-**Description**: Component that kicks off an AutoML job to train an image instance segmentation model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
+automl_image_instance_segmentation
 
-**Version**: 0.0.1
+### Version
 
-**Type**: automl
+0.0.1
 
-**Task**: image_instance_segmentation
+### Type
+
+automl
+
+### Description 
+
+Component that kicks off an AutoML job to train an image instance segmentation model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).

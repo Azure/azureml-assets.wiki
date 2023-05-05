@@ -1,14 +1,20 @@
 ## Model Prediction
 
-## Overview 
+### Name
 
-**Description**: Generate predictions on a given mlflow model for supported tasks.
+model_prediction
 
-**Version**: 0.0.5
+### Version
 
-### Tags 
+0.0.5
 
-`type : evaluation`  `sub_type : inference`  `Preview` 
+### Description 
+
+Generate predictions on a given mlflow model for supported tasks.
+
+### Environment 
+
+azureml://registries/azureml/environments/model-evaluation/versions/5
 
 ## Inputs 
 
@@ -41,7 +47,3 @@ ADDED TO ACCOMMODATE CURRENT DESIGNER
 | prediction_probabilities_mltable |             | mltable  |
 | ground_truth                     |             | uri_file |
 | ground_truth_mltable             |             | mltable  |
-
-### Environment
-
-azureml://registries/azureml/environments/model-evaluation/versions/5

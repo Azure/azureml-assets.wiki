@@ -1,10 +1,20 @@
 ## RAI Vision Insights
 
-## Overview 
+### Name
 
-**Version**: 0.0.3.preview
+rai_vision_insights
 
-**Type**: command
+### Version
+
+0.0.3.preview
+
+### Type
+
+command
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/17
 
 ## Inputs 
 
@@ -40,7 +50,3 @@
 ### Code
 
 ../src
-
-### Environment
-
-azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/17

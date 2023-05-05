@@ -1,16 +1,24 @@
 ## Download model
 
-## Overview 
+### Name
 
-**Description**: Downloads a publicly available model
+download_model
 
-**Version**: 0.0.3
+### Version
 
-**Type**: command
+0.0.3
 
-### Tags 
+### Type
 
-`Preview` 
+command
+
+### Description 
+
+Downloads a publicly available model
+
+### Environment 
+
+azureml://registries/azureml/environments/model-management/versions/6
 
 ## Inputs 
 
@@ -29,7 +37,3 @@
 ### Code
 
 ../../src/
-
-### Environment
-
-azureml://registries/azureml/environments/model-management/versions/6

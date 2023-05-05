@@ -1,12 +1,24 @@
 ## Summarization DataPreProcess
 
-## Overview 
+### Name
 
-**Description**: Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
+summarization_datapreprocess
 
-**Version**: 0.0.2
+### Version
 
-**Type**: command
+0.0.2
+
+### Type
+
+command
+
+### Description 
+
+Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ## Inputs 
 
@@ -59,7 +71,3 @@ Model input
 ### Code
 
 ../../../src/preprocess
-
-### Environment
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5

@@ -1,12 +1,24 @@
 ## Translation Finetune
 
-## Overview 
+### Name
 
-**Description**: Component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_finetune) to learn more.
+translation_finetune
 
-**Version**: 0.0.2
+### Version
 
-**Type**: command
+0.0.2
+
+### Type
+
+command
+
+### Description 
+
+Component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_finetune) to learn more.
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
 
 ## Inputs 
 
@@ -93,7 +105,3 @@ Data and Model inputs
 ### Code
 
 ../../../src/finetune
-
-### Environment
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5

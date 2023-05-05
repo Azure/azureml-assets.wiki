@@ -1,12 +1,20 @@
 ## Token Classification Pipeline
 
-## Overview 
+### Name
 
-**Description**: Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
+token_classification_pipeline
 
-**Version**: 0.0.2
+### Version
 
-**Type**: pipeline
+0.0.2
+
+### Type
+
+pipeline
+
+### Description 
+
+Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
 
 ## Inputs 
 

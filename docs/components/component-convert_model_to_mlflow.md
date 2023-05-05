@@ -1,16 +1,24 @@
 ## Convert Hugging face models to MLFlow
 
-## Overview 
+### Name
 
-**Description**: Component converts Huggingface models to MLFlow model packaging format
+convert_model_to_mlflow
 
-**Version**: 0.0.4
+### Version
 
-**Type**: command
+0.0.4
 
-### Tags 
+### Type
 
-`Preview` 
+command
+
+### Description 
+
+Component converts Huggingface models to MLFlow model packaging format
+
+### Environment 
+
+azureml://registries/azureml/environments/model-management/versions/6
 
 ## Inputs 
 
@@ -33,7 +41,3 @@
 ### Code
 
 ../../src/
-
-### Environment
-
-azureml://registries/azureml/environments/model-management/versions/6

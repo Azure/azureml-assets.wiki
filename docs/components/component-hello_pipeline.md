@@ -1,10 +1,16 @@
 ## Hello World from Pipeline
 
-## Overview 
+### Name
 
-**Version**: 0.0.2
+hello_pipeline
 
-**Type**: pipeline
+### Version
+
+0.0.2
+
+### Type
+
+pipeline
 
 ## Inputs 
 

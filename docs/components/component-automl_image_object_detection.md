@@ -1,11 +1,17 @@
 ## AutoML Image Object Detection (Preview)
 
-## Overview 
+### Name
 
-**Description**: Component that kicks off an AutoML job to train an image object detection model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
+automl_image_object_detection
 
-**Version**: 0.0.1
+### Version
 
-**Type**: automl
+0.0.1
 
-**Task**: image_object_detection
+### Type
+
+automl
+
+### Description 
+
+Component that kicks off an AutoML job to train an image object detection model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).

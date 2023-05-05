@@ -1,12 +1,24 @@
 ## Train Image Classification Model (Private Preview)
 
-## Overview 
+### Name
 
-**Description**: Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
+train_image_classification_model
 
-**Version**: 0.0.3
+### Version
 
-**Type**: command
+0.0.3
+
+### Type
+
+command
+
+### Description 
+
+Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
+
+### Environment 
+
+azureml:AzureML-AutoML-DNN-Vision-GPU:110
 
 ## Inputs 
 
@@ -57,7 +69,3 @@
 ### Code
 
 ../src
-
-### Environment
-
-azureml:AzureML-AutoML-DNN-Vision-GPU:110

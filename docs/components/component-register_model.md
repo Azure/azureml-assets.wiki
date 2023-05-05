@@ -1,16 +1,24 @@
 ## Register model
 
-## Overview 
+### Name
 
-**Description**: Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
+register_model
 
-**Version**: 0.0.2
+### Version
 
-**Type**: command
+0.0.2
 
-### Tags 
+### Type
 
-`Preview` 
+command
+
+### Description 
+
+Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
+
+### Environment 
+
+azureml://registries/azureml/environments/python-sdk-v2/versions/2
 
 ## Inputs 
 
@@ -35,7 +43,3 @@
 ### Code
 
 ../../src/model_registration
-
-### Environment
-
-azureml://registries/azureml/environments/python-sdk-v2/versions/2

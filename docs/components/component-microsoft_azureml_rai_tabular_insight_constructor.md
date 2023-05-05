@@ -1,12 +1,24 @@
 ## RAI Insights Dashboard Constructor
 
-## Overview 
+### Name
 
-**Description**: RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
+microsoft_azureml_rai_tabular_insight_constructor
 
-**Version**: 0.7.0
+### Version
 
-**Type**: command
+0.7.0
+
+### Type
+
+command
+
+### Description 
+
+RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
+
+### Environment 
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
 
 ## Inputs 
 
@@ -45,7 +57,3 @@ Parquet, or MLTable
 ### Code
 
 ../src/
-
-### Environment
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
