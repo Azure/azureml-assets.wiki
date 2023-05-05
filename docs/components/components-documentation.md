@@ -2,6 +2,8 @@
 
 ## Components by categories
 
+- [Uncategorized](model-t5-small)
+
 ## Glossary
 
 ***
