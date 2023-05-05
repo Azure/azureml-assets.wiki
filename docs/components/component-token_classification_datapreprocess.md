@@ -1,24 +1,16 @@
 ## Token Classification DataPreProcess
 
-### Name
+### README file 
 
-token_classification_datapreprocess
+### Overview 
 
-### Version
+**Description**: Component to preprocess data for token classification task. See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more.
 
-0.0.2
+**Version**: 0.0.2
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Component to preprocess data for token classification task. See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more.
-
-### Environment 
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
+### YAML Syntax 
 
 ## Inputs 
 
@@ -59,6 +51,14 @@ Dataset parameters
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | The folder contains the tokenized output of the train, validation and test data along with the tokenizer files used to tokenize the data | uri_folder |
 
+### Parameters 
+
 ### Code
 
 ../../../src/preprocess
+
+### Environment 
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
+
+### Compute Specifications 

@@ -1,13 +1,25 @@
 ## responsibleai-vision-ubuntu20.04-py38-cpu
 
-### Name
+### README file 
 
-responsibleai-vision-ubuntu20.04-py38-cpu
+### Overview 
 
-### Version
+**Description**: AzureML Responsible AI Vision environment.
 
-17
+**Version**: 17
 
-### Description 
+### YAML Syntax 
 
-AzureML Responsible AI Vision environment.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

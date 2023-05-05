@@ -1,13 +1,25 @@
 ## python-sdk-v2
 
-### Name
+### README file 
 
-python-sdk-v2
+### Overview 
 
-### Version
+**Description**: Environment containing Azure SDK for Python v2.
 
-3
+**Version**: 3
 
-### Description 
+### YAML Syntax 
 
-Environment containing Azure SDK for Python v2.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

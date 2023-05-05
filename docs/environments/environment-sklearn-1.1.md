@@ -1,13 +1,25 @@
 ## sklearn-1.1
 
-### Name
+### README file 
 
-sklearn-1.1
+### Overview 
 
-### Version
+**Description**: An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-5
+**Version**: 5
 
-### Description 
+### YAML Syntax 
 
-An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

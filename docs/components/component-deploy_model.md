@@ -1,24 +1,16 @@
 ## Deploy model
 
-### Name
+### README file 
 
-deploy_model
+### Overview 
 
-### Version
+**Description**: Deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-0.0.1
+**Version**: 0.0.1
 
-### Type
+**Type**: command
 
-command
-
-### Description 
-
-Deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
-
-### Environment 
-
-azureml://registries/azureml/environments/python-sdk-v2/versions/2
+### YAML Syntax 
 
 ## Inputs 
 
@@ -51,6 +43,14 @@ Output of registering component
 | ------------------------ | ----------------------------------------------------- | -------- |
 | model_deployment_details | Json file to which deployment details will be written | uri_file |
 
+### Parameters 
+
 ### Code
 
 ../../src/model_deployment
+
+### Environment 
+
+azureml://registries/azureml/environments/python-sdk-v2/versions/2
+
+### Compute Specifications 

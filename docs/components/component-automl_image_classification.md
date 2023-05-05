@@ -1,17 +1,29 @@
 ## AutoML Image Classification (Preview)
 
-### Name
+### README file 
 
-automl_image_classification
+### Overview 
 
-### Version
+**Description**: Component that kicks off an AutoML job to train an image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-0.0.1
+**Version**: 0.0.1
 
-### Type
+**Type**: automl
 
-automl
+### YAML Syntax 
 
-### Description 
+**Task**: image_classification
 
-Component that kicks off an AutoML job to train an image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 

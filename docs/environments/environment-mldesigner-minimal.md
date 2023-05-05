@@ -1,13 +1,25 @@
 ## mldesigner-minimal
 
-### Name
+### README file 
 
-mldesigner-minimal
+### Overview 
 
-### Version
+**Description**: CPU based environment for pipelines (ML Designer) minimal version.
 
-6
+**Version**: 6
 
-### Description 
+### YAML Syntax 
 
-CPU based environment for pipelines (ML Designer) minimal version.
+## Inputs 
+
+## Outputs 
+
+### Parameters 
+
+### Code
+
+### Environment 
+
+
+
+### Compute Specifications 
