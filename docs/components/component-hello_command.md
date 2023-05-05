@@ -1,20 +1,10 @@
 ## Hello World from Command
 
-### Name
+## Overview 
 
-hello_command
+**Version**: 0.0.1
 
-### Version
-
-0.0.1
-
-### Type
-
-command
-
-### Environment 
-
-azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versions/6
+**Type**: command
 
 ## Inputs 
 
@@ -25,3 +15,7 @@ azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versi
 ### Code
 
 ../src
+
+### Environment
+
+azureml://registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/versions/6

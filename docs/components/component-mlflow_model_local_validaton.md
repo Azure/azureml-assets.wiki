@@ -1,24 +1,16 @@
 ## MLFlow model local validaton
 
-### Name
+## Overview 
 
-mlflow_model_local_validaton
+**Description**: Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
-### Version
+**Version**: 0.0.1
 
-0.0.1
+**Type**: command
 
-### Type
+### Tags 
 
-command
-
-### Description 
-
-Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
-
-### Environment 
-
-azureml:model-management:1
+`Preview` 
 
 ## Inputs 
 
@@ -37,3 +29,7 @@ azureml:model-management:1
 ### Code
 
 ../../src/
+
+### Environment
+
+azureml:model-management:1

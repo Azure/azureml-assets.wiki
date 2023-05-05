@@ -1,20 +1,10 @@
 ## RAI Text Insights
 
-### Name
+## Overview 
 
-rai_text_insights
+**Version**: 0.0.4.preview
 
-### Version
-
-0.0.3.preview
-
-### Type
-
-command
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/16
+**Type**: command
 
 ## Inputs 
 
@@ -42,3 +32,7 @@ azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cp
 ### Code
 
 ../src
+
+### Environment
+
+azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/17

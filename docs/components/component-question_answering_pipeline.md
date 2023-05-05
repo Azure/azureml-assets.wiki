@@ -1,20 +1,12 @@
 ## Question Answering Pipeline
 
-### Name
+## Overview 
 
-question_answering_pipeline
+**Description**: Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-### Version
+**Version**: 0.0.2
 
-0.0.2
-
-### Type
-
-pipeline
-
-### Description 
-
-Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
+**Type**: pipeline
 
 ## Inputs 
 

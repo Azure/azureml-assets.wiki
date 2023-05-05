@@ -1,24 +1,12 @@
 ## Gather RAI Insights Dashboard
 
-### Name
+## Overview 
 
-microsoft_azureml_rai_tabular_insight_gather
+**Description**: Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-### Version
+**Version**: 0.7.0
 
-0.7.0
-
-### Type
-
-command
-
-### Description 
-
-Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+**Type**: command
 
 ## Inputs 
 
@@ -40,3 +28,7 @@ azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/ver
 ### Code
 
 ../src/
+
+### Environment
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16

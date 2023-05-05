@@ -1,24 +1,12 @@
 ## Feature Attribution Drift - Compute Metrics
 
-### Name
+## Overview 
 
-feature_attribution_drift_compute_metrics
+**Description**: Feature attribution drift using model monitoring.
 
-### Version
+**Version**: 0.0.3
 
-0.0.3
-
-### Type
-
-command
-
-### Description 
-
-Feature attribution drift using model monitoring.
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+**Type**: command
 
 ## Inputs 
 
@@ -36,3 +24,7 @@ azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/ver
 ### Code
 
 ../src/
+
+### Environment
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16

@@ -1,20 +1,12 @@
 ## Translation Pipeline
 
-### Name
+## Overview 
 
-translation_pipeline
+**Description**: Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
 
-### Version
+**Version**: 0.0.2
 
-0.0.2
-
-### Type
-
-pipeline
-
-### Description 
-
-Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
+**Type**: pipeline
 
 ## Inputs 
 

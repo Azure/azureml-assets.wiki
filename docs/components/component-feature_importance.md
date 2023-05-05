@@ -1,24 +1,12 @@
 ## Feature importance
 
-### Name
+## Overview 
 
-feature_importance
+**Description**: Feature importance using model monitoring.
 
-### Version
+**Version**: 0.0.2
 
-0.0.2
-
-### Type
-
-command
-
-### Description 
-
-Feature importance using model monitoring.
-
-### Environment 
-
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+**Type**: command
 
 ## Inputs 
 
@@ -35,3 +23,7 @@ azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/ver
 ### Code
 
 ../src/
+
+### Environment
+
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16

@@ -1,20 +1,16 @@
 ## Import model
 
-### Name
+## Overview 
 
-import_model
+**Description**: Import a model into a workspace or a registry
 
-### Version
+**Version**: 0.0.3
 
-0.0.3
+**Type**: pipeline
 
-### Type
+### Tags 
 
-pipeline
-
-### Description 
-
-Import a model into a workspace or a registry
+`Preview` 
 
 ## Inputs 
 

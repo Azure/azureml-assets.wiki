@@ -1,24 +1,12 @@
 ## Train Object Detection Model (Private Preview)
 
-### Name
+## Overview 
 
-train_object_detection_model
+**Description**: Trains an object detection model. [Learn More](https://aka.ms/built-in-vision-components)
 
-### Version
+**Version**: 0.0.3
 
-0.0.3
-
-### Type
-
-command
-
-### Description 
-
-Trains an object detection model. [Learn More](https://aka.ms/built-in-vision-components)
-
-### Environment 
-
-azureml:AzureML-AutoML-DNN-Vision-GPU:110
+**Type**: command
 
 ## Inputs 
 
@@ -76,3 +64,7 @@ azureml:AzureML-AutoML-DNN-Vision-GPU:110
 ### Code
 
 ../src
+
+### Environment
+
+azureml:AzureML-AutoML-DNN-Vision-GPU:110

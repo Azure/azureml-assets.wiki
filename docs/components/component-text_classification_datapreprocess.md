@@ -1,24 +1,12 @@
 ## Text Classification DataPreProcess
 
-### Name
+## Overview 
 
-text_classification_datapreprocess
+**Description**: Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
 
-### Version
+**Version**: 0.0.2
 
-0.0.2
-
-### Type
-
-command
-
-### Description 
-
-Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
-
-### Environment 
-
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
+**Type**: command
 
 ## Inputs 
 
@@ -63,3 +51,7 @@ Dataset parameters
 ### Code
 
 ../../../src/preprocess
+
+### Environment
+
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5

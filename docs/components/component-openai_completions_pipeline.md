@@ -1,20 +1,12 @@
 ## OpenAI Completions Pipeline
 
-### Name
+## Overview 
 
-openai_completions_pipeline
+**Description**: Pipeline component for OpenAI finetuning workflow
 
-### Version
+**Version**: 0.0.1
 
-0.0.1
-
-### Type
-
-pipeline
-
-### Description 
-
-Pipeline component for OpenAI finetuning workflow
+**Type**: pipeline
 
 ## Inputs 
 

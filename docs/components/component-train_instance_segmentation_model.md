@@ -1,24 +1,12 @@
 ## Train Instance Segmentation Model (Private Preview)
 
-### Name
+## Overview 
 
-train_instance_segmentation_model
+**Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
 
-### Version
+**Version**: 0.0.3
 
-0.0.3
-
-### Type
-
-command
-
-### Description 
-
-Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
-
-### Environment 
-
-azureml:AzureML-AutoML-DNN-Vision-GPU:110
+**Type**: command
 
 ## Inputs 
 
@@ -74,3 +62,7 @@ azureml:AzureML-AutoML-DNN-Vision-GPU:110
 ### Code
 
 ../src
+
+### Environment
+
+azureml:AzureML-AutoML-DNN-Vision-GPU:110
