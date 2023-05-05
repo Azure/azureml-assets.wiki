@@ -8,8 +8,6 @@
 
 **Version**: 0.0.5
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                     | Description                                                                                                                                     | Type         | Default                | Optional | Enum                                                                                                                                                                                                                                                                            |
@@ -42,12 +40,12 @@ ADDED TO ACCOMMODATE CURRENT DESIGNER
 | ground_truth                     |             | uri_file |
 | ground_truth_mltable             |             | mltable  |
 
-### Parameters 
-
-### Code
-
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview
+- sub_type : inference
+- type : evaluation

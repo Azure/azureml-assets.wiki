@@ -10,8 +10,6 @@
 
 **License**: apache-2.0
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: 2d81d2eeffc5be1dad0839e48c04dd02952f8606
@@ -22,16 +20,8 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- license : apache-2.0
+- task : question-answering

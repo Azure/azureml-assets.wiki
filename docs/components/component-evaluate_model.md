@@ -8,8 +8,6 @@
 
 **Version**: 0.0.5
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                         | Description                                                                                                                                                                                         | Type         | Default                | Optional | Enum                                                                                                                                                                                                                                            |
@@ -32,12 +30,12 @@
 | ----------------- | ----------- | ---------- |
 | evaluation_result |             | uri_folder |
 
-### Parameters 
-
-### Code
-
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview
+- sub_type : evaluate_model
+- type : evaluation

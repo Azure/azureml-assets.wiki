@@ -10,20 +10,4 @@
 
 **Type**: automl
 
-### YAML Syntax 
-
 **Task**: image_instance_segmentation
-
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

@@ -10,20 +10,4 @@
 
 **Type**: automl
 
-### YAML Syntax 
-
 **Task**: image_classification_multilabel
-
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

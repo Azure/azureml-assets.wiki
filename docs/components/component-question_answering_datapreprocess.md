@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 Task arguments
@@ -57,14 +55,10 @@ Model input
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | The folder contains the tokenized output of the train, validation and test data along with the tokenizer files used to tokenize the data | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../../src/preprocess
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
-
-### Compute Specifications 

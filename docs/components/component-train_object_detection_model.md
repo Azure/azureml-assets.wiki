@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                           | Description                                                                                                                                                                                                                                                             | Type    | Default       | Optional | Enum                                   |
@@ -65,14 +63,10 @@
 | mlflow_model_folder  | Trained MLFlow model.  | mlflow_model |
 | pytorch_model_folder | Trained Pytorch model. | custom_model |
 
-### Parameters 
-
 ### Code
 
 ../src
 
-### Environment 
+### Environment
 
 azureml:AzureML-AutoML-DNN-Vision-GPU:110
-
-### Compute Specifications 

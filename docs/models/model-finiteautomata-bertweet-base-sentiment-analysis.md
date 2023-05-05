@@ -8,8 +8,6 @@
 
 **Version**: 3
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: 924fc4c80bccb8003d21fe84dd92c7887717f245
@@ -20,16 +18,7 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- task : text-classification

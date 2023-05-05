@@ -10,8 +10,6 @@
 
 **License**: mit
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: e7da7f221d5bf496a48136c0cd264e630fe9fcc8
@@ -22,16 +20,9 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Featured
+- Preview
+- license : mit
+- task : text-generation

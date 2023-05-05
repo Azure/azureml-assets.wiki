@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 Output of registering component
@@ -43,14 +41,14 @@ Output of registering component
 | ------------------------ | ----------------------------------------------------- | -------- |
 | model_deployment_details | Json file to which deployment details will be written | uri_file |
 
-### Parameters 
-
 ### Code
 
 ../../src/model_deployment
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/python-sdk-v2/versions/2
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview

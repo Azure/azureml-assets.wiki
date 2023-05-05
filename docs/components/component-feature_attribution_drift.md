@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name            | Description | Type    | Default | Optional | Enum |
@@ -25,14 +23,10 @@
 | ------------------------------------- | ----------- | ------- |
 | normalized_discounted_cumulative_gain |             | mltable |
 
-### Parameters 
-
 ### Code
 
 ./
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/10
-
-### Compute Specifications 

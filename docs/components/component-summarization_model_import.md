@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 huggingface id
@@ -40,14 +38,10 @@ MLflow model as an input This is also a huggingface model folder expect that the
 | ---------- | --------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | Path to output directory which contains the component metadata and the model artifacts folder | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../../src/model_selector
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/5
-
-### Compute Specifications 

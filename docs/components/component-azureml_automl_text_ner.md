@@ -10,20 +10,4 @@
 
 **Type**: automl
 
-### YAML Syntax 
-
 **Task**: text_ner
-
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

@@ -10,8 +10,6 @@
 
 **License**: mit
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: a80a6eb013898011540b19bf1f64e21eb61e53d6
@@ -22,16 +20,8 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- license : mit
+- task : text-classification

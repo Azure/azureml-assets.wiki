@@ -10,8 +10,6 @@
 
 **License**: cc-by-4.0
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: e09df911dd96d8b052d2665dfbb309e9398a9d70
@@ -22,16 +20,8 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- license : cc-by-4.0
+- task : question-answering

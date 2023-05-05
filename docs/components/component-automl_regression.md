@@ -10,20 +10,4 @@
 
 **Type**: automl
 
-### YAML Syntax 
-
 **Task**: regression
-
-## Inputs 
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

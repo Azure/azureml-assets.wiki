@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name         | Description                                                                                                                                                                                                                                  | Type   | Default     | Optional | Enum                                |
@@ -26,14 +24,14 @@
 | model_download_metadata | File name to which model download details will be written. File would contain details that could be useful for model registration in forms of model tags and properties | uri_file   |
 | model_output            | Path to the dowloaded model                                                                                                                                             | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../src/
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/model-management/versions/6
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview

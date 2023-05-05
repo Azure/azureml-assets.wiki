@@ -10,22 +10,8 @@
 
 **Type**: data_transfer
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name   | Description | Type     | Default | Optional | Enum |
 | ------ | ----------- | -------- | ------- | -------- | ---- |
 | source |             | uri_file |         |          |      |
-
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

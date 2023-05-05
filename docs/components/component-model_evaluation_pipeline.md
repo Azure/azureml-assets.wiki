@@ -10,8 +10,6 @@
 
 **Type**: pipeline
 
-### YAML Syntax 
-
 ## Inputs 
 
 model prediction
@@ -41,12 +39,8 @@ compute metrics
 | ----------------- | ---------------------------------------- | ---------- |
 | evaluation_result | Output dir to save the evaluation result | uri_folder |
 
-### Parameters 
+### Asset Tags 
 
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- sub_type : subgraph
+- type : evaluation

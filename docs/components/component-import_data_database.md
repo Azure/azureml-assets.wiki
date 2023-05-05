@@ -10,22 +10,8 @@
 
 **Type**: data_transfer
 
-### YAML Syntax 
-
-## Inputs 
-
 ## Outputs 
 
 | Name | Description | Type    |
 | ---- | ----------- | ------- |
 | sink |             | mltable |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

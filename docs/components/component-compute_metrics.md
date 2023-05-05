@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                             | Description                                                                                                            | Type     | Default                | Optional | Enum                                                                                                                                                                                                                                                                            |
@@ -34,14 +32,16 @@
 | ----------------- | ----------- | ---------- |
 | evaluation_result |             | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../src
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview
+- sub_type : compute_metrics
+- type : evaluation

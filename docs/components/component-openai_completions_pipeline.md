@@ -10,8 +10,6 @@
 
 **Type**: pipeline
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                  | Description                                                                               | Type       | Default | Optional | Enum                                                                                         |
@@ -25,13 +23,3 @@
 | Name         | Description                  | Type       |
 | ------------ | ---------------------------- | ---------- |
 | output_model | Dataset for the output model | uri_folder |
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 

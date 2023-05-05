@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                    | Description                                                                                                                                  | Type       | Default      | Optional | Enum                             |
@@ -32,14 +30,14 @@
 | -------------------- | --------------------------------------------------------------- | -------- |
 | registration_details | JSON file into which model registration details will be written | uri_file |
 
-### Parameters 
-
 ### Code
 
 ../../src/model_registration
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/python-sdk-v2/versions/2
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview

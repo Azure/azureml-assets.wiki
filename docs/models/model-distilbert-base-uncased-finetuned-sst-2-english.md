@@ -10,8 +10,6 @@
 
 **License**: apache-2.0
 
-### YAML Syntax 
-
 #### Properties
 
 **SHA**: 3d65bad49c7ba6f71920504507a8927f4b9db6c0
@@ -22,16 +20,8 @@
 
 **Languages**: en
 
-## Inputs 
+### Asset Tags 
 
-## Outputs 
-
-### Parameters 
-
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
+- license : apache-2.0
+- task : text-classification

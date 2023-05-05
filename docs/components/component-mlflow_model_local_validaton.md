@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name              | Description                                                                                                            | Type         | Default | Optional | Enum |
@@ -26,14 +24,14 @@
 | ------------------ | ---------------------------------------------------------------------------------------------------------------- | ---------- |
 | mlflow_output_path | Validated input model. Here input model is used to block further steps in pipeline job if local validation fails | uri_folder |
 
-### Parameters 
-
 ### Code
 
 ../../src/
 
-### Environment 
+### Environment
 
 azureml:model-management:1
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview

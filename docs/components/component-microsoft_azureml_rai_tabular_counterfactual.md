@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                   | Description | Type    | Default | Optional | Enum                            |
@@ -31,14 +29,10 @@
 | -------------- | ----------- | ---- |
 | counterfactual |             | path |
 
-### Parameters 
-
 ### Code
 
 ../src/
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
-
-### Compute Specifications 

@@ -10,8 +10,6 @@
 
 **Type**: command
 
-### YAML Syntax 
-
 ## Inputs 
 
 | Name                    | Description                                                                                                                                                                    | Type       | Default | Optional | Enum                                                                                                                                                                                                  |
@@ -29,14 +27,14 @@
 | mlflow_model_folder   | Output path for the converted MLFlow model.           | mlflow_model |
 | model_import_job_path | JSON file containing model job path for model lineage | uri_file     |
 
-### Parameters 
-
 ### Code
 
 ../../src/
 
-### Environment 
+### Environment
 
 azureml://registries/azureml/environments/model-management/versions/6
 
-### Compute Specifications 
+### Asset Tags 
+
+- Preview

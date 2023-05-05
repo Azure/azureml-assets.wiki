@@ -10,8 +10,6 @@
 
 **Type**: pipeline
 
-### YAML Syntax 
-
 ## Inputs 
 
 pipeline specific compute
@@ -56,12 +54,6 @@ Pipeline outputs
 | mlflow_model_folder        | Output path for the converted MLFlow model                                                     | mlflow_model |
 | model_registration_details | Output file which captures transformations applied above and registration details in JSON file | uri_file     |
 
-### Parameters 
+### Asset Tags 
 
-### Code
-
-### Environment 
-
-
-
-### Compute Specifications 
+- Preview
