@@ -1,8 +1,6 @@
 ## Summarization DataPreProcess
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 

@@ -1,8 +1,6 @@
 ## Train Image Classification Model (Private Preview)
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
 

@@ -1,20 +1,20 @@
 ## tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 **Version**: 18
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu/version/18](https://ml.azure.com/registries/azureml/environments/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu/version/18)
+### Tags 
 
-## Image
+`Tensorflow : 2.8`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu:18
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu/version/18](https://ml.azure.com/registries/azureml/environments/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu/version/18)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu:18
+
+## Docker build context
 
 ### Dockerfile
 
@@ -68,11 +68,3 @@ dependencies:
   - debugpy~=1.6.3
 
 ```
-
-### Asset Tags 
-
-- GPU : Cuda11
-- OS : Ubuntu20.04
-- Preview
-- Tensorflow : 2.8
-- Training

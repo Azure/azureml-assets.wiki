@@ -1,20 +1,20 @@
 ## model-evaluation
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Environment for evaluating mlflow models.
 
 **Version**: 6
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/6](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/6)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/model-evaluation:6
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/6](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/6)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:6
+
+## Docker build context
 
 ### Dockerfile
 
@@ -73,10 +73,3 @@ dependencies:
   - mltable==1.3.0
 
 ```
-
-### Asset Tags 
-
-- Evaluation
-- MLFlow : 2.2.1
-- OS : Ubuntu20.04
-- Preview

@@ -1,20 +1,20 @@
 ## lightgbm-3.3
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
 **Version**: 3
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/3](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/3)
+### Tags 
 
-## Image
+`LightGBM : 3.3`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.8` 
 
-### mcr.microsoft.com/azureml/curated/lightgbm-3.3:3
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/3](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/3)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:3
+
+## Docker build context
 
 ### Dockerfile
 
@@ -70,12 +70,3 @@ dependencies:
   - adlfs~=0.7.0
 
 ```
-
-### Asset Tags 
-
-- LightGBM : 3.3
-- OS : Ubuntu20.04
-- OpenMpi : 4.1.0
-- Preview
-- Python : 3.8
-- Training

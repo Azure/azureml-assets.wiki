@@ -1,8 +1,6 @@
 ## Hello World from Pipeline
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Version**: 0.0.2
 

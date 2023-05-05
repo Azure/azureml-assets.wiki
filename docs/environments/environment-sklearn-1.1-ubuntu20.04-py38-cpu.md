@@ -1,20 +1,20 @@
 ## sklearn-1.1-ubuntu20.04-py38-cpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
 **Version**: 17
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/version/17](https://ml.azure.com/registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/version/17)
+### Tags 
 
-## Image
+`Scikit-learn : 1.1`  `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/sklearn-1.1-ubuntu20.04-py38-cpu:17
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/version/17](https://ml.azure.com/registries/azureml/environments/sklearn-1.1-ubuntu20.04-py38-cpu/version/17)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.1-ubuntu20.04-py38-cpu:17
+
+## Docker build context
 
 ### Dockerfile
 
@@ -65,10 +65,3 @@ dependencies:
   - debugpy~=1.6.3
 
 ```
-
-### Asset Tags 
-
-- OS : Ubuntu20.04
-- Preview
-- Scikit-learn : 1.1
-- Training

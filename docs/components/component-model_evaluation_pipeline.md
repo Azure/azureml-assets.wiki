@@ -1,14 +1,16 @@
 ## Model Evaluation Pipeline
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
 **Version**: 0.0.5
 
 **Type**: pipeline
+
+### Tags 
+
+`type : evaluation`  `sub_type : subgraph`  `Preview` 
 
 ## Inputs 
 
@@ -38,9 +40,3 @@ compute metrics
 | Name              | Description                              | Type       |
 | ----------------- | ---------------------------------------- | ---------- |
 | evaluation_result | Output dir to save the evaluation result | uri_folder |
-
-### Asset Tags 
-
-- Preview
-- sub_type : subgraph
-- type : evaluation

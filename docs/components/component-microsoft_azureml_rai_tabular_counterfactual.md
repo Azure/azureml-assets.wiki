@@ -1,8 +1,6 @@
 ## Add Counterfactuals to RAI Insights Dashboard
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 

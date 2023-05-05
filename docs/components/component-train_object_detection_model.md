@@ -1,8 +1,6 @@
 ## Train Object Detection Model (Private Preview)
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Trains an object detection model. [Learn More](https://aka.ms/built-in-vision-components)
 

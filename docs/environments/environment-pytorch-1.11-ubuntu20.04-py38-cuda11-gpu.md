@@ -1,20 +1,20 @@
 ## pytorch-1.11-ubuntu20.04-py38-cuda11-gpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
 
 **Version**: 18
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu/version/18](https://ml.azure.com/registries/azureml/environments/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu/version/18)
+### Tags 
 
-## Image
+`PyTorch : 1.11`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Deprecated`  `DeleteOn : 2023-03-20` 
 
-### mcr.microsoft.com/azureml/curated/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu:18
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu/version/18](https://ml.azure.com/registries/azureml/environments/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu/version/18)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/pytorch-1.11-ubuntu20.04-py38-cuda11-gpu:18
+
+## Docker build context
 
 ### Dockerfile
 
@@ -77,13 +77,3 @@ dependencies:
   - debugpy~=1.6.3
 
 ```
-
-### Asset Tags 
-
-- DeleteOn : 2023-03-20
-- Deprecated
-- GPU : Cuda11
-- OS : Ubuntu20.04
-- Preview
-- PyTorch : 1.11
-- Training

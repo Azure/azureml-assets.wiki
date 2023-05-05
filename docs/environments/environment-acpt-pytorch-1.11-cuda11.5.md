@@ -1,20 +1,20 @@
 ## acpt-pytorch-1.11-cuda11.5
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
 
 **Version**: 4
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4)
+### Tags 
 
-## Image
+`Deprecated`  `PyTorch : 1.11`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8`  `DeepSpeed : 0.7.3`  `ONNXRuntime : 1.11.1`  `Checkpointing:Nebula : 0.15.9 (Preview)` 
 
-### mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.5:4
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.5:4
+
+## Docker build context
 
 ### Dockerfile
 
@@ -64,16 +64,3 @@ MarkupSafe==2.0.1
 regex
 pybind11
 ```
-
-### Asset Tags 
-
-- Checkpointing:Nebula : 0.15.9 (Preview)
-- DeepSpeed : 0.7.3
-- Deprecated
-- GPU : Cuda11
-- ONNXRuntime : 1.11.1
-- OS : Ubuntu20.04
-- Preview
-- PyTorch : 1.11
-- Python : 3.8
-- Training

@@ -1,8 +1,6 @@
 ## Train Instance Segmentation Model (Private Preview)
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
 

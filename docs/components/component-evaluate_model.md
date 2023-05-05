@@ -1,12 +1,14 @@
 ## Evaluate Model
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Evaluate MLFlow models for supported task types.
 
 **Version**: 0.0.5
+
+### Tags 
+
+`type : evaluation`  `sub_type : evaluate_model`  `Preview` 
 
 ## Inputs 
 
@@ -33,9 +35,3 @@
 ### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
-
-### Asset Tags 
-
-- Preview
-- sub_type : evaluate_model
-- type : evaluation

@@ -1,20 +1,20 @@
 ## mldesigner-minimal
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: CPU based environment for pipelines (ML Designer) minimal version.
 
 **Version**: 6
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/mldesigner-minimal/version/6](https://ml.azure.com/registries/azureml/environments/mldesigner-minimal/version/6)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Python : 3.8` 
 
-### mcr.microsoft.com/azureml/curated/mldesigner-minimal:6
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner-minimal/version/6](https://ml.azure.com/registries/azureml/environments/mldesigner-minimal/version/6)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/mldesigner-minimal:6
+
+## Docker build context
 
 ### Dockerfile
 
@@ -53,8 +53,3 @@ dependencies:
   - cryptography==39.0.1
 
 ```
-
-### Asset Tags 
-
-- OS : Ubuntu20.04
-- Python : 3.8

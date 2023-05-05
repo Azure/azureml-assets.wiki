@@ -1,20 +1,20 @@
 ## minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
 
 **Version**: 11
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/11](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/11)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Inferencing`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference:11
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/11](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/11)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference:11
+
+## Docker build context
 
 ### Dockerfile
 
@@ -59,9 +59,3 @@ dependencies:
   - setuptools==65.5.1
   - wheel==0.38.1
 ```
-
-### Asset Tags 
-
-- Inferencing
-- OS : Ubuntu20.04
-- Preview

@@ -1,20 +1,16 @@
 ## python-sdk-v2
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Environment containing Azure SDK for Python v2.
 
 **Version**: 3
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/3](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/3](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/3)
 
-## Image
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:3
 
-### mcr.microsoft.com/azureml/curated/python-sdk-v2:3
-
-## Docker context
+## Docker build context
 
 ### Dockerfile
 
@@ -50,7 +46,7 @@ dependencies:
   - pip=21.2.4
   - pip:
     - azure-core==1.26.4
-    - azure-ai-ml==1.5.0
+    - azure-ai-ml==1.6.0
     - azure-identity==1.12.0
     - azureml-core==1.50.0
 

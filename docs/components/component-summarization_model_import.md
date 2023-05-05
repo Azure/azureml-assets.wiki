@@ -1,8 +1,6 @@
 ## Summarization Model Import
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
 

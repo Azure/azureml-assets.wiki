@@ -1,8 +1,6 @@
 ## RAI Text Insights
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Version**: 0.0.3.preview
 

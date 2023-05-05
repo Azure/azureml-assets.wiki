@@ -1,8 +1,6 @@
 ## Generate rai insight score card (Public preview)
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 

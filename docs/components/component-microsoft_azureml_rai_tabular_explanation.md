@@ -1,8 +1,6 @@
 ## Add Explanation to RAI Insights Dashboard
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 

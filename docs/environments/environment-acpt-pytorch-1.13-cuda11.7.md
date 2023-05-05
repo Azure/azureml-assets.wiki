@@ -1,20 +1,20 @@
 ## acpt-pytorch-1.13-cuda11.7
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointing capability called Nebula. Azure Container Registry:mcr.microsoft.com/azureml/curated/acpt-pytorch-1.13-cuda11.7
 
 **Version**: 6
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.13-cuda11.7/version/6](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.13-cuda11.7/version/6)
+### Tags 
 
-## Image
+`PyTorch : 1.13`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8`  `DeepSpeed : 0.8.2`  `ONNXRuntime : 1.14.1`  `torch_ORT : 1.14.0`  `Checkpointing:Nebula : 0.16.2 (Preview)` 
 
-### mcr.microsoft.com/azureml/curated/acpt-pytorch-1.13-cuda11.7:6
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.13-cuda11.7/version/6](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.13-cuda11.7/version/6)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.13-cuda11.7:6
+
+## Docker build context
 
 ### Dockerfile
 
@@ -64,16 +64,3 @@ MarkupSafe==2.1.2
 regex
 pybind11
 ```
-
-### Asset Tags 
-
-- Checkpointing:Nebula : 0.16.2 (Preview)
-- DeepSpeed : 0.8.2
-- GPU : Cuda11
-- ONNXRuntime : 1.14.1
-- OS : Ubuntu20.04
-- Preview
-- PyTorch : 1.13
-- Python : 3.8
-- Training
-- torch_ORT : 1.14.0

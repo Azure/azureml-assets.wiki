@@ -1,8 +1,6 @@
 ## Feature importance
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Feature importance using model monitoring.
 

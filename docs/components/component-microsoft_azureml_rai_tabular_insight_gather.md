@@ -1,8 +1,6 @@
 ## Gather RAI Insights Dashboard
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 

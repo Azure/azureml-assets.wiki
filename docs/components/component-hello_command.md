@@ -1,8 +1,6 @@
 ## Hello World from Command
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Version**: 0.0.1
 

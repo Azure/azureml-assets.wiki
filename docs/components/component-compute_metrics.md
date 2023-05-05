@@ -1,14 +1,16 @@
 ## Compute Metrics
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Calculate model performance metics, given ground truth and prediction data.
 
 **Version**: 0.0.5
 
 **Type**: command
+
+### Tags 
+
+`type : evaluation`  `sub_type : compute_metrics`  `Preview` 
 
 ## Inputs 
 
@@ -39,9 +41,3 @@
 ### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
-
-### Asset Tags 
-
-- Preview
-- sub_type : compute_metrics
-- type : evaluation

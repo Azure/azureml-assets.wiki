@@ -1,20 +1,20 @@
 ## pytorch-1.13-cuda11.7
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
 
 **Version**: 1
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/pytorch-1.13-cuda11.7/version/1](https://ml.azure.com/registries/azureml/environments/pytorch-1.13-cuda11.7/version/1)
+### Tags 
 
-## Image
+`PyTorch : 1.13`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8`  `DeepSpeed : 0.7.3`  `ONNXRuntime : 1.13.1` 
 
-### mcr.microsoft.com/azureml/curated/pytorch-1.13-cuda11.7:1
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/pytorch-1.13-cuda11.7/version/1](https://ml.azure.com/registries/azureml/environments/pytorch-1.13-cuda11.7/version/1)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/pytorch-1.13-cuda11.7:1
+
+## Docker build context
 
 ### Dockerfile
 
@@ -65,14 +65,3 @@ MarkupSafe==2.0.1
 regex
 pybind11
 ```
-
-### Asset Tags 
-
-- DeepSpeed : 0.7.3
-- GPU : Cuda11
-- ONNXRuntime : 1.13.1
-- OS : Ubuntu20.04
-- Preview
-- PyTorch : 1.13
-- Python : 3.8
-- Training

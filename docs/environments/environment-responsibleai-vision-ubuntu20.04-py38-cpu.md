@@ -1,20 +1,20 @@
 ## responsibleai-vision-ubuntu20.04-py38-cpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: AzureML Responsible AI Vision environment.
 
 **Version**: 17
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/17](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/17)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Training`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:17
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/17](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/17)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:17
+
+## Docker build context
 
 ### Dockerfile
 
@@ -99,9 +99,3 @@ dependencies:
     - fastai
 
 ```
-
-### Asset Tags 
-
-- OS : Ubuntu20.04
-- Preview
-- Training

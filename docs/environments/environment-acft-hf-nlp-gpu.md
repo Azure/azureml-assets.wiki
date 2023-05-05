@@ -1,26 +1,26 @@
 ## acft-hf-nlp-gpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
 **Version**: 6
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/6](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/6)
+### Tags 
 
-## Image
+`Preview` 
 
-### mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:6
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/6](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/6)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:6
+
+## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131@sha256:96b372ff350da529969a28c50616d7a8dedced1393d0dbeb838e34c47724197a
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131@sha256:622c1b282f94ead6d4530f7b7cb08bde67c55f757bcbb0ae13f267f1ce214798
 
 # ls root dir
 RUN ls -lh
@@ -54,7 +54,3 @@ rouge-score==0.1.2
 sacrebleu==2.2.1
 
 ```
-
-### Asset Tags 
-
-- Preview

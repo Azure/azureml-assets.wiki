@@ -1,8 +1,6 @@
 ## Feature Attribution Drift - Compute Metrics
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Feature attribution drift using model monitoring.
 

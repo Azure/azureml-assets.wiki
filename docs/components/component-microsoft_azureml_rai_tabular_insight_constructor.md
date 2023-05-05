@@ -1,8 +1,6 @@
 ## RAI Insights Dashboard Constructor
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 

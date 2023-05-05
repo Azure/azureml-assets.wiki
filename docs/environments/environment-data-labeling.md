@@ -1,20 +1,20 @@
 ## data-labeling
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: CPU based environment for AML Data Labeling.
 
 **Version**: 2
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/2](https://ml.azure.com/registries/azureml/environments/data-labeling/version/2)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Python : 3.9` 
 
-### mcr.microsoft.com/azureml/curated/data-labeling:2
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/2](https://ml.azure.com/registries/azureml/environments/data-labeling/version/2)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:2
+
+## Docker build context
 
 ### Dockerfile
 
@@ -70,8 +70,3 @@ dependencies:
   
 
 ```
-
-### Asset Tags 
-
-- OS : Ubuntu20.04
-- Python : 3.9

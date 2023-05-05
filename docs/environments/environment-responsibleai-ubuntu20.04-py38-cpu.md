@@ -1,20 +1,20 @@
 ## responsibleai-ubuntu20.04-py38-cpu
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: AzureML Responsible AI environment.
 
 **Version**: 18
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/18](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/18)
+### Tags 
 
-## Image
+`OS : Ubuntu20.04`  `Training`  `Preview` 
 
-### mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:18
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/18](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/18)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:18
+
+## Docker build context
 
 ### Dockerfile
 
@@ -90,9 +90,3 @@ dependencies:
     - https://publictestdatasets.blob.core.windows.net/packages/pypi/raiwidgets_big_data/raiwidgets_big_data-0.2.0-py3-none-any.whl
 
 ```
-
-### Asset Tags 
-
-- OS : Ubuntu20.04
-- Preview
-- Training

@@ -1,14 +1,16 @@
 ## Download model
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Downloads a publicly available model
 
 **Version**: 0.0.3
 
 **Type**: command
+
+### Tags 
+
+`Preview` 
 
 ## Inputs 
 
@@ -31,7 +33,3 @@
 ### Environment
 
 azureml://registries/azureml/environments/model-management/versions/6
-
-### Asset Tags 
-
-- Preview

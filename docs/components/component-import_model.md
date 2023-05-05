@@ -1,14 +1,16 @@
 ## Import model
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Import a model into a workspace or a registry
 
 **Version**: 0.0.3
 
 **Type**: pipeline
+
+### Tags 
+
+`Preview` 
 
 ## Inputs 
 
@@ -53,7 +55,3 @@ Pipeline outputs
 | -------------------------- | ---------------------------------------------------------------------------------------------- | ------------ |
 | mlflow_model_folder        | Output path for the converted MLFlow model                                                     | mlflow_model |
 | model_registration_details | Output file which captures transformations applied above and registration details in JSON file | uri_file     |
-
-### Asset Tags 
-
-- Preview

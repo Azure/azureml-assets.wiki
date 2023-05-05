@@ -1,12 +1,14 @@
 ## Model Prediction
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Generate predictions on a given mlflow model for supported tasks.
 
 **Version**: 0.0.5
+
+### Tags 
+
+`type : evaluation`  `sub_type : inference`  `Preview` 
 
 ## Inputs 
 
@@ -43,9 +45,3 @@ ADDED TO ACCOMMODATE CURRENT DESIGNER
 ### Environment
 
 azureml://registries/azureml/environments/model-evaluation/versions/5
-
-### Asset Tags 
-
-- Preview
-- sub_type : inference
-- type : evaluation

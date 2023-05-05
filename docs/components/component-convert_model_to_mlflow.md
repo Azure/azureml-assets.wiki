@@ -1,8 +1,6 @@
 ## Convert Hugging face models to MLFlow
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Component converts Huggingface models to MLFlow model packaging format
 
@@ -10,15 +8,20 @@
 
 **Type**: command
 
+### Tags 
+
+`Preview` 
+
 ## Inputs 
 
-| Name                    | Description                                                                                                                                                                    | Type       | Default | Optional | Enum                                                                                                                                                                                                  |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| model_id                | Huggingface model id (https://huggingface.co/<model_id>). A required parameter for transformers flavor. Can be provided as input here or in model_download_metadata JSON file. | string     |         | True     |                                                                                                                                                                                                       |
-| task_name               | A Hugging face task on which model was trained on. A required parameter for transformers mlflow flavor. Can be provided as input here or in model_download_metadata JSON file. | string     |         | True     | ['text-classification', 'fill-mask', 'token-classification', 'question-answering', 'summarization', 'text-generation', 'text-classification', 'translation', 'image-classification', 'text-to-image'] |
-| model_download_metadata | JSON file containing model download details.                                                                                                                                   | uri_file   |         | True     |                                                                                                                                                                                                       |
-| model_path              | Path to the model.                                                                                                                                                             | uri_folder |         | False    |                                                                                                                                                                                                       |
-| license_file_path       | Path to the license file                                                                                                                                                       | uri_file   |         | True     |                                                                                                                                                                                                       |
+| Name                    | Description                                                                                                                                                                    | Type       | Default      | Optional | Enum                                                                                                                                                                                                                            |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| model_id                | Huggingface model id (https://huggingface.co/<model_id>). A required parameter for transformers flavor. Can be provided as input here or in model_download_metadata JSON file. | string     |              | True     |                                                                                                                                                                                                                                 |
+| mlflow_flavor           | Mlflow flavor to convert model into. Please note that, mmlab_pyfunc flavor is only supported for image object detection models.                                                | string     | transformers | False    | ['transformers', 'mmlab_pyfunc']                                                                                                                                                                                                |
+| task_name               | A Hugging face task on which model was trained on. A required parameter for transformers mlflow flavor. Can be provided as input here or in model_download_metadata JSON file. | string     |              | True     | ['text-classification', 'fill-mask', 'token-classification', 'question-answering', 'summarization', 'text-generation', 'text-classification', 'translation', 'image-classification', 'image-object-detection', 'text-to-image'] |
+| model_download_metadata | JSON file containing model download details.                                                                                                                                   | uri_file   |              | True     |                                                                                                                                                                                                                                 |
+| model_path              | Path to the model.                                                                                                                                                             | uri_folder |              | False    |                                                                                                                                                                                                                                 |
+| license_file_path       | Path to the license file                                                                                                                                                       | uri_file   |              | True     |                                                                                                                                                                                                                                 |
 
 ## Outputs 
 
@@ -34,7 +37,3 @@
 ### Environment
 
 azureml://registries/azureml/environments/model-management/versions/6
-
-### Asset Tags 
-
-- Preview

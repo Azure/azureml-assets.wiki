@@ -1,20 +1,20 @@
 ## model-management
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Environment used by Model Management components
 
 **Version**: 7
 
-**Try it**: [https://ml.azure.com/registries/azureml/environments/model-management/version/7](https://ml.azure.com/registries/azureml/environments/model-management/version/7)
+### Tags 
 
-## Image
+`Preview` 
 
-### mcr.microsoft.com/azureml/curated/model-management:7
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/7](https://ml.azure.com/registries/azureml/environments/model-management/version/7)
 
-## Docker context
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:7
+
+## Docker build context
 
 ### Dockerfile
 
@@ -50,7 +50,7 @@ RUN rm requirements.txt
 
 ```txt
 azure-core==1.26.4
-azure-ai-ml==1.5.0
+azure-ai-ml==1.6.0
 azure-identity==1.12.0
 azureml-evaluate-mlflow==0.0.6.post1
 ffmpeg-python==0.2.0
@@ -58,7 +58,3 @@ langcodes==3.3.0
 sentencepiece==0.1.97
 wget==3.2
 ```
-
-### Asset Tags 
-
-- Preview

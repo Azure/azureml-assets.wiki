@@ -1,8 +1,6 @@
 ## Translation DataPreProcess
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 

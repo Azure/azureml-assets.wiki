@@ -1,8 +1,6 @@
 ## OpenAI Completions Pipeline
 
-### README file 
-
-### Overview 
+## Overview 
 
 **Description**: Pipeline component for OpenAI finetuning workflow
 
