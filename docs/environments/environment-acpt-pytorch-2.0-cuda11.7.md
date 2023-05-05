@@ -8,9 +8,9 @@
 
 ### Tags 
 
-`PyTorch : 2.0` `GPU : Cuda11` `OS : Ubuntu20.04` `Training` `Preview` `Python : 3.8` `DeepSpeed : 0.8.2` `ONNXRuntime : 1.14.1` `torch_ORT : 1.14.0` `Checkpointing:Nebula : 0.16.2 (Preview)` 
+`Checkpointing:Nebula : 0.16.2 (Preview)`  `DeepSpeed : 0.8.2`  `GPU : Cuda11`  `ONNXRuntime : 1.14.1`  `OS : Ubuntu20.04`  `Preview`  `PyTorch : 2.0`  `Python : 3.8`  `Training`  `torch_ORT : 1.14.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.0-cuda11.7/version/7](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.0-cuda11.7/version/7)
+**View in Studio**: <a href="https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.0-cuda11.7/version/7" target="_blank">https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.0-cuda11.7/version/7</a>
 
 **Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.0-cuda11.7:7
 
