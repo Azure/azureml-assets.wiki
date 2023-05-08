@@ -1,4 +1,4 @@
-## t5-small
+# t5-small
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : translation` 
 
 #### Properties
 
 **SHA**: 3479082dc36f8a4730936ef1c9b88cd8b0835c53
 
-**Datasets**: c4
+**datasets**: c4
 
-**Finetuning Tasks**: summarization, translation
+**finetuning-tasks**: summarization, translation
 
-**Languages**: en, fr, ro, de
+**languages**: en, fr, ro, de
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : translation` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

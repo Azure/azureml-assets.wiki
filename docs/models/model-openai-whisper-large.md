@@ -1,4 +1,4 @@
-## openai-whisper-large
+# openai-whisper-large
 
 ## Overview 
 
@@ -6,14 +6,16 @@
 
 **Version**: 2
 
-**License**: mit
+### Tags 
+
+`Featured`  `Preview`  `license : mit`  `task : automatic-speech-recognition` 
 
 #### Properties
 
 **SHA**: 27b5bb3f092ae34d8079fdc073b8195e6815dec7
 
-**Languages**: en, zh, de, es, ru, ko, fr, ja, pt, tr, pl, ca, nl, ar, sv, it, id, hi, fi, vi, he, uk, el, ms, cs, ro, da, hu, ta, no, th, ur, hr, bg, lt, la, mi, ml, cy, sk, te, fa, lv, bn, sr, az, sl, kn, et, mk, br, eu, is, hy, ne, mn, bs, kk, sq, sw, gl, mr, pa, si, km, sn, yo, so, af, oc, ka, be, tg, sd, gu, am, yi, lo, uz, fo, ht, ps, tk, nn, mt, sa, lb, my, bo, tl, mg, as, tt, haw, ln, ha, ba, jw, su
+**languages**: en, zh, de, es, ru, ko, fr, ja, pt, tr, pl, ca, nl, ar, sv, it, id, hi, fi, vi, he, uk, el, ms, cs, ro, da, hu, ta, no, th, ur, hr, bg, lt, la, mi, ml, cy, sk, te, fa, lv, bn, sr, az, sl, kn, et, mk, br, eu, is, hy, ne, mn, bs, kk, sq, sw, gl, mr, pa, si, km, sn, yo, so, af, oc, ka, be, tg, sd, gu, am, yi, lo, uz, fo, ht, ps, tk, nn, mt, sa, lb, my, bo, tl, mg, as, tt, haw, ln, ha, ba, jw, su
 
-### Tags 
+**inference-recommended-sku**: Standard_DS4_v2
 
-`Featured`  `Preview`  `license : mit`  `task : automatic-speech-recognition` 
+**inference-min-sku-spec**: 8|0|28|56

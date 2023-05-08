@@ -1,4 +1,4 @@
-## roberta-large-openai-detector
+# roberta-large-openai-detector
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : text-classification` 
 
 #### Properties
 
 **SHA**: 5002d695ecf610d8bbfb1fa0d14f1575185b4915
 
-**Datasets**: bookcorpus, wikipedia
+**datasets**: bookcorpus, wikipedia
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : mit`  `task : text-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

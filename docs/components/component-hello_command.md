@@ -1,20 +1,18 @@
-## Hello World from Command
+# Hello World from Command
+
+# hello_command
 
 ## Overview 
 
-**Version**: 0.0.1
+**Description**:
 
-**Type**: command
+**Version**: 0.0.1
 
 ## Inputs 
 
 | Name    | Description | Type   | Default                   | Optional | Enum |
 | ------- | ----------- | ------ | ------------------------- | -------- | ---- |
 | message |             | string | Hello, Command Component! |          |      |
-
-### Code
-
-../src
 
 ### Environment
 

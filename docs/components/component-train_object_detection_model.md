@@ -1,12 +1,12 @@
-## Train Object Detection Model (Private Preview)
+# Train Object Detection Model (Private Preview)
+
+# train_object_detection_model
 
 ## Overview 
 
 **Description**: Trains an object detection model. [Learn More](https://aka.ms/built-in-vision-components)
 
 **Version**: 0.0.3
-
-**Type**: command
 
 ## Inputs 
 
@@ -60,10 +60,6 @@
 | -------------------- | ---------------------- | ------------ |
 | mlflow_model_folder  | Trained MLFlow model.  | mlflow_model |
 | pytorch_model_folder | Trained Pytorch model. | custom_model |
-
-### Code
-
-../src
 
 ### Environment
 

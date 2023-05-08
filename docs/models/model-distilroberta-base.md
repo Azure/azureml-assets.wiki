@@ -1,4 +1,4 @@
-## distilroberta-base
+# distilroberta-base
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: d5411c3ee9e1793fd9ef58390b40a80a4c10df32
 
-**Datasets**: openwebtext
+**datasets**: openwebtext
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : fill-mask` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

@@ -1,4 +1,4 @@
-## microsoft-deberta-xlarge
+# microsoft-deberta-xlarge
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: 971e67361eb2580900e26b7062470dee4773d324
 
-**Datasets**:
+**datasets**:
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS4_v2
 
-`Preview`  `license : mit`  `task : fill-mask` 
+**inference-min-sku-spec**: 8|0|28|56
+
+**evaluation-recommended-sku**: Standard_DS4_v2
+
+**evaluation-min-sku-spec**: 8|0|28|56
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

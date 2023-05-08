@@ -1,4 +1,4 @@
-## camembert-base
+# camembert-base
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: 3f452b6e5a89b0e6c828c9bba2642bc577086eae
 
-**Datasets**: oscar
+**datasets**: oscar
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: fr
+**languages**: fr
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : mit`  `task : fill-mask` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

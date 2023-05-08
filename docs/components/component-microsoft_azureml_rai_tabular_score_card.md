@@ -1,12 +1,12 @@
-## Generate rai insight score card (Public preview)
+# Generate rai insight score card (Public preview)
+
+# microsoft_azureml_rai_tabular_score_card
 
 ## Overview 
 
 **Description**: Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -21,10 +21,6 @@
 | Name      | Description | Type |
 | --------- | ----------- | ---- |
 | scorecard |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

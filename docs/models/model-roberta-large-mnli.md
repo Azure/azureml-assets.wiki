@@ -1,4 +1,4 @@
-## roberta-large-mnli
+# roberta-large-mnli
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : text-classification` 
 
 #### Properties
 
 **SHA**: 0dcbcf20673c006ac2d1e324954491b96f0c0015
 
-**Datasets**: multi_nli, wikipedia, bookcorpus
+**datasets**: multi_nli, wikipedia, bookcorpus
 
-**Finetuning Tasks**: text-classification, token-classification
+**finetuning-tasks**: text-classification, token-classification
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : mit`  `task : text-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

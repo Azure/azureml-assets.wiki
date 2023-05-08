@@ -1,12 +1,12 @@
-## Import model
+# Import model
+
+# import_model
 
 ## Overview 
 
 **Description**: Import a model into a workspace or a registry
 
 **Version**: 0.0.3
-
-**Type**: pipeline
 
 ### Tags 
 

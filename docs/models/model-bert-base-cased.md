@@ -1,4 +1,4 @@
-## bert-base-cased
+# bert-base-cased
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: 5532cc56f74641d4bb33641f5c76a55d11f846e0
 
-**Datasets**: bookcorpus, wikipedia
+**datasets**: bookcorpus, wikipedia
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : fill-mask` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

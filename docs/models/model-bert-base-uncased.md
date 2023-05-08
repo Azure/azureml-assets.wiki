@@ -1,4 +1,4 @@
-## bert-base-uncased
+# bert-base-uncased
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: 0a6aa9128b6194f4f3c4db429b6cb4891cdb421b
 
-**Datasets**: bookcorpus, wikipedia
+**datasets**: bookcorpus, wikipedia
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : fill-mask` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

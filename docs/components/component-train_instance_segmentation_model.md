@@ -1,12 +1,12 @@
-## Train Instance Segmentation Model (Private Preview)
+# Train Instance Segmentation Model (Private Preview)
+
+# train_instance_segmentation_model
 
 ## Overview 
 
 **Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
 
 **Version**: 0.0.3
-
-**Type**: command
 
 ## Inputs 
 
@@ -58,10 +58,6 @@
 | -------------------- | ---------------------- | ------------ |
 | mlflow_model_folder  | Trained MLFlow model.  | mlflow_model |
 | pytorch_model_folder | Trained Pytorch model. | custom_model |
-
-### Code
-
-../src
 
 ### Environment
 

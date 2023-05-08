@@ -1,4 +1,4 @@
-## microsoft-deberta-base
+# microsoft-deberta-base
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : fill-mask` 
 
 #### Properties
 
 **SHA**: 0d1b43ccf21b5acd9f4e5f7b077fa698f05cf195
 
-**Datasets**:
+**datasets**:
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS3_v2
 
-`Preview`  `license : mit`  `task : fill-mask` 
+**inference-min-sku-spec**: 4|0|14|28
+
+**evaluation-recommended-sku**: Standard_DS3_v2
+
+**evaluation-min-sku-spec**: 4|0|14|28
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

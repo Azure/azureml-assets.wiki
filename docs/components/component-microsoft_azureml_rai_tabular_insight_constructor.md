@@ -1,12 +1,12 @@
-## RAI Insights Dashboard Constructor
+# RAI Insights Dashboard Constructor
+
+# microsoft_azureml_rai_tabular_insight_constructor
 
 ## Overview 
 
 **Description**: RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -41,10 +41,6 @@ Parquet, or MLTable
 | Name                   | Description | Type |
 | ---------------------- | ----------- | ---- |
 | rai_insights_dashboard |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

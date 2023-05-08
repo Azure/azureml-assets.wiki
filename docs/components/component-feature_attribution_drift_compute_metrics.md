@@ -1,12 +1,12 @@
-## Feature Attribution Drift - Compute Metrics
+# Feature Attribution Drift - Compute Metrics
+
+# feature_attribution_drift_compute_metrics
 
 ## Overview 
 
 **Description**: Feature attribution drift using model monitoring.
 
 **Version**: 0.0.3
-
-**Type**: command
 
 ## Inputs 
 
@@ -20,10 +20,6 @@
 | Name                     | Description | Type    |
 | ------------------------ | ----------- | ------- |
 | feature_attribution_data |             | mltable |
-
-### Code
-
-../src/
 
 ### Environment
 

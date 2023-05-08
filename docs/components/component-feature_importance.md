@@ -1,12 +1,12 @@
-## Feature importance
+# Feature importance
+
+# feature_importance
 
 ## Overview 
 
 **Description**: Feature importance using model monitoring.
 
 **Version**: 0.0.2
-
-**Type**: command
 
 ## Inputs 
 
@@ -19,10 +19,6 @@
 | Name                    | Description | Type    |
 | ----------------------- | ----------- | ------- |
 | feature_importance_data |             | mltable |
-
-### Code
-
-../src/
 
 ### Environment
 

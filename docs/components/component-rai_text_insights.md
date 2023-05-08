@@ -1,10 +1,12 @@
-## RAI Text Insights
+# RAI Text Insights
+
+# rai_text_insights
 
 ## Overview 
 
-**Version**: 0.0.4.preview
+**Description**:
 
-**Type**: command
+**Version**: 0.0.4.preview
 
 ## Inputs 
 
@@ -28,10 +30,6 @@
 | --------- | ----------- | ---- |
 | dashboard |             | path |
 | ux_json   |             | path |
-
-### Code
-
-../src
 
 ### Environment
 

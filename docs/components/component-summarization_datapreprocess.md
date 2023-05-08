@@ -1,12 +1,12 @@
-## Summarization DataPreProcess
+# Summarization DataPreProcess
+
+# summarization_datapreprocess
 
 ## Overview 
 
 **Description**: Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 
 **Version**: 0.0.2
-
-**Type**: command
 
 ## Inputs 
 
@@ -55,10 +55,6 @@ Model input
 | Name       | Description                                                                                                                              | Type       |
 | ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | The folder contains the tokenized output of the train, validation and test data along with the tokenizer files used to tokenize the data | uri_folder |
-
-### Code
-
-../../../src/preprocess
 
 ### Environment
 

@@ -1,4 +1,4 @@
-## finiteautomata-bertweet-base-sentiment-analysis
+# finiteautomata-bertweet-base-sentiment-analysis
 
 ## Overview 
 
@@ -6,16 +6,28 @@
 
 **Version**: 3
 
+### Tags 
+
+`Preview`  `task : text-classification` 
+
 #### Properties
 
 **SHA**: 924fc4c80bccb8003d21fe84dd92c7887717f245
 
-**Datasets**:
+**datasets**:
 
-**Finetuning Tasks**: text-classification
+**finetuning-tasks**: text-classification
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `task : text-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

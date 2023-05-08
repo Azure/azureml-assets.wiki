@@ -1,14 +1,12 @@
-## Hello_Python_World
+# Hello_Python_World
+
+# sample_component
 
 ## Overview 
 
+**Description**:
+
 **Version**: 0.0.1
-
-**Type**: command
-
-### Code
-
-../src
 
 ### Environment
 

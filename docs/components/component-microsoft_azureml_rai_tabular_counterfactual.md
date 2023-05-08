@@ -1,12 +1,12 @@
-## Add Counterfactuals to RAI Insights Dashboard
+# Add Counterfactuals to RAI Insights Dashboard
+
+# microsoft_azureml_rai_tabular_counterfactual
 
 ## Overview 
 
 **Description**: Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -26,10 +26,6 @@
 | Name           | Description | Type |
 | -------------- | ----------- | ---- |
 | counterfactual |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

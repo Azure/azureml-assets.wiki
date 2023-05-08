@@ -1,4 +1,4 @@
-## deepset-roberta-base-squad2
+# deepset-roberta-base-squad2
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: cc-by-4.0
+### Tags 
+
+`Preview`  `license : cc-by-4.0`  `task : question-answering` 
 
 #### Properties
 
 **SHA**: e09df911dd96d8b052d2665dfbb309e9398a9d70
 
-**Datasets**: squad_v2
+**datasets**: squad_v2
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : cc-by-4.0`  `task : question-answering` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

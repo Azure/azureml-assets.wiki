@@ -1,12 +1,12 @@
-## Add Causal to RAI Insights Dashboard
+# Add Causal to RAI Insights Dashboard
+
+# microsoft_azureml_rai_tabular_causal
 
 ## Overview 
 
 **Description**: Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -43,10 +43,6 @@ Float or JSON encoded list of floats
 | Name   | Description | Type |
 | ------ | ----------- | ---- |
 | causal |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

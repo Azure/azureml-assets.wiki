@@ -1,4 +1,4 @@
-## distilbert-base-uncased-finetuned-sst-2-english
+# distilbert-base-uncased-finetuned-sst-2-english
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : text-classification` 
 
 #### Properties
 
 **SHA**: 3d65bad49c7ba6f71920504507a8927f4b9db6c0
 
-**Datasets**: sst2, glue
+**datasets**: sst2, glue
 
-**Finetuning Tasks**: text-classification, token-classification, question-answering
+**finetuning-tasks**: text-classification, token-classification, question-answering
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : text-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

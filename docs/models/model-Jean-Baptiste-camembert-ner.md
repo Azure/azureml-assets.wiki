@@ -1,4 +1,4 @@
-## Jean-Baptiste-camembert-ner
+# Jean-Baptiste-camembert-ner
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : token-classification` 
 
 #### Properties
 
 **SHA**: cc63721791a6e1d60f4764997bbb311667ec75d8
 
-**Datasets**: Jean-Baptiste/wikiner_fr
+**datasets**: Jean-Baptiste/wikiner_fr
 
-**Finetuning Tasks**: text-classification, token-classification
+**finetuning-tasks**: text-classification, token-classification
 
-**Languages**: fr
+**languages**: fr
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : mit`  `task : token-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

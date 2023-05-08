@@ -1,12 +1,12 @@
-## MLFlow model local validation
+# MLFlow model local validation
+
+# mlflow_model_local_validation
 
 ## Overview 
 
 **Description**: Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
 **Version**: 0.0.2
-
-**Type**: command
 
 ### Tags 
 
@@ -25,10 +25,6 @@
 | Name                | Description                                                                                                      | Type       |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------- | ---------- |
 | mlflow_model_folder | Validated input model. Here input model is used to block further steps in pipeline job if local validation fails | uri_folder |
-
-### Code
-
-../../src/
 
 ### Environment
 

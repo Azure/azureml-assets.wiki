@@ -1,12 +1,12 @@
-## Question Answering Finetune
+# Question Answering Finetune
+
+# question_answering_finetune
 
 ## Overview 
 
 **Description**: Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_finetune) to learn more.
 
 **Version**: 0.0.2
-
-**Type**: command
 
 ## Inputs 
 
@@ -89,10 +89,6 @@ Data and Model inputs
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | pytorch_model_folder | output folder containing _best_ model as defined by _metric_for_best_model_. Along with the best model, output folder contains checkpoints saved after every evaluation which is defined by the _evaluation_strategy_. Each checkpoint contains the model weight(s), config, tokenizer, optimzer, scheduler and random number states. | uri_folder   |
 | mlflow_model_folder  | output folder containing _best_ finetuned model in mlflow format.                                                                                                                                                                                                                                                                     | mlflow_model |
-
-### Code
-
-../../../src/finetune
 
 ### Environment
 

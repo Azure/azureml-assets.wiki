@@ -1,12 +1,12 @@
-## Add Error Analysis to RAI Insights Dashboard
+# Add Error Analysis to RAI Insights Dashboard
+
+# microsoft_azureml_rai_tabular_erroranalysis
 
 ## Overview 
 
 **Description**: Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -23,10 +23,6 @@
 | Name           | Description | Type |
 | -------------- | ----------- | ---- |
 | error_analysis |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

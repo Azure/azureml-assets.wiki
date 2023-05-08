@@ -1,12 +1,12 @@
-## Train Image Classification Model (Private Preview)
+# Train Image Classification Model (Private Preview)
+
+# train_image_classification_model
 
 ## Overview 
 
 **Description**: Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
 
 **Version**: 0.0.3
-
-**Type**: command
 
 ## Inputs 
 
@@ -53,10 +53,6 @@
 | -------------------- | ---------------------- | ------------ |
 | mlflow_model_folder  | Trained MLFlow model.  | mlflow_model |
 | pytorch_model_folder | Trained Pytorch model. | custom_model |
-
-### Code
-
-../src
 
 ### Environment
 

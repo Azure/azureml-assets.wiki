@@ -1,12 +1,12 @@
-## Compute Metrics
+# Compute Metrics
+
+# compute_metrics
 
 ## Overview 
 
 **Description**: Calculate model performance metics, given ground truth and prediction data.
 
 **Version**: 0.0.5
-
-**Type**: command
 
 ### Tags 
 
@@ -33,10 +33,6 @@
 | Name              | Description | Type       |
 | ----------------- | ----------- | ---------- |
 | evaluation_result |             | uri_folder |
-
-### Code
-
-../../src
 
 ### Environment
 

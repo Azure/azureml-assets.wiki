@@ -1,4 +1,4 @@
-## microsoft-deberta-base-mnli
+# microsoft-deberta-base-mnli
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Preview`  `license : mit`  `task : text-classification` 
 
 #### Properties
 
 **SHA**: a80a6eb013898011540b19bf1f64e21eb61e53d6
 
-**Datasets**:
+**datasets**:
 
-**Finetuning Tasks**: text-classification, token-classification
+**finetuning-tasks**: text-classification, token-classification
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : mit`  `task : text-classification` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

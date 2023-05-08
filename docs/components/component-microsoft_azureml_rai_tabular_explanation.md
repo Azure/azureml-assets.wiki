@@ -1,12 +1,12 @@
-## Add Explanation to RAI Insights Dashboard
+# Add Explanation to RAI Insights Dashboard
+
+# microsoft_azureml_rai_tabular_explanation
 
 ## Overview 
 
 **Description**: Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -20,10 +20,6 @@
 | Name        | Description | Type |
 | ----------- | ----------- | ---- |
 | explanation |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

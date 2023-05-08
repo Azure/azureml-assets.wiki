@@ -1,12 +1,12 @@
-## Gather RAI Insights Dashboard
+# Gather RAI Insights Dashboard
+
+# microsoft_azureml_rai_tabular_insight_gather
 
 ## Overview 
 
 **Description**: Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.7.0
-
-**Type**: command
 
 ## Inputs 
 
@@ -24,10 +24,6 @@
 | --------- | ----------- | ---- |
 | dashboard |             | path |
 | ux_json   |             | path |
-
-### Code
-
-../src/
 
 ### Environment
 

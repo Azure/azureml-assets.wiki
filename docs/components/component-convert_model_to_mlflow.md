@@ -1,12 +1,12 @@
-## Convert Hugging face models to MLFlow
+# Convert Hugging face models to MLFlow
+
+# convert_model_to_mlflow
 
 ## Overview 
 
 **Description**: Component converts Huggingface models to MLFlow model packaging format
 
 **Version**: 0.0.4
-
-**Type**: command
 
 ### Tags 
 
@@ -29,10 +29,6 @@
 | --------------------- | ----------------------------------------------------- | ------------ |
 | mlflow_model_folder   | Output path for the converted MLFlow model.           | mlflow_model |
 | model_import_job_path | JSON file containing model job path for model lineage | uri_file     |
-
-### Code
-
-../../src/
 
 ### Environment
 

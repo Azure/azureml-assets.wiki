@@ -1,12 +1,12 @@
-## Download model
+# Download model
+
+# download_model
 
 ## Overview 
 
 **Description**: Downloads a publicly available model
 
 **Version**: 0.0.3
-
-**Type**: command
 
 ### Tags 
 
@@ -25,10 +25,6 @@
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
 | model_download_metadata | File name to which model download details will be written. File would contain details that could be useful for model registration in forms of model tags and properties | uri_file   |
 | model_output            | Path to the dowloaded model                                                                                                                                             | uri_folder |
-
-### Code
-
-../../src/
 
 ### Environment
 

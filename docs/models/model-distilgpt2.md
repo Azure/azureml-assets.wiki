@@ -1,4 +1,4 @@
-## distilgpt2
+# distilgpt2
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Featured`  `Preview`  `license : apache-2.0`  `task : text-generation` 
 
 #### Properties
 
 **SHA**: f241065e938b44ac52db2c5de82c8bd2fafc76d0
 
-**Datasets**: openwebtext
+**datasets**: openwebtext
 
-**Finetuning Tasks**: text-classification, token-classification
+**finetuning-tasks**: text-classification, token-classification
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Featured`  `Preview`  `license : apache-2.0`  `task : text-generation` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

@@ -1,4 +1,4 @@
-## gpt2
+# gpt2
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: mit
+### Tags 
+
+`Featured`  `Preview`  `license : mit`  `task : text-generation` 
 
 #### Properties
 
 **SHA**: e7da7f221d5bf496a48136c0cd264e630fe9fcc8
 
-**Datasets**:
+**datasets**:
 
-**Finetuning Tasks**: text-classification, token-classification
+**finetuning-tasks**: text-classification, token-classification
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Featured`  `Preview`  `license : mit`  `task : text-generation` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

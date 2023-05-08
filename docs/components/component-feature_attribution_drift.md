@@ -1,12 +1,12 @@
-## feature_attribution_drift
+# feature_attribution_drift
+
+# feature_attribution_drift
 
 ## Overview 
 
 **Description**: Feature attribution drift drift using model monitoring.
 
 **Version**: 0.0.1
-
-**Type**: command
 
 ## Inputs 
 
@@ -20,10 +20,6 @@
 | Name                                  | Description | Type    |
 | ------------------------------------- | ----------- | ------- |
 | normalized_discounted_cumulative_gain |             | mltable |
-
-### Code
-
-./
 
 ### Environment
 

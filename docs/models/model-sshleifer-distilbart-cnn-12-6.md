@@ -1,4 +1,4 @@
-## sshleifer-distilbart-cnn-12-6
+# sshleifer-distilbart-cnn-12-6
 
 ## Overview 
 
@@ -6,18 +6,28 @@
 
 **Version**: 3
 
-**License**: apache-2.0
+### Tags 
+
+`Preview`  `license : apache-2.0`  `task : summarization` 
 
 #### Properties
 
 **SHA**: a4f8f3ea906ed274767e9906dbaede7531d660ff
 
-**Datasets**: cnn_dailymail, xsum
+**datasets**: cnn_dailymail, xsum
 
-**Finetuning Tasks**: summarization, translation
+**finetuning-tasks**: summarization, translation
 
-**Languages**: en
+**languages**: en
 
-### Tags 
+**inference-recommended-sku**: Standard_DS2_v2
 
-`Preview`  `license : apache-2.0`  `task : summarization` 
+**inference-min-sku-spec**: 2|0|7|14
+
+**evaluation-recommended-sku**: Standard_DS2_v2
+
+**evaluation-min-sku-spec**: 2|0|7|14
+
+**finetune-recommended-sku**: Standard_ND40RS_v2
+
+**finetune-min-sku-spec**: 4|1|28|176

@@ -1,12 +1,12 @@
-## Translation Model Import
+# Translation Model Import
+
+# translation_model_import
 
 ## Overview 
 
 **Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
 
 **Version**: 0.0.2
-
-**Type**: command
 
 ## Inputs 
 
@@ -35,10 +35,6 @@ MLflow model as an input This is also a huggingface model folder expect that the
 | Name       | Description                                                                                   | Type       |
 | ---------- | --------------------------------------------------------------------------------------------- | ---------- |
 | output_dir | Path to output directory which contains the component metadata and the model artifacts folder | uri_folder |
-
-### Code
-
-../../../src/model_selector
 
 ### Environment
 
