@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : text-classification` 
 
+**License**: apache-2.0
+
 #### Properties
 
 **SHA**: 3d65bad49c7ba6f71920504507a8927f4b9db6c0

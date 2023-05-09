@@ -1,12 +1,12 @@
-# Train Image Classification Model (Private Preview)
+# Image Classification AutoML Legacy Model Finetune
 
 # train_image_classification_model
 
 ## Overview 
 
-**Description**: Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
+**Description**: Component to finetune AutoML legacy models for image classification.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ## Inputs 
 
@@ -56,4 +56,4 @@
 
 ### Environment
 
-azureml:AzureML-AutoML-DNN-Vision-GPU:110
+azureml:AzureML-AutoML-DNN-Vision-GPU:115

@@ -1,12 +1,12 @@
-# Train Instance Segmentation Model (Private Preview)
+# Image Instance Segmentation AutoML Legacy Model Finetune
 
 # train_instance_segmentation_model
 
 ## Overview 
 
-**Description**: Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
+**Description**: Component to finetune AutoML legacy models for instance segmentation.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ## Inputs 
 
@@ -61,4 +61,4 @@
 
 ### Environment
 
-azureml:AzureML-AutoML-DNN-Vision-GPU:110
+azureml:AzureML-AutoML-DNN-Vision-GPU:115

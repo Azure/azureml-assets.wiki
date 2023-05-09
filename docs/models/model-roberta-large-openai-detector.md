@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : text-classification` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: 5002d695ecf610d8bbfb1fa0d14f1575185b4915

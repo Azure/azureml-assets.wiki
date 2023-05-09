@@ -10,6 +10,8 @@
 
 `Preview`  `license : cc-by-4.0`  `task : question-answering` 
 
+**License**: cc-by-4.0
+
 #### Properties
 
 **SHA**: e09df911dd96d8b052d2665dfbb309e9398a9d70

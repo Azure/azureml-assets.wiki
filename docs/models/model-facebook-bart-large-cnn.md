@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : summarization` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: 3d224934c6541b2b9147e023c2f6f6fe49bd27e1

@@ -42,7 +42,7 @@
 - [train_instance_segmentation_model](component-train_instance_segmentation_model)
 
 
-  > Trains an instance segmentation model. [Learn More](https://aka.ms/built-in-vision-components)
+  > Component to finetune AutoML legacy models for instance segmentation.
 
 - [automl_text_classification](component-automl_text_classification)
 
@@ -232,7 +232,7 @@
 - [train_image_classification_model](component-train_image_classification_model)
 
 
-  > Trains an image classification model. [Learn More](https://aka.ms/built-in-vision-components)
+  > Component to finetune AutoML legacy models for image classification.
 
 - [mlflow_model_local_validaton](component-mlflow_model_local_validaton)
 
@@ -277,7 +277,7 @@
 - [train_object_detection_model](component-train_object_detection_model)
 
 
-  > Trains an object detection model. [Learn More](https://aka.ms/built-in-vision-components)
+  > Component to finetune AutoML legacy models for object detection.
 
 - [model_prediction](component-model_prediction)
 

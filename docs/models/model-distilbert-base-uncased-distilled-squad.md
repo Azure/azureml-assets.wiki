@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : question-answering` 
 
+**License**: apache-2.0
+
 #### Properties
 
 **SHA**: b82e3a1aaea09a786682861c68609122d8fe5d64

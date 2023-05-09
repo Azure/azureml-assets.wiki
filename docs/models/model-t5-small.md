@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : translation` 
 
+**License**: apache-2.0
+
 #### Properties
 
 **SHA**: 3479082dc36f8a4730936ef1c9b88cd8b0835c53

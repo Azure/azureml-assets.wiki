@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : fill-mask` 
 
+**License**: apache-2.0
+
 #### Properties
 
 **SHA**: d5411c3ee9e1793fd9ef58390b40a80a4c10df32

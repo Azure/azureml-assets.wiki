@@ -10,6 +10,8 @@
 
 `Featured`  `Preview`  `license : mit`  `task : automatic-speech-recognition` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: 27b5bb3f092ae34d8079fdc073b8195e6815dec7

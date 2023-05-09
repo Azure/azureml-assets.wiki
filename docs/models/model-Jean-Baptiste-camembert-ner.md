@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : token-classification` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: cc63721791a6e1d60f4764997bbb311667ec75d8

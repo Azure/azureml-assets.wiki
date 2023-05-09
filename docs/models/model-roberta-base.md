@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : fill-mask` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: bc2764f8af2e92b6eb5679868df33e224075ca68

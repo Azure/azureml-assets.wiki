@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : summarization` 
 
+**License**: apache-2.0
+
 #### Properties
 
 **SHA**: a4f8f3ea906ed274767e9906dbaede7531d660ff

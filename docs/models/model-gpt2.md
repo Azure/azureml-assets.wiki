@@ -10,6 +10,8 @@
 
 `Featured`  `Preview`  `license : mit`  `task : text-generation` 
 
+**License**: mit
+
 #### Properties
 
 **SHA**: e7da7f221d5bf496a48136c0cd264e630fe9fcc8
