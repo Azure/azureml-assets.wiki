@@ -4,15 +4,15 @@
 
 **Description**: DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Deprecated`  `PyTorch : 1.11`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8`  `DeepSpeed : 0.7.3`  `ONNXRuntime : 1.11.1`  `Checkpointing:Nebula : 0.15.9 (Preview)` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/5](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.5/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.5:4
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.5:5
 
 ## Docker build context
 
