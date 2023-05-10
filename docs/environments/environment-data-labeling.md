@@ -4,7 +4,7 @@
 
 **Description**: CPU based environment for AML Data Labeling.
 
-**Version**: 3
+**Version**: 2
 
 ### Tags 
 
@@ -12,7 +12,7 @@
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/3](https://ml.azure.com/registries/azureml/environments/data-labeling/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:3
+**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:2
 
 ## Docker build context
 
