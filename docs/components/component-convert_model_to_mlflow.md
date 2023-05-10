@@ -6,7 +6,7 @@
 
 **Description**: Component converts Huggingface models to MLFlow model packaging format
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
 ### Tags 
 
