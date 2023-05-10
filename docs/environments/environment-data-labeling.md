@@ -10,7 +10,7 @@
 
 `OS : Ubuntu20.04`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/3](https://ml.azure.com/registries/azureml/environments/data-labeling/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/2](https://ml.azure.com/registries/azureml/environments/data-labeling/version/2)
 
 **Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:2
 
