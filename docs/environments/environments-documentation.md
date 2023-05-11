@@ -192,6 +192,11 @@
 
   > Recommended environment in public preview for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
 
+- [tensorflow-2.11-cuda11](environment-tensorflow-2.11-cuda11)
+
+
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+
 - [acpt-pytorch-1.11-cuda11.5](environment-acpt-pytorch-1.11-cuda11.5)
 
 
@@ -231,6 +236,11 @@
 
 
   > Environment used by Hugging Face NLP Finetune components
+
+- [tensorflow-2.12-cuda11](environment-tensorflow-2.12-cuda11)
+
+
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [python-sdk-v2](environment-python-sdk-v2)
 
