@@ -159,11 +159,4 @@ The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/wo
 Environments are released as needed from the contents of the release branch. As part of the release process an `environment/<name>/<version>` tag is added to the repo for reference. These steps occur outside of GitHub and involve building and publishing the Docker image, and then creating the environment in the azureml registry.
 
 # Deprecating an environment
-When an environment is no longer needed, follow the steps below to deprecate it:
-
-1. Create a PR to modify the environment in the main branch:
-   * Add the following to the beginning of the environment's description: *DEPRECATED: Please use \<recommended replacement environment\> instead.*
-   * Add a *Deprecated* tag with an empty value
-2. After the PR is merged, release the updated environment
-3. Create a PR to remove the environment from the main branch, and do the same for the release branch as well
-4. Sometime later, we'll archive the environment, which removes it from display by the UI/SDK/CLI, but doesn't break anyone still using it
+When an environment is no longer needed, it can be deprecated. Instructions for performing this are maintained internally by Microsoft.
