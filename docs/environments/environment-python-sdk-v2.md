@@ -47,7 +47,7 @@ dependencies:
   - pip:
     - azure-core==1.26.4
     - azure-ai-ml==1.6.0
-    - azure-identity==1.12.0
+    - azure-identity==1.13.0
     - azureml-core==1.50.0
 
 ```

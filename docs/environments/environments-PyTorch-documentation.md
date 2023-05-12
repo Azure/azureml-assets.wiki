@@ -24,11 +24,6 @@
 
   > DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
 
-- [acpt-pytorch-1.11-cuda11.5](environment-acpt-pytorch-1.11-cuda11.5)
-
-
-  > DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
-
 - [acpt-pytorch-1.11-cuda11.3](environment-acpt-pytorch-1.11-cuda11.3)
 
 

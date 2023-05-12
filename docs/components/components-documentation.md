@@ -14,11 +14,6 @@
 
   > Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-- [feature_attribution_drift_compute_metrics](component-feature_attribution_drift_compute_metrics)
-
-
-  > Feature attribution drift using model monitoring.
-
 - [download_model](component-download_model)
 
 
@@ -33,11 +28,6 @@
 
 
   > Component that kicks off an AutoML job to train an image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [mlflow_model_local_validaton](component-mlflow_model_local_validaton)
-
-
-  > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
 - [microsoft_azureml_rai_tabular_insight_constructor](component-microsoft_azureml_rai_tabular_insight_constructor)
 
@@ -109,11 +99,6 @@
 
   > Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
 
-- [openai_completions_finetune_pipeline](component-openai_completions_finetune_pipeline)
-
-
-  > Pipeline component for OpenAI finetuning workflow
-
 - [question_answering_finetune](component-question_answering_finetune)
 
 
@@ -134,11 +119,6 @@
 
   > Component that kicks off an AutoML job to train a NLP text classification multilabel model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [azureml_automl_text_ner](component-azureml_automl_text_ner)
-
-
-  > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
 - [import_data_file_system](component-import_data_file_system)
 
 
@@ -158,11 +138,6 @@
 
 
   > Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
-
-- [feature_attribution_drift](component-feature_attribution_drift)
-
-
-  > Feature attribution drift drift using model monitoring.
 
 - [hello_command](component-hello_command)
 
@@ -198,11 +173,6 @@
 
 
   > Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
-
-- [feature_importance](component-feature_importance)
-
-
-  > Feature importance using model monitoring.
 
 - [translation_pipeline](component-translation_pipeline)
 
@@ -313,11 +283,6 @@
 
 
   > Component to finetune AutoML legacy models for instance segmentation.
-
-- [openai_completions_pipeline](component-openai_completions_pipeline)
-
-
-  > Pipeline component for OpenAI finetuning workflow
 
 - [automl_regression](component-automl_regression)
 

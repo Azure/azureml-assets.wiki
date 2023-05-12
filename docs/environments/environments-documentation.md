@@ -22,25 +22,15 @@
 
 ***
 
-- [pytorch-1.11-cuda11.5](environment-pytorch-1.11-cuda11.5)
+- [tensorflow-2.8-cuda11](environment-tensorflow-2.8-cuda11)
 
 
-  > Recommended environment in public preview for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
-
-- [pytorch-1.13-cuda11.7](environment-pytorch-1.13-cuda11.7)
-
-
-  > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
+  > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [tensorflow-2.8-cuda11](environment-tensorflow-2.8-cuda11)
 
 
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
-
-- [tensorflow-2.8-cuda11](environment-tensorflow-2.8-cuda11)
-
-
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+  > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [model-evaluation](environment-model-evaluation)
 
@@ -60,12 +50,12 @@
 - [tensorflow-2.9-cuda11](environment-tensorflow-2.9-cuda11)
 
 
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+  > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [tensorflow-2.9-cuda11](environment-tensorflow-2.9-cuda11)
 
 
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+  > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [lightgbm-3.3](environment-lightgbm-3.3)
 
@@ -81,11 +71,6 @@
 
 
   > AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
-
-- [sklearn-1.1-ubuntu20.04-py38-cpu](environment-sklearn-1.1-ubuntu20.04-py38-cpu)
-
-
-  > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
 - [acpt-pytorch-1.12-py39-cuda11.6](environment-acpt-pytorch-1.12-py39-cuda11.6)
 
@@ -132,11 +117,6 @@
 
   > CPU based environment for pipelines (ML Designer).
 
-- [pytorch-1.11-cuda11.3](environment-pytorch-1.11-cuda11.3)
-
-
-  > Recommended environment in public preview for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
-
 - [acpt-pytorch-1.13-cuda11.7](environment-acpt-pytorch-1.13-cuda11.7)
 
 
@@ -147,16 +127,6 @@
 
   > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
 
-- [tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu](environment-tensorflow-2.8-ubuntu20.04-py38-cuda11-gpu)
-
-
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
-
-- [tensorflow-2.9-ubuntu20.04-py38-cuda11-gpu](environment-tensorflow-2.9-ubuntu20.04-py38-cuda11-gpu)
-
-
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
-
 - [pytorch-1.11-ubuntu20.04-py38-cuda11-gpu](environment-pytorch-1.11-ubuntu20.04-py38-cuda11-gpu)
 
 
@@ -166,11 +136,6 @@
 
 
   > DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
-
-- [pytorch-1.12-cuda11.6](environment-pytorch-1.12-cuda11.6)
-
-
-  > Recommended environment in public preview for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
 
 - [sklearn-1.1](environment-sklearn-1.1)
 
@@ -187,25 +152,15 @@
 
   > AzureML Responsible AI Text environment.
 
-- [pytorch-1.12-py39-cuda11.6](environment-pytorch-1.12-py39-cuda11.6)
-
-
-  > Recommended environment in public preview for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more.
-
 - [tensorflow-2.11-cuda11](environment-tensorflow-2.11-cuda11)
 
 
   > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-- [acpt-pytorch-1.11-cuda11.5](environment-acpt-pytorch-1.11-cuda11.5)
+- [tensorflow-2.11-cuda11](environment-tensorflow-2.11-cuda11)
 
 
-  > DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
-
-- [acpt-pytorch-1.11-cuda11.5](environment-acpt-pytorch-1.11-cuda11.5)
-
-
-  > DEPRECATED: Please use acpt-pytorch-1.11-cuda11.3 instead.
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [acpt-pytorch-1.11-cuda11.3](environment-acpt-pytorch-1.11-cuda11.3)
 
@@ -236,6 +191,11 @@
 
 
   > Environment used by Hugging Face NLP Finetune components
+
+- [tensorflow-2.12-cuda11](environment-tensorflow-2.12-cuda11)
+
+
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [tensorflow-2.12-cuda11](environment-tensorflow-2.12-cuda11)
 
