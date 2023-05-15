@@ -3,7 +3,7 @@ Examples of various asset types are located throughout this repository. Some spe
 - [Components](https://github.com/Azure/azureml-assets/tree/main/training/automl/components)
 - Data: TBD
 - [Environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments)
-- Models: TBD
+- [Models](https://github.com/Azure/azureml-assets/tree/main/models/system)
 
 ### Asset names
 Please see the [[Asset naming convention]].
