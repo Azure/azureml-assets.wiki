@@ -1,6 +1,5 @@
 # Wiki menu
-[[Home]]
-
+- [[Home]]
 - [[Reference Documentation]]
   - [Components](components-documentation)
   - [Environments](environments-documentation)
