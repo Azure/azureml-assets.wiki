@@ -10,7 +10,7 @@ Please see the [[Asset naming convention]].
 
 ### Asset files
 Go to your team's directory in the repo and create a new directory for your asset with these contents:
-```
+```yaml
 my_env/               # Directory name should match asset name
 ├── asset.yaml        # Asset config file
 ├── spec.yaml         # Spec file for use with Azure CLI
@@ -18,20 +18,20 @@ my_env/               # Directory name should match asset name
 ```
 
 [[Components]] will have the following additional files:
-```
+```yaml
 └── src/           # Component source directory, can be shared with other components
     └── script.py  # Script that controls the component
 ```
 
 [[Environments]] will have the following additional files:
-```
+```yaml
 ├── environment.yaml  # Environment config file
 └── context/          # Docker build context (may contain additional files)
     └── Dockerfile    # Dockerfile
 ```
 
 [[Models]] will have the following additional files:
-```
+```yaml
 └── model.yaml  # Model config file
 ```
 
