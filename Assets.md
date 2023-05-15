@@ -36,7 +36,7 @@ my_env/               # Directory name should match asset name
 ```
 
 ### spec.yaml
-An Azure CLI v2 spec file.
+An Azure CLI v2 spec file. Content will vary depending on asset type.
 
 #### Template tags
 Spec files associated with assets in this repository may contain the following template tags:
