@@ -28,7 +28,7 @@ tags:
 ```
 
 #### Template tags
-In addition to the [template tags that are common to all assets|https://github.com/Azure/azureml-assets/wiki/Assets#template-tags], environment assets support the following additional ones:
+In addition to the [[template tags that are common to all assets|https://github.com/Azure/azureml-assets/wiki/Assets#template-tags]], environment assets support the following additional ones:
 
 Tag | Resolves to
 ----|------------
