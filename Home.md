@@ -1,8 +1,10 @@
-Welcome to the azureml-assets wiki!
+Welcome to the wiki!
 
-[Reference Documentation](reference-documentation)  
+[[Reference Documentation]]
 
 Contributing
-* [Adding Test Job](Adding-Test-Job)
-* [Asset Naming Convention](Asset-naming-convention)
-* [Environments](Environments)
+* [[Assets]]
+* [[Asset Naming Convention]]
+* [[Adding Test Job]]
+
+
