@@ -5,10 +5,10 @@
   - [Environments](environments-documentation)
   - [Models](models-documentation)
 - Contributing
-  - [[Adding Test Job]]
-  - [[Asset Naming Convention]]
   - [[Assets]]
     - [[Components]]
     - [[Data]]
     - [[Environments]]
     - [[Models]]
+  - [[Asset Naming Convention]]
+  - [[Adding Test Job]]
