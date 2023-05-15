@@ -35,6 +35,19 @@ my_env/               # Directory name should match asset name
 └── model.yaml  # Model config file
 ```
 
+### spec.yaml
+An Azure CLI v2 spec file.
+
+#### Template tags
+Spec files associated with assets in this repository may contain the following template tags:
+
+Tag | Resolves to
+----|------------
+`{{asset.name}}` | Name of the asset, from the asset config
+`{{asset.version}}` | Version of the asset, from the asset config
+`{{asset.repo.commit_hash}}` | Git commit hash of the commit being released
+`{{asset.repo.url}}` | Git URL for this repository
+
 ### asset.yaml
 The asset config file provides configuration that is common to all types of assets.
 
