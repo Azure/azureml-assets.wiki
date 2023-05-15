@@ -1,10 +1,14 @@
 # Wiki menu
-- [Home](home)
-- [Reference Documentation](reference-documentation)
+- [[Home]]
+- [[Reference Documentation]]
   - [Components](components-documentation)
   - [Environments](environments-documentation)
   - [Models](models-documentation)
 - Contributing
-  - [Adding Test Job](Adding-Test-Job)
-  - [Asset Naming Convention](Asset-naming-convention)
-  - [Environments](Environments)
+  - [[Adding Test Job]]
+  - [[Asset Naming Convention]]
+  - [[Assets]]
+    - [[Components]]
+    - [[Data]]
+    - [[Environments]]
+    - [[Models]]
