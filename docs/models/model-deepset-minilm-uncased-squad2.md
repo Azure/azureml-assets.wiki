@@ -10,6 +10,8 @@
 
 `Preview`  `license : cc-by-4.0`  `task : question-answering` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepset-minilm-uncased-squad2/version/4](https://ml.azure.com/registries/azureml/models/deepset-minilm-uncased-squad2/version/4)
+
 **License**: cc-by-4.0
 
 #### Properties

@@ -8,6 +8,8 @@
 
 **Version**: 0.0.1
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/export_data_database/version/0.0.1](https://ml.azure.com/registries/azureml/components/export_data_database/version/0.0.1)
+
 ## Inputs 
 
 | Name   | Description | Type     | Default | Optional | Enum |

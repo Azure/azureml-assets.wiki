@@ -8,6 +8,8 @@
 
 **Version**: 0.0.2
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.2](https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.2)
+
 ## Inputs 
 
 huggingface id

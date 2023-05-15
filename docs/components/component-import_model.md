@@ -12,6 +12,8 @@
 
 `Preview` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.4](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.4)
+
 ## Inputs 
 
 pipeline specific compute

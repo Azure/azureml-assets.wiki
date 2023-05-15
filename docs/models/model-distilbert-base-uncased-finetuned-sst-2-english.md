@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : text-classification` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/distilbert-base-uncased-finetuned-sst-2-english/version/4](https://ml.azure.com/registries/azureml/models/distilbert-base-uncased-finetuned-sst-2-english/version/4)
+
 **License**: apache-2.0
 
 #### Properties

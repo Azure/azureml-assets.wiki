@@ -8,6 +8,8 @@
 
 **Version**: 0.0.2
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.2](https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.2)
+
 ## Inputs 
 
 Lora parameters

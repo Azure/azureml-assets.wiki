@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : summarization` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/sshleifer-distilbart-cnn-12-6/version/4](https://ml.azure.com/registries/azureml/models/sshleifer-distilbart-cnn-12-6/version/4)
+
 **License**: apache-2.0
 
 #### Properties

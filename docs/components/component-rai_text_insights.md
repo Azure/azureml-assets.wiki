@@ -8,6 +8,8 @@
 
 **Version**: 0.0.4.preview
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.4.preview](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.4.preview)
+
 ## Inputs 
 
 | Name                          | Description | Type         | Default | Optional | Enum                                                      |

@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : question-answering` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/distilbert-base-cased-distilled-squad/version/4](https://ml.azure.com/registries/azureml/models/distilbert-base-cased-distilled-squad/version/4)
+
 **License**: apache-2.0
 
 #### Properties

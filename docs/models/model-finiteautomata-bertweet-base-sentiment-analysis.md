@@ -10,6 +10,8 @@
 
 `Preview`  `task : text-classification` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/finiteautomata-bertweet-base-sentiment-analysis/version/4](https://ml.azure.com/registries/azureml/models/finiteautomata-bertweet-base-sentiment-analysis/version/4)
+
 #### Properties
 
 **SHA**: 924fc4c80bccb8003d21fe84dd92c7887717f245

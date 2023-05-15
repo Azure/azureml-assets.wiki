@@ -10,6 +10,8 @@
 
 `Preview`  `license : apache-2.0`  `task : fill-mask` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bert-large-uncased/version/4](https://ml.azure.com/registries/azureml/models/bert-large-uncased/version/4)
+
 **License**: apache-2.0
 
 #### Properties

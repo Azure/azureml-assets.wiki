@@ -12,6 +12,8 @@
 
 `Preview` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/deploy_model/version/0.0.1](https://ml.azure.com/registries/azureml/components/deploy_model/version/0.0.1)
+
 ## Inputs 
 
 Output of registering component

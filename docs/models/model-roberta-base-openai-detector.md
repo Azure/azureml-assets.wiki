@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : text-classification` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/4](https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/4)
+
 **License**: mit
 
 #### Properties

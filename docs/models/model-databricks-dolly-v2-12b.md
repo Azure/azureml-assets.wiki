@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : text-generation` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/1](https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/1)
+
 **License**: mit
 
 #### Properties

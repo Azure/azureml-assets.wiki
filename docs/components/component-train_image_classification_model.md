@@ -8,6 +8,8 @@
 
 **Version**: 0.0.4
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.4](https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.4)
+
 ## Inputs 
 
 | Name                           | Description                                                                                                                                                                                                      | Type    | Default       | Optional | Enum                                                        |

@@ -8,6 +8,8 @@
 
 **Version**: 0.7.0
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.7.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.7.0)
+
 ## Inputs 
 
 | Name            | Description | Type         | Default | Optional | Enum                             |

@@ -12,6 +12,8 @@
 
 `type : evaluation`  `sub_type : subgraph`  `Preview` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.5](https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.5)
+
 ## Inputs 
 
 model prediction

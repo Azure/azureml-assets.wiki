@@ -10,6 +10,8 @@
 
 `Featured`  `Preview`  `license : mit`  `task : automatic-speech-recognition` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/4](https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/4)
+
 **License**: mit
 
 #### Properties

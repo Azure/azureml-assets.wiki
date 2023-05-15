@@ -1,8 +1,13 @@
-# Responsible ai
+# Responsible AI
 
 ## Environments in this category
 
 ***
+
+- [responsibleai-text-ubuntu20.04-py38-cpu](environment-responsibleai-text-ubuntu20.04-py38-cpu)
+
+
+  > AzureML Responsible AI Text environment.
 
 - [responsibleai-ubuntu20.04-py38-cpu](environment-responsibleai-ubuntu20.04-py38-cpu)
 
@@ -13,8 +18,3 @@
 
 
   > AzureML Responsible AI Vision environment.
-
-- [responsibleai-text-ubuntu20.04-py38-cpu](environment-responsibleai-text-ubuntu20.04-py38-cpu)
-
-
-  > AzureML Responsible AI Text environment.

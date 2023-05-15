@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : fill-mask` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/camembert-base/version/4](https://ml.azure.com/registries/azureml/models/camembert-base/version/4)
+
 **License**: mit
 
 #### Properties

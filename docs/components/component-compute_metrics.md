@@ -12,6 +12,8 @@
 
 `type : evaluation`  `sub_type : compute_metrics`  `Preview` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.5](https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.5)
+
 ## Inputs 
 
 | Name                             | Description                                                                                                            | Type     | Default                | Optional | Enum                                                                                                                                                                                                                                                                            |

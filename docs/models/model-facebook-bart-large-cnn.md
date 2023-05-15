@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : summarization` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/facebook-bart-large-cnn/version/4](https://ml.azure.com/registries/azureml/models/facebook-bart-large-cnn/version/4)
+
 **License**: mit
 
 #### Properties

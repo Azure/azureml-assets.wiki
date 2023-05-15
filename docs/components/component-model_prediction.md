@@ -12,6 +12,8 @@
 
 `type : evaluation`  `sub_type : inference`  `Preview` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.5](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.5)
+
 ## Inputs 
 
 | Name                     | Description                                                                                                                                     | Type         | Default                | Optional | Enum                                                                                                                                                                                                                                                                            |

@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : token-classification` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/4](https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/4)
+
 **License**: mit
 
 #### Properties

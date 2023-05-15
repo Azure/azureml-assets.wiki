@@ -10,6 +10,8 @@
 
 `Preview`  `license : mit`  `task : text-generation` 
 
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/gpt2-large/version/4](https://ml.azure.com/registries/azureml/models/gpt2-large/version/4)
+
 **License**: mit
 
 #### Properties
