@@ -1,6 +1,43 @@
 # Files
 In addition to the [[files common to all assets|https://github.com/Azure/azureml-assets/wiki/Assets#asset-files]], the following are used for environments.
 
+### spec.yaml
+An Azure CLI v2 spec file. An environment example would look like this:
+
+```yaml
+$schema: https://azuremlschemas.azureedge.net/latest/environment.schema.json
+
+description: >-
+  A sample environment.
+
+name: "{{asset.name}}"
+version: "{{asset.version}}"
+
+build:
+  path: "{{asset.repo.url}}#{{asset.repo.commit_hash}}:{{asset.repo.build_context.path}}"
+  dockerfile_path: "{{image.dockerfile.path}}"
+
+os_type: linux
+
+tags:
+  PyTorch: "1.11"
+  GPU: Cuda11
+  OS: Ubuntu20.04
+  Training: ""
+  Preview: ""
+```
+
+#### Template tags
+In addition to the [template tags that are common to all assets|https://github.com/Azure/azureml-assets/wiki/Assets#template-tags], environment assets support the following additional ones:
+
+Tag | Resolves to
+----|------------
+`{{asset.repo.build_context.path}}` | Path to the environment's Docker build context in the release branch
+`{{image.name}}` | Name of the environment's Docker image
+`{{image.context.path}}` | Path to the Docker build context, relative to the spec file
+`{{image.dockerfile.path}}` | Path to the Dockerfile, relative to the Docker build context root
+`{{image.publish.hostname}}` | Hostname of the container registry to which the image will be published
+
 ### environment.yaml
 An environment config file provides configuration specific to environments.
 
@@ -31,49 +68,6 @@ Tag | Normally used in | Resolves to | Example
 `{{latest-pypi-version:pre}}`|`requirements.txt` or `conda_dependencies.yaml`|The latest version of a package in PyPI, including prerelease ones|`azureml-core=={{latest-pypi-version:pre}}`
 
 Any of the above tags are resolved if they appear in any of the files listed in an environment config's `template_files` property.
-
-### spec.yaml
-An Azure CLI v2 spec file. An environment example would look like this:
-
-```yaml
-$schema: https://azuremlschemas.azureedge.net/latest/environment.schema.json
-
-description: >-
-  A sample environment.
-
-name: "{{asset.name}}"
-version: "{{asset.version}}"
-
-build:
-  path: "{{asset.repo.url}}#{{asset.repo.commit_hash}}:{{asset.repo.build_context.path}}"
-  dockerfile_path: "{{image.dockerfile.path}}"
-
-os_type: linux
-
-tags:
-  PyTorch: "1.11"
-  GPU: Cuda11
-  OS: Ubuntu20.04
-  Training: ""
-  Preview: ""
-```
-
-#### Template tags
-Spec files associated with assets in this repository may contain the following template tags:
-
-Tag | Resolves to
-----|------------
-`{{asset.name}}`|Name of the asset, from the asset config
-`{{asset.version}}`|Version of the asset, from the asset config
-`{{asset.repo.build_context.path}}`|Path to the environment's Docker build context in the release branch
-`{{asset.repo.commit_hash}}`|Git commit hash of the commit being released
-`{{asset.repo.url}}`|Git URL for this respository
-`{{image.name}}`|Name of the environment's Docker image
-`{{image.context.path}}`|Path to the Docker build context, relative to the spec file
-`{{image.dockerfile.path}}`|Path to the Dockerfile, relative to the Docker build context root
-`{{image.publish.hostname}}`|Hostname of the container registry to which the image will be published
-
-Note that some of the tags above are common to all assets and some are environment specific.
 
 #### Asset tags
 The `tags` dictionary contains a list of asset tag names/values that are displayed in the UI. Empty values result in just the tag name being shown. Asset tags that apply to environments are:
