@@ -6,7 +6,7 @@ Examples of various asset types are located throughout this repository. Some spe
 - [Models](https://github.com/Azure/azureml-assets/tree/main/models/system)
 
 ### Asset names
-Please see the [[Asset naming convention]].
+Asset names matter! Please refer to the [[Asset naming convention]] for the details.
 
 ### Asset files
 Go to your team's directory in the repo and create a new directory for your asset with these contents:
