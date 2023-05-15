@@ -1,38 +1,5 @@
-# Creating an environment
-Some examples are located under [training/general/src/environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments).
-
-### Environment name
-Please see the [[environment naming convention|Asset naming convention#environments]].
-
-### Environment files
-Go to your team's directory in the repo and create a new directory for your environment with these contents:
-```
-my_env/               # Name should match environment name
-├── asset.yaml        # Asset config file
-├── environment.yaml  # Environment config file
-├── spec.yaml         # Spec file for use with Azure CLI
-└── context/          # Docker build context (may contain additional files)
-    └── Dockerfile    # Dockerfile
-```
-
-### asset.yaml
-The asset config file provides configuration that is common to all types of assets.
-
-```yaml
-name: my_env                    # Asset name. If omitted, will be read from spec's name property.
-version: auto                   # Asset version. If omitted, will be read from spec's version property. "auto" means automatic 1-up versioning.
-type: environment               # Asset type. Must be data, component, environment, or model.
-spec: spec.yaml                 # Spec file, relative to asset config file
-extra_config: environment.yaml  # Environment config file, relative to asset config file
-release_paths:                  # Optional, used to include additional dirs/files during release
-- ../src                        # Paths are relative to asset config file
-- "!../src/test"                # Exclude dirs/files by using a ! prefix
-test:                           # Optional, used to enable pytest testing
-  pytest:                                     # Config items for pytest 
-    enabled: true                             # Flag to enable/disable testing
-    pip_requirements: tests/requirements.txt  # Requirements installed before testing
-    tests_dir: tests                          # Directory containing tests
-```
+# Files
+In addition to the [[files common to all assets|https://github.com/Azure/azureml-assets/wiki/Assets#asset-files]], the following are used for environments.
 
 ### environment.yaml
 An environment config file provides configuration specific to environments.
@@ -144,19 +111,3 @@ scripts/azureml-assets/azureml/assets/environment/pin_versions.py -i /tmp/contex
 # Repeat the above step for other files you need to update
 docker build /tmp/context --file <dockerfile>
 ```
-
-# Releasing an environment
-The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/workflows/assets-release.yaml) runs each time a PR merges to the main branch. The workflow performs the following actions:
-
-1. Searches the main branch for `asset.yaml` files
-2. Compares each asset against the contents of release branch to identify whether it's new, updated, or unchanged
-3. Adds new assets to the release branch
-4. Updates changed assets, if one of the following is true:
-   * The asset is auto versioned
-   * It's manually versioned and hasn't been released yet
-5. Commits changes to the release branch
-
-Environments are released as needed from the contents of the release branch. As part of the release process an `environment/<name>/<version>` tag is added to the repo for reference. These steps occur outside of GitHub and involve building and publishing the Docker image, and then creating the environment in the azureml registry.
-
-# Deprecating an environment
-When an environment is no longer needed, it can be deprecated. Instructions for performing this are maintained internally by Microsoft.
