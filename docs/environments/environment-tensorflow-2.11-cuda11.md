@@ -4,15 +4,15 @@
 
 **Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Tensorflow : 2.11`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.11-cuda11/version/1](https://ml.azure.com/registries/azureml/environments/tensorflow-2.11-cuda11/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.11-cuda11/version/2](https://ml.azure.com/registries/azureml/environments/tensorflow-2.11-cuda11/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.11-cuda11:1
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.11-cuda11:2
 
 ## Docker build context
 
@@ -54,6 +54,7 @@ dependencies:
 - scipy~=1.7.0
 - numpy~=1.22.0
 - pip:
+  - setuptools==65.5.1
   - wheel~=0.38.1
   - matplotlib~=3.5.0
   - psutil~=5.8.0
@@ -64,11 +65,11 @@ dependencies:
   - azureml-mlflow==1.50.0
   - azureml-telemetry==1.50.0
   - tensorboard~=2.11.0
-  - tensorflow-gpu~=2.11.0
+  - tensorflow~=2.11.1
   - tensorflow-datasets~=4.5.0
   - onnxruntime-gpu~=1.9.0
   - protobuf~=3.19.0
-  - horovod[tensorflow-gpu]
+  - horovod[tensorflow]
   - debugpy~=1.6.3
 
 ```
