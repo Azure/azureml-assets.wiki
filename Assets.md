@@ -67,8 +67,11 @@ test:                           # Optional, used to enable pytest testing
     tests_dir: tests                          # Directory containing tests
 categories:                                   # Categories for the asset, used when generating documentation
 - PyTorch
-- Training
+- "Training/GPU"                              # Subcategories can be specified, separated by slashes
 ```
+
+#### Categories
+Categories provided in the asset.yaml file can help customers find assets that are relevant to their needs. When documentation is generated, assets are first categorized by their asset type (component, environment, etc.) and then by any categories listed in their asset.yaml file. Because of this, an asset's type should not be included in its category list. Multiple categories are allowed, and each category may contain subcategories (see example above). When choosing your own categories, it may help to refer to the generated [[reference documentation|Reference documentation]] to see how other teams are using them.
 
 # Releasing an asset
 The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/workflows/assets-release.yaml) runs each time a PR merges to the main branch. The workflow performs the following actions:
