@@ -1,5 +1,9 @@
 # Models
 
+## Categories
+
+- [Models](models-Models-documentation)
+
 ## All models
 
 ***
