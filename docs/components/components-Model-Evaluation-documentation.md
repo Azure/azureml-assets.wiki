@@ -1,0 +1,25 @@
+# Model Evaluation
+
+## Components in this category
+
+***
+
+- [compute_metrics](component-compute_metrics)
+
+
+  > Calculate model performance metics, given ground truth and prediction data.
+
+- [evaluate_model](component-evaluate_model)
+
+
+  > Evaluate MLFlow models for supported task types.
+
+- [model_evaluation_pipeline](component-model_evaluation_pipeline)
+
+
+  > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
+
+- [model_prediction](component-model_prediction)
+
+
+  > Generate predictions on a given mlflow model for supported tasks.

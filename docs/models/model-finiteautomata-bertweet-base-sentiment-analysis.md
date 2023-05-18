@@ -24,7 +24,7 @@
 
 **finetune-min-sku-spec**: 4|1|28|176
 
-**finetune-recommended-sku**: Standard_ND40RS_v2
+**finetune-recommended-sku**: Standard_NC24rs_v3
 
 **finetuning-tasks**: text-classification
 

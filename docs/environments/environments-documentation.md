@@ -8,6 +8,8 @@
 
 - [Models](environments-Models-documentation)
 
+- [prompt flow](environments-prompt-flow-documentation)
+
 - [PyTorch](environments-PyTorch-documentation)
 
 - [Responsible AI](environments-Responsible-AI-documentation)
@@ -91,6 +93,11 @@
 
 
   > Environment used by Model Management components
+
+- [promptflow-runtime](environment-promptflow-runtime)
+
+
+  > Runtime environment for PromptFlow, refer to our [CHANGELOG](https://aka.ms/pf-runtime-changelog) for more details.
 
 - [python-sdk-v2](environment-python-sdk-v2)
 

@@ -1,5 +1,13 @@
 # Components
 
+## Categories
+
+- [Model Evaluation](components-Model-Evaluation-documentation)
+
+- [Models](components-Models-documentation)
+
+- [Responsible AI](components-Responsible-AI-documentation)
+
 ## All components
 
 ***
