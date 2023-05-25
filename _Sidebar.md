@@ -2,9 +2,9 @@
 - [[Home]]
 - [[Reference Documentation]]
   - [Components](components-documentation)
+  - [Data](data-documentation)
   - [Environments](environments-documentation)
   - [Models](models-documentation)
-  - [Data](data-documentation)
 - Contributing
   - [[Assets]]
     - [[Components]]
