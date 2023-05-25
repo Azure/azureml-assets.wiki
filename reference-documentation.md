@@ -9,6 +9,6 @@ There are four types of assets: Components, Models, Environments and Datasets
 Select asset documentation you are interested in
 
 * [Components](components-documentation)
+* [Data](data-documentation)
 * [Environments](environments-documentation)
 * [Models](models-documentation)
-* [Data](data-documentation)
