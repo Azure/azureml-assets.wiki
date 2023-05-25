@@ -4,12 +4,12 @@
 
 ***
 
-- [model-evaluation](environment-model-evaluation)
+- [model-evaluation](environments-model-evaluation)
 
 
   > Environment for evaluating mlflow models. 
 
-- [model-management](environment-model-management)
+- [model-management](environments-model-management)
 
 
   > Environment used by Model Management components

@@ -2,317 +2,317 @@
 
 ## Categories
 
-- [Feature Store](component-Feature-Store-documentation)
+- [Feature Store](components-Feature-Store-documentation)
 
-- [Finetune](component-Finetune-documentation)
+- [Finetune](components-Finetune-documentation)
 
-- [Foundational Models](component-Foundational-Models-documentation)
+- [Foundational Models](components-Foundational-Models-documentation)
 
-- [Foundational Models Finetune](component-Foundational-Models-Finetune-documentation)
+- [Foundational Models Finetune](components-Foundational-Models-Finetune-documentation)
 
-- [Model Evaluation](component-Model-Evaluation-documentation)
+- [Model Evaluation](components-Model-Evaluation-documentation)
 
-- [Models](component-Models-documentation)
+- [Models](components-Models-documentation)
 
-- [Responsible AI](component-Responsible-AI-documentation)
+- [Responsible AI](components-Responsible-AI-documentation)
 
-- [Sample](component-Sample-documentation)
+- [Sample](components-Sample-documentation)
 
 ## All components
 
 ***
 
-- [automl_classification](component-automl_classification)
+- [automl_classification](components-automl_classification)
 
 
   > Component that kicks off an AutoML job to train a classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_forecasting](component-automl_forecasting)
+- [automl_forecasting](components-automl_forecasting)
 
 
   > Component that kicks off an AutoML job to train a forecasting model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_image_classification](component-automl_image_classification)
+- [automl_image_classification](components-automl_image_classification)
 
 
   > Component that kicks off an AutoML job to train an image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_image_classification_multilabel](component-automl_image_classification_multilabel)
+- [automl_image_classification_multilabel](components-automl_image_classification_multilabel)
 
 
   > Component that kicks off an AutoML job to train an multilabel image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_image_instance_segmentation](component-automl_image_instance_segmentation)
+- [automl_image_instance_segmentation](components-automl_image_instance_segmentation)
 
 
   > Component that kicks off an AutoML job to train an image instance segmentation model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_image_object_detection](component-automl_image_object_detection)
+- [automl_image_object_detection](components-automl_image_object_detection)
 
 
   > Component that kicks off an AutoML job to train an image object detection model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_regression](component-automl_regression)
+- [automl_regression](components-automl_regression)
 
 
   > Component that kicks off an AutoML job to train a regression model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_text_classification](component-automl_text_classification)
+- [automl_text_classification](components-automl_text_classification)
 
 
   > Component that kicks off an AutoML job to train a NLP text classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_text_classification_multilabel](component-automl_text_classification_multilabel)
+- [automl_text_classification_multilabel](components-automl_text_classification_multilabel)
 
 
   > Component that kicks off an AutoML job to train a NLP text classification multilabel model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [automl_text_ner](component-automl_text_ner)
+- [automl_text_ner](components-automl_text_ner)
 
 
   > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
-- [compute_metrics](component-compute_metrics)
+- [compute_metrics](components-compute_metrics)
 
 
   > Calculate model performance metics, given ground truth and prediction data.
 
-- [convert_model_to_mlflow](component-convert_model_to_mlflow)
+- [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
 
   > Component converts Huggingface models to MLFlow model packaging format
 
-- [deploy_model](component-deploy_model)
+- [deploy_model](components-deploy_model)
 
 
   > Deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-- [download_model](component-download_model)
+- [download_model](components-download_model)
 
 
   > Downloads a publicly available model
 
-- [evaluate_model](component-evaluate_model)
+- [evaluate_model](components-evaluate_model)
 
 
   > Evaluate MLFlow models for supported task types.
 
-- [export_data_database](component-export_data_database)
+- [export_data_database](components-export_data_database)
 
 
   > Component that export data from uri_file data asset to database within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
 
-- [feature_retrieval](component-feature_retrieval)
+- [feature_retrieval](components-feature_retrieval)
 
 
   > Retrieval component to be used to retrieve offline features from feature store.
 
-- [hello_command](component-hello_command)
+- [hello_command](components-hello_command)
 
 
   > Command Component that takes in a string input message and prints it out.
 
-- [hello_pipeline](component-hello_pipeline)
+- [hello_pipeline](components-hello_pipeline)
 
 
   > Pipeline Component that takes in a string input message and passes it to the Hello World Command Component to be printed out.
 
-- [import_data_database](component-import_data_database)
+- [import_data_database](components-import_data_database)
 
 
   > Component that import data from database as mltable data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
 
-- [import_data_file_system](component-import_data_file_system)
+- [import_data_file_system](components-import_data_file_system)
 
 
   > Component that import data from external file_system as uri_folder data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
 
-- [import_model](component-import_model)
+- [import_model](components-import_model)
 
 
   > Import a model into a workspace or a registry
 
-- [microsoft_azureml_rai_tabular_causal](component-microsoft_azureml_rai_tabular_causal)
+- [microsoft_azureml_rai_tabular_causal](components-microsoft_azureml_rai_tabular_causal)
 
 
   > Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_counterfactual](component-microsoft_azureml_rai_tabular_counterfactual)
+- [microsoft_azureml_rai_tabular_counterfactual](components-microsoft_azureml_rai_tabular_counterfactual)
 
 
   > Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_erroranalysis](component-microsoft_azureml_rai_tabular_erroranalysis)
+- [microsoft_azureml_rai_tabular_erroranalysis](components-microsoft_azureml_rai_tabular_erroranalysis)
 
 
   > Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_explanation](component-microsoft_azureml_rai_tabular_explanation)
+- [microsoft_azureml_rai_tabular_explanation](components-microsoft_azureml_rai_tabular_explanation)
 
 
   > Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_insight_constructor](component-microsoft_azureml_rai_tabular_insight_constructor)
+- [microsoft_azureml_rai_tabular_insight_constructor](components-microsoft_azureml_rai_tabular_insight_constructor)
 
 
   > RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_insight_gather](component-microsoft_azureml_rai_tabular_insight_gather)
+- [microsoft_azureml_rai_tabular_insight_gather](components-microsoft_azureml_rai_tabular_insight_gather)
 
 
   > Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-- [microsoft_azureml_rai_tabular_score_card](component-microsoft_azureml_rai_tabular_score_card)
+- [microsoft_azureml_rai_tabular_score_card](components-microsoft_azureml_rai_tabular_score_card)
 
 
   > Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
-- [mlflow_model_local_validation](component-mlflow_model_local_validation)
+- [mlflow_model_local_validation](components-mlflow_model_local_validation)
 
 
   > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
-- [model_evaluation_pipeline](component-model_evaluation_pipeline)
+- [model_evaluation_pipeline](components-model_evaluation_pipeline)
 
 
   > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
-- [model_prediction](component-model_prediction)
+- [model_prediction](components-model_prediction)
 
 
   > Generate predictions on a given mlflow model for supported tasks.
 
-- [question_answering_datapreprocess](component-question_answering_datapreprocess)
+- [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
 
   > Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
 
-- [question_answering_finetune](component-question_answering_finetune)
+- [question_answering_finetune](components-question_answering_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_finetune) to learn more.
 
-- [question_answering_model_import](component-question_answering_model_import)
+- [question_answering_model_import](components-question_answering_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more.
 
-- [question_answering_pipeline](component-question_answering_pipeline)
+- [question_answering_pipeline](components-question_answering_pipeline)
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-- [rai_text_insights](component-rai_text_insights)
+- [rai_text_insights](components-rai_text_insights)
 
 
   > 
 
-- [rai_vision_insights](component-rai_vision_insights)
+- [rai_vision_insights](components-rai_vision_insights)
 
 
   > 
 
-- [register_model](component-register_model)
+- [register_model](components-register_model)
 
 
   > Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-- [sample_component](component-sample_component)
+- [sample_component](components-sample_component)
 
 
   > 
 
-- [summarization_datapreprocess](component-summarization_datapreprocess)
+- [summarization_datapreprocess](components-summarization_datapreprocess)
 
 
   > Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 
-- [summarization_finetune](component-summarization_finetune)
+- [summarization_finetune](components-summarization_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_finetune) to learn more.
 
-- [summarization_model_import](component-summarization_model_import)
+- [summarization_model_import](components-summarization_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
 
-- [summarization_pipeline](component-summarization_pipeline)
+- [summarization_pipeline](components-summarization_pipeline)
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_pipeline) to learn more.
 
-- [text_classification_datapreprocess](component-text_classification_datapreprocess)
+- [text_classification_datapreprocess](components-text_classification_datapreprocess)
 
 
   > Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
 
-- [text_classification_finetune](component-text_classification_finetune)
+- [text_classification_finetune](components-text_classification_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
-- [text_classification_model_import](component-text_classification_model_import)
+- [text_classification_model_import](components-text_classification_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
 
-- [text_classification_pipeline](component-text_classification_pipeline)
+- [text_classification_pipeline](components-text_classification_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_pipeline) to learn more.
 
-- [token_classification_datapreprocess](component-token_classification_datapreprocess)
+- [token_classification_datapreprocess](components-token_classification_datapreprocess)
 
 
   > Component to preprocess data for token classification task. See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more.
 
-- [token_classification_finetune](component-token_classification_finetune)
+- [token_classification_finetune](components-token_classification_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_finetune) to learn more.
 
-- [token_classification_model_import](component-token_classification_model_import)
+- [token_classification_model_import](components-token_classification_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
-- [token_classification_pipeline](component-token_classification_pipeline)
+- [token_classification_pipeline](components-token_classification_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
 
-- [train_image_classification_model](component-train_image_classification_model)
+- [train_image_classification_model](components-train_image_classification_model)
 
 
   > Component to finetune AutoML legacy models for image classification.
 
-- [train_instance_segmentation_model](component-train_instance_segmentation_model)
+- [train_instance_segmentation_model](components-train_instance_segmentation_model)
 
 
   > Component to finetune AutoML legacy models for instance segmentation.
 
-- [train_object_detection_model](component-train_object_detection_model)
+- [train_object_detection_model](components-train_object_detection_model)
 
 
   > Component to finetune AutoML legacy models for object detection.
 
-- [translation_datapreprocess](component-translation_datapreprocess)
+- [translation_datapreprocess](components-translation_datapreprocess)
 
 
   > Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 
-- [translation_finetune](component-translation_finetune)
+- [translation_finetune](components-translation_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_finetune) to learn more.
 
-- [translation_model_import](component-translation_model_import)
+- [translation_model_import](components-translation_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
 
-- [translation_pipeline](component-translation_pipeline)
+- [translation_pipeline](components-translation_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.

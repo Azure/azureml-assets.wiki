@@ -4,7 +4,7 @@
 
 ***
 
-- [feature_retrieval](component-feature_retrieval)
+- [feature_retrieval](components-feature_retrieval)
 
 
   > Retrieval component to be used to retrieve offline features from feature store.

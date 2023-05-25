@@ -4,97 +4,97 @@
 
 ***
 
-- [question_answering_datapreprocess](component-question_answering_datapreprocess)
+- [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
 
   > Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
 
-- [question_answering_model_import](component-question_answering_model_import)
+- [question_answering_model_import](components-question_answering_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more.
 
-- [question_answering_pipeline](component-question_answering_pipeline)
+- [question_answering_pipeline](components-question_answering_pipeline)
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-- [summarization_datapreprocess](component-summarization_datapreprocess)
+- [summarization_datapreprocess](components-summarization_datapreprocess)
 
 
   > Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 
-- [summarization_finetune](component-summarization_finetune)
+- [summarization_finetune](components-summarization_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_finetune) to learn more.
 
-- [summarization_model_import](component-summarization_model_import)
+- [summarization_model_import](components-summarization_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
 
-- [summarization_pipeline](component-summarization_pipeline)
+- [summarization_pipeline](components-summarization_pipeline)
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_pipeline) to learn more.
 
-- [text_classification_datapreprocess](component-text_classification_datapreprocess)
+- [text_classification_datapreprocess](components-text_classification_datapreprocess)
 
 
   > Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
 
-- [text_classification_finetune](component-text_classification_finetune)
+- [text_classification_finetune](components-text_classification_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
-- [text_classification_model_import](component-text_classification_model_import)
+- [text_classification_model_import](components-text_classification_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
 
-- [text_classification_pipeline](component-text_classification_pipeline)
+- [text_classification_pipeline](components-text_classification_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_pipeline) to learn more.
 
-- [token_classification_datapreprocess](component-token_classification_datapreprocess)
+- [token_classification_datapreprocess](components-token_classification_datapreprocess)
 
 
   > Component to preprocess data for token classification task. See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more.
 
-- [token_classification_finetune](component-token_classification_finetune)
+- [token_classification_finetune](components-token_classification_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_finetune) to learn more.
 
-- [token_classification_model_import](component-token_classification_model_import)
+- [token_classification_model_import](components-token_classification_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
-- [token_classification_pipeline](component-token_classification_pipeline)
+- [token_classification_pipeline](components-token_classification_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
 
-- [translation_datapreprocess](component-translation_datapreprocess)
+- [translation_datapreprocess](components-translation_datapreprocess)
 
 
   > Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 
-- [translation_finetune](component-translation_finetune)
+- [translation_finetune](components-translation_finetune)
 
 
   > Component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_finetune) to learn more.
 
-- [translation_model_import](component-translation_model_import)
+- [translation_model_import](components-translation_model_import)
 
 
   > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
 
-- [translation_pipeline](component-translation_pipeline)
+- [translation_pipeline](components-translation_pipeline)
 
 
   > Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.

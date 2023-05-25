@@ -2,154 +2,154 @@
 
 ## Categories
 
-- [Designer](environment-Designer-documentation)
+- [Designer](environments-Designer-documentation)
 
-- [Inference](environment-Inference-documentation)
+- [Inference](environments-Inference-documentation)
 
-- [Models](environment-Models-documentation)
+- [Models](environments-Models-documentation)
 
-- [prompt flow](environment-prompt-flow-documentation)
+- [prompt flow](environments-prompt-flow-documentation)
 
-- [PyTorch](environment-PyTorch-documentation)
+- [PyTorch](environments-PyTorch-documentation)
 
-- [Responsible AI](environment-Responsible-AI-documentation)
+- [Responsible AI](environments-Responsible-AI-documentation)
 
-- [Scikit-learn](environment-Scikit-learn-documentation)
+- [Scikit-learn](environments-Scikit-learn-documentation)
 
-- [Tensorflow](environment-Tensorflow-documentation)
+- [Tensorflow](environments-Tensorflow-documentation)
 
-- [Training](environment-Training-documentation)
+- [Training](environments-Training-documentation)
 
 ## All environments
 
 ***
 
-- [acft-hf-nlp-gpu](environment-acft-hf-nlp-gpu)
+- [acft-hf-nlp-gpu](environments-acft-hf-nlp-gpu)
 
 
   > Environment used by Hugging Face NLP Finetune components
 
-- [acpt-pytorch-1.11-cuda11.3](environment-acpt-pytorch-1.11-cuda11.3)
+- [acpt-pytorch-1.11-cuda11.3](environments-acpt-pytorch-1.11-cuda11.3)
 
 
   > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
 
-- [acpt-pytorch-1.12-cuda11.6](environment-acpt-pytorch-1.12-cuda11.6)
+- [acpt-pytorch-1.12-cuda11.6](environments-acpt-pytorch-1.12-cuda11.6)
 
 
   > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\ROCm, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
 
-- [acpt-pytorch-1.12-py39-cuda11.6](environment-acpt-pytorch-1.12-py39-cuda11.6)
+- [acpt-pytorch-1.12-py39-cuda11.6](environments-acpt-pytorch-1.12-py39-cuda11.6)
 
 
   > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
 
-- [acpt-pytorch-1.13-cuda11.7](environment-acpt-pytorch-1.13-cuda11.7)
+- [acpt-pytorch-1.13-cuda11.7](environments-acpt-pytorch-1.13-cuda11.7)
 
 
   > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
 
-- [acpt-pytorch-2.0-cuda11.7](environment-acpt-pytorch-2.0-cuda11.7)
+- [acpt-pytorch-2.0-cuda11.7](environments-acpt-pytorch-2.0-cuda11.7)
 
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
 
-- [data-labeling](environment-data-labeling)
+- [data-labeling](environments-data-labeling)
 
 
   > CPU based environment for AML Data Labeling.
 
-- [lightgbm-3.3](environment-lightgbm-3.3)
+- [lightgbm-3.3](environments-lightgbm-3.3)
 
 
   > An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-- [minimal-ubuntu20.04-py38-cpu-inference](environment-minimal-ubuntu20.04-py38-cpu-inference)
+- [minimal-ubuntu20.04-py38-cpu-inference](environments-minimal-ubuntu20.04-py38-cpu-inference)
 
 
   > AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
 
-- [minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference](environment-minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference)
+- [minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference](environments-minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference)
 
 
   > AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
 
-- [mldesigner](environment-mldesigner)
+- [mldesigner](environments-mldesigner)
 
 
   > CPU based environment for pipelines (ML Designer).
 
-- [mldesigner-minimal](environment-mldesigner-minimal)
+- [mldesigner-minimal](environments-mldesigner-minimal)
 
 
   > CPU based environment for pipelines (ML Designer) minimal version.
 
-- [model-evaluation](environment-model-evaluation)
+- [model-evaluation](environments-model-evaluation)
 
 
   > Environment for evaluating mlflow models. 
 
-- [model-management](environment-model-management)
+- [model-management](environments-model-management)
 
 
   > Environment used by Model Management components
 
-- [promptflow-runtime](environment-promptflow-runtime)
+- [promptflow-runtime](environments-promptflow-runtime)
 
 
   > Runtime environment for PromptFlow, refer to our [CHANGELOG](https://aka.ms/pf-runtime-changelog) for more details.
 
-- [python-sdk-v2](environment-python-sdk-v2)
+- [python-sdk-v2](environments-python-sdk-v2)
 
 
   > Environment containing Azure SDK for Python v2.
 
-- [pytorch-1.11-ubuntu20.04-py38-cuda11-gpu](environment-pytorch-1.11-ubuntu20.04-py38-cuda11-gpu)
+- [pytorch-1.11-ubuntu20.04-py38-cuda11-gpu](environments-pytorch-1.11-ubuntu20.04-py38-cuda11-gpu)
 
 
   > DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
 
-- [responsibleai-text-ubuntu20.04-py38-cpu](environment-responsibleai-text-ubuntu20.04-py38-cpu)
+- [responsibleai-text-ubuntu20.04-py38-cpu](environments-responsibleai-text-ubuntu20.04-py38-cpu)
 
 
   > AzureML Responsible AI Text environment.
 
-- [responsibleai-ubuntu20.04-py38-cpu](environment-responsibleai-ubuntu20.04-py38-cpu)
+- [responsibleai-ubuntu20.04-py38-cpu](environments-responsibleai-ubuntu20.04-py38-cpu)
 
 
   > AzureML Responsible AI environment.
 
-- [responsibleai-vision-ubuntu20.04-py38-cpu](environment-responsibleai-vision-ubuntu20.04-py38-cpu)
+- [responsibleai-vision-ubuntu20.04-py38-cpu](environments-responsibleai-vision-ubuntu20.04-py38-cpu)
 
 
   > AzureML Responsible AI Vision environment.
 
-- [sklearn-1.0](environment-sklearn-1.0)
+- [sklearn-1.0](environments-sklearn-1.0)
 
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-- [sklearn-1.1](environment-sklearn-1.1)
+- [sklearn-1.1](environments-sklearn-1.1)
 
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-- [tensorflow-2.11-cuda11](environment-tensorflow-2.11-cuda11)
+- [tensorflow-2.11-cuda11](environments-tensorflow-2.11-cuda11)
 
 
   > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-- [tensorflow-2.12-cuda11](environment-tensorflow-2.12-cuda11)
+- [tensorflow-2.12-cuda11](environments-tensorflow-2.12-cuda11)
 
 
   > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-- [tensorflow-2.8-cuda11](environment-tensorflow-2.8-cuda11)
+- [tensorflow-2.8-cuda11](environments-tensorflow-2.8-cuda11)
 
 
   > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-- [tensorflow-2.9-cuda11](environment-tensorflow-2.9-cuda11)
+- [tensorflow-2.9-cuda11](environments-tensorflow-2.9-cuda11)
 
 
   > DEPRECATED: Please use tensorflow-2.11-cuda11 or tensorflow-2.12-cuda11 instead. An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.

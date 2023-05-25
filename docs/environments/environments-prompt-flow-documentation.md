@@ -4,7 +4,7 @@
 
 ***
 
-- [promptflow-runtime](environment-promptflow-runtime)
+- [promptflow-runtime](environments-promptflow-runtime)
 
 
   > Runtime environment for PromptFlow, refer to our [CHANGELOG](https://aka.ms/pf-runtime-changelog) for more details.

@@ -4,12 +4,12 @@
 
 ***
 
-- [mldesigner](environment-mldesigner)
+- [mldesigner](environments-mldesigner)
 
 
   > CPU based environment for pipelines (ML Designer).
 
-- [mldesigner-minimal](environment-mldesigner-minimal)
+- [mldesigner-minimal](environments-mldesigner-minimal)
 
 
   > CPU based environment for pipelines (ML Designer) minimal version.
