@@ -4,6 +4,7 @@
   - [Components](components-documentation)
   - [Environments](environments-documentation)
   - [Models](models-documentation)
+  - [Data](data-documentation)
 - Contributing
   - [[Assets]]
     - [[Components]]
