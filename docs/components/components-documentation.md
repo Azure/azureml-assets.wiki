@@ -12,6 +12,8 @@
 
 - [Model Evaluation](components-Model-Evaluation-documentation)
 
+- [Model Monitoring](components-Model-Monitoring-documentation)
+
 - [Models](components-Models-documentation)
 
 - [Responsible AI](components-Responsible-AI-documentation)
@@ -82,6 +84,36 @@
 
   > Component converts Huggingface models to MLFlow model packaging format
 
+- [data_drift_compute_metrics](components-data_drift_compute_metrics)
+
+
+  > Compute data drift metrics given a baseline and a deployment's model data input.
+
+- [data_drift_signal_monitor](components-data_drift_signal_monitor)
+
+
+  > Computes the data drift between a baseline and production data assets.
+
+- [data_quality_compute_metrics](components-data_quality_compute_metrics)
+
+
+  > Compute data quality metrics leveraged by the data quality monitor.
+
+- [data_quality_data_statistics](components-data_quality_data_statistics)
+
+
+  > Compute data statistics leveraged by the data quality monitor.
+
+- [data_quality_metrics_joiner](components-data_quality_metrics_joiner)
+
+
+  > Join baseline and target data quality metrics into a single output.
+
+- [data_quality_signal_monitor](components-data_quality_signal_monitor)
+
+
+  > Computes the data quality of a target dataset with reference to a baseline.
+
 - [deploy_model](components-deploy_model)
 
 
@@ -101,6 +133,21 @@
 
 
   > Component that export data from uri_file data asset to database within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
+
+- [feature_attribution_drift_compute_metrics](components-feature_attribution_drift_compute_metrics)
+
+
+  > Feature attribution drift using model monitoring.
+
+- [feature_attribution_drift_signal_monitor](components-feature_attribution_drift_signal_monitor)
+
+
+  > Computes the feature attribution between a baseline and production data assets.
+
+- [feature_importance_metrics](components-feature_importance_metrics)
+
+
+  > Feature importance for model monitoring.
 
 - [feature_retrieval](components-feature_retrieval)
 
@@ -172,15 +219,55 @@
 
   > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
+- [model_data_collector_preprocessor](components-model_data_collector_preprocessor)
+
+
+  > Filters the data based on the window provided.
+
 - [model_evaluation_pipeline](components-model_evaluation_pipeline)
 
 
   > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
+- [model_monitor_compute_histogram](components-model_monitor_compute_histogram)
+
+
+  > Compute a histogram given an input data and associated histogram buckets.
+
+- [model_monitor_compute_histogram_buckets](components-model_monitor_compute_histogram_buckets)
+
+
+  > Compute histogram buckets given up to two datasets.
+
+- [model_monitor_create_manifest](components-model_monitor_create_manifest)
+
+
+  > Creates the model monitor metric manifest.
+
+- [model_monitor_evaluate_metrics_threshold](components-model_monitor_evaluate_metrics_threshold)
+
+
+  > Evaluate the metrics against the threshold provided in the model monitor.
+
+- [model_monitor_feature_selector](components-model_monitor_feature_selector)
+
+
+  > Selects features to compute signal metrics on.
+
+- [model_monitor_output_metrics](components-model_monitor_output_metrics)
+
+
+  > Output the computed model monitor metrics to the default datastore.
+
 - [model_prediction](components-model_prediction)
 
 
   > Generate predictions on a given mlflow model for supported tasks.
+
+- [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
+
+
+  > Computes the prediction drift between a baseline and a target data assets.
 
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
