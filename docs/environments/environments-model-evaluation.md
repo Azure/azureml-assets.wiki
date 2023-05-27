@@ -4,15 +4,15 @@
 
 **Description**: Environment for evaluating mlflow models.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/7](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/8](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:7
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:8
 
 ## Docker build context
 
@@ -68,8 +68,8 @@ dependencies:
   - azureml-defaults==1.51.0
   - azureml-mlflow==1.51.0
   - azureml-telemetry==1.51.0
-  - azureml-evaluate-mlflow==0.0.9
-  - azureml-metrics==0.0.9
+  - azureml-evaluate-mlflow==0.0.10
+  - azureml-metrics==0.0.10
   - xgboost==1.6.1
   - statsmodels==0.11.0
   - lightgbm==3.2.1

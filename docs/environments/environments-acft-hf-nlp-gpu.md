@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/7](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/8](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:7
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:8
 
 ## Docker build context
 
@@ -29,7 +29,7 @@ USER root
 RUN apt-get -y update
 
 COPY requirements.txt .
-RUN pip install "azureml-evaluate-mlflow==0.0.9"
+RUN pip install "azureml-evaluate-mlflow==0.0.10"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -41,8 +41,8 @@ RUN pip list
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.9
-azureml-acft-contrib-hf-nlp==0.0.9
+azureml-acft-accelerator==0.0.10
+azureml-acft-contrib-hf-nlp==0.0.10
 mltable==1.3.0
 datasets==2.12.0
 mpi4py==3.1.4
