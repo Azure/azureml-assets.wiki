@@ -6,13 +6,13 @@
 
 **Description**: Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
 ### Tags 
 
 `type : evaluation`  `sub_type : subgraph`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.6](https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.7](https://ml.azure.com/registries/azureml/components/model_evaluation_pipeline/version/0.0.7)
 
 ## Inputs 
 
