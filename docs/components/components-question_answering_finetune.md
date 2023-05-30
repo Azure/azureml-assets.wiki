@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_finetune) to learn more.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_finetune/version/0.0.3](https://ml.azure.com/registries/azureml/components/question_answering_finetune/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_finetune/version/0.0.4](https://ml.azure.com/registries/azureml/components/question_answering_finetune/version/0.0.4)
 
 ## Inputs 
 
@@ -94,4 +94,4 @@ Data and Model inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/6
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/7
