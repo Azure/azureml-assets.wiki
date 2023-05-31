@@ -6,13 +6,13 @@
 
 **Description**: Generate predictions on a given mlflow model for supported tasks.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
 ### Tags 
 
 `type : evaluation`  `sub_type : inference`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.7](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.8](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.8)
 
 ## Inputs 
 

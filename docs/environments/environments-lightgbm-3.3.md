@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:34cf59d95d14e145329e112f100b8a7748973d6a9b978f0f75920bd415bbaca6
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:6740243b724ab03055ba48c44ada623289fa3cbd8c48a92f6cc7d23a285a2711
 
 WORKDIR /
 
@@ -54,16 +54,12 @@ dependencies:
 - numpy~=1.22.0
 - pip:
   - wheel~=0.38.1
-  - matplotlib>=3.3,<3.4
-  - psutil>=5.8,<5.9
-  - tqdm>=4.59,<4.60
-  - ipykernel~=6.0
   - azureml-core==1.51.0
   - azureml-defaults==1.51.0
   - azureml-mlflow==1.51.0
   - azureml-telemetry==1.51.0
+  - azureml-automl-common-tools==1.51.0
   - scikit-learn~=0.24.1
-  - debugpy~=1.6.3
   - xgboost~=1.4.0
   - lightgbm~=3.3.5
   - distributed~=2021.10.0

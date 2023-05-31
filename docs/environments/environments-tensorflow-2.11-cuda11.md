@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.3-cudnn8-ubuntu20.04@sha256:d555a351750531459edeff521d65165bc360e345faf915e3d2689dce668b74b1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.3-cudnn8-ubuntu20.04@sha256:fe389cd24eae3585d7f9fbc0396231b714001b2c932a1c29225c2ce2ae7e045c
 
 WORKDIR /
 
@@ -56,20 +56,15 @@ dependencies:
 - pip:
   - setuptools==65.5.1
   - wheel~=0.38.1
-  - matplotlib~=3.5.0
-  - psutil~=5.8.0
-  - tqdm~=4.62.0
-  - ipykernel~=6.20.2
   - azureml-core==1.51.0
   - azureml-defaults==1.51.0
   - azureml-mlflow==1.51.0
   - azureml-telemetry==1.51.0
-  - tensorboard~=2.11.0
+  - azureml-automl-common-tools==1.51.0
   - tensorflow~=2.11.1
   - tensorflow-datasets~=4.5.0
   - onnxruntime-gpu~=1.9.0
   - protobuf~=3.19.0
   - horovod[tensorflow]
-  - debugpy~=1.6.3
 
 ```
