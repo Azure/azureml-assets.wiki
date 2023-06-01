@@ -6,13 +6,13 @@
 
 **Description**:
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.5](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.6](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.6)
 
 ## Inputs 
 
@@ -23,8 +23,11 @@
 | model_info                    |             | string       |         | False    |                                                           |
 | test_dataset                  |             | mltable      |         |          |                                                           |
 | target_column_name            |             | string       |         |          |                                                           |
+| text_column_name              |             | string       |         | True     |                                                           |
 | maximum_rows_for_test_dataset |             | integer      | 5000    |          |                                                           |
 | classes                       |             | string       | []      |          |                                                           |
+| categorical_metadata_features |             | string       | []      |          |                                                           |
+| dropped_metadata_features     |             | string       | []      |          |                                                           |
 | enable_explanation            |             | boolean      | True    |          |                                                           |
 | enable_error_analysis         |             | boolean      | True    |          |                                                           |
 | use_model_dependency          |             | boolean      | False   |          |                                                           |
@@ -39,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/17
+azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/20

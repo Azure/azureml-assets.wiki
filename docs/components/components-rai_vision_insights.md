@@ -6,13 +6,13 @@
 
 **Description**:
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.5](https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.6](https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.6)
 
 ## Inputs 
 
@@ -26,6 +26,8 @@
 | target_column_name                    |             | string       |                 |          |                                                                                 |
 | maximum_rows_for_test_dataset         |             | integer      | 5000            |          |                                                                                 |
 | classes                               |             | string       | []              |          |                                                                                 |
+| categorical_metadata_features         |             | string       | []              |          |                                                                                 |
+| dropped_metadata_features             |             | string       | []              |          |                                                                                 |
 | precompute_explanation                |             | boolean      | True            |          |                                                                                 |
 | enable_error_analysis                 |             | boolean      | True            |          |                                                                                 |
 | use_model_dependency                  |             | boolean      | False           |          |                                                                                 |
@@ -47,4 +49,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/18
+azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/21
