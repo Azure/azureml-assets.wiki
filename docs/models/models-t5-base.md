@@ -20,7 +20,7 @@
 
 **datasets**: c4
 
-**evaluation-min-sku-spec**: 4|0|14|28
+**evaluation-min-sku-spec**: 2|0|14|28
 
 **evaluation-recommended-sku**: Standard_DS3_v2
 
@@ -30,7 +30,7 @@
 
 **finetuning-tasks**: summarization, translation
 
-**inference-min-sku-spec**: 4|0|14|28
+**inference-min-sku-spec**: 2|0|14|28
 
 **inference-recommended-sku**: Standard_DS3_v2
 

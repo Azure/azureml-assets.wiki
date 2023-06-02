@@ -20,11 +20,11 @@
 
 **datasets**: databricks/databricks-dolly-15k
 
-**evaluation-min-sku-spec**: 16|0|56|112
+**evaluation-min-sku-spec**: 6|0|56|112
 
 **evaluation-recommended-sku**: Standard_DS5_v2
 
-**inference-min-sku-spec**: 16|0|56|112
+**inference-min-sku-spec**: 6|0|56|112
 
 **inference-recommended-sku**: Standard_DS5_v2
 

@@ -18,7 +18,7 @@
 
 **SHA**: e80f01dc6f24d14fdb05a0a3cfdb7f0ab2ec17fe
 
-**inference-min-sku-spec**: 8|0|28|56
+**inference-min-sku-spec**: 4|0|28|32
 
 **inference-recommended-sku**: Standard_DS4_v2
 
