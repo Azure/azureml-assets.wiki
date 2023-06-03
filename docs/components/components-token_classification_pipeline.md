@@ -6,44 +6,44 @@
 
 **Description**: Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_pipeline/version/0.0.5](https://ml.azure.com/registries/azureml/components/token_classification_pipeline/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_pipeline/version/0.0.6](https://ml.azure.com/registries/azureml/components/token_classification_pipeline/version/0.0.6)
 
 ## Inputs 
 
 Compute parameters
 
-| Name                            | Description                                                                                                                       | Type    | Default | Optional | Enum |
-| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| compute_model_import            | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'                                | string  |         | False    |      |
-| compute_preprocess              | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'                                  | string  |         | False    |      |
-| compute_finetune                | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'                                    | string  |         | False    |      |
-| compute_model_evaluation        | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'                                    | string  |         | False    |      |
-| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                         | integer | 1       | True     |      |
-| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune | integer | 1       | True     |      |
+| Name                            | Description                                                                                                                                                             | Type    | Default | Optional | Enum |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| compute_model_import            | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. | string  |         | False    |      |
+| compute_preprocess              | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.   | string  |         | False    |      |
+| compute_finetune                | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.     | string  |         | False    |      |
+| compute_model_evaluation        | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.     | string  |         | False    |      |
+| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                               | integer | 1       | True     |      |
+| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune                                       | integer | 1       | True     |      |
 
 Model Import parameters (See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more)
 
-| Name               | Description                                                                                                                                                                                                                                                                                                                                                 | Type         | Default | Optional | Enum |
-| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
-| huggingface_id     | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=token-classification&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. | string       |         | True     |      |
-| pytorch_model_path | Pytorch model asset path                                                                                                                                                                                                                                                                                                                                    | custom_model |         | True     |      |
-| mlflow_model_path  | MLflow model asset path                                                                                                                                                                                                                                                                                                                                     | mlflow_model |         | True     |      |
+| Name               | Description                                                                                                                                                                                                                                                                                                                                                                                                                     | Type         | Default | Optional | Enum |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
+| huggingface_id     | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=token-classification&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. Special characters like \ and ' are invalid in the parameter value. | string       |         | True     |      |
+| pytorch_model_path | Pytorch model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                                                                                                   | custom_model |         | True     |      |
+| mlflow_model_path  | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                                                                                                    | mlflow_model |         | True     |      |
 
 Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more)
 
-| Name                    | Description                                                                                                               | Type     | Default | Optional | Enum |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
-| token_key               | Key for tokens in each example line                                                                                       | string   |         | False    |      |
-| tag_key                 | Key for tags in each example line                                                                                         | string   |         | False    |      |
-| batch_size              | Number of examples to batch before calling the tokenization function                                                      | integer  | 1000    | True     |      |
-| train_file_path         | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.   | uri_file |         | True     |      |
-| validation_file_path    | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. | uri_file |         | True     |      |
-| test_file_path          | Path to the registered test data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.       | uri_file |         | True     |      |
-| train_mltable_path      | Path to the registered training data asset in `mltable` format.                                                           | mltable  |         | True     |      |
-| validation_mltable_path | Path to the registered validation data asset in `mltable` format.                                                         | mltable  |         | True     |      |
-| test_mltable_path       | Path to the registered test data asset in `mltable` format.                                                               | mltable  |         | True     |      |
+| Name                    | Description                                                                                                                                                                                   | Type     | Default | Optional | Enum |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| token_key               | Key for tokens in each example line. Special characters like \ and ' are invalid in the parameter value.                                                                                      | string   |         | False    |      |
+| tag_key                 | Key for tags in each example line. Special characters like \ and ' are invalid in the parameter value.                                                                                        | string   |         | False    |      |
+| batch_size              | Number of examples to batch before calling the tokenization function                                                                                                                          | integer  | 1000    | True     |      |
+| train_file_path         | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.   | uri_file |         | True     |      |
+| validation_file_path    | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value. | uri_file |         | True     |      |
+| test_file_path          | Path to the registered test data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.       | uri_file |         | True     |      |
+| train_mltable_path      | Path to the registered training data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                           | mltable  |         | True     |      |
+| validation_mltable_path | Path to the registered validation data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                         | mltable  |         | True     |      |
+| test_mltable_path       | Path to the registered test data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                               | mltable  |         | True     |      |
 
 Finetune parameters (See [docs](https://aka.ms/azureml/components/token_classification_finetune) to learn more)
 
@@ -86,15 +86,15 @@ Finetune parameters (See [docs](https://aka.ms/azureml/components/token_classifi
 | early_stopping_patience     | Stop training when the metric specified through _metric_for_best_model_ worsens for _early_stopping_patience_ evaluation calls.This value is only valid if _apply_early_stopping_ is set to true.                                                                                     | integer  | 1        | True     |                                                                                                |
 | early_stopping_threshold    | Denotes how much the specified metric must improve to satisfy early stopping conditions. This value is only valid if _apply_early_stopping_ is set to true.                                                                                                                           | number   | 0.0      | True     |                                                                                                |
 | apply_deepspeed             | If set to true, will enable deepspeed for training                                                                                                                                                                                                                                    | string   | false    | True     | ['true', 'false']                                                                              |
-| deepspeed                   | Deepspeed config to be used for finetuning                                                                                                                                                                                                                                            | uri_file |          | True     |                                                                                                |
+| deepspeed                   | Deepspeed config to be used for finetuning. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                       | uri_file |          | True     |                                                                                                |
 | apply_ort                   | If set to true, will use the ONNXRunTime training                                                                                                                                                                                                                                     | string   | false    | True     | ['true', 'false']                                                                              |
 
 Model Evaluation parameters
 
-| Name                     | Description                                     | Type     | Default | Optional | Enum |
-| ------------------------ | ----------------------------------------------- | -------- | ------- | -------- | ---- |
-| evaluation_config        | Additional parameters for Computing Metrics     | uri_file |         | True     |      |
-| evaluation_config_params | Additional parameters as JSON serielized string | string   |         | True     |      |
+| Name                     | Description                                                                                                      | Type     | Default | Optional | Enum |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| evaluation_config        | Additional parameters for Computing Metrics. Special characters like \ and ' are invalid in the parameter value. | uri_file |         | True     |      |
+| evaluation_config_params | Additional parameters as JSON serielized string                                                                  | string   |         | True     |      |
 
 ## Outputs 
 

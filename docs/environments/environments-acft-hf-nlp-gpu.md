@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/9](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/10](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:9
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:10
 
 ## Docker build context
 
@@ -20,17 +20,18 @@
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131@sha256:c368e4e0f5b7ac9ff002b2a1e3f794af1dc2eef4ff63bc1f39b1072bb7a264a0
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131@sha256:91fdc953a040ad0e0fafb7ca7e3820c5ce60ce3355c9ba81c7c09a86346701c3
 
 # ls root dir
 RUN ls -lh
 
 USER root
 RUN apt-get -y update
+RUN pip install --upgrade pip
 
 COPY requirements.txt .
 
-RUN pip install "azureml-evaluate-mlflow==0.0.11"
+RUN pip install "azureml-evaluate-mlflow==0.0.12"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -42,8 +43,8 @@ RUN pip list
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.11
-azureml-acft-contrib-hf-nlp==0.0.11
+azureml-acft-accelerator==0.0.12
+azureml-acft-contrib-hf-nlp==0.0.12
 mltable==1.3.0
 datasets==2.12.0
 mpi4py==3.1.4

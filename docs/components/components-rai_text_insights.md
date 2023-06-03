@@ -6,13 +6,13 @@
 
 **Description**:
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.6](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.7](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.7)
 
 ## Inputs 
 
@@ -42,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/20
+azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/21

@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/20](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/21](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:20
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:21
 
 ## Docker build context
 
@@ -39,6 +39,7 @@ RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 RUN pip install 'azureml-dataset-runtime==1.51.0' \
                 'azureml-core==1.51.0' \
                 'azureml-mlflow==1.51.0' \
+                'azureml-telemetry==1.51.0' \
                 'azureml-rai-utils==0.0.2' \
                 'Werkzeug==2.2.3'
 
