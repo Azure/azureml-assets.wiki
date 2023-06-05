@@ -88,4 +88,8 @@ The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/wo
 Assets are released as needed from the contents of the release branch. As part of the release process an `<asset_type>/<name>/<version>` tag is added to the repo for reference. These steps occur outside of GitHub and involve steps like building and publishing Docker images (for environments), and then creating the asset in the azureml registry.
 
 # Deprecating assets
-An asset can be deprecated when it is no longer needed. Instructions for performing this are maintained internally by Microsoft.
+An asset can be deprecated when it is no longer needed. This is done by:
+- Replacing the description for all versions of the asset with: *DEPRECATED: Please use \<recommended replacement asset\> instead.*
+- Adding a *Deprecated* tag with an empty value
+- Archiving all versions of the asset
+- Removing it from azureml-asset's main branch
