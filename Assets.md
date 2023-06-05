@@ -82,7 +82,8 @@ The [assets-release workflow](https://github.com/Azure/azureml-assets/actions/wo
 4. Updates changed assets, if one of the following is true:
    * The asset is auto versioned
    * It's manually versioned and hasn't been released yet
-5. Commits changes to the release branch
+5. Removes assets no longer in the main branch from the release branch
+6. Commits changes to the release branch
 
 Assets are released as needed from the contents of the release branch. As part of the release process an `<asset_type>/<name>/<version>` tag is added to the repo for reference. These steps occur outside of GitHub and involve steps like building and publishing Docker images (for environments), and then creating the asset in the azureml registry.
 
