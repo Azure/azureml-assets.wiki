@@ -49,4 +49,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/22
+azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/21
