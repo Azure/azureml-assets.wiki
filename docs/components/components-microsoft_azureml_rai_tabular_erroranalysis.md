@@ -6,9 +6,9 @@
 
 **Description**: Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.7.0
+**Version**: 0.8.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_erroranalysis/version/0.7.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_erroranalysis/version/0.7.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_erroranalysis/version/0.8.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_erroranalysis/version/0.8.0)
 
 ## Inputs 
 
@@ -28,4 +28,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/16
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/21

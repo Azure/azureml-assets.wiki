@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:6740243b724ab03055ba48c44ada623289fa3cbd8c48a92f6cc7d23a285a2711
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:60b340c2b7b83db890391136ca43f2f9a7f52c220c9e896b15790d6e43278d03
 
 WORKDIR /
 ENV CONDA_PREFIX=/azureml-envs/model-evaluation
@@ -68,8 +68,8 @@ dependencies:
   - azureml-defaults==1.51.0
   - azureml-mlflow==1.51.0
   - azureml-telemetry==1.51.0
-  - azureml-evaluate-mlflow==0.0.12
-  - azureml-metrics==0.0.12
+  - azureml-evaluate-mlflow==0.0.14
+  - azureml-metrics==0.0.14
   - xgboost==1.6.1
   - statsmodels==0.11.0
   - lightgbm==3.2.1
