@@ -104,11 +104,6 @@
 
   > Environment containing Azure SDK for Python v2.
 
-- [pytorch-1.11-ubuntu20.04-py38-cuda11-gpu](environments-pytorch-1.11-ubuntu20.04-py38-cuda11-gpu)
-
-
-  > DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
-
 - [responsibleai-text-ubuntu20.04-py38-cpu](environments-responsibleai-text-ubuntu20.04-py38-cpu)
 
 

@@ -39,11 +39,6 @@
 
   > An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-- [pytorch-1.11-ubuntu20.04-py38-cuda11-gpu](environments-pytorch-1.11-ubuntu20.04-py38-cuda11-gpu)
-
-
-  > DEPRECATED: Please use pytorch-1.11-cuda11.5 instead.
-
 - [sklearn-1.0](environments-sklearn-1.0)
 
 
