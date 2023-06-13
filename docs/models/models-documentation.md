@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [Foundation Models](models-Foundation-Models-documentation)
+
 - [Models](models-Models-documentation)
 
 ## All models

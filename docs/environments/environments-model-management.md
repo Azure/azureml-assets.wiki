@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110@sha256:57bc835041e1b5e21f17b645360fb72fb95abe45b2d04988925d1c32223ff2e2
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110@sha256:dddec33498b53a6640a9b0cee55331757d3975f7ea3003f5f68aa2aaa1224fa5
 
 WORKDIR /
 
@@ -50,7 +50,7 @@ RUN rm requirements.txt
 
 ```txt
 azure-core==1.27.0
-azure-ai-ml==1.7.2
+azure-ai-ml==1.8.0
 azure-identity==1.13.0
 azureml-evaluate-mlflow==0.0.14
 ffmpeg-python==0.2.0

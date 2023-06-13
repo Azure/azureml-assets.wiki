@@ -38,4 +38,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/7
+azureml://registries/azureml/environments/model-evaluation/versions/8

@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [Common](environments-Common-documentation)
+
 - [Designer](environments-Designer-documentation)
 
 - [Inference](environments-Inference-documentation)
