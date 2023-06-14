@@ -49,7 +49,7 @@ RUN rm requirements.txt
 ### requirements.txt
 
 ```txt
-azure-core==1.27.0
+azure-core==1.27.1
 azure-ai-ml==1.8.0
 azure-identity==1.13.0
 azureml-evaluate-mlflow==0.0.14
