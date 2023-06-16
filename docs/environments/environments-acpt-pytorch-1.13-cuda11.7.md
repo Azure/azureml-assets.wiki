@@ -46,7 +46,7 @@ RUN apt-get install -y openssh-server openssh-client
 ### requirements.txt
 
 ```txt
-azureml-core==1.51.0
+azureml-core==1.51.0.post1
 azureml-dataset-runtime==1.51.0
 azureml-defaults==1.51.0
 azure-ml==0.0.1

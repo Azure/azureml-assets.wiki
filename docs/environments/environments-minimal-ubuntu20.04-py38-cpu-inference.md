@@ -4,22 +4,22 @@
 
 **Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
 
-**Version**: 11
+**Version**: 13
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cpu-inference/version/11](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cpu-inference/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cpu-inference/version/13](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cpu-inference/version/13)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cpu-inference:11
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cpu-inference:13
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2004@sha256:cc5415de8bf356ab0c8c99b6f008acdbbdb551412d9c728bdcdbabebe2b56a08
+FROM mcr.microsoft.com/azureml/inference-base-2004@sha256:4fb36507dbb958c13af5cff318bfd03612dfa247db5dffc84ff1f1ed43a5b922
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
