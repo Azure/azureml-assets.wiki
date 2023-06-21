@@ -12,16 +12,14 @@
 
 ## Inputs 
 
-Compute parameters
-
-| Name                            | Description                                                                                                                                                             | Type    | Default | Optional | Enum |
-| ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| compute_model_import            | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. | string  |         | False    |      |
-| compute_preprocess              | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.   | string  |         | False    |      |
-| compute_finetune                | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.     | string  |         | False    |      |
-| compute_model_evaluation        | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value.     | string  |         | False    |      |
-| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                               | integer | 1       | True     |      |
-| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune                                       | integer | 1       | True     |      |
+| Name                            | Description                                                                                                                                                                                                  | Type    | Default            | Optional | Enum |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------------------ | -------- | ---- |
+| instance_type_model_import      | Instance type to be used for model_import component in case of serverless compute, eg. standard_d12_v2. The parameter compute_model_import must be set to 'serverless' for instance_type to be used          | string  | Standard_d12_v2    | True     |      |
+| instance_type_preprocess        | Instance type to be used for preprocess component in case of serverless compute, eg. standard_d12_v2. The parameter compute_preprocess must be set to 'serverless' for instance_type to be used              | string  | Standard_d12_v2    | True     |      |
+| instance_type_finetune          | Instance type to be used for finetune component in case of serverless compute, eg. standard_nc24rs_v3. The parameter compute_finetune must be set to 'serverless' for instance_type to be used               | string  | Standard_nc24rs_v3 | True     |      |
+| instance_type_model_evaluation  | Instance type to be used for model_evaluation components in case of serverless compute, eg. standard_ds4_v2. The parameter compute_model_evaluation must be set to 'serverless' for instance_type to be used | string  | Standard_ds4_v2    | True     |      |
+| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                                                                    | integer | 1                  | True     |      |
+| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune                                                                            | integer | 1                  | True     |      |
 
 Model Import parameters (See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more)
 
@@ -95,6 +93,15 @@ Model Evaluation parameters
 | ------------------------ | ---------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
 | evaluation_config        | Additional parameters for Computing Metrics. Special characters like \ and ' are invalid in the parameter value. | uri_file |         | True     |      |
 | evaluation_config_params | Additional parameters as JSON serielized string                                                                  | string   |         | True     |      |
+
+Compute parameters
+
+| Name                     | Description                                                                                                                                                                                                                                                                                   | Type   | Default    | Optional | Enum |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------- | -------- | ---- |
+| compute_model_import     | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used      | string | serverless | True     |      |
+| compute_preprocess       | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used        | string | serverless | True     |      |
+| compute_finetune         | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used          | string | serverless | True     |      |
+| compute_model_evaluation | compute to be used for model_eavaluation eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | serverless | True     |      |
 
 ## Outputs 
 
