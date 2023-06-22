@@ -4,22 +4,22 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 22
+**Version**: 23
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/22](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/23](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/23)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:22
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:23
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:60b340c2b7b83db890391136ca43f2f9a7f52c220c9e896b15790d6e43278d03
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:d87e60a40761fd1bb9efa97d94a9ec52b62a9e7081fd2acd5c7d94ba2852d60a
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai-text
 
@@ -35,12 +35,13 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 
-# Install azureml packages
-RUN pip install 'azureml-dataset-runtime==1.51.0' \
-                'azureml-core==1.51.0' \
+# Install main azureml packages
+RUN pip install 'azureml-core==1.51.0.post1' \
                 'azureml-mlflow==1.51.0' \
+                'azureml-rai-utils==0.0.2'
+
+RUN pip install 'azureml-dataset-runtime==1.51.0' \
                 'azureml-telemetry==1.51.0' \
-                'azureml-rai-utils==0.0.2' \
                 'Werkzeug==2.2.3'
 
 RUN pip freeze
@@ -69,8 +70,8 @@ dependencies:
   - cpuonly
   - pip:
     - numpy==1.22.0
-    - responsibleai~=0.27.0
-    - raiwidgets~=0.27.0
+    - responsibleai~=0.28.0
+    - raiwidgets~=0.28.0
     - pyarrow
     - azure-core==1.25.1
     - mlflow
@@ -78,7 +79,7 @@ dependencies:
     - itsdangerous==2.0.1
     - responsibleai-text==0.1.3
     - click<8.0.0
-    - mltable==1.0.0
+    - mltable==1.4.1
     - transformers>=4.17.0
     - ml-wrappers~=0.4.2
     - nlp-feature-extractors==0.1.0

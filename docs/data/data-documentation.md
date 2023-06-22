@@ -18,6 +18,11 @@
 
   > Data asset to evaluate Chat With Wikipedia sample.
 
+- [faiss-index-lookup](data-faiss-index-lookup)
+
+
+  > Data asset of sample index for Faiss Index Lookup tool.
+
 - [web-classification](data-web-classification)
 
 
