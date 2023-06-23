@@ -6,22 +6,23 @@
 
 **Description**: Import a model into a workspace or a registry
 
-**Version**: 0.0.6
+**Version**: 0.0.5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.6](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.5](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.5)
 
 ## Inputs 
 
 pipeline specific compute
 
-| Name                     | Description                                                                                                                                    | Type   | Default | Optional | Enum |
-| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| compute                  | Common compute for model download, mlflow conversion and registration                                                                          | string |         |          |      |
-| local_validation_compute | Compute for Model local validation. Please make sure to provide a compute that is large enough to load the model and perform local inferencing | string |         |          |      |
+| Name                     | Description                                                                                                                                                                                                                                                                                                                                                                                   | Type   | Default          | Optional | Enum |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------------- | -------- | ---- |
+| compute                  | Common compute for model download, mlflow conversion and registration. eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute name is provided, instance_type field will be ignored and the respective cluster will be used                                                                           | string | serverless       | True     |      |
+| instance_type            | Instance type to be used for the component in case of serverless compute, eg. STANDARD_NC6s_v3. The parameter compute must be set to 'serverless' for instance_type to be used                                                                                                                                                                                                                | string | STANDARD_NC6s_v3 | True     |      |
+| local_validation_compute | Compute for Model local validation. Please make sure to provide a compute that is large enough to load the model and perform local inferencing. eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute name is provided, instance_type field will be ignored and the respective cluster will be used. | string | serverless       | True     |      |
 
 Inputs for download model
 

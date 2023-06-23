@@ -6,20 +6,20 @@
 
 **Description**: Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.8](https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.9](https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.9)
 
 ## Inputs 
 
-| Name                            | Description                                                                                                                                                                                                  | Type    | Default            | Optional | Enum |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------------------ | -------- | ---- |
-| instance_type_model_import      | Instance type to be used for model_import component in case of serverless compute, eg. standard_d12_v2. The parameter compute_model_import must be set to 'serverless' for instance_type to be used          | string  | Standard_d12_v2    | True     |      |
-| instance_type_preprocess        | Instance type to be used for preprocess component in case of serverless compute, eg. standard_d12_v2. The parameter compute_preprocess must be set to 'serverless' for instance_type to be used              | string  | Standard_d12_v2    | True     |      |
-| instance_type_finetune          | Instance type to be used for finetune component in case of serverless compute, eg. standard_nc24rs_v3. The parameter compute_finetune must be set to 'serverless' for instance_type to be used               | string  | Standard_nc24rs_v3 | True     |      |
-| instance_type_model_evaluation  | Instance type to be used for model_evaluation components in case of serverless compute, eg. standard_ds4_v2. The parameter compute_model_evaluation must be set to 'serverless' for instance_type to be used | string  | Standard_ds4_v2    | True     |      |
-| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                                                                    | integer | 1                  | True     |      |
-| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune                                                                            | integer | 1                  | True     |      |
+| Name                            | Description                                                                                                                                                                                                     | Type    | Default            | Optional | Enum |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------------------ | -------- | ---- |
+| instance_type_model_import      | Instance type to be used for model_import component in case of serverless compute, eg. standard_d12_v2. The parameter compute_model_import must be set to 'serverless' for instance_type to be used             | string  | Standard_d12_v2    | True     |      |
+| instance_type_preprocess        | Instance type to be used for preprocess component in case of serverless compute, eg. standard_d12_v2. The parameter compute_preprocess must be set to 'serverless' for instance_type to be used                 | string  | Standard_d12_v2    | True     |      |
+| instance_type_finetune          | Instance type to be used for finetune component in case of serverless compute, eg. standard_nc24rs_v3. The parameter compute_finetune must be set to 'serverless' for instance_type to be used                  | string  | Standard_nc24rs_v3 | True     |      |
+| instance_type_model_evaluation  | Instance type to be used for model_evaluation components in case of serverless compute, eg. standard_nc24rs_v3. The parameter compute_model_evaluation must be set to 'serverless' for instance_type to be used | string  | Standard_nc24rs_v3 | True     |      |
+| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                                                                       | integer | 1                  | True     |      |
+| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune                                                                               | integer | 1                  | True     |      |
 
 Model Import parameters (See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more)
 

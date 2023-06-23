@@ -15,7 +15,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:d87e60a40761fd1bb9efa97d94a9ec52b62a9e7081fd2acd5c7d94ba2852d60a
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230620.v1
 
 WORKDIR /
 
@@ -49,5 +49,6 @@ dependencies:
     - azure-ai-ml==1.8.0
     - azure-identity==1.13.0
     - azureml-core==1.51.0.post1
+    - applicationinsights==0.11.10
 
 ```

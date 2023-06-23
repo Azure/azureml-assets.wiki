@@ -4,22 +4,22 @@
 
 **Description**: An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `Tensorflow : 2.12`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.12-cuda11/version/5](https://ml.azure.com/registries/azureml/environments/tensorflow-2.12-cuda11/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.12-cuda11/version/6](https://ml.azure.com/registries/azureml/environments/tensorflow-2.12-cuda11/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.12-cuda11:5
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.12-cuda11:6
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.8-cudnn8-ubuntu22.04@sha256:af4770977b589fa09882d9fd41596a688e4d46059e1f32555807bf4b5fa9658e
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.8-cudnn8-ubuntu22.04:20230620.v1
 
 WORKDIR /
 
