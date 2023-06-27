@@ -10,8 +10,6 @@
 
 - [Foundational Models Finetune](components-Foundational-Models-Finetune-documentation)
 
-- [Import model](components-Import-model-documentation)
-
 - [Model](components-Model-documentation)
 
 - [Model Evaluation](components-Model-Evaluation-documentation)

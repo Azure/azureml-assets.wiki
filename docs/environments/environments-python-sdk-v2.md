@@ -4,11 +4,11 @@
 
 **Description**: Environment containing Azure SDK for Python v2.
 
-**Version**: 4
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/4](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/5](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:4
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:5
 
 ## Docker build context
 
@@ -48,7 +48,7 @@ dependencies:
     - azure-core==1.27.1
     - azure-ai-ml==1.8.0
     - azure-identity==1.13.0
-    - azureml-core==1.51.0.post1
+    - azureml-core==1.52.0
     - applicationinsights==0.11.10
 
 ```
