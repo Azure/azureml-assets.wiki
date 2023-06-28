@@ -4,22 +4,22 @@
 
 **Description**: Environment for evaluating mlflow models.
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/8](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/9](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:8
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:9
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04@sha256:60b340c2b7b83db890391136ca43f2f9a7f52c220c9e896b15790d6e43278d03
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230620.v1
 
 WORKDIR /
 ENV CONDA_PREFIX=/azureml-envs/model-evaluation
@@ -64,15 +64,15 @@ dependencies:
   - psutil>=5.8,<5.9
   - pandas>=1.1,<1.2
   - ipykernel~=6.0
-  - azureml-core==1.51.0
-  - azureml-defaults==1.51.0
-  - azureml-mlflow==1.51.0
-  - azureml-telemetry==1.51.0
-  - azureml-evaluate-mlflow==0.0.14
-  - azureml-metrics==0.0.14
+  - azureml-core==1.52.0
+  - azureml-defaults==1.52.0
+  - azureml-mlflow==1.52.0
+  - azureml-telemetry==1.52.0
+  - azureml-evaluate-mlflow==0.0.14.post1
+  - azureml-metrics==0.0.14.post1
   - xgboost==1.6.1
   - statsmodels==0.11.0
   - lightgbm==3.2.1
   - msrest==0.6.21
-  - mltable==1.3.0
+  - mltable==1.4.1
 ```
