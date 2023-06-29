@@ -31,7 +31,7 @@ RUN pip install --upgrade pip
 
 COPY requirements.txt .
 
-RUN pip install "azureml-evaluate-mlflow==0.0.14.post1"
+RUN pip install "azureml-evaluate-mlflow==0.0.15"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -43,8 +43,8 @@ RUN pip list
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.14
-azureml-acft-contrib-hf-nlp==0.0.14
+azureml-acft-accelerator==0.0.15
+azureml-acft-contrib-hf-nlp==0.0.15
 mltable==1.3.0
 datasets==2.12.0
 mpi4py==3.1.4
