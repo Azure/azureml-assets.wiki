@@ -1,0 +1,86 @@
+# llm-rag
+
+## Overview 
+
+**Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
+
+**Version**: 1
+
+### Tags 
+
+`Preview` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/1](https://ml.azure.com/registries/azureml/environments/llm-rag/version/1)
+
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:1
+
+## Docker build context
+
+### Dockerfile
+
+```dockerfile
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230628.v1
+
+ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag
+
+# Prepend path to AzureML conda environment
+ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
+
+# Create conda environment
+COPY conda_dependencies.yaml .
+RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.yaml -q && \
+    rm conda_dependencies.yaml && \
+    conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
+    conda clean -a -y
+
+```
+
+### conda_dependencies.yaml
+
+```yaml
+name: llm-rag
+channels:
+- conda-forge
+- anaconda
+dependencies:
+- python=3.8
+- pip=21.3.1
+- scikit-learn==0.24.1
+- pip:
+  - azureml-rag[cognitive_search,data_generation]>=0.1.11
+  - psutil~=5.8.0
+  - pandas~=1.1.5
+  - openai~=0.27.4
+  - langchain==0.0.149
+  - scikit-learn~=0.24.2
+  - faiss-cpu~=1.7.3
+  - mlflow==1.28.0
+  - mlflow-skinny==2.3.2
+  - azureml-contrib-services
+  - azureml-inference-server-http==0.7.6
+  - inference-schema==1.4
+  - nltk==3.8.1
+  - azureml-mlflow~=1.49
+  - pymssql~=2.2.7
+  - sqlalchemy==1.4.46
+  - azure-identity==1.12.0
+  - azure-keyvault-secrets==4.6.0
+  - azure-ai-ml~=1.4.0
+  - sentence-transformers
+  - msal==1.20.0
+  - tiktoken~=0.3.0
+  - beautifulsoup4~=4.11.2
+  - markdown
+  - azureml-core~=1.49
+  - datasets~=2.10.1
+  - azureml-dataprep~=4.10
+  - fsspec~=2023.3.0
+  - azureml-fsspec~=1.1.0
+  - pypdf~=3.7.0
+  - tika~=2.6.0
+  - azure-search-documents==11.4.0b3
+  - polling2~=0.5.0
+  - azure-mgmt-cognitiveservices~=13.4.0
+  - lxml
+
+```
