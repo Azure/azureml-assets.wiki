@@ -19,6 +19,6 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime:20230703.v1
+FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime:20230705.v2
 
 ```

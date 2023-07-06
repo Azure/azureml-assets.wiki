@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/1](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/2](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:1
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:2
 
 ## Docker build context
 
@@ -54,7 +54,7 @@ RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot
 ### conda_dependencies.yaml
 
 ```yaml
-name: llm-rag-embeddings
+name: llm-dbcopilot-embeddings
 channels:
   - conda-forge
   - anaconda
@@ -65,7 +65,8 @@ dependencies:
       - azureml_rag[cognitive_search,data_generation]>=0.1.9
       - azureml-contrib-services
       - azure-identity==1.12.0
-      - azureml-core~=1.49.0
+      - azureml-core==1.52.0
       - azure-ai-ml~=1.4.0
+      - cryptography~=41.0.1
 
 ```

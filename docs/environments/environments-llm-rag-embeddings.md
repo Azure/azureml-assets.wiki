@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/1](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/2](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:1
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:2
 
 ## Docker build context
 
@@ -140,7 +140,6 @@ dependencies:
   - azure-keyvault-secrets==4.6.0
     # package dependency needed for aml run token authentication
   - python-dateutil>=2.7.3,<3.0.0
-  - cryptography!=1.9,!=2.0.*,!=2.1.*,!=2.2.*,<41
   - PyJWT<3.0.0
   - pytz
 

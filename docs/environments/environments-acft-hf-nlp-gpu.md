@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/13](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/14](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:13
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:14
 
 ## Docker build context
 
@@ -31,7 +31,7 @@ RUN pip install --upgrade pip
 
 COPY requirements.txt .
 
-RUN pip install "azureml-evaluate-mlflow==0.0.15"
+RUN pip install "azureml-evaluate-mlflow==0.0.16"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -43,8 +43,8 @@ RUN pip list
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.15
-azureml-acft-contrib-hf-nlp==0.0.15
+azureml-acft-accelerator==0.0.16
+azureml-acft-contrib-hf-nlp==0.0.16
 mltable==1.3.0
 datasets==2.12.0
 mpi4py==3.1.4
@@ -56,7 +56,5 @@ diffusers==0.16.1
 onnxruntime-training==1.14.1
 rouge-score==0.1.2
 sacrebleu==2.2.1
-mlflow==2.3.2
-mlflow-skinny==2.3.2
 
 ```

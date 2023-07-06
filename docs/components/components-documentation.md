@@ -20,6 +20,8 @@
 
 - [Models](components-Models-documentation)
 
+- [OAI](components-OAI-documentation)
+
 - [Responsible AI](components-Responsible-AI-documentation)
 
 - [Retrieval Augmented Generation](components-Retrieval-Augmented-Generation-documentation)
@@ -461,6 +463,11 @@ This validation is done only if customer is using Azure Open AI models.
 
 
   > Generate predictions on a given mlflow model for supported tasks.
+
+- [openai_completions_finetune](components-openai_completions_finetune)
+
+
+  > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
 - [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
 

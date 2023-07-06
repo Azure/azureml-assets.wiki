@@ -4,15 +4,15 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/1](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/2](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:1
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:2
 
 ## Docker build context
 
@@ -35,7 +35,6 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 
 RUN pip install azureml-metrics==0.0.14.post1
 
-# Ideally we wouldn't use a private package - need to move this to pypi
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
 ```
@@ -56,7 +55,7 @@ dependencies:
   - tqdm>=4.59,<4.60
   - pandas>=1.1,<1.2
   - scipy>=1.5,<1.6
-  - numpy>=1.10,<1.20
+  - numpy>=1.22
   - ipykernel~=6.0
   - azureml-core==1.52.0
   - azureml-telemetry==1.52.0
@@ -65,9 +64,9 @@ dependencies:
   - scikit-learn==0.24.1
   - mltable
   - transformers==4.21.1
-  - torch==1.11
-  - openai
-  - azure-ai-ml
+  - torch~=1.11
+  - openai~=0.27.4
+  - azure-ai-ml~=1.8.0
   - bert_score
   - seaborn
   - sentence-transformers
