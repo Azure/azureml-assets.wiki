@@ -4,11 +4,11 @@
 
 **Description**: Environment containing Azure SDK for Python v2.
 
-**Version**: 5
+**Version**: 6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/5](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/6](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:5
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:6
 
 ## Docker build context
 
@@ -47,8 +47,9 @@ dependencies:
   - pip:
     - azure-ai-ml==1.8.0
     - azure-identity==1.13.0
+    # v1 package for fetching run details
     - azureml-core==1.52.0
-    - azureml-automl-core==1.52.0
+    # v1 package for logging and telemetry. Switch to using application-insights and implementing custom logging
     - azureml-telemetry==1.52.0
 
 ```

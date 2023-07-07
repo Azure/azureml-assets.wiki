@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Model Management components
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/11](https://ml.azure.com/registries/azureml/environments/model-management/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/12](https://ml.azure.com/registries/azureml/environments/model-management/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:11
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:12
 
 ## Docker build context
 
@@ -52,14 +52,14 @@ RUN rm requirements.txt
 azure-core==1.27.1
 azure-ai-ml==1.8.0
 azure-identity==1.13.0
-azureml-evaluate-mlflow==0.0.16
+azureml-evaluate-mlflow==0.0.18
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99
 accelerate==0.20.3
 wget==3.2
 applicationinsights==0.11.10
-azureml-automl-core==1.52.0
+azureml-automl-core==1.52.0.post1
 azureml-telemetry==1.52.0
 
 ```

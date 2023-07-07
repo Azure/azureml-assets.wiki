@@ -6,13 +6,13 @@
 
 **Description**: Import a model into a workspace or a registry
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.7](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.8](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.8)
 
 ## Inputs 
 

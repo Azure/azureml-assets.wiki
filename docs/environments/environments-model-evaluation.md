@@ -68,8 +68,8 @@ dependencies:
   - azureml-defaults==1.52.0
   - azureml-mlflow==1.52.0
   - azureml-telemetry==1.52.0
-  - azureml-evaluate-mlflow==0.0.16
-  - azureml-metrics==0.0.16
+  - azureml-evaluate-mlflow==0.0.18
+  - azureml-metrics==0.0.18
   - xgboost==1.6.1
   - statsmodels==0.11.0
   - lightgbm==3.2.1
