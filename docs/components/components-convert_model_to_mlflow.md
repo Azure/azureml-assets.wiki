@@ -6,13 +6,13 @@
 
 **Description**: Component converts Huggingface models to MLflow model packaging format
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.9](https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.10](https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.10)
 
 ## Inputs 
 
@@ -43,4 +43,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/model-management/versions/11
+azureml://registries/azureml/environments/model-management/versions/12
