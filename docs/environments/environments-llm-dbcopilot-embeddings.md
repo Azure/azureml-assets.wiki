@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/2](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/3](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:2
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:3
 
 ## Docker build context
 
@@ -36,7 +36,7 @@ USER root
 # ODBC
 # adding custom MS repository
 RUN curl https://packages.microsoft.com/keys/microsoft.asc | apt-key add -
-RUN curl https://packages.microsoft.com/config/debian/9/prod.list > /etc/apt/sources.list.d/mssql-release.list
+RUN curl https://packages.microsoft.com/config/debian/11/prod.list > /etc/apt/sources.list.d/mssql-release.list
 
 # install SQL Server drivers
 # install SQL Server tools
