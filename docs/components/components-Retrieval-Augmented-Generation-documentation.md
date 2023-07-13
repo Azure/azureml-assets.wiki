@@ -131,6 +131,17 @@ The index will be registered as a Data Asset named `asset_name` if `register_out
 
 Documents collected can then be used in other components without having to query the ACS index again, allowing for a consiste...
 
+- [llm_rag_generate_embeddings](components-llm_rag_generate_embeddings)
+
+
+  > Generates embeddings vectors for data chunks read from `chunks_source`.
+
+`chunks_source` is expected to contain `csv` files containing two columns:
+- "Chunk" - Chunk of text to be embedded
+- "Metadata" - JSON object containing metadata for the chunk
+
+If `embeddings_container` is supplied, input c...
+
 - [llm_rag_generate_embeddings_parallel](components-llm_rag_generate_embeddings_parallel)
 
 
