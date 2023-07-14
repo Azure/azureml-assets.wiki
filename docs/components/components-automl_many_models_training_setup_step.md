@@ -36,4 +36,4 @@
 
 ### Environment
 
-azureml:automl-gpu:0.1
+azureml:automl-gpu:1
