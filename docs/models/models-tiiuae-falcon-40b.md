@@ -8,7 +8,7 @@
 
 ### Tags 
 
-`Featured`  `Preview`  `license : apache-2.0`  `task : text-generation`  `inference_compute_allow_list : ['Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']` 
+`Featured`  `Preview`  `license : apache-2.0`  `task : text-generation`  `author : tiiuae`  `inference_compute_allow_list : ['Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b/version/1](https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b/version/1)
 
