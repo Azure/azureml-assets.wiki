@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/25](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/26](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:25
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:26
 
 ## Docker build context
 
@@ -65,9 +65,9 @@ dependencies:
   - python=3.8
   - pip
   - pytorch
-  - torchvision
   - captum
   - cpuonly
+  - pycocotools==2.0.4
   - pip:
     - numpy==1.22.0
     - responsibleai~=0.29.0

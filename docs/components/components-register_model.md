@@ -6,13 +6,13 @@
 
 **Description**: Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.5](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.6](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.6)
 
 ## Inputs 
 
@@ -30,9 +30,9 @@
 
 ## Outputs 
 
-| Name                 | Description                                                     | Type     |
-| -------------------- | --------------------------------------------------------------- | -------- |
-| registration_details | JSON file into which model registration details will be written | uri_file |
+| Name                        | Description                                                                                       | Type       |
+| --------------------------- | ------------------------------------------------------------------------------------------------- | ---------- |
+| registration_details_folder | Folder containing model registration details in a JSON file named model_registration_details.json | uri_folder |
 
 ### Environment
 
