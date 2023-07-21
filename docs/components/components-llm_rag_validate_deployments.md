@@ -6,13 +6,13 @@
 
 **Description**: Validates that completion model and embedding model deployments is successful and attempts to create them if not. This validation is done only if customer is using Azure Open AI models.
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.8](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.9](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.9)
 
 ## Inputs 
 

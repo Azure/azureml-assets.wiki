@@ -12,6 +12,8 @@
 
 - [Models](environments-Models-documentation)
 
+- [Olive](environments-Olive-documentation)
+
 - [prompt flow](environments-prompt-flow-documentation)
 
 - [PyTorch](environments-PyTorch-documentation)
@@ -124,6 +126,16 @@
 
 
   > Environment used by Model Management components
+
+- [olive-optimizer](environments-olive-optimizer)
+
+
+  > An environment for olive_optimizer cpu components.
+
+- [olive-optimizer-gpu](environments-olive-optimizer-gpu)
+
+
+  > An environment for olive_optimizer_gpu components.
 
 - [promptflow-runtime](environments-promptflow-runtime)
 

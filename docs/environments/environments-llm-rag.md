@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/3](https://ml.azure.com/registries/azureml/environments/llm-rag/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/4](https://ml.azure.com/registries/azureml/environments/llm-rag/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:3
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:4
 
 ## Docker build context
 
@@ -47,7 +47,7 @@ dependencies:
 - pip=21.3.1
 - scikit-learn==0.24.1
 - pip:
-  - azureml-rag[cognitive_search,data_generation]>=0.1.13
+  - azureml-rag[cognitive_search,data_generation]>=0.1.14
   - psutil~=5.8.0
   - pandas~=1.1.5
   - openai~=0.27.4
