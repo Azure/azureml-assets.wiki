@@ -4,11 +4,11 @@
 
 **Description**: An environment for olive_optimizer_gpu components.
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/1](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/2](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:1
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:2
 
 ## Docker build context
 
@@ -59,6 +59,6 @@ azureml.core==1.52.0
 pandas==2.0.3
 plotly==5.15.0
 psutil==5.9.5
-datasets==2.13.1
+datasets==2.14.0
 transformers==4.31.0
 ```

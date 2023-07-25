@@ -181,6 +181,11 @@
 
   > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
+- [batch_deploy_model](components-batch_deploy_model)
+
+
+  > Batch deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
+
 - [compute_metrics](components-compute_metrics)
 
 

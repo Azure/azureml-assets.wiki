@@ -4,6 +4,11 @@
 
 ***
 
+- [batch_deploy_model](components-batch_deploy_model)
+
+
+  > Batch deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
+
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
 
