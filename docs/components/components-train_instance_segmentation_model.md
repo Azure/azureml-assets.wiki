@@ -63,4 +63,4 @@
 
 ### Environment
 
-azureml:AzureML-AutoML-DNN-Vision-GPU:115
+azureml:automl-dnn-vision-gpu@latest

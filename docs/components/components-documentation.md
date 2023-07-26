@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [AutoML Image training](components-AutoML-Image-training-documentation)
+
 - [Demand Forecasting](components-Demand-Forecasting-documentation)
 
 - [Deployment](components-Deployment-documentation)

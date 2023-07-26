@@ -4,15 +4,15 @@
 
 **Description**: CPU based environment for pipelines (ML Designer).
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Python : 3.8` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner/version/8](https://ml.azure.com/registries/azureml/environments/mldesigner/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner/version/9](https://ml.azure.com/registries/azureml/environments/mldesigner/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mldesigner:8
+**Docker image**: mcr.microsoft.com/azureml/curated/mldesigner:9
 
 ## Docker build context
 
@@ -49,7 +49,7 @@ dependencies:
 - python=3.8.13
 - pip=21.3.1
 - pip:
-  - azure-ai-ml==1.8.0
+  - azure-ai-ml==1.9.0
   - azureml-mlflow==1.52.0
   - mldesigner==0.1.0b13
 
