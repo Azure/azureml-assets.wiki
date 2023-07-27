@@ -4,6 +4,21 @@
 
 ***
 
+- [nlp_textclassification_multiclass](components-nlp_textclassification_multiclass)
+
+
+  > Pipeline component for AutoML NLP Multiclass Text classification
+
+- [nlp_textclassification_multilabel](components-nlp_textclassification_multilabel)
+
+
+  > Pipeline component for AutoML NLP Multilabel Text classification
+
+- [nlp_textclassification_ner](components-nlp_textclassification_ner)
+
+
+  > Pipeline component for AutoML NLP NER
+
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
 

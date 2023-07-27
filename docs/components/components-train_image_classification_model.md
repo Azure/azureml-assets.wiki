@@ -58,4 +58,4 @@
 
 ### Environment
 
-azureml:automl-dnn-vision-gpu@latest
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/1

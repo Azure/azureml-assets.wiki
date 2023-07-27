@@ -24,6 +24,12 @@
 
 - [Models](components-Models-documentation)
 
+- [NLP Multiclass](components-NLP-Multiclass-documentation)
+
+- [NLP Multilabel](components-NLP-Multilabel-documentation)
+
+- [NLP NER](components-NLP-NER-documentation)
+
 - [OAI](components-OAI-documentation)
 
 - [Olive](components-Olive-documentation)
@@ -580,6 +586,21 @@ This validation is done only if customer is using Azure Open AI models.
 
 
   > Generate predictions on a given mlflow model for supported tasks.
+
+- [nlp_textclassification_multiclass](components-nlp_textclassification_multiclass)
+
+
+  > Pipeline component for AutoML NLP Multiclass Text classification
+
+- [nlp_textclassification_multilabel](components-nlp_textclassification_multilabel)
+
+
+  > Pipeline component for AutoML NLP Multilabel Text classification
+
+- [nlp_textclassification_ner](components-nlp_textclassification_ner)
+
+
+  > Pipeline component for AutoML NLP NER
 
 - [olive_optimizer](components-olive_optimizer)
 
