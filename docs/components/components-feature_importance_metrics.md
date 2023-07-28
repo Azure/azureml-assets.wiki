@@ -6,9 +6,9 @@
 
 **Description**: Feature importance for model monitoring.
 
-**Version**: 0.3.1
+**Version**: 0.3.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_importance_metrics/version/0.3.1](https://ml.azure.com/registries/azureml/components/feature_importance_metrics/version/0.3.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_importance_metrics/version/0.3.2](https://ml.azure.com/registries/azureml/components/feature_importance_metrics/version/0.3.2)
 
 ## Inputs 
 

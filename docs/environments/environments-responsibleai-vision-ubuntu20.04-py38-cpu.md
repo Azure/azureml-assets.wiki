@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230628.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
 
 # Install OpenCV native dependencies
 RUN apt-get update

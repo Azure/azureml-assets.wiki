@@ -15,7 +15,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230628.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ACCEPT_EULA=Y
@@ -50,6 +50,6 @@ azureml.core==1.52.0
 pandas==2.0.3
 plotly==5.15.0
 psutil==5.9.5
-datasets==2.14.0
+datasets==2.14.1
 transformers==4.31.0
 ```
