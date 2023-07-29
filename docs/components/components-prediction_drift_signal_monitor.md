@@ -6,9 +6,9 @@
 
 **Description**: Computes the prediction drift between a baseline and a target data assets.
 
-**Version**: 0.3.4
+**Version**: 0.3.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.3.4](https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.3.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.3.5](https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.3.5)
 
 ## Inputs 
 

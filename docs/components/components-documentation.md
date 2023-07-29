@@ -570,7 +570,7 @@ This validation is done only if customer is using Azure Open AI models.
 - [model_monitor_evaluate_metrics_threshold](components-model_monitor_evaluate_metrics_threshold)
 
 
-  > Evaluate the metrics against the threshold provided in the model monitor.
+  > Evaluate signal metrics against the threshold provided in the monitoring signal.
 
 - [model_monitor_feature_selector](components-model_monitor_feature_selector)
 

@@ -6,9 +6,9 @@
 
 **Description**: Feature attribution drift using model monitoring.
 
-**Version**: 0.3.2
+**Version**: 0.3.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_attribution_drift_compute_metrics/version/0.3.2](https://ml.azure.com/registries/azureml/components/feature_attribution_drift_compute_metrics/version/0.3.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_attribution_drift_compute_metrics/version/0.3.3](https://ml.azure.com/registries/azureml/components/feature_attribution_drift_compute_metrics/version/0.3.3)
 
 ## Inputs 
 

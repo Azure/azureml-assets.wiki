@@ -6,9 +6,9 @@
 
 **Description**: Computes the data quality of a target dataset with reference to a baseline.
 
-**Version**: 0.3.4
+**Version**: 0.3.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.4](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.5](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.5)
 
 ## Inputs 
 
