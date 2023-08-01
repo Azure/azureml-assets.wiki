@@ -4,6 +4,11 @@
 
 ***
 
+- [nlp_ner_datapreprocessing](components-nlp_ner_datapreprocessing)
+
+
+  > Component to preprocess data for automl nlp ner task
+
 - [nlp_textclassification_ner](components-nlp_textclassification_ner)
 
 

@@ -587,6 +587,21 @@ This validation is done only if customer is using Azure Open AI models.
 
   > Generate predictions on a given mlflow model for supported tasks.
 
+- [nlp_multiclass_datapreprocessing](components-nlp_multiclass_datapreprocessing)
+
+
+  > Component to preprocess data for automl nlp multiclass classification task
+
+- [nlp_multilabel_datapreprocessing](components-nlp_multilabel_datapreprocessing)
+
+
+  > Component to preprocess data for automl nlp multilabel classification task
+
+- [nlp_ner_datapreprocessing](components-nlp_ner_datapreprocessing)
+
+
+  > Component to preprocess data for automl nlp ner task
+
 - [nlp_textclassification_multiclass](components-nlp_textclassification_multiclass)
 
 

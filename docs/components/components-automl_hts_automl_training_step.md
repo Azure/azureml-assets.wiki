@@ -8,10 +8,6 @@
 
 **Version**: 0.0.1
 
-### Tags 
-
-`Preview` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_automl_training_step/version/0.0.1](https://ml.azure.com/registries/azureml/components/automl_hts_automl_training_step/version/0.0.1)
 
 ## Inputs 

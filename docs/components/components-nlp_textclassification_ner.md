@@ -22,12 +22,6 @@
 | process_count_per_instance_finetune | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune | integer | 1                 | True     |      |
 | model_name                          | model id used to load model checkpoint.                                                                                           | string  | bert-base-uncased |          |      |
 
-Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more)
-
-| Name      | Description                   | Type   | Default | Optional | Enum       |
-| --------- | ----------------------------- | ------ | ------- | -------- | ---------- |
-| task_name | Text Classification task type | string | NLPNER  | False    | ['NLPNER'] |
-
 Dataset parameters
 
 | Name            | Description                    | Type     | Default | Optional | Enum |
@@ -78,7 +72,6 @@ MLFlow Parameters
 | Name                 | Description                                                      | Type     | Default | Optional | Enum              |
 | -------------------- | ---------------------------------------------------------------- | -------- | ------- | -------- | ----------------- |
 | save_as_mlflow_model | If set to true, will save as mlflow model with pyfunc as flavour | string   | true    | True     | ['true', 'false'] |
-| batch_size           | batch size for pre-process                                       | integer  | 32      | True     |                   |
 | deepspeed_config     | Deepspeed config to be used for finetuning                       | uri_file |         | True     |                   |
 
 ## Outputs 

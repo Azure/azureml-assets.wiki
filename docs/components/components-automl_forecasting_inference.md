@@ -8,10 +8,6 @@
 
 **Version**: 0.0.2
 
-### Tags 
-
-`Preview` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.2](https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.2)
 
 ## Inputs 

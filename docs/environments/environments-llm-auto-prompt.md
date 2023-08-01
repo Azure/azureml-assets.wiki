@@ -4,22 +4,22 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/2](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/3](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:2
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:3
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230628.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/auto-prompt
 
@@ -33,7 +33,7 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y
 
-RUN pip install azureml-metrics==0.0.14.post1
+RUN pip install azureml-metrics==0.0.21.post1
 
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
@@ -49,7 +49,7 @@ dependencies:
 - python=3.8
 - pip=21.2.4
 - pip:
-  - azureml-rag[cognitive_search,data_generation]==0.1.9
+  - azureml-rag[cognitive_search,data_generation]>=0.1.15
   - matplotlib>=3.3,<3.4
   - psutil>=5.8,<5.9
   - tqdm>=4.59,<4.60

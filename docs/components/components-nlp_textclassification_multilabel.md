@@ -23,11 +23,9 @@
 
 Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more)
 
-| Name              | Description                                                                                                       | Type   | Default       | Optional | Enum              |
-| ----------------- | ----------------------------------------------------------------------------------------------------------------- | ------ | ------------- | -------- | ----------------- |
-| task_name         | Text Classification task type                                                                                     | string | NLPMultilabel | False    | ['NLPMultilabel'] |
-| label_column_name | label key name                                                                                                    | string |               | False    |                   |
-| sentence1_key     | Key for `sentence1_key` in each example line. Special characters like \ and ' are invalid in the parameter value. | string | sentences     | False    |                   |
+| Name              | Description    | Type   | Default | Optional | Enum |
+| ----------------- | -------------- | ------ | ------- | -------- | ---- |
+| label_column_name | label key name | string |         | False    |      |
 
 Dataset parameters
 
@@ -85,7 +83,6 @@ MLFlow Parameters
 | Name                 | Description                                                      | Type     | Default | Optional | Enum              |
 | -------------------- | ---------------------------------------------------------------- | -------- | ------- | -------- | ----------------- |
 | save_as_mlflow_model | If set to true, will save as mlflow model with pyfunc as flavour | string   | true    | True     | ['true', 'false'] |
-| batch_size           | batch size for pre-process                                       | integer  | 32      | True     |                   |
 | deepspeed_config     | Deepspeed config to be used for finetuning                       | uri_file |         | True     |                   |
 
 ## Outputs 
