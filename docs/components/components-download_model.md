@@ -6,13 +6,13 @@
 
 **Description**: Downloads a publicly available model
 
-**Version**: 0.0.9
+**Version**: 0.0.11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.9](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.11](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.11)
 
 ## Inputs 
 

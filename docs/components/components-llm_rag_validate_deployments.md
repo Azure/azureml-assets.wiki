@@ -4,15 +4,15 @@
 
 ## Overview 
 
-**Description**: Validates that completion model and embedding model deployments is successful and attempts to create them if not. This validation is done only if customer is using Azure Open AI models.
+**Description**: Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. For default AOAI, it attempts to create the deployments if not valid or present. This validation is done only if customer is using Azure Open AI models or creating an ACS index.
 
-**Version**: 0.0.10
+**Version**: 0.0.12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.10](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.12](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.12)
 
 ## Inputs 
 
@@ -22,6 +22,8 @@
 | embeddings_model | The model to use to embed data. E.g. 'hugging_face://model/sentence-transformers/all-mpnet-base-v2' or 'azure_open_ai://deployment/{deployment_name}/model/{model_name}'                                                                                                                                                                                      | string |                                                                                                                                  | True     |                   |
 | check_embeddings | Boolean to inform whether to check the embeddings model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
 | check_completion | Boolean to inform whether to check the completion model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
+| acs_config       | JSON Configuration for the ACS configuration of Azure Search instance to upload embeddings to. Required params: endpoint, index_name                                                                                                                                                                                                                          | string |                                                                                                                                  | True     |                   |
+| check_acs        | Boolean to inform whether to check the ACS connection associated with acs_config.                                                                                                                                                                                                                                                                             | string | False                                                                                                                            | True     | ['True', 'False'] |
 
 ## Outputs 
 

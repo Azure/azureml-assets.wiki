@@ -17,6 +17,8 @@
 ```dockerfile
 FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
 
+RUN apt-get update && apt-get -y upgrade
+
 WORKDIR /
 
 ENV CONDA_PREFIX=/azureml-envs/python-sdk-v2
@@ -51,5 +53,7 @@ dependencies:
     - azureml-core==1.52.0
     # v1 package for logging and telemetry. Switch to using application-insights and implementing custom logging
     - azureml-telemetry==1.52.0
+    - cryptography==41.0.3
+    - certifi==2023.7.22
 
 ```

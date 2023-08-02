@@ -498,9 +498,9 @@ The Index will have the following fields populated:
 - [llm_rag_validate_deployments](components-llm_rag_validate_deployments)
 
 
-  > Validates that completion model and embedding model deployments is successful and attempts to create them if not.
-This validation is done only if customer is using Azure Open AI models.
-
+  > Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. 
+For default AOAI, it attempts to create the deployments if not valid or present.
+This validation is done only if customer is using Azure Open AI models or creati...
 
 - [microsoft_azureml_rai_tabular_causal](components-microsoft_azureml_rai_tabular_causal)
 
@@ -566,6 +566,11 @@ This validation is done only if customer is using Azure Open AI models.
 
 
   > Creates the model monitor metric manifest.
+
+- [model_monitor_data_joiner](components-model_monitor_data_joiner)
+
+
+  > Joins two data assets on the given columns for model monitor.
 
 - [model_monitor_evaluate_metrics_threshold](components-model_monitor_evaluate_metrics_threshold)
 
@@ -736,6 +741,11 @@ This validation is done only if customer is using Azure Open AI models.
 
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
+
+- [token_statistics_compute_metrics](components-token_statistics_compute_metrics)
+
+
+  > Compute token statistics metrics.
 
 - [train_image_classification_model](components-train_image_classification_model)
 

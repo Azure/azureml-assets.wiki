@@ -69,6 +69,11 @@
 
   > Creates the model monitor metric manifest.
 
+- [model_monitor_data_joiner](components-model_monitor_data_joiner)
+
+
+  > Joins two data assets on the given columns for model monitor.
+
 - [model_monitor_evaluate_metrics_threshold](components-model_monitor_evaluate_metrics_threshold)
 
 
@@ -88,3 +93,8 @@
 
 
   > Computes the prediction drift between a baseline and a target data assets.
+
+- [token_statistics_compute_metrics](components-token_statistics_compute_metrics)
+
+
+  > Compute token statistics metrics.

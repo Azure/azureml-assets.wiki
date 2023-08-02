@@ -23,7 +23,7 @@ FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110@sha25
 
 WORKDIR /
 
-RUN apt-get update && apt-get install -y git git-lfs
+RUN apt-get update && apt-get -y upgrade && apt-get install -y git git-lfs
 
 # azcopy install starts
 RUN echo "Downloading azcopy to file azcopy.tar ....";\
@@ -52,7 +52,7 @@ RUN rm requirements.txt
 azure-core==1.28.0
 azure-ai-ml==1.9.0
 azure-identity==1.13.0
-azureml-evaluate-mlflow==0.0.21
+azureml-evaluate-mlflow==0.0.22
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99
@@ -61,5 +61,9 @@ wget==3.2
 applicationinsights==0.11.10
 azureml-automl-core==1.52.0.post1
 azureml-telemetry==1.52.0
+cryptography==41.0.2
+scipy==1.10.0
+aiohttp==3.8.5
+certifi==2023.07.22
 
 ```

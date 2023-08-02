@@ -198,5 +198,6 @@ The Index will have the following fields populated:
 - [llm_rag_validate_deployments](components-llm_rag_validate_deployments)
 
 
-  > Validates that completion model and embedding model deployments is successful and attempts to create them if not.
-This validation is done only if customer is using Azure Open AI models.
+  > Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. 
+For default AOAI, it attempts to create the deployments if not valid or present.
+This validation is done only if customer is using Azure Open AI models or creati...

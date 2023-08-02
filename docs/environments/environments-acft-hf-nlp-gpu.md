@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 16
+**Version**: 17
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/16](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/17](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/17)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:16
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:17
 
 ## Docker build context
 
@@ -23,7 +23,8 @@
 FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202307.2
 
 USER root
-RUN apt-get -y update
+
+RUN apt-get update && apt-get -y upgrade
 RUN pip install --upgrade pip
 
 COPY requirements.txt .
@@ -37,21 +38,28 @@ RUN python -m nltk.downloader punkt
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.21
-azureml_acft_common_components==0.0.21
-azureml-acft-contrib-hf-nlp==0.0.21
+azureml-acft-accelerator==0.0.22
+azureml_acft_common_components==0.0.22
+azureml-acft-contrib-hf-nlp==0.0.22
 mltable==1.4.1
 datasets==2.12.0
 mpi4py==3.1.4
 sentencepiece==0.1.99
-transformers==4.29.1
+transformers==4.31.0
 optimum==1.6.4
-accelerate==0.19.0
+accelerate==0.21.0
 diffusers==0.16.1
 onnxruntime-training==1.15.1
 rouge-score==0.1.2
 sacrebleu==2.2.1
-bitsandbytes==0.38.1
+bitsandbytes==0.41.0
 einops==0.6.1
+cryptography==41.0.2
+scipy==1.10.0
+aiohttp==3.8.5
+certifi==2023.07.22
+numpy==1.22
+peft==0.4.0
+deepspeed==0.9.5
 
 ```

@@ -6,13 +6,13 @@
 
 **Description**: Single job pipeline to import data from Github, chunk, and create embeddings index
 
-**Version**: 0.0.25
+**Version**: 0.0.29
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.25](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.29](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.29)
 
 ## Inputs 
 
@@ -57,15 +57,14 @@ git clone component
 
 Data Chunker
 
-| Name                            | Description                                                                                                                                                                                                                                            | Type    | Default | Optional | Enum              |
-| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------- | -------- | ----------------- |
-| chunk_size                      | Chunk size (by token) to pass into the text splitter before performing embeddings                                                                                                                                                                      | integer | 1024    |          |                   |
-| chunk_overlap                   | Overlap of content (by token) between the chunks                                                                                                                                                                                                       | integer | 0       |          |                   |
-| input_glob                      | Glob pattern to filter files from the input folder. e.g. 'articles/**/*''                                                                                                                                                                              | string  |         | True     |                   |
-| max_sample_files                | Number of files read in during QA test data generation                                                                                                                                                                                                 | integer | -1      | True     |                   |
-| chunk_prepend_summary           | Whether to include summary of document on top of every chunk for that document.                                                                                                                                                                        | string  | False   | True     | ['True', 'False'] |
-| data_source_url                 | The url which can be appended to file names to form citation links for documents                                                                                                                                                                       | string  |         |          |                   |
-| document_path_replacement_regex | A JSON string with two fields, 'match_pattern' and 'replacement_pattern' to be used with re.sub on the source url. e.g. '{"match_pattern": "(.*)/articles/(.*)", "replacement_pattern": "\1/\2"}' would remove '/articles' from the middle of the url. | string  |         | True     |                   |
+| Name                            | Description                                                                                                                                                                                                                                            | Type    | Default | Optional | Enum |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------- | -------- | ---- |
+| chunk_size                      | Chunk size (by token) to pass into the text splitter before performing embeddings                                                                                                                                                                      | integer | 1024    |          |      |
+| chunk_overlap                   | Overlap of content (by token) between the chunks                                                                                                                                                                                                       | integer | 0       |          |      |
+| input_glob                      | Glob pattern to filter files from the input folder. e.g. 'articles/**/*''                                                                                                                                                                              | string  |         | True     |      |
+| max_sample_files                | Number of files read in during QA test data generation                                                                                                                                                                                                 | integer | -1      | True     |      |
+| data_source_url                 | The url which can be appended to file names to form citation links for documents                                                                                                                                                                       | string  |         |          |      |
+| document_path_replacement_regex | A JSON string with two fields, 'match_pattern' and 'replacement_pattern' to be used with re.sub on the source url. e.g. '{"match_pattern": "(.*)/articles/(.*)", "replacement_pattern": "\1/\2"}' would remove '/articles' from the middle of the url. | string  |         | True     |      |
 
 data generation component
 
