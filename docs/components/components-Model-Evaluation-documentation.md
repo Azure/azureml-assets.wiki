@@ -7,7 +7,7 @@
 - [compute_metrics](components-compute_metrics)
 
 
-  > Calculate model performance metics, given ground truth and prediction data.
+  > Calculate model performance metrics, given ground truth and prediction data.
 
 - [evaluate_model](components-evaluate_model)
 

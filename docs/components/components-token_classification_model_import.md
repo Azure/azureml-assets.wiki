@@ -40,4 +40,4 @@ MLflow model as an input This is also a huggingface model folder expect that the
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/16
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/17

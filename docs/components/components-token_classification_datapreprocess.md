@@ -51,4 +51,4 @@ Dataset parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/16
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/17

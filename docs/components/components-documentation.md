@@ -197,7 +197,7 @@
 - [compute_metrics](components-compute_metrics)
 
 
-  > Calculate model performance metics, given ground truth and prediction data.
+  > Calculate model performance metrics, given ground truth and prediction data.
 
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
