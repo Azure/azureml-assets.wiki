@@ -32,6 +32,13 @@ If the dataset follows above pattern, `question_key`: "question_column"; `contex
 | max_answer_length_in_tokens | The maximum allowed answer length specified in token length. The default value for this parameter is 30. All the answers with above 30 tokens will not be considered as a possible answer. | integer | 30      | True     |      |
 | batch_size                  | Number of examples to batch before calling the tokenization function                                                                                                                       | integer | 1000    | True     |      |
 
+Tokenization params
+
+| Name              | Description                                                                                                                                                                                                                         | Type    | Default | Optional | Enum              |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ----------------- |
+| pad_to_max_length | If set to True, the returned sequences will be padded according to the model's padding side and padding index, up to their `max_seq_length`. If no `max_seq_length` is specified, the padding is done up to the model's max length. | string  | false   | True     | ['true', 'false'] |
+| max_seq_length    | Default is -1 which means the padding is done up to the model's max length. Else will be padded to `max_seq_length`.                                                                                                                | integer | -1      | True     |                   |
+
 Data inputs Please note that either `train_file_path` or `train_mltable_path` needs to be passed. In case both are passed, `mltable path` will take precedence. The validation and test paths are optional and an automatic split from train data happens if they are not passed. If both validation and test files are missing, 10% of train data will be assigned to each of them and the remaining 80% will be used for training If anyone of the file is missing, 20% of the train data will be assigned to it and the remaining 80% will be used for training
 
 | Name                    | Description                                                                                                               | Type     | Default | Optional | Enum |
