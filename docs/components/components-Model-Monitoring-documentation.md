@@ -84,6 +84,11 @@
 
   > Selects features to compute signal metrics on.
 
+- [model_monitor_metric_outputter](components-model_monitor_metric_outputter)
+
+
+  > Output the computed model monitor metrics.
+
 - [model_monitor_output_metrics](components-model_monitor_output_metrics)
 
 

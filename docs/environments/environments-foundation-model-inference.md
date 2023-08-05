@@ -4,27 +4,27 @@
 
 **Description**: Environment used for deploying model to use deepspeed-mii for inference
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/2](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/3](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:2
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:3
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200:biweekly.202307.1
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200@sha256:c6fe25bf006b7283d371c934ef2f2afe8824b15650a0f40518e9bdca0c82f749
 
 WORKDIR /
 
 # support Deepspeed launcher requirement of passwordless ssh login
-RUN apt-get update
+RUN apt-get update && apt-get -y upgrade
 RUN apt-get install -y openssh-server openssh-client
 
 COPY requirements.txt .
@@ -49,7 +49,7 @@ RUN /var/requirements/install_system_requirements.sh && \
     ln -sf /etc/nginx/sites-available/app /etc/nginx/sites-enabled/app && \
     rm -f /etc/nginx/sites-enabled/default
 ENV SVDIR=/var/runit
-ENV WORKER_TIMEOUT=1200
+ENV WORKER_TIMEOUT=3600
 EXPOSE 5001 8883 8888
 
 CMD [ "runsvdir", "/var/runit" ]
@@ -108,7 +108,7 @@ class SupportedTask:
 
 
 LOAD_BALANCING_PORT = 50050
-MAX_TOKENS = 1024
+MAX_TOKENS = int(os.environ.get("MAX_TOTAL_TOKENS", 4096))
 TORCH_DIST_PORT = 29501
 REPLICA_NUM = int(os.getenv("WORKER_COUNT", 1))
 DEVICE_COUNT = torch.cuda.device_count()
@@ -727,10 +727,14 @@ xformers==0.0.20
 mlflow==2.3.1
 mlflow-skinny==2.3.1
 azure-ai-contentsafety==1.0.0b1
-azure-ai-mlmonitoring==0.1.0a3
 azure-identity==1.13.0
 azure-mgmt-cognitiveservices==13.4.0
 azureml-inference-server-http==0.8.4
 azureml-core==1.52.0
 azureml-mlflow==1.52.0
+cryptography==41.0.2
+certifi==2023.07.22
+requests==2.31.0
+aiohttp==3.8.5
+
 ```

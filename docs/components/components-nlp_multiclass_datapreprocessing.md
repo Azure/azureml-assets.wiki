@@ -46,4 +46,4 @@ AutoML NLP parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/19
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/16
