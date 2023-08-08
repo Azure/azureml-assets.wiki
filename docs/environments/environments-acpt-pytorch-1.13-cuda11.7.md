@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202307.2
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202308.1
 
 # Install pip dependencies
 COPY requirements.txt .
