@@ -6,13 +6,13 @@
 
 **Description**: Import a model into a workspace or a registry
 
-**Version**: 0.0.12
+**Version**: 0.0.13
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.12](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.13](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.13)
 
 ## Inputs 
 
@@ -55,13 +55,14 @@ Inputs for MLflow local validation
 
 Inputs for Model registration
 
-| Name              | Description                                                                                                                                         | Type     | Default | Optional | Enum |
-| ----------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
-| custom_model_name | Model name to use in the registration. If name already exists, the version will be auto incremented                                                 | string   |         | True     |      |
-| model_version     | Model version in workspace/registry. If the same model name and version exists, the version will be auto incremented                                | string   |         | True     |      |
-| model_description | Description of the model that will be shown in AzureML registry or workspace                                                                        | string   |         | True     |      |
-| registry_name     | Name of the AzureML asset registry where the model will be registered. Model will be registered in a workspace if this is unspecified               | string   |         | True     |      |
-| model_metadata    | A JSON or a YAML file that contains model metadata confirming to Model V2 [contract](https://azuremlschemas.azureedge.net/latest/model.schema.json) | uri_file |         | True     |      |
+| Name                  | Description                                                                                                                                         | Type     | Default | Optional | Enum |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| custom_model_name     | Model name to use in the registration. If name already exists, the version will be auto incremented                                                 | string   |         | True     |      |
+| model_version         | Model version in workspace/registry. If the same model name and version exists, the version will be auto incremented                                | string   |         | True     |      |
+| model_description     | Description of the model that will be shown in AzureML registry or workspace                                                                        | string   |         | True     |      |
+| registry_name         | Name of the AzureML asset registry where the model will be registered. Model will be registered in a workspace if this is unspecified               | string   |         | True     |      |
+| model_metadata        | A JSON or a YAML file that contains model metadata confirming to Model V2 [contract](https://azuremlschemas.azureedge.net/latest/model.schema.json) | uri_file |         | True     |      |
+| update_existing_model | If set to true, will update the existing model. If set to false, will create a new model.                                                           | boolean  | False   | True     |      |
 
 Pipeline outputs
 

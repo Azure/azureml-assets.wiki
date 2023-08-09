@@ -786,3 +786,8 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
+
+- [validation_trigger_import](components-validation_trigger_import)
+
+
+  > Component for enabling validation of import pipeline.

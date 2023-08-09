@@ -33,3 +33,8 @@
 
 
   > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
+
+- [validation_trigger_import](components-validation_trigger_import)
+
+
+  > Component for enabling validation of import pipeline.

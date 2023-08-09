@@ -6,20 +6,22 @@
 
 **Description**: Downloads a publicly available model
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.11](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.12](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.12)
 
 ## Inputs 
 
-| Name         | Description                                                                                                                                                                                                                                  | Type   | Default     | Optional | Enum                                |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------- | -------- | ----------------------------------- |
-| model_source | Storage containers from where model will be sourced from.                                                                                                                                                                                    | string | Huggingface |          | ['AzureBlob', 'GIT', 'Huggingface'] |
-| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source` | string |             |          |                                     |
+| Name                  | Description                                                                                                                                                                                                                                  | Type     | Default     | Optional | Enum                                |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ----------- | -------- | ----------------------------------- |
+| model_source          | Storage containers from where model will be sourced from.                                                                                                                                                                                    | string   | Huggingface |          | ['AzureBlob', 'GIT', 'Huggingface'] |
+| model_id              | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source` | string   |             |          |                                     |
+| validation_info       | Path to the validation info file                                                                                                                                                                                                             | uri_file |             | True     |                                     |
+| update_existing_model | If set to true, will update the existing model. If set to false, will create a new model.                                                                                                                                                    | boolean  | False       | True     |                                     |
 
 ## Outputs 
 

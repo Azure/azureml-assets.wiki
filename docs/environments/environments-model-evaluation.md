@@ -4,22 +4,22 @@
 
 **Description**: Environment for evaluating mlflow models.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/10](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/11](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:10
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:11
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230808.v1
 
 RUN apt-get update && apt-get -y upgrade
 

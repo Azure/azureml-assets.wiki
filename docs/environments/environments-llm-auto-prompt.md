@@ -4,22 +4,22 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/4](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/5](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:4
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:5
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230808.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/auto-prompt
 

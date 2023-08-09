@@ -15,7 +15,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230727.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230808.v1
 
 RUN apt-get update && apt-get -y upgrade
 
@@ -48,7 +48,7 @@ dependencies:
   - pip=21.2.4
   - pip:
     - azure-ai-ml==1.9.0
-    - azure-identity==1.13.0
+    - azure-identity==1.14.0
     # v1 package for fetching run details
     - azureml-core==1.52.0
     # v1 package for logging and telemetry. Switch to using application-insights and implementing custom logging
