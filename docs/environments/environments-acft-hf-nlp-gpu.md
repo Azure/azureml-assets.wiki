@@ -29,7 +29,7 @@ RUN pip install --upgrade pip
 
 COPY requirements.txt .
 
-RUN pip install "azureml-evaluate-mlflow==0.0.16"
+RUN pip install "azureml-evaluate-mlflow==0.0.23"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -54,7 +54,6 @@ rouge-score==0.1.2
 sacrebleu==2.2.1
 bitsandbytes==0.41.0
 einops==0.6.1
-cryptography==41.0.2
 scipy==1.10.0
 aiohttp==3.8.5
 certifi==2023.07.22

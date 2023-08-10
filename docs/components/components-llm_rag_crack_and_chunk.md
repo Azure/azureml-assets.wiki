@@ -6,13 +6,13 @@
 
 **Description**: Creates chunks no larger than `chunk_size` from `input_data`, extracted document titles are prepended to each chunk LLM models have token limits for the prompts passed to them, this is a limiting factor at embedding time and even more limiting at prompt completion time as only so much context can be passed along with instructions to the LLM and user queries. Chunking allows splitting source data of various formats into small but coherent snippets of information which can be 'packed' into LLM prompts when asking for answers to user querys related to the sorce documents. Supported formats: md, txt, html/htm, pdf, ppt(x), doc(x), xls(x), py
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.11](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.12](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.12)
 
 ## Inputs 
 
