@@ -6,17 +6,18 @@
 
 **Description**: Filters the data based on the window provided.
 
-**Version**: 0.3.0
+**Version**: 0.3.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.0](https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.1](https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.1)
 
 ## Inputs 
 
-| Name              | Description | Type       | Default | Optional | Enum |
-| ----------------- | ----------- | ---------- | ------- | -------- | ---- |
-| data_window_end   |             | string     |         |          |      |
-| data_window_start |             | string     |         |          |      |
-| input_data        |             | uri_folder |         |          |      |
+| Name                   | Description | Type       | Default | Optional | Enum |
+| ---------------------- | ----------- | ---------- | ------- | -------- | ---- |
+| data_window_end        |             | string     |         |          |      |
+| data_window_start      |             | string     |         |          |      |
+| input_data             |             | uri_folder |         |          |      |
+| extract_correlation_id |             | string     | False   |          |      |
 
 ## Outputs 
 

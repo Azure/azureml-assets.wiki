@@ -4,15 +4,15 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/5](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/6](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:5
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:6
 
 ## Docker build context
 
@@ -54,7 +54,7 @@ dependencies:
   - psutil>=5.8,<5.9
   - tqdm>=4.59,<4.60
   - pandas>=1.1,<1.2
-  - scipy>=1.5,<1.6
+  - scipy>=1.10.0
   - numpy>=1.22
   - ipykernel~=6.0
   - azureml-core==1.52.0
@@ -63,7 +63,7 @@ dependencies:
   - azureml-mlflow==1.52.0
   - scikit-learn==0.24.1
   - mltable
-  - transformers==4.21.1
+  - transformers==4.30.0
   - torch~=1.11
   - openai~=0.27.4
   - azure-ai-ml~=1.8.0
@@ -71,5 +71,5 @@ dependencies:
   - seaborn
   - sentence-transformers
   - tenacity==8.2.2
-
+  - cryptography>=41.0.3
 ```

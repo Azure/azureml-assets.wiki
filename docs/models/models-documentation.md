@@ -6,6 +6,8 @@
 
 - [Models](models-Models-documentation)
 
+- [prompt flow](models-prompt-flow-documentation)
+
 ## All models
 
 ***
@@ -34,6 +36,19 @@
 
 
   > CamemBERT is a state-of-the-art language model for French developed by a team of researchers. It is based on the RoBERTa model and is available in 6 different versions on Hugging Face. It can be used for fill-in-the-blank tasks. However, it has been pretrained on a subcorpus of OSCAR which may co...
+
+- [chat-with-wikipedia](models-chat-with-wikipedia)
+
+
+  > # Chat With Wikipedia
+
+This is a companion flow to "Ask Wikipedia". It demonstrates how to create a chatbot that can remember previous interactions and use the conversation history to generate next message.
+
+## What you will learn
+
+In this flow, you will learn
+- how to compose a chat flow.
+- prom...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -189,3 +204,16 @@
 
 
   > T5 Small is a text-to-text transformer model with 60 million parameters. It is developed by a group of researchers and is based on the Text-To-Text Transfer Transformer (T5) framework, which allows for a unified text-to-text format for input and output of all NLP tasks. T5-Small can be trained fo...
+
+- [template-chat-flow](models-template-chat-flow)
+
+
+  > # Template Chat Flow
+
+This template provides the chat history support and a user-friendly chat interface in the authoring/debugging UI as prompt flow template.
+
+## What you will learn
+
+In this flow, you will learn
+- how to compose a chat flow.
+- prompt template format of LLM tool chat api. Messag...

@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 7
+**Version**: 9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/7](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/9](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:7
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:9
 
 ## Docker build context
 
@@ -64,8 +64,8 @@ RUN set -eux; \
     arch="$(dpkg --print-architecture)"; \
     case "$arch" in \
         'amd64') \
-            downloadUrl='https://download.java.net/java/early_access/jdk21/33/GPL/openjdk-21-ea+33_linux-x64_bin.tar.gz'; \
-            downloadSha256='c834bec462c77e18a4ba980cc761754649ad34ee40697597ec64306918dedb0b'; \
+            downloadUrl='https://download.java.net/java/early_access/jdk21/34/GPL/openjdk-21-ea+34_linux-x64_bin.tar.gz'; \
+			downloadSha256='d16356385a726320077563c6180f2eabf72ded64b5695f24f3e7a2d3980b1f11'; \
             ;; \
         *) echo >&2 "error: unsupported architecture: '$arch'"; exit 1 ;; \
     esac; \
@@ -132,6 +132,7 @@ dependencies:
 - pip:
   - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]>=0.1.16
   - langchain==0.0.220
+  - azure-search-documents==11.4.0b6
   - psutil~=5.8.0
   - pandas~=1.1.5
   - GitPython>=3.1
@@ -143,5 +144,6 @@ dependencies:
   - python-dateutil>=2.7.3,<3.0.0
   - PyJWT<3.0.0
   - pytz
+  - cryptography>=41.0.3
 
 ```

@@ -4,23 +4,23 @@
 
 **Description**: Environment for evaluating mlflow models.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/11](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/12](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:11
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:12
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230808.v1
-
+# PTCA Image
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200:biweekly.202308.1
 RUN apt-get update && apt-get -y upgrade
 
 WORKDIR /
@@ -69,8 +69,8 @@ dependencies:
   - azureml-defaults==1.52.0
   - azureml-mlflow==1.52.0
   - azureml-telemetry==1.52.0
-  - azureml-evaluate-mlflow==0.0.23
-  - azureml-metrics==0.0.23
+  - azureml-evaluate-mlflow==0.0.24
+  - azureml-metrics==0.0.24
   - xgboost==1.6.1
   - statsmodels==0.11.0
   - lightgbm==3.2.1

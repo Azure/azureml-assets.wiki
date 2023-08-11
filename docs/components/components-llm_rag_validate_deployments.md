@@ -6,13 +6,13 @@
 
 **Description**: Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. For default AOAI, it attempts to create the deployments if not valid or present. This validation is done only if customer is using Azure Open AI models or creating an ACS index.
 
-**Version**: 0.0.14
+**Version**: 0.0.17
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.14](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.17](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.17)
 
 ## Inputs 
 
@@ -23,7 +23,7 @@
 | check_embeddings | Boolean to inform whether to check the embeddings model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
 | check_completion | Boolean to inform whether to check the completion model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
 | acs_config       | JSON Configuration for the ACS configuration of Azure Search instance to upload embeddings to. Required params: endpoint, index_name                                                                                                                                                                                                                          | string |                                                                                                                                  | True     |                   |
-| check_acs        | Boolean to inform whether to check the ACS connection associated with acs_config.                                                                                                                                                                                                                                                                             | string | False                                                                                                                            | True     | ['True', 'False'] |
+| check_acs        | Boolean to inform whether to check the ACS connqection associated with acs_config.                                                                                                                                                                                                                                                                            | string | False                                                                                                                            | True     | ['True', 'False'] |
 
 ## Outputs 
 
