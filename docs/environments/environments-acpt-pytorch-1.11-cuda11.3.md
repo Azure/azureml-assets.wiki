@@ -4,15 +4,15 @@
 
 **Description**: Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointing capability called Nebula. Azure Container Registry:mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.3
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `PyTorch : 1.11`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.8`  `DeepSpeed : 0.8.2`  `Ubuntu : 20.04`  `ONNXRuntime : 1.14.1`  `torch_ORT : 1.14.0`  `Checkpointing:Nebula : 0.16.2 (Preview)` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.3/version/13](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.3/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.3/version/14](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-1.11-cuda11.3/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.3:13
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-1.11-cuda11.3:14
 
 ## Docker build context
 
@@ -62,4 +62,6 @@ inference-schema~=1.5.0
 MarkupSafe==2.1.2
 regex
 pybind11
+cryptography>=41.0.2
+aiohttp>=3.8.5
 ```
