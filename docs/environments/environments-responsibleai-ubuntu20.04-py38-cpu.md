@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI environment.
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/27](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/28](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:27
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:28
 
 ## Docker build context
 
@@ -86,7 +86,7 @@ dependencies:
     - plotly==5.6.0
     - kaleido==0.2.1
     - mltable==1.4.1
-    - responsibleai-tabular-automl==0.5.0
+    - responsibleai-tabular-automl==0.6.0
     - https://publictestdatasets.blob.core.windows.net/packages/pypi/raiwidgets_big_data/raiwidgets_big_data-0.5.0-py3-none-any.whl
 
 ```
