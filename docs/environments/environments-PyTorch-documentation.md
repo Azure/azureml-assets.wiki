@@ -9,6 +9,21 @@
 
   > Environment used by Hugging Face NLP Finetune components
 
+- [acft-mmdetection-image-gpu](environments-acft-mmdetection-image-gpu)
+
+
+  > Environment used by MMDetection Image Finetune components
+
+- [acft-transformers-image-gpu](environments-acft-transformers-image-gpu)
+
+
+  > Environment used by HuggingFace Transformers Image Finetune components
+
+- [acpt-automl-image-framework-selector-gpu](environments-acpt-automl-image-framework-selector-gpu)
+
+
+  > Environment used by framework selector component for automl image workloads
+
 - [acpt-pytorch-1.11-cuda11.3](environments-acpt-pytorch-1.11-cuda11.3)
 
 

@@ -4,6 +4,31 @@
 
 ***
 
+- [image_classification_pipeline](components-image_classification_pipeline)
+
+
+  > Pipeline component for image classification.
+
+- [image_framework_selector](components-image_framework_selector)
+
+
+  > Framework selector control flow component for image tasks
+
+- [image_instance_segmentation_pipeline](components-image_instance_segmentation_pipeline)
+
+
+  > Pipeline component for image instance segmentation.
+
+- [image_model_output_selector](components-image_model_output_selector)
+
+
+  > Model output selector control flow component for image tasks
+
+- [image_object_detection_pipeline](components-image_object_detection_pipeline)
+
+
+  > Pipeline component for image object detection.
+
 - [train_image_classification_model](components-train_image_classification_model)
 
 

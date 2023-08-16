@@ -279,6 +279,11 @@
 
   > Retrieval component to be used to retrieve offline features from feature store.
 
+- [ft_nlp_common_validation](components-ft_nlp_common_validation)
+
+
+  > Component to validate the finetune job against Validation Service
+
 - [hello_command](components-hello_command)
 
 
@@ -288,6 +293,31 @@
 
 
   > Pipeline Component that takes in a string input message and passes it to the Hello World Command Component to be printed out.
+
+- [image_classification_pipeline](components-image_classification_pipeline)
+
+
+  > Pipeline component for image classification.
+
+- [image_framework_selector](components-image_framework_selector)
+
+
+  > Framework selector control flow component for image tasks
+
+- [image_instance_segmentation_pipeline](components-image_instance_segmentation_pipeline)
+
+
+  > Pipeline component for image instance segmentation.
+
+- [image_model_output_selector](components-image_model_output_selector)
+
+
+  > Model output selector control flow component for image tasks
+
+- [image_object_detection_pipeline](components-image_object_detection_pipeline)
+
+
+  > Pipeline component for image object detection.
 
 - [import_data_database](components-import_data_database)
 
@@ -542,6 +572,21 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
+- [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
+
+
+  > Component to finetune MMDetection models for image object detection and instance segmentation.
+
+- [mmdetection_image_objectdetection_instancesegmentation_model_import](components-mmdetection_image_objectdetection_instancesegmentation_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [mmdetection_image_objectdetection_instancesegmentation_pipeline](components-mmdetection_image_objectdetection_instancesegmentation_pipeline)
+
+
+  > Pipeline component for image object detection and instance segmentation using MMDetection models.
+
 - [model_data_collector_preprocessor](components-model_data_collector_preprocessor)
 
 
@@ -766,6 +811,21 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Component to finetune AutoML legacy models for object detection.
+
+- [transformers_image_classification_finetune](components-transformers_image_classification_finetune)
+
+
+  > Component to finetune HuggingFace transformers models for image classification.
+
+- [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [transformers_image_classification_pipeline](components-transformers_image_classification_pipeline)
+
+
+  > Pipeline component for image classification using HuggingFace transformers models.
 
 - [translation_datapreprocess](components-translation_datapreprocess)
 

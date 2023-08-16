@@ -19,11 +19,11 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110@sha256:47d9fd020e432a896ec0f180c0707fb87cbe2ecb94e15e89f239498676e29448
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110@sha256:a15f90bf989da5d31e2ee3638d4b0a86ceeed640881672d6d8e5fe375502d14b
 
 WORKDIR /
 
-RUN apt-get update && apt-get -y upgrade && apt-get install -y git git-lfs
+RUN apt-get update && apt-get -y upgrade && apt-get install openssh-server openssh-client curl graphviz -y git git-lfs
 
 # azcopy install starts
 RUN echo "Downloading azcopy to file azcopy.tar ....";\
@@ -61,7 +61,7 @@ wget==3.2
 applicationinsights==0.11.10
 azureml-automl-core==1.52.0.post1
 azureml-telemetry==1.52.0
-cryptography==41.0.2
+cryptography==41.0.3
 scipy==1.10.0
 aiohttp==3.8.5
 certifi==2023.07.22

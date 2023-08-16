@@ -4,15 +4,15 @@
 
 **Description**: CPU based environment for AML Data Labeling.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/7](https://ml.azure.com/registries/azureml/environments/data-labeling/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/8](https://ml.azure.com/registries/azureml/environments/data-labeling/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:7
+**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:8
 
 ## Docker build context
 
@@ -65,7 +65,7 @@ dependencies:
   - azure-storage-blob==12.14.1
   - Pillow==10.0.0
   - pycairo==1.20.1
-  - pydicom==2.4.2
+  - pydicom==2.4.3
   - python-rle==0.0.3
   
 

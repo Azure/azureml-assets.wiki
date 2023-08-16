@@ -4,15 +4,15 @@
 
 **Description**: Environment used for deploying model to use deepspeed-mii for inference
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `Preview`  `HF-Inference` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/7](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/8](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:7
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:8
 
 ## Docker build context
 
@@ -26,8 +26,9 @@ ENV DEBIAN_FRONTEND noninteractive
 
 # Remove cached conda packages (which contains some vulnerable packages as well)
 RUN rm -rf /opt/conda/pkgs
+RUN apt-get update -y && apt-get install vim openssh-server openssh-client curl graphviz -y
 
-RUN apt-get update -y && apt-get install vim openssh-server openssh-client -y
+
 
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
