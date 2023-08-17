@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/9](https://ml.azure.com/registries/azureml/environments/llm-rag/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/10](https://ml.azure.com/registries/azureml/environments/llm-rag/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:9
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:10
 
 ## Docker build context
 
@@ -55,7 +55,7 @@ dependencies:
   - langchain==0.0.220
   - scikit-learn~=0.24.2
   - faiss-cpu~=1.7.3
-  - mlflow>=2.5.0
+  - mlflow>=2.6.0
   - mlflow-skinny==2.3.2
   - azureml-contrib-services
   - azureml-inference-server-http==0.7.6

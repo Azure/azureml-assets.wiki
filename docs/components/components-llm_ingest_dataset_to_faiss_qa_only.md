@@ -6,13 +6,13 @@
 
 **Description**: Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
 
-**Version**: 0.0.23
+**Version**: 0.0.24
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_faiss_qa_only/version/0.0.23](https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_faiss_qa_only/version/0.0.23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_faiss_qa_only/version/0.0.24](https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_faiss_qa_only/version/0.0.24)
 
 ## Inputs 
 

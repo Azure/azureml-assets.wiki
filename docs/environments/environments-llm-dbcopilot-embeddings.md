@@ -45,11 +45,8 @@ RUN echo 'export PATH="$PATH:/opt/mssql-tools18/bin"' >> ~/.bashrc
 RUN /bin/bash -c "source ~/.bashrc"
 
 ## Install dbcopilot
-COPY ./requirements.txt ./
-RUN pip install -r requirements.txt
-
-# Install promptflow (including embeddingstore)
-RUN pip install --upgrade promptflow-sdk-bundle[azure] --extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
+COPY ./extra_requirements.txt ./
+RUN pip install -r extra_requirements.txt
 
 RUN set -eux; \
     apt-get update; \
@@ -157,7 +154,7 @@ dependencies:
 
 ```
 
-### requirements.txt
+### extra_requirements.txt
 
 ```txt
 ## Install dbcopilot
@@ -165,4 +162,7 @@ dependencies:
 dbcopilot==0.3.20230714.1
 --extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
 db_copilot_tool==0.1.7
+## Install promptflow (including embeddingstore)
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
+promptflow-sdk-bundle
 ```
