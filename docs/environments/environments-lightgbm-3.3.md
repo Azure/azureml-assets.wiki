@@ -4,15 +4,15 @@
 
 **Description**: An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `LightGBM : 3.3`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.8` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/7](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/8](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:7
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:8
 
 ## Docker build context
 
@@ -64,7 +64,9 @@ dependencies:
   - lightgbm~=3.3.5
   - distributed~=2021.10.0
   - adlfs~=0.7.0
+  # vulnerabilities
   - cryptography>=41.0.2
   - aiohttp>=3.8.5
-
+  - certifi >= 2023.07.22
+  - requests >= 2.31.0
 ```

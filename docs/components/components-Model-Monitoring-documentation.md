@@ -54,6 +54,11 @@
 
   > Filters the data based on the window provided.
 
+- [model_monitor_azmon_metric_publisher](components-model_monitor_azmon_metric_publisher)
+
+
+  > Azure Monitor Publisher for the computed model monitor metrics.
+
 - [model_monitor_compute_histogram](components-model_monitor_compute_histogram)
 
 

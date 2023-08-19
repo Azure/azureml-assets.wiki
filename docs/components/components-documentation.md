@@ -597,6 +597,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
+- [model_monitor_azmon_metric_publisher](components-model_monitor_azmon_metric_publisher)
+
+
+  > Azure Monitor Publisher for the computed model monitor metrics.
+
 - [model_monitor_compute_histogram](components-model_monitor_compute_histogram)
 
 
