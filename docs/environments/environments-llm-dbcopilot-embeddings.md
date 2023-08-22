@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/8](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/9](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:8
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:9
 
 ## Docker build context
 
@@ -70,6 +70,43 @@ ENV JAVA_VERSION 21-ea+22
 
 COPY setup.sh .
 RUN bash setup.sh
+```
+
+### conda_dependencies.yaml
+
+```yaml
+name: llm-dbcopilot-embeddings
+channels:
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.8
+  - pip=21.3.1
+  - pip:
+      - azureml-rag[cognitive_search,data_generation]>=0.1.16
+      - langchain==0.0.220
+      - azureml-contrib-services
+      - azure-identity==1.12.0
+      - azureml-core==1.52.0
+      - azure-ai-ml~=1.4.0
+      - cryptography>=41.0.3
+
+```
+
+### extra_requirements.txt
+
+```txt
+## Install dbcopilot
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilot
+dbcopilot==0.3.20230714.1
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
+db_copilot_tool==0.1.7
+## Install promptflow
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
+promptflow-sdk-bundle
+## Install embeddingstore
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/embeddingstore/
+embeddingstore==0.0.100123274
 ```
 
 ### setup.sh
@@ -131,38 +168,4 @@ java -Xshare:dump;
 fileEncoding="$(echo 'System.out.println(System.getProperty("file.encoding"))' | jshell -s -)"; [ "$fileEncoding" = 'UTF-8' ]; rm -rf ~/.java;
 javac --version;
 java --version
-```
-
-### conda_dependencies.yaml
-
-```yaml
-name: llm-dbcopilot-embeddings
-channels:
-  - conda-forge
-  - anaconda
-dependencies:
-  - python=3.8
-  - pip=21.3.1
-  - pip:
-      - azureml-rag[cognitive_search,data_generation]>=0.1.16
-      - langchain==0.0.220
-      - azureml-contrib-services
-      - azure-identity==1.12.0
-      - azureml-core==1.52.0
-      - azure-ai-ml~=1.4.0
-      - cryptography>=41.0.3
-
-```
-
-### extra_requirements.txt
-
-```txt
-## Install dbcopilot
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilot
-dbcopilot==0.3.20230714.1
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
-db_copilot_tool==0.1.7
-## Install promptflow (including embeddingstore)
---extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
-promptflow-sdk-bundle
 ```

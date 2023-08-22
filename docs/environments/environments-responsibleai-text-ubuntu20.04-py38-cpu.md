@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 26
+**Version**: 27
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/26](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/27](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/27)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:26
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:27
 
 ## Docker build context
 
@@ -84,5 +84,6 @@ dependencies:
     - ml-wrappers~=0.4.2
     - nlp-feature-extractors==0.1.0
     - datasets
+    - typing-extensions<4.6.1
 
 ```
