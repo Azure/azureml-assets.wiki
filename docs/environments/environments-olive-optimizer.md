@@ -4,11 +4,11 @@
 
 **Description**: An environment for olive_optimizer cpu components.
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/2](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/3](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:2
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:3
 
 ## Docker build context
 
@@ -45,10 +45,10 @@ RUN pip install -r requirements.txt --no-cache-dir
 olive-ai==0.2.1
 onnxruntime==1.15.0
 pydantic==1.10.10
-azureml.core==1.52.0
+azureml.core==1.53.0
 pandas==2.0.3
 plotly==5.16.1
 psutil==5.9.5
 datasets==2.14.4
-transformers==4.31.0
+transformers==4.32.0
 ```

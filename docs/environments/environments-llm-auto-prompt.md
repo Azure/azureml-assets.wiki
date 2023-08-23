@@ -4,15 +4,15 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/6](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/7](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:6
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:7
 
 ## Docker build context
 
@@ -57,10 +57,10 @@ dependencies:
   - scipy>=1.10.0
   - numpy>=1.22
   - ipykernel~=6.0
-  - azureml-core==1.52.0
-  - azureml-telemetry==1.52.0
-  - azureml-train-core==1.52.0
-  - azureml-mlflow==1.52.0
+  - azureml-core==1.53.0
+  - azureml-telemetry==1.53.0
+  - azureml-train-core==1.53.0
+  - azureml-mlflow==1.53.0
   - scikit-learn==0.24.1
   - mltable
   - transformers==4.30.0

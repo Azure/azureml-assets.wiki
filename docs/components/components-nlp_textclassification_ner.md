@@ -6,9 +6,9 @@
 
 **Description**: Pipeline component for AutoML NLP NER
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_textclassification_ner/version/0.0.1](https://ml.azure.com/registries/azureml/components/nlp_textclassification_ner/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_textclassification_ner/version/0.0.2](https://ml.azure.com/registries/azureml/components/nlp_textclassification_ner/version/0.0.2)
 
 ## Inputs 
 
@@ -63,16 +63,10 @@ Deepspeed Parameters
 
 ORT Parameters
 
-| Name      | Description                                       | Type   | Default | Optional | Enum              |
-| --------- | ------------------------------------------------- | ------ | ------- | -------- | ----------------- |
-| apply_ort | If set to true, will use the ONNXRunTime training | string | true    | True     | ['true', 'false'] |
-
-MLFlow Parameters
-
-| Name                 | Description                                                      | Type     | Default | Optional | Enum              |
-| -------------------- | ---------------------------------------------------------------- | -------- | ------- | -------- | ----------------- |
-| save_as_mlflow_model | If set to true, will save as mlflow model with pyfunc as flavour | string   | true    | True     | ['true', 'false'] |
-| deepspeed_config     | Deepspeed config to be used for finetuning                       | uri_file |         | True     |                   |
+| Name             | Description                                       | Type     | Default | Optional | Enum              |
+| ---------------- | ------------------------------------------------- | -------- | ------- | -------- | ----------------- |
+| apply_ort        | If set to true, will use the ONNXRunTime training | string   | true    | True     | ['true', 'false'] |
+| deepspeed_config | Deepspeed config to be used for finetuning        | uri_file |         | True     |                   |
 
 ## Outputs 
 

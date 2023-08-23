@@ -57,17 +57,17 @@
 - [acpt-pytorch-1.11-cuda11.3](environments-acpt-pytorch-1.11-cuda11.3)
 
 
-  > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
+  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
 
 - [acpt-pytorch-1.12-cuda11.6](environments-acpt-pytorch-1.12-cuda11.6)
 
 
-  > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\ROCm, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
+  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
 
 - [acpt-pytorch-1.12-py39-cuda11.6](environments-acpt-pytorch-1.12-py39-cuda11.6)
 
 
-  > Recommended environment for Deep Learning with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces preview of new fastcheckpointin...
+  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
 
 - [acpt-pytorch-1.13-cuda11.7](environments-acpt-pytorch-1.13-cuda11.7)
 

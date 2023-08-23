@@ -20,7 +20,7 @@
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200:biweekly.202308.1
+FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200:biweekly.202308.2
 
 USER root
 
@@ -41,7 +41,7 @@ RUN python -m nltk.downloader punkt
 azureml-acft-accelerator==0.0.24
 azureml_acft_common_components==0.0.24
 azureml-acft-contrib-hf-nlp==0.0.24
-mltable==1.4.1
+mltable==1.5.0
 datasets==2.12.0
 mpi4py==3.1.4
 sentencepiece==0.1.99

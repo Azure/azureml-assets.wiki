@@ -6,9 +6,9 @@
 
 **Description**: Pipeline Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_pipeline) to learn more.
 
-**Version**: 0.0.14
+**Version**: 0.0.15
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.14](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.15](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.15)
 
 ## Inputs 
 
@@ -38,7 +38,7 @@ Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/summari
 | summarization_lang      | The parameter should be an abbreviated/coded form of the language as understood by tokenizer. Please check the respective model's language codes while updating this information. Special characters like \ and ' are invalid in the parameter value. | string   |         | True     |                   |
 | batch_size              | Number of examples to batch before calling the tokenization function                                                                                                                                                                                  | integer  | 1000    | True     |                   |
 | pad_to_max_length       | If set to True, the returned sequences will be padded according to the model's padding side and padding index, up to their `max_seq_length`. If no `max_seq_length` is specified, the padding is done up to the model's max length.                   | string   | false   | True     | ['true', 'false'] |
-| max_seq_length          | Default is -1 which means the padding is done up to the model's max length. Else will be padded to `max_seq_length`.                                                                                                                                  | integer  | -1      | True     |                   |
+| max_seq_length          | Controls the maximum length to use when pad_to_max_length parameter is set to `true`. Default is -1 which means the padding is done up to the model's max length. Else will be padded to `max_seq_length`.                                            | integer  | -1      | True     |                   |
 | train_file_path         | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.                                                           | uri_file |         | True     |                   |
 | validation_file_path    | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.                                                         | uri_file |         | True     |                   |
 | test_file_path          | Path to the registered test data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.                                                               | uri_file |         | True     |                   |
