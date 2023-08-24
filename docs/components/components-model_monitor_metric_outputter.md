@@ -6,9 +6,9 @@
 
 **Description**: Output the computed model monitor metrics.
 
-**Version**: 0.3.2
+**Version**: 0.3.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.2](https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.3](https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.3)
 
 ## Inputs 
 
@@ -17,7 +17,6 @@
 | signal_metrics |             | mltable |         |          |      |
 | signal_name    |             | string  |         |          |      |
 | signal_type    |             | string  |         |          |      |
-| version        |             | string  |         |          |      |
 
 ## Outputs 
 

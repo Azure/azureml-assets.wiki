@@ -284,6 +284,21 @@
 
   > Component to validate the finetune job against Validation Service
 
+- [generation_safety_quality_signal_monitor](components-generation_safety_quality_signal_monitor)
+
+
+  > Computes the content generation safety metrics over LLM outputs.
+
+- [gsq_annotation_compute_histogram](components-gsq_annotation_compute_histogram)
+
+
+  > Compute annotation histogram given a deployment's model data input.
+
+- [gsq_annotation_compute_metrics](components-gsq_annotation_compute_metrics)
+
+
+  > Compute annotation metrics given a deployment's model data input.
+
 - [hello_command](components-hello_command)
 
 

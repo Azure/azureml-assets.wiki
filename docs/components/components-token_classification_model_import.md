@@ -6,9 +6,9 @@
 
 **Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
-**Version**: 0.0.15
+**Version**: 0.0.16
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.15](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.16](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.16)
 
 ## Inputs 
 
@@ -31,6 +31,12 @@ MLflow model as an input This is also a huggingface model folder expect that the
 | Name              | Description             | Type         | Default | Optional | Enum |
 | ----------------- | ----------------------- | ------------ | ------- | -------- | ---- |
 | mlflow_model_path | MLflow model asset path | mlflow_model |         | True     |      |
+
+Output of validation component
+
+| Name              | Description        | Type     | Default | Optional | Enum |
+| ----------------- | ------------------ | -------- | ------- | -------- | ---- |
+| validation_output | Validation status. | uri_file |         | True     |      |
 
 ## Outputs 
 
