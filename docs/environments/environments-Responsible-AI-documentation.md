@@ -14,7 +14,7 @@
 
   > AzureML Responsible AI environment.
 
-- [responsibleai-vision-py38](environments-responsibleai-vision-py38)
+- [responsibleai-vision-ubuntu20.04-py38-cpu](environments-responsibleai-vision-ubuntu20.04-py38-cpu)
 
 
   > AzureML Responsible AI Vision environment.

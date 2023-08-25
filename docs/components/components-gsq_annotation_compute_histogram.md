@@ -6,18 +6,22 @@
 
 **Description**: Compute annotation histogram given a deployment's model data input.
 
-**Version**: 0.3.4
+**Version**: 0.3.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.3.4](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.3.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.3.6](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.3.6)
 
 ## Inputs 
 
 | Name                          | Description                                                               | Type    | Default      | Optional | Enum |
 | ----------------------------- | ------------------------------------------------------------------------- | ------- | ------------ | -------- | ---- |
 | production_dataset            |                                                                           | mltable |              |          |      |
-| metric_names                  | a comma-separated list of metric names to compute                         | string  | groundedness |          |      |
+| metric_names                  | a comma-separated list of metric names to compute                         | string  |              | False    |      |
 | model_deployment_name         | model name, e.g., name of the deployment for Azure OpenAI                 | string  |              | False    |      |
 | workspace_connection_arm_id   | path to the workspace connection                                          | string  |              | False    |      |
+| prompt_column_name            |                                                                           | string  | prompt       | True     |      |
+| completion_column_name        |                                                                           | string  | completion   | True     |      |
+| ground_truth_column_name      |                                                                           | string  | ground_truth | True     |      |
+| context_column_name           |                                                                           | string  | context      | True     |      |
 | groundedness_rating_threshold |                                                                           | integer | 3            | True     |      |
 | similarity_rating_threshold   |                                                                           | integer | 3            | True     |      |
 | relevance_rating_threshold    |                                                                           | integer | 3            | True     |      |

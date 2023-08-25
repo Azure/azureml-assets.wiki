@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230808.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230822.v1
 
 WORKDIR /
 

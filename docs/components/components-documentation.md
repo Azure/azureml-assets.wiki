@@ -4,6 +4,8 @@
 
 - [AutoML Image training](components-AutoML-Image-training-documentation)
 
+- [Benchmarking](components-Benchmarking-documentation)
+
 - [Demand Forecasting](components-Demand-Forecasting-documentation)
 
 - [Deployment](components-Deployment-documentation)
@@ -233,6 +235,16 @@
 
 
   > Computes the data quality of a target dataset with reference to a baseline.
+
+- [dataset_downloader](components-dataset_downloader)
+
+
+  > Downloads the dataset onto blob store.
+
+- [dataset_sampler](components-dataset_sampler)
+
+
+  > Samples a dataset containing JSONL file(s).
 
 - [delete_endpoint](components-delete_endpoint)
 
