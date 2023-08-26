@@ -24,21 +24,6 @@
 
   > Environment used by framework selector component for automl image workloads
 
-- [acpt-pytorch-1.11-cuda11.3](environments-acpt-pytorch-1.11-cuda11.3)
-
-
-  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
-
-- [acpt-pytorch-1.12-cuda11.6](environments-acpt-pytorch-1.12-cuda11.6)
-
-
-  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
-
-- [acpt-pytorch-1.12-py39-cuda11.6](environments-acpt-pytorch-1.12-py39-cuda11.6)
-
-
-  > DEPRECATED : Please use acpt-pytorch-2.0-cuda11.7
-
 - [acpt-pytorch-1.13-cuda11.7](environments-acpt-pytorch-1.13-cuda11.7)
 
 
