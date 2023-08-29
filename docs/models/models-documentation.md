@@ -32,6 +32,11 @@
 
   > BERT is a pre-trained language model created by the Hugging Face team that uses masked language modeling (MLM) on a large corpus of English data. Its primary uses are for sequence classification and question answering, and it is not intended for text generation. It is important to note that this ...
 
+- [bring-your-own-data-qna](models-bring-your-own-data-qna)
+
+
+  > This is a flow demonstrating Q&A with GPT3.5 using data from your own indexed files to make the answer more grounded. It involves embedding the raw query, using "Vector Search" to find most relevant context in user data, and then using GPT3.5 to generate an answer to the question with the documen...
+
 - [camembert-base](models-camembert-base)
 
 
@@ -40,15 +45,16 @@
 - [chat-with-wikipedia](models-chat-with-wikipedia)
 
 
-  > # Chat With Wikipedia
+  > This is a companion flow to "Ask Wikipedia". It demonstrates how to create a chatbot that can remember previous interactions and use the conversation history to generate next message.
 
-This is a companion flow to "Ask Wikipedia". It demonstrates how to create a chatbot that can remember previous interactions and use the conversation history to generate next message.
+Brief description: ChatGPT-based chatbot that leverages Wikipedia data to ground the responses.
 
-## What you will learn
+### What you wi...
 
-In this flow, you will learn
-- how to compose a chat flow.
-- prom...
+- [classification-accuracy-eval](models-classification-accuracy-eval)
+
+
+  > This is a flow illustrating how to evaluate the performance of a classification system. It involves comparing each prediction to the groundtruth and assigns a "Correct" or "Incorrect" grade, and aggregating the results to produce metrics such as accuracy, which reflects how good the system is at ...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -68,7 +74,7 @@ In this flow, you will learn
 - [deformable_detr_twostage_refine_r50_16x2_50e_coco](models-deformable_detr_twostage_refine_r50_16x2_50e_coco)
 
 
-  > DETR has been recently proposed to eliminate the need for many hand-designed components in object detection while demonstrating good performance. However, it suffers from slow convergence and limited feature spatial resolution, due to the limitation of Transformer attention modules in processing ...
+  > `deformable_detr_twostage_refine_r50_16x2_50e_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
 
 - [distilbert-base-cased](models-distilbert-base-cased)
 
@@ -218,12 +224,12 @@ In this flow, you will learn
 - [sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco](models-sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco)
 
 
-  > We present Sparse R-CNN, a purely sparse method for object detection in images. Existing works on object detection heavily rely on dense object candidates, such as k anchor boxes pre-defined on all grids of image feature map of size H×W. In our method, however, a fixed sparse set of learned objec...
+  > `sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d078...
 
 - [sparse_rcnn_r50_fpn_300_proposals_crop_mstrain_480-800_3x_coco](models-sparse_rcnn_r50_fpn_300_proposals_crop_mstrain_480-800_3x_coco)
 
 
-  > We present Sparse R-CNN, a purely sparse method for object detection in images. Existing works on object detection heavily rely on dense object candidates, such as k anchor boxes pre-defined on all grids of image feature map of size H×W. In our method, however, a fixed sparse set of learned objec...
+  > `sparse_rcnn_r50_fpn_300_proposals_crop_mstrain_480-800_3x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787...
 
 - [sshleifer-distilbart-cnn-12-6](models-sshleifer-distilbart-cnn-12-6)
 
@@ -248,27 +254,25 @@ In this flow, you will learn
 - [template-chat-flow](models-template-chat-flow)
 
 
-  > # Template Chat Flow
+  > This template provides the chat history support and a user-friendly chat interface in the authoring/debugging UI as prompt flow template.
 
-This template provides the chat history support and a user-friendly chat interface in the authoring/debugging UI as prompt flow template.
-
-## What you will learn
+### What you will learn
 
 In this flow, you will learn
 - how to compose a chat flow.
-- prompt template format of LLM tool chat api. Messag...
+- prompt template format of LLM tool chat api. Message delimiter is a sepa...
 
 - [vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco](models-vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco)
 
 
-  > Accurately ranking the vast number of candidate detections is crucial for dense object detectors to achieve high performance. Prior work uses the classification score or a combination of classification and predicted localization scores to rank candidates. However, neither option results in a reli...
+  > `vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6061f92f...
 
 - [vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco](models-vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco)
 
 
-  > Accurately ranking the vast number of candidate detections is crucial for dense object detectors to achieve high performance. Prior work uses the classification score or a combination of classification and predicted localization scores to rank candidates. However, neither option results in a reli...
+  > `vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
 
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 
 
-  > This paper revisits feature pyramids networks (FPN) for one-stage detectors and points out that the success of FPN is due to its divide-and-conquer solution to the optimization problem in object detection rather than multi-scale feature fusion. From the perspective of optimization, we introduce a...
+  > `yolof_r50_c5_8x8_1x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6061f92fa09e48fb1/configs/...

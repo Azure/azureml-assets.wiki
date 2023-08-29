@@ -4,6 +4,11 @@
 
 ***
 
+- [compute_performance_metrics](components-compute_performance_metrics)
+
+
+  > Performs performance metric post processing using data from a model inference run.
+
 - [dataset_downloader](components-dataset_downloader)
 
 

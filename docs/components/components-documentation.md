@@ -201,6 +201,11 @@
 
   > Calculate model performance metrics, given ground truth and prediction data.
 
+- [compute_performance_metrics](components-compute_performance_metrics)
+
+
+  > Performs performance metric post processing using data from a model inference run.
+
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
 

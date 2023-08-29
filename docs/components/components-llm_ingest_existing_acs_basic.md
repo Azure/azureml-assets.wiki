@@ -6,13 +6,13 @@
 
 **Description**: Single job pipeline to import embedded data from ACS index, and create MlIndex, generate test/prompt data, and create PF
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_existing_acs_basic/version/0.0.18](https://ml.azure.com/registries/azureml/components/llm_ingest_existing_acs_basic/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_existing_acs_basic/version/0.0.19](https://ml.azure.com/registries/azureml/components/llm_ingest_existing_acs_basic/version/0.0.19)
 
 ## Inputs 
 
