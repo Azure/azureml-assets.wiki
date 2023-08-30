@@ -20,9 +20,9 @@
 
 **datasets**: bookcorpus, wikipedia
 
-**evaluation-min-sku-spec**: 2|0|14|28
+**evaluation-min-sku-spec**: 8|0|28|56
 
-**evaluation-recommended-sku**: Standard_DS3_v2
+**evaluation-recommended-sku**: Standard_DS4_v2
 
 **finetune-min-sku-spec**: 4|1|28|176
 

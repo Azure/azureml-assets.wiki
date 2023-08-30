@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/10](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/11](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:10
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:11
 
 ## Docker build context
 
@@ -102,7 +102,7 @@ dbcopilot==0.3.20230714.1
 db_copilot_tool==0.1.7
 ## Install promptflow
 --extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
-promptflow-sdk-bundle
+promptflow-sdk-bundle==0.0.100832450
 ## Install embeddingstore
 --extra-index-url https://azuremlsdktestpypi.azureedge.net/embeddingstore/
 embeddingstore==0.0.100123274

@@ -20,7 +20,7 @@
 
 **datasets**: Jean-Baptiste/wikiner_fr
 
-**evaluation-min-sku-spec**: 2|0|7|14
+**evaluation-min-sku-spec**: 8|0|28|56
 
 **evaluation-recommended-sku**: Standard_DS4_v2
 
