@@ -19,8 +19,10 @@
 ### Dockerfile
 
 ```dockerfile
-# PTCA Image
+# PTCA Image (enabling Singularity Support)
 FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu117-py38-torch200:biweekly.202308.2
+#FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230822.v1
+
 RUN apt-get update && apt-get -y upgrade
 
 WORKDIR /
@@ -64,7 +66,6 @@ dependencies:
   - protobuf<4.0.0
   - psutil>=5.8,<5.9
   - pandas>=1.1,<1.2
-  - ipykernel~=6.0
   - azureml-core==1.53.0
   - azureml-defaults==1.53.0
   - azureml-mlflow==1.53.0

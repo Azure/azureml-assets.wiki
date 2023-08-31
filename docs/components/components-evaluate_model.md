@@ -6,13 +6,13 @@
 
 **Description**: Evaluate MLFlow models for supported task types.
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
 ### Tags 
 
 `type : evaluation`  `sub_type : evaluate_model`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/evaluate_model/version/0.0.13](https://ml.azure.com/registries/azureml/components/evaluate_model/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/evaluate_model/version/0.0.14](https://ml.azure.com/registries/azureml/components/evaluate_model/version/0.0.14)
 
 ## Inputs 
 

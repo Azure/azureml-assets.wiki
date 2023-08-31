@@ -888,3 +888,8 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Component for enabling validation of import pipeline.
+
+- [validation_trigger_model_evaluation](components-validation_trigger_model_evaluation)
+
+
+  > Component for enabling validation of model evaluation pipeline.

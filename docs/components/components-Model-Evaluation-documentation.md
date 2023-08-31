@@ -23,3 +23,8 @@
 
 
   > Generate predictions on a given mlflow model for supported tasks.
+
+- [validation_trigger_model_evaluation](components-validation_trigger_model_evaluation)
+
+
+  > Component for enabling validation of model evaluation pipeline.

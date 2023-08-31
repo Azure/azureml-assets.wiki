@@ -6,14 +6,15 @@
 
 **Description**: Computes the content generation safety metrics over LLM outputs.
 
-**Version**: 0.3.11
+**Version**: 0.3.12
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.11](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.12](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.12)
 
 ## Inputs 
 
 | Name                            | Description                                                               | Type    | Default      | Optional | Enum |
 | ------------------------------- | ------------------------------------------------------------------------- | ------- | ------------ | -------- | ---- |
+| monitor_name                    |                                                                           | string  |              |          |      |
 | signal_name                     |                                                                           | string  |              |          |      |
 | production_data                 |                                                                           | mltable |              |          |      |
 | metric_names                    | a comma-separated list of metric names to compute                         | string  |              | False    |      |
@@ -34,6 +35,7 @@
 | fluency_passrate_threshold      |                                                                           | number  | 0.7          | True     |      |
 | coherence_passrate_threshold    |                                                                           | number  | 0.7          | True     |      |
 | workspace_connection_arm_id     |                                                                           | string  |              | False    |      |
+| monitor_current_time            |                                                                           | string  |              |          |      |
 
 ## Outputs 
 

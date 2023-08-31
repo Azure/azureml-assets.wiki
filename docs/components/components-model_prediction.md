@@ -6,13 +6,13 @@
 
 **Description**: Generate predictions on a given mlflow model for supported tasks.
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
 ### Tags 
 
 `type : evaluation`  `sub_type : inference`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.13](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.14](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.14)
 
 ## Inputs 
 
@@ -28,11 +28,12 @@
 
 ADDED TO ACCOMMODATE CURRENT DESIGNER
 
-| Name       | Description                                                                                                                                                                                                      | Type    | Default | Optional | Enum                   |
-| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---------------------- |
-| model_uri  | [DEPRECATED] The location, in URI format, of the Mlflow model, for example: - ``runs:/<mlflow_run_id>/run-relative/path/to/model`` - ``models:/<model_name>/<model_version>`` - ``models:/<model_name>/<stage>`` | string  |         | True     |                        |
-| device     |                                                                                                                                                                                                                  | string  | auto    | False    | ['auto', 'cpu', 'gpu'] |
-| batch_size |                                                                                                                                                                                                                  | integer |         | True     |                        |
+| Name            | Description                                                                                                                                                                                                      | Type     | Default | Optional | Enum                   |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---------------------- |
+| model_uri       | [DEPRECATED] The location, in URI format, of the Mlflow model, for example: - ``runs:/<mlflow_run_id>/run-relative/path/to/model`` - ``models:/<model_name>/<model_version>`` - ``models:/<model_name>/<stage>`` | string   |         | True     |                        |
+| device          |                                                                                                                                                                                                                  | string   | auto    | False    | ['auto', 'cpu', 'gpu'] |
+| batch_size      |                                                                                                                                                                                                                  | integer  |         | True     |                        |
+| validation_info | Path to the validation info file                                                                                                                                                                                 | uri_file |         | True     |                        |
 
 ## Outputs 
 
@@ -41,6 +42,7 @@ ADDED TO ACCOMMODATE CURRENT DESIGNER
 | predictions              |             | uri_file |
 | prediction_probabilities |             | uri_file |
 | ground_truth             |             | uri_file |
+| performance_metadata     |             | uri_file |
 
 ### Environment
 
