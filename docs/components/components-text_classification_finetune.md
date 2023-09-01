@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
-**Version**: 0.0.16
+**Version**: 0.0.17
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.16](https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.17](https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.17)
 
 ## Inputs 
 
@@ -41,6 +41,7 @@ Training parameters
 | adam_beta2                  | beta2 hyperparameter for the AdamW optimizer                                                                                                                                                                                                                                          | number  | 0.999    | True     |                                                                                                |
 | adam_epsilon                | epsilon hyperparameter for the AdamW optimizer                                                                                                                                                                                                                                        | number  | 1e-08    | True     |                                                                                                |
 | gradient_accumulation_steps | Number of updates steps to accumulate the gradients for, before performing a backward/update pass                                                                                                                                                                                     | integer | 1        | True     |                                                                                                |
+| eval_accumulation_steps     | Number of predictions steps to accumulate before moving the tensors to the CPU, will be passed as None if set to -1                                                                                                                                                                   | integer | -1       | True     |                                                                                                |
 | lr_scheduler_type           | learning rate scheduler to use.                                                                                                                                                                                                                                                       | string  | linear   | True     | ['linear', 'cosine', 'cosine_with_restarts', 'polynomial', 'constant', 'constant_with_warmup'] |
 | precision                   | Apply mixed precision training. This can reduce memory footprint by performing operations in half-precision.                                                                                                                                                                          | string  | 32       | True     | ['32', '16']                                                                                   |
 | seed                        | Random seed that will be set at the beginning of training                                                                                                                                                                                                                             | integer | 42       | True     |                                                                                                |
@@ -94,4 +95,4 @@ Data and Model inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/19
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/21

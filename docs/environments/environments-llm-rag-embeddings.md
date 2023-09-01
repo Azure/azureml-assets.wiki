@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/10](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/11](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:10
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:11
 
 ## Docker build context
 
@@ -130,7 +130,7 @@ dependencies:
 - python=3.8
 - pip=21.3.1
 - pip:
-  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]>=0.1.23
+  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]>=0.1.24.1
   - langchain==0.0.220
   - azure-search-documents==11.4.0b6
   - psutil~=5.8.0

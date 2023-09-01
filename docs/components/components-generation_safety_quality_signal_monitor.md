@@ -6,9 +6,9 @@
 
 **Description**: Computes the content generation safety metrics over LLM outputs.
 
-**Version**: 0.3.12
+**Version**: 0.3.14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.12](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.14](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.3.14)
 
 ## Inputs 
 
@@ -36,6 +36,7 @@
 | coherence_passrate_threshold    |                                                                           | number  | 0.7          | True     |      |
 | workspace_connection_arm_id     |                                                                           | string  |              | False    |      |
 | monitor_current_time            |                                                                           | string  |              |          |      |
+| notification_emails             |                                                                           | string  |              | True     |      |
 
 ## Outputs 
 

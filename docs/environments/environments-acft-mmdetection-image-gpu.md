@@ -41,7 +41,7 @@ RUN mim install mmdet==2.28.2
 ### requirements.txt
 
 ```txt
-azureml-metrics==0.0.25
+azureml-metrics==0.0.25.post1
 azureml-evaluate-mlflow==0.0.25
 azureml-acft-accelerator==0.0.25
 azureml-acft-common-components[image]==0.0.24

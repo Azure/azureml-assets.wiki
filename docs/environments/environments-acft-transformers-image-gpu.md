@@ -34,7 +34,7 @@ RUN pip install -r requirements.txt --no-cache-dir
 ### requirements.txt
 
 ```txt
-azureml-metrics==0.0.25
+azureml-metrics==0.0.25.post1
 azureml-evaluate-mlflow==0.0.25
 azureml-acft-accelerator==0.0.25
 azureml-acft-common-components[image]==0.0.24

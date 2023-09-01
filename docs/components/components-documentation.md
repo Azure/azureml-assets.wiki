@@ -809,6 +809,26 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_pipeline) to learn more.
 
+- [text_generation_datapreprocess](components-text_generation_datapreprocess)
+
+
+  > Component to preprocess data for text generation task
+
+- [text_generation_finetune](components-text_generation_finetune)
+
+
+  > Component to finetune model for Text Generation task
+
+- [text_generation_model_import](components-text_generation_model_import)
+
+
+  > Import PyTorch / MLFlow model
+
+- [text_generation_pipeline](components-text_generation_pipeline)
+
+
+  > Pipeline component for text generation
+
 - [token_classification_datapreprocess](components-token_classification_datapreprocess)
 
 
