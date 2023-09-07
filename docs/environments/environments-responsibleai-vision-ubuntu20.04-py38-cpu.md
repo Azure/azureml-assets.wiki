@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI Vision environment.
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/29](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/30](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:29
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:30
 
 ## Docker build context
 
@@ -42,7 +42,7 @@ RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0'
 # Install azureml packages
 RUN pip install 'azureml-core==1.53.0' \
                 'azureml-mlflow==1.53.0' \
-                'azureml-rai-utils==0.0.3'
+                'azureml-rai-utils==0.0.5'
 
 RUN pip install 'azureml-dataset-runtime==1.53.0' \
                 'azureml-automl-dnn-vision==1.53.0'
@@ -54,8 +54,7 @@ RUN pip install 'shap==0.40.0' \
                 'setuptools>=65.5.1' \
                 'numpy==1.22.0' \
                 'scipy==1.10.0' \
-                'statsmodels==0.14.0' \
-                'torch==1.13.1'
+                'statsmodels==0.14.0'
 
 RUN pip freeze
 
@@ -82,8 +81,8 @@ dependencies:
   - cpuonly
   - pycocotools==2.0.4
   - pip:
-    - responsibleai~=0.29.0
-    - raiwidgets~=0.29.0
+    - responsibleai~=0.30.0
+    - raiwidgets~=0.30.0
     # Required since azureml-automl-dnn-vision uses a fig.save_fig method with
     # some parameters such as quality=100, optimizer=True, progressive=True which are only
     # supported until matplotlib 3.5.3. There is a fix in dnn-vision which will be rolled out soon
@@ -95,7 +94,7 @@ dependencies:
     - itsdangerous==2.0.1
     - vision_explanation_methods
     - ml_wrappers
-    - responsibleai-vision==0.2.3
+    - responsibleai-vision==0.3.0
     - opencv-python==4.3.0.36
     - click<8.0.0
     - mltable==1.4.1

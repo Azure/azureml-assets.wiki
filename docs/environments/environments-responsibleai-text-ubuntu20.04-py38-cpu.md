@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/27](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/28](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:27
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:28
 
 ## Docker build context
 
@@ -38,7 +38,7 @@ RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 # Install main azureml packages
 RUN pip install 'azureml-core==1.53.0' \
                 'azureml-mlflow==1.53.0' \
-                'azureml-rai-utils==0.0.3'
+                'azureml-rai-utils==0.0.5'
 
 RUN pip install 'azureml-dataset-runtime==1.53.0' \
                 'azureml-telemetry==1.53.0' \
@@ -70,18 +70,18 @@ dependencies:
   - pycocotools==2.0.4
   - pip:
     - numpy==1.22.0
-    - responsibleai~=0.29.0
-    - raiwidgets~=0.29.0
+    - responsibleai~=0.30.0
+    - raiwidgets~=0.30.0
     - pyarrow
     - azure-core==1.25.1
     - mlflow
     - markupsafe<2.1.0
     - itsdangerous==2.0.1
-    - responsibleai-text==0.1.4
+    - responsibleai-text==0.2.0
     - click<8.0.0
     - mltable==1.4.1
     - transformers>=4.17.0
-    - ml-wrappers~=0.4.2
+    - ml-wrappers~=0.5.1
     - nlp-feature-extractors==0.1.0
     - datasets
     - typing-extensions<4.6.1

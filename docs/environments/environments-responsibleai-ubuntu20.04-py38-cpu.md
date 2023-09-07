@@ -4,15 +4,15 @@
 
 **Description**: AzureML Responsible AI environment.
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/29](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/30](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:29
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:30
 
 ## Docker build context
 
@@ -75,8 +75,8 @@ dependencies:
   - python=3.8
   - pip
   - pip:
-    - responsibleai~=0.29.0
-    - raiwidgets~=0.29.0
+    - responsibleai~=0.30.0
+    - raiwidgets~=0.30.0
     - pyarrow
     - markupsafe<=2.0.1
     - itsdangerous==2.0.1
@@ -86,7 +86,7 @@ dependencies:
     - plotly==5.6.0
     - kaleido==0.2.1
     - mltable==1.4.1
-    - responsibleai-tabular-automl==0.6.0
-    - https://publictestdatasets.blob.core.windows.net/packages/pypi/raiwidgets_big_data/raiwidgets_big_data-0.5.0-py3-none-any.whl
+    - responsibleai-tabular-automl==0.7.0
+    - https://publictestdatasets.blob.core.windows.net/packages/pypi/raiwidgets_big_data/raiwidgets_big_data-0.6.0-py3-none-any.whl
 
 ```

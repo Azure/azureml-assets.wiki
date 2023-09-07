@@ -4,15 +4,15 @@
 
 **Description**: Environment used for deploying model to use Huggingface text-generation for inference
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Preview`  `HF-Inference` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/11](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/12](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:11
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:12
 
 ## Docker build context
 
@@ -809,8 +809,8 @@ def run(data):
 ### requirements.txt
 
 ```txt
-git+https://github.com/huggingface/transformers.git@main
 text-generation==0.6.0
+transformers>=4.33.0
 accelerate==0.22.0
 azureml-inference-server-http==0.8.4
 aiohttp~=3.8.5
