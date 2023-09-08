@@ -6,9 +6,9 @@
 
 **Description**: Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
-**Version**: 0.1.0
+**Version**: 0.2.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.1.0](https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.1.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.0](https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.0)
 
 ## Inputs 
 
@@ -27,6 +27,7 @@
 | classification_n_classes       | The number of classes in a classification task. This parameter is required for multiclass classification.                                                                                                                                                                                                                                                                                                                                                                          | integer    |         | True     |                                                                      |
 | classification_positive_class  | The positive class in binary classification. This parameter is needed to generate precision, recall, and F1 metrics when doing binary classification.                                                                                                                                                                                                                                                                                                                              | string     |         | True     |                                                                      |
 | classification_betas           | If this is provided, we calculate F-beta scores at the specified beta values. The F-beta score is a generalization of F-1 score. This is only used for binary classification. With a beta of 1 (i.e. the F-1 score), precision and recall are given the same weight. A larger beta score puts more weight on recall and less on precision. A smaller beta score puts more weight on precision and less on recall. The value specified should be a comma separated list of doubles. | string     |         | True     |                                                                      |
+| quota_enforcement_resource_id  | Owner subscription id.                                                                                                                                                                                                                                                                                                                                                                                                                                                             | string     |         | True     |                                                                      |
 
 ## Outputs 
 

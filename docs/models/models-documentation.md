@@ -12,6 +12,11 @@
 
 ***
 
+- [ask-wikipedia](models-ask-wikipedia)
+
+
+  > The "Ask Wikipedia" is a Q&A model that employs GPT3.5 to answer questions using information sourced from Wikipedia, ensuring more grounded responses. This process involves identifying the relevant Wikipedia link and extracting its contents. These contents are then used as an augmented prompt, en...
+
 - [bert-base-cased](models-bert-base-cased)
 
 
@@ -32,10 +37,15 @@
 
   > BERT is a pre-trained language model created by the Hugging Face team that uses masked language modeling (MLM) on a large corpus of English data. Its primary uses are for sequence classification and question answering, and it is not intended for text generation. It is important to note that this ...
 
+- [bring-your-own-data-chat-qna](models-bring-your-own-data-chat-qna)
+
+
+  > The "Bring Your Own Data Chat QnA" is a pre-trained chat model, enhanced by GPT3.5, that leverages your personally indexed data and chat history to deliver more concrete and relevant answers. It involves processing the raw query through an embedding procedure, followed by a "Vector Search" to pin...
+
 - [bring-your-own-data-qna](models-bring-your-own-data-qna)
 
 
-  > This is a flow demonstrating Q&A with GPT3.5 using data from your own indexed files to make the answer more grounded. It involves embedding the raw query, using "Vector Search" to find most relevant context in user data, and then using GPT3.5 to generate an answer to the question with the documen...
+  > The "Bring your own data QnA" is a pre-trained Q&A model, enhanced by GPT3.5, that leverages your personally indexed data to deliver more concrete and relevant answers. It involves processing the raw query through an embedding procedure, followed by a "Vector Search" to pinpoint the most pertinen...
 
 - [camembert-base](models-camembert-base)
 
@@ -45,16 +55,12 @@
 - [chat-with-wikipedia](models-chat-with-wikipedia)
 
 
-  > This is a companion flow to "Ask Wikipedia". It demonstrates how to create a chatbot that can remember previous interactions and use the conversation history to generate next message.
-
-Brief description: ChatGPT-based chatbot that leverages Wikipedia data to ground the responses.
-
-### What you wi...
+  > The "Chat with Wikipedia" is a pre-trained chat model with GPT3.5: it combines conversation history and information from Wikipedia to make the answer more grounded. It involves finding a relevant Wikipedia link and getting page contents for the question. It can remember previous interactions and ...
 
 - [classification-accuracy-eval](models-classification-accuracy-eval)
 
 
-  > This is a flow illustrating how to evaluate the performance of a classification system. It involves comparing each prediction to the groundtruth and assigns a "Correct" or "Incorrect" grade, and aggregating the results to produce metrics such as accuracy, which reflects how good the system is at ...
+  > The "Classification Accuracy Evaluation" is a model designed to assess the effectiveness of a data classification system. It involves matching each prediction against the ground truth, subsequently assigning a "Correct" or "Incorrect" score. The cumulative results are then leveraged to generate p...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -146,6 +152,11 @@ Brief description: ChatGPT-based chatbot that leverages Wikipedia data to ground
 
   > The GPT-2 Transformer-based language model is designed primarily for use by AI researchers and practitioners. The intended uses of the language model include understanding the behavior, capability, biases, and constraints of large-scale generative language models. Secondary use cases of the langu...
 
+- [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
+
+
+  > The "How to Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function spec...
+
 - [Jean-Baptiste-camembert-ner](models-Jean-Baptiste-camembert-ner)
 
 
@@ -195,6 +206,53 @@ Brief description: ChatGPT-based chatbot that leverages Wikipedia data to ground
 
 
   > Whisper is an OpenAI pre-trained speech recognition model with potential applications for ASR solutions for developers. However, due to weak supervision and large-scale noisy data, it should be used with caution in high-risk domains. The model has been trained on 680k hours of audio data represen...
+
+- [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
+
+
+  > The "QnA Ada Similarity Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to...
+
+- [qna-coherence-eval](models-qna-coherence-eval)
+
+
+  > The "QnA Coherence Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achi...
+
+- [qna-f1-score-eval](models-qna-f1-score-eval)
+
+
+  > The "QnA F1 Score Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems using f1 score based on the word counts in predicted answer and ground truth.
+
+
+### Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAML
+|--|--|--|
+Real time|<a href="https://gi...
+
+- [qna-fluency-eval](models-qna-fluency-eval)
+
+
+  > The "QnA Fluency Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achiev...
+
+- [qna-gpt-similarity-eval](models-qna-gpt-similarity-eval)
+
+
+  > The "QnA GPT Similarity Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to...
+
+- [qna-groundedness-eval](models-qna-groundedness-eval)
+
+
+  > The "QnA Groundedness Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to a...
+
+- [qna-relevance-eval](models-qna-relevance-eval)
+
+
+  > The "QnA Relevance Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achi...
+
+- [qna-with-your-own-data-using-faiss-index](models-qna-with-your-own-data-using-faiss-index)
+
+
+  > The "QnA with Your Own Data Using Faiss Index" is a Q&A model with GPT3.5 using information from vector search to make the answer more grounded. It involves embedding user's question with LLM, and then using Faiss Index Lookup to find relevant documents based on vectors. By utilizing vector searc...
 
 - [roberta-base](models-roberta-base)
 
@@ -254,13 +312,38 @@ Brief description: ChatGPT-based chatbot that leverages Wikipedia data to ground
 - [template-chat-flow](models-template-chat-flow)
 
 
-  > This template provides the chat history support and a user-friendly chat interface in the authoring/debugging UI as prompt flow template.
+  > The "Template Chat Flow" is a chat model using GPT3.5 that generates the next message based on the conversation history and the latest chat content.
 
-### What you will learn
 
-In this flow, you will learn
-- how to compose a chat flow.
-- prompt template format of LLM tool chat api. Message delimiter is a sepa...
+### Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAML
+|--|--|--|
+Real time|<a href="https://github.com/microsoft/promptflow...
+
+- [template-eval-flow](models-template-eval-flow)
+
+
+  > The "Template Evaluation Flow" is a evaluate model to measure how well the output matches the expected criteria and goals.
+
+
+### Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAML
+|--|--|--|
+Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-materia...
+
+- [template-standard-flow](models-template-standard-flow)
+
+
+  > The "Template Standard Flow" is a model using GPT3.5 to generate a joke based on user input.
+
+
+### Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAML
+|--|--|--|
+Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-materials/docs/media/deploy-to-aml-co...
 
 - [vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco](models-vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco)
 
@@ -271,6 +354,16 @@ In this flow, you will learn
 
 
   > `vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
+
+- [web-classification](models-web-classification)
+
+
+  > The "Web Classification" is a model demonstrating multi-class classification with LLM. Given an url, it will classify the url into one web category with just a few shots, simple summarization and classification prompts.
+
+
+### Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAM...
 
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 

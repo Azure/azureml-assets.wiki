@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230822.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
 
 RUN apt-get update -y && apt-get install openssh-server openssh-client curl -y
 
@@ -51,7 +51,7 @@ dependencies:
   - python=3.8
   - pip=21.2.4
   - pip:
-    - azure-ai-ml==1.9.0
+    - azure-ai-ml==1.10.0
     - azure-identity==1.14.0
     # v1 package for fetching run details
     - azureml-core==1.53.0
