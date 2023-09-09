@@ -12,12 +12,12 @@
 
 ## Inputs 
 
-| Name          | Description                                                                                                                                                          | Type   | Default | Optional | Enum |
-| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| dataset_name  | Name of the dataset to download from HuggingFace; must be null if url is specified.                                                                                  | string |         | True     |      |
-| configuration | If a specific sub-dataset of the HuggingFace dataset to download, specify the configuration name; specify 'all' to download all configurations. Else, leave it null. | string |         | True     |      |
-| split         | If a specific split of the HuggingFace dataset to download, specify the split name; specify 'all' to download all splits. Leave it null if url is specified.         | string |         | True     |      |
-| url           | URL of the dataset to download. Must be null if dataset_name is specified.                                                                                           | string |         | True     |      |
+| Name          | Description                                                                                                                                                                                                             | Type     | Default | Optional | Enum |
+| ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| dataset_name  | Name of the dataset to download from HuggingFace; must be null if script is specified.                                                                                                                                  | string   |         | True     |      |
+| configuration | If a specific sub-dataset of the dataset to download, specify the configuration name; specify 'all' to download all configurations. Else, leave it null.                                                                | string   |         | True     |      |
+| split         | If a specific split of the dataset to download, specify the split name; specify 'all' to download all splits.                                                                                                           | string   |         | False    |      |
+| script_path   | Path to the dataset loading script. Must follow the HuggingFace dataset loading script template. For example, please refer https://github.com/Azure/azureml-assets/tree/main/assets/aml-benchmark/scripts/data_loaders. | uri_file |         | True     |      |
 
 ## Outputs 
 

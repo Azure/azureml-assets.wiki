@@ -724,6 +724,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
+- [openai_completions_finetune_pipeline](components-openai_completions_finetune_pipeline)
+
+
+  > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
+
 - [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
 
 
