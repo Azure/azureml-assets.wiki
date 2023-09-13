@@ -6,13 +6,13 @@
 
 **Description**: Generates a test dataset of questions and answers based on the input documents. A chunk of text is read from each input document and sent to the specified LLM with a prompt to create a question and answer based on that text. These question, answer, and context sets are saved as either a csv or jsonl file. Short-answer, long-answer, summary, and boolean-based QAs are generated.
 
-**Version**: 0.0.20
+**Version**: 0.0.22
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.20](https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.22](https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.22)
 
 ## Inputs 
 

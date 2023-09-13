@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune model for Text Generation task
 
-**Version**: 0.0.17
+**Version**: 0.0.18
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.17](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.18](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.18)
 
 ## Inputs 
 

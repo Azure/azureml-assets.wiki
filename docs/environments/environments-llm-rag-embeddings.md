@@ -117,6 +117,16 @@ RUN set -eux; \
     javac --version; \
     java --version
 
+ENV TIKA_SERVER_JAR file:///tika-server.jar
+
+RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.6.0/tika-server-standard-2.6.0.jar'; \
+	downloadMd5='45241a0fa165cb0ac4848bbc0999c1bc'; \
+    wget --progress=dot:giga -O tika-server.jar "$downloadUrl"; \
+    # tika-python looks for tika-server.jar.md5 file along with TIKA_SERVER_JAR
+    echo -n "$downloadMd5" > tika-server.jar.md5; \
+    # basic smoke test
+    python -c 'from tika import parser; parser.from_file("/root/.bashrc")'
+
 ```
 
 ### conda_dependencies.yaml
@@ -130,9 +140,9 @@ dependencies:
 - python=3.8
 - pip=21.3.1
 - pip:
-  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]>=0.1.24.1
-  - langchain==0.0.220
-  - azure-search-documents==11.4.0b6
+  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]>=0.2.2
+  - langchain==0.0.236
+  - azure-search-documents==11.4.0b8
   - psutil~=5.8.0
   - pandas~=1.1.5
   - GitPython>=3.1

@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/13](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/14](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:13
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:14
 
 ## Docker build context
 
@@ -72,26 +72,6 @@ COPY setup.sh .
 RUN bash setup.sh
 ```
 
-### conda_dependencies.yaml
-
-```yaml
-name: llm-dbcopilot-embeddings
-channels:
-  - conda-forge
-  - anaconda
-dependencies:
-  - python=3.8
-  - pip=21.3.1
-  - pip:
-      - azureml-rag[cognitive_search,data_generation]>=0.1.24.1
-      - langchain==0.0.220
-      - azureml-contrib-services
-      - azure-identity==1.12.0
-      - azureml-core==1.53.0
-      - azure-ai-ml~=1.4.0
-      - cryptography>=41.0.3
-```
-
 ### extra_requirements.txt
 
 ```txt
@@ -106,6 +86,26 @@ promptflow-sdk-bundle==0.0.100832450
 ## Install embeddingstore
 --extra-index-url https://azuremlsdktestpypi.azureedge.net/embeddingstore/
 embeddingstore==0.0.100123274
+```
+
+### conda_dependencies.yaml
+
+```yaml
+name: llm-dbcopilot-embeddings
+channels:
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.8
+  - pip=21.3.1
+  - pip:
+      - azureml-rag[cognitive_search,data_generation]>=0.2.2
+      - langchain==0.0.236
+      - azureml-contrib-services
+      - azure-identity==1.12.0
+      - azureml-core==1.53.0
+      - azure-ai-ml~=1.4.0
+      - cryptography>=41.0.3
 ```
 
 ### setup.sh
