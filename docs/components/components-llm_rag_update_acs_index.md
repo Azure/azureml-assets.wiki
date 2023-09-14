@@ -6,13 +6,13 @@
 
 **Description**: Uploads `embeddings` into Azure Cognitive Search instance specified in `acs_config`. The Index will be created if it doesn't exist. The Index will have the following fields populated: - "id", String, key=True - "content", String, - "content_vector_(open_ai|hugging_face)", Collection(Single) - "category", String - "sourcepage", String - "sourcefile", String - "content_hash", String - "meta_json_string", String "meta_json_string" contains all metadata for a document serialized as a JSON string.
 
-**Version**: 0.0.20
+**Version**: 0.0.21
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.20](https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.21](https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.21)
 
 ## Inputs 
 

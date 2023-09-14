@@ -6,13 +6,13 @@
 
 **Description**: Collects documents from Azure Cognitive Search Index, extracts their contents, saves them to a uri folder, and creates an MLIndex yaml file to represent the search index. Documents collected can then be used in other components without having to query the ACS index again, allowing for a consistent dataset for chunking, data generation, etc.
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.19](https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.20](https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.20)
 
 ## Inputs 
 

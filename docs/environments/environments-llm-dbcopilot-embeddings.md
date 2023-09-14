@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 14
+**Version**: 17
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/14](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/17](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/17)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:14
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:17
 
 ## Docker build context
 
@@ -21,6 +21,7 @@
 ```dockerfile
 FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
 
+# Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/dbcopilot
 ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
 
@@ -48,6 +49,9 @@ RUN /bin/bash -c "source ~/.bashrc"
 COPY ./extra_requirements.txt ./
 RUN pip install -r extra_requirements.txt
 
+# fix for https://portal.microsofticm.com/imp/v3/incidents/incident/418102604/summary
+RUN pip install cryptography==41.0.3
+
 RUN set -eux; \
     apt-get update; \
     apt-get install -y --no-install-recommends \
@@ -72,22 +76,6 @@ COPY setup.sh .
 RUN bash setup.sh
 ```
 
-### extra_requirements.txt
-
-```txt
-## Install dbcopilot
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilot
-dbcopilot==0.4.20230809.3
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
-db_copilot_tool==0.1.8
-## Install promptflow
---extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
-promptflow-sdk-bundle==0.0.100832450
-## Install embeddingstore
---extra-index-url https://azuremlsdktestpypi.azureedge.net/embeddingstore/
-embeddingstore==0.0.100123274
-```
-
 ### conda_dependencies.yaml
 
 ```yaml
@@ -102,10 +90,31 @@ dependencies:
       - azureml-rag[cognitive_search,data_generation]>=0.2.2
       - langchain==0.0.236
       - azureml-contrib-services
-      - azure-identity==1.12.0
+      - azure-identity==1.14.0
       - azureml-core==1.53.0
       - azure-ai-ml~=1.4.0
-      - cryptography>=41.0.3
+      - azure-kusto-data==4.2.0
+      - plotly~=5.13.1
+      - recognizers-text-suite~=1.0.2a2
+      - applicationinsights~=0.11.10
+      - azure-cosmos~=4.4.0
+
+```
+
+### extra_requirements.txt
+
+```txt
+## Install dbcopilot
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilot
+dbcopilot==0.4.20230809.3
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
+db_copilot_tool==0.1.8
+## Install promptflow
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
+promptflow-sdk-bundle==0.0.100832450
+## Install embeddingstore
+--extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
+promptflow_vectordb==0.1.1
 ```
 
 ### setup.sh

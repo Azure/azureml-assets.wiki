@@ -209,7 +209,7 @@
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
 
-  > Component converts Huggingface models to MLflow model packaging format
+  > Component converts models from supported frameworks to MLflow model packaging format
 
 - [data_drift_compute_metrics](components-data_drift_compute_metrics)
 

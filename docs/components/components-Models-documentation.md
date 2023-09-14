@@ -12,7 +12,7 @@
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
 
-  > Component converts Huggingface models to MLflow model packaging format
+  > Component converts models from supported frameworks to MLflow model packaging format
 
 - [deploy_model](components-deploy_model)
 
