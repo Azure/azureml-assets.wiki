@@ -4,6 +4,10 @@
 
 - [Foundation Models](models-Foundation-Models-documentation)
 
+- [llama](models-llama-documentation)
+
+- [meta](models-meta-documentation)
+
 - [Models](models-Models-documentation)
 
 - [prompt flow](models-prompt-flow-documentation)
@@ -61,6 +65,70 @@
 
 
   > The "Classification Accuracy Evaluation" is a model designed to assess the effectiveness of a data classification system. It involves matching each prediction against the ground truth, subsequently assigning a "Correct" or "Incorrect" score. The cumulative results are then leveraged to generate p...
+
+- [CodeLlama-13b-hf](models-CodeLlama-13b-hf)
+
+
+  > # **Code Llama**
+
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 13B version in the Hugging Face Transformers format. This model is designed for general code synthesis and...
+
+- [CodeLlama-13b-Instruct-hf](models-CodeLlama-13b-Instruct-hf)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+Code Llama family of large language models (LLMs).
+
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
+
+- [CodeLlama-13b-Python-hf](models-CodeLlama-13b-Python-hf)
+
+
+  > # **Code Llama**
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
+
+- [CodeLlama-34b-hf](models-CodeLlama-34b-hf)
+
+
+  > # **Code Llama**
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
+
+- [CodeLlama-34b-Instruct-hf](models-CodeLlama-34b-Instruct-hf)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+Code Llama family of large language models (LLMs).
+
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
+
+- [CodeLlama-34b-Python-hf](models-CodeLlama-34b-Python-hf)
+
+
+  > # **Code Llama**
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
+
+- [CodeLlama-7b-hf](models-CodeLlama-7b-hf)
+
+
+  > # **Code Llama**
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 7B version in the Hugging Face Transformers format. This model is designed for general code synthesis and u...
+
+- [CodeLlama-7b-Instruct-hf](models-CodeLlama-7b-Instruct-hf)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+Code Llama family of large language models (LLMs).
+
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
+
+- [CodeLlama-7b-Python-hf](models-CodeLlama-7b-Python-hf)
+
+
+  > # **Code Llama**
+Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -155,7 +223,7 @@
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
 
-  > The "How to Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function spec...
+  > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
 
 - [Jean-Baptiste-camembert-ner](models-Jean-Baptiste-camembert-ner)
 

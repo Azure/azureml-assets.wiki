@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/17](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/18](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:17
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:18
 
 ## Docker build context
 
@@ -76,31 +76,6 @@ COPY setup.sh .
 RUN bash setup.sh
 ```
 
-### conda_dependencies.yaml
-
-```yaml
-name: llm-dbcopilot-embeddings
-channels:
-  - conda-forge
-  - anaconda
-dependencies:
-  - python=3.8
-  - pip=21.3.1
-  - pip:
-      - azureml-rag[cognitive_search,data_generation]>=0.2.2
-      - langchain==0.0.236
-      - azureml-contrib-services
-      - azure-identity==1.14.0
-      - azureml-core==1.53.0
-      - azure-ai-ml~=1.4.0
-      - azure-kusto-data==4.2.0
-      - plotly~=5.13.1
-      - recognizers-text-suite~=1.0.2a2
-      - applicationinsights~=0.11.10
-      - azure-cosmos~=4.4.0
-
-```
-
 ### extra_requirements.txt
 
 ```txt
@@ -115,6 +90,31 @@ promptflow-sdk-bundle==0.0.100832450
 ## Install embeddingstore
 --extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
 promptflow_vectordb==0.1.1
+```
+
+### conda_dependencies.yaml
+
+```yaml
+name: llm-dbcopilot-embeddings
+channels:
+  - conda-forge
+  - anaconda
+dependencies:
+  - python=3.8
+  - pip=21.3.1
+  - pip:
+      - azureml-rag[cognitive_search,data_generation]==0.1.24.2
+      - langchain==0.0.236
+      - azureml-contrib-services
+      - azure-identity==1.14.0
+      - azureml-core==1.53.0
+      - azure-ai-ml~=1.4.0
+      - azure-kusto-data==4.2.0
+      - plotly~=5.13.1
+      - recognizers-text-suite~=1.0.2a2
+      - applicationinsights~=0.11.10
+      - azure-cosmos~=4.4.0
+
 ```
 
 ### setup.sh

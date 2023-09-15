@@ -4,26 +4,26 @@
 
 **Description**: Environment used by Model Management components
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/14](https://ml.azure.com/registries/azureml/environments/model-management/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/15](https://ml.azure.com/registries/azureml/environments/model-management/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:14
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:15
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/aifx/stable-ubuntu2004-cu113-py38-torch1110:biweekly.202308.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1
 
 WORKDIR /
 
-RUN apt-get update && apt-get upgrade -y && apt-get install openssh-server openssh-client curl graphviz git git-lfs -y
+RUN apt-get update && apt-get upgrade -y && apt-get install curl git git-lfs -y
 
 # azcopy install starts
 RUN echo "Downloading azcopy to file azcopy.tar ....";\
@@ -56,7 +56,7 @@ azureml-evaluate-mlflow==0.0.26
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99
-accelerate==0.22.0
+accelerate==0.23.0
 wget==3.2
 applicationinsights==0.11.10
 azureml-automl-core==1.53.0

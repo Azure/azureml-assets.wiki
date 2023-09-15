@@ -32,7 +32,7 @@
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
 
-  > The "How to Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function spec...
+  > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
 
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
