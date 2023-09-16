@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/14](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/15](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:14
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:15
 
 ## Docker build context
 
@@ -117,6 +117,10 @@ RUN set -eux; \
     fileEncoding="$(echo 'System.out.println(System.getProperty("file.encoding"))' | jshell -s -)"; [ "$fileEncoding" = 'UTF-8' ]; rm -rf ~/.java; \
     javac --version; \
     java --version
+
+# Download nltk punkt and averaged_perceptron_trigger files to image for managed vnet support
+RUN python3 -m nltk.downloader punkt && \
+    python3 -m nltk.downloader averaged_perceptron_tagger
 
 ENV TIKA_SERVER_JAR file:///tika-server.jar
 

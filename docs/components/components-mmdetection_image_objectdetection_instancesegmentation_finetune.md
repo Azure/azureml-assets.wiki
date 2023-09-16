@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune MMDetection models for image object detection and instance segmentation.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.7](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.8](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.8)
 
 ## Inputs 
 
@@ -168,4 +168,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/2
+azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/3

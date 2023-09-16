@@ -4,15 +4,15 @@
 
 **Description**: Environment used by MMDetection Image Finetune components
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/2](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/3](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:3
 
 ## Docker build context
 
@@ -20,7 +20,7 @@
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1
+FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1.v1
 
 USER root
 RUN apt-get -y update
@@ -41,19 +41,19 @@ RUN mim install mmdet==2.28.2
 ### requirements.txt
 
 ```txt
-azureml-metrics==0.0.25.post1
-azureml-evaluate-mlflow==0.0.25
-azureml-acft-accelerator==0.0.25
-azureml-acft-common-components[image]==0.0.24
-azureml-acft-image-components==0.0.25
+azureml-metrics[image]==0.0.26
+azureml-evaluate-mlflow==0.0.27
+azureml-acft-accelerator==0.0.27
+azureml-acft-common-components[image]==0.0.26
+azureml-acft-image-components==0.0.27
 azureml-core==1.52.0
 azure-ai-ml==1.5.0
 requests
-datasets==2.12.0
-transformers==4.29.1
-optimum==1.6.4
-accelerate==0.19.0
-diffusers==0.17.1
+datasets==2.14.5
+transformers==4.33.0
+optimum==1.13.1
+accelerate==0.22.0
+diffusers==0.20.2
 openmim==0.3.9
 certifi==2023.07.22
 cryptography==41.0.3

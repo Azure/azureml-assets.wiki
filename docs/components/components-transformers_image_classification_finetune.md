@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune HuggingFace transformers models for image classification.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.7](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.8](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.8)
 
 ## Inputs 
 
@@ -50,16 +50,16 @@ Augmentation parameters
 
 Deepspeed Parameters
 
-| Name            | Description                                         | Type    | Default | Optional | Enum |
-| --------------- | --------------------------------------------------- | ------- | ------- | -------- | ---- |
-| apply_deepspeed | If set to true, will enable deepspeed for training. | boolean | False   | True     |      |
+| Name            | Description                                                                                                                                | Type    | Default | Optional | Enum |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------- | -------- | ---- |
+| apply_deepspeed | If set to true, will enable deepspeed for training. If left empty, will be chosen automatically based on the task type and model selected. | boolean |         | True     |      |
 
 optional component input: deepspeed config
 
-| Name             | Description                                        | Type     | Default | Optional | Enum |
-| ---------------- | -------------------------------------------------- | -------- | ------- | -------- | ---- |
-| deepspeed_config | Deepspeed config to be used for finetuning.        | uri_file |         | True     |      |
-| apply_ort        | If set to true, will use the ONNXRunTime training. | boolean  | False   | True     |      |
+| Name             | Description                                                                                                                               | Type     | Default | Optional | Enum |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| deepspeed_config | Deepspeed config to be used for finetuning.                                                                                               | uri_file |         | True     |      |
+| apply_ort        | If set to true, will use the ONNXRunTime training. If left empty, will be chosen automatically based on the task type and model selected. | boolean  |         | True     |      |
 
 Training parameters
 
@@ -172,4 +172,4 @@ save mlflow model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/2
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/3

@@ -6,9 +6,9 @@
 
 **Description**: Pipeline component for image instance segmentation.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.7](https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.8](https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.8)
 
 ## Inputs 
 
@@ -23,9 +23,10 @@
 
 ------------------- Model Framework Selector -------------------
 
-| Name       | Description                                                                                             | Type   | Default | Optional | Enum |
-| ---------- | ------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| model_name | Name of the model. Based on this model name, a framework will be selected (Hugging Face, MM Detection). | string |         | True     |      |
+| Name                 | Description                                                                                             | Type    | Default | Optional | Enum |
+| -------------------- | ------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| model_name           | Name of the model. Based on this model name, a framework will be selected (Hugging Face, MM Detection). | string  |         | True     |      |
+| download_from_source | Download model directly from MMDetection instead of system registry                                     | boolean | False   | True     |      |
 
 ------------------- Data Inputs ------------------
 

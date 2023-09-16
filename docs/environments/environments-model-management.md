@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Model Management components
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/15](https://ml.azure.com/registries/azureml/environments/model-management/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/16](https://ml.azure.com/registries/azureml/environments/model-management/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:15
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:16
 
 ## Docker build context
 
@@ -52,7 +52,7 @@ RUN rm requirements.txt
 azure-core==1.29.4
 azure-ai-ml==1.10.0
 azure-identity==1.14.0
-azureml-evaluate-mlflow==0.0.26
+azureml-evaluate-mlflow==0.0.27
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99

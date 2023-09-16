@@ -4,15 +4,15 @@
 
 **Description**: Environment used by framework selector component for automl image workloads
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/2](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/3](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:3
 
 ## Docker build context
 
@@ -20,7 +20,7 @@
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1
+FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1.v1
 
 RUN apt-get -y update
 
@@ -36,8 +36,8 @@ ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 ### requirements.txt
 
 ```txt
-azureml-acft-common-components==0.0.26
-azure-ai-ml>=1.4.0
+azureml-acft-common-components==0.0.27
+azure-ai-ml==1.9.0
 mldesigner
 mlflow
 azureml-mlflow

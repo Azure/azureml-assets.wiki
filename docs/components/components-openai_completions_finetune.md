@@ -6,9 +6,9 @@
 
 **Description**: Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
-**Version**: 0.2.0
+**Version**: 0.2.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.0](https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.1](https://ml.azure.com/registries/azureml/components/openai_completions_finetune/version/0.2.1)
 
 ## Inputs 
 

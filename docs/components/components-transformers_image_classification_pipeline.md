@@ -6,27 +6,29 @@
 
 **Description**: Pipeline component for image classification using HuggingFace transformers models.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.7](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.8](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.8)
 
 ## Inputs 
 
 | Name                       | Description                                                                                                                       | Type    | Default | Optional | Enum |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| compute_model_import       | Compute to be used for model_selector eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.                             | string  |         | False    |      |
+| compute_model_import       | Compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.                               | string  |         | False    |      |
 | compute_finetune           | Compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.                                   | string  |         | False    |      |
 | instance_count             | Number of nodes to be used for finetuning (used for distributed training)                                                         | integer | 1       | True     |      |
 | process_count_per_instance | Number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune | integer | 1       | True     |      |
+| compute_model_evaluation   | Compute to be used for model evaluation eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'                            | string  |         | True     |      |
 
 Model Selector Component Model family
 
-| Name          | Description                                                                                                                                                                                                                                                                                                                                                                                                                          | Type         | Default          | Optional | Enum                 |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ---------------- | -------- | -------------------- |
-| model_family  | Which framework the model belongs to.                                                                                                                                                                                                                                                                                                                                                                                                | string       | HuggingFaceImage | True     | ['HuggingFaceImage'] |
-| model_name    | Please select models from AzureML Model Assets for all supported models. For HuggingFace models, which are not supported in AuzreML model registry, input HuggingFace model_name here. The Model will be downloaded from HuggingFace hub using this model_name and are subject to third party license terms available on the HuggingFace model details page. It is the user responsibility to comply with the model's license terms. | string       |                  | True     |                      |
-| pytorch_model | Pytorch Model registered in AzureML Asset.                                                                                                                                                                                                                                                                                                                                                                                           | custom_model |                  | True     |                      |
-| mlflow_model  | Mlflow Model registered in AzureML Asset.                                                                                                                                                                                                                                                                                                                                                                                            | mlflow_model |                  | True     |                      |
+| Name                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                          | Type         | Default          | Optional | Enum                 |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ---------------- | -------- | -------------------- |
+| model_family         | Which framework the model belongs to.                                                                                                                                                                                                                                                                                                                                                                                                | string       | HuggingFaceImage | True     | ['HuggingFaceImage'] |
+| model_name           | Please select models from AzureML Model Assets for all supported models. For HuggingFace models, which are not supported in AuzreML model registry, input HuggingFace model_name here. The Model will be downloaded from HuggingFace hub using this model_name and are subject to third party license terms available on the HuggingFace model details page. It is the user responsibility to comply with the model's license terms. | string       |                  | True     |                      |
+| pytorch_model        | Pytorch Model registered in AzureML Asset.                                                                                                                                                                                                                                                                                                                                                                                           | custom_model |                  | True     |                      |
+| mlflow_model         | Mlflow Model registered in AzureML Asset.                                                                                                                                                                                                                                                                                                                                                                                            | mlflow_model |                  | True     |                      |
+| download_from_source | Download model directly from HuggingFace instead of system registry                                                                                                                                                                                                                                                                                                                                                                  | boolean      | False            | True     |                      |
 
 Finetuning Component component input: training mltable
 
@@ -58,16 +60,16 @@ Augmentation parameters
 
 Deepspeed Parameters
 
-| Name            | Description                                         | Type    | Default | Optional | Enum |
-| --------------- | --------------------------------------------------- | ------- | ------- | -------- | ---- |
-| apply_deepspeed | If set to true, will enable deepspeed for training. | boolean | False   | True     |      |
+| Name            | Description                                                                                                                                | Type    | Default | Optional | Enum |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------- | -------- | ---- |
+| apply_deepspeed | If set to true, will enable deepspeed for training. If left empty, will be chosen automatically based on the task type and model selected. | boolean |         | True     |      |
 
 optional component input: deepspeed config
 
-| Name             | Description                                        | Type     | Default | Optional | Enum |
-| ---------------- | -------------------------------------------------- | -------- | ------- | -------- | ---- |
-| deepspeed_config | Deepspeed config to be used for finetuning.        | uri_file |         | True     |      |
-| apply_ort        | If set to true, will use the ONNXRunTime training. | boolean  | False   | True     |      |
+| Name             | Description                                                                                                                               | Type     | Default | Optional | Enum |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| deepspeed_config | Deepspeed config to be used for finetuning.                                                                                               | uri_file |         | True     |      |
+| apply_ort        | If set to true, will use the ONNXRunTime training. If left empty, will be chosen automatically based on the task type and model selected. | boolean  |         | True     |      |
 
 Training parameters
 
@@ -171,6 +173,17 @@ save mlflow model
 | -------------------- | -------------------------------------------- | ------- | ------- | -------- | ---- |
 | save_as_mlflow_model | Save as mlflow model with pyfunc as flavour. | boolean | True    | True     |      |
 
+Model prediction Component component input: test mltable
+
+| Name                     | Description                                                                                                                                                  | Type     | Default   | Optional | Enum |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --------- | -------- | ---- |
+| test_data                | Path to the mltable of the test dataset.                                                                                                                     | mltable  |           | False    |      |
+| test_batch_size          | Test batch size.                                                                                                                                             | integer  | 4         | True     |      |
+| label_column_name        | Label column name in provided test dataset, for example "label".                                                                                             | string   | label     | True     |      |
+| input_column_names       | Input column names in provided test dataset, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image_url | True     |      |
+| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                 | uri_file |           | True     |      |
+| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                             | string   |           | True     |      |
+
 ## Outputs 
 
 ########################### Finetuning Component ########################### #
@@ -179,3 +192,9 @@ save mlflow model
 | -------------------- | ------------------------------------------------------ | ------------ |
 | mlflow_model_folder  | Output dir to save the finetune model as mlflow model. | mlflow_model |
 | pytorch_model_folder | Output dir to save the finetune model as torch model.  | custom_model |
+
+Compute metrics Component
+
+| Name              | Description                  | Type       |
+| ----------------- | ---------------------------- | ---------- |
+| evaluation_result | Test Data Evaluation Results | uri_folder |
