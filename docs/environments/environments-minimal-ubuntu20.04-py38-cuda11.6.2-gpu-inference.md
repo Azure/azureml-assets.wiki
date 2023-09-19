@@ -4,22 +4,22 @@
 
 **Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/15](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/16](https://ml.azure.com/registries/azureml/environments/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference:15
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-ubuntu20.04-py38-cuda11.6.2-gpu-inference:16
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-gpu-2004:20230914.v1
+FROM mcr.microsoft.com/azureml/inference-base-gpu-2004:20230918.v1
 
 WORKDIR /
 

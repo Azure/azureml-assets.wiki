@@ -6,13 +6,13 @@
 
 **Description**: Single job pipeline to import data from Github, chunk, and create FAISS embeddings index
 
-**Version**: 0.0.33
+**Version**: 0.0.34
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_faiss_qa_only/version/0.0.33](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_faiss_qa_only/version/0.0.33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_faiss_qa_only/version/0.0.34](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_faiss_qa_only/version/0.0.34)
 
 ## Inputs 
 

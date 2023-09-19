@@ -52,7 +52,7 @@ RUN pip install -r requirements.txt --no-cache-dir
 
 ```txt
 olive-ai==0.2.1
-onnxruntime-gpu==1.15.0
+onnxruntime-gpu==1.15.1
 pydantic==1.10.10
 azureml.core==1.53.0
 pandas==2.1.0

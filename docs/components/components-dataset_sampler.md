@@ -22,9 +22,9 @@
 
 ## Outputs 
 
-| Name           | Description                   | Type       |
-| -------------- | ----------------------------- | ---------- |
-| output_dataset | Path to the output directory. | uri_folder |
+| Name           | Description              | Type     |
+| -------------- | ------------------------ | -------- |
+| output_dataset | Path to the output file. | uri_file |
 
 ### Environment
 

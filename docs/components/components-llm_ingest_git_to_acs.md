@@ -6,13 +6,13 @@
 
 **Description**: Single job pipeline to import data from Github, chunk, and create embeddings index
 
-**Version**: 0.0.45
+**Version**: 0.0.46
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.45](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.45)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.46](https://ml.azure.com/registries/azureml/components/llm_ingest_git_to_acs/version/0.0.46)
 
 ## Inputs 
 

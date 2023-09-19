@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/18](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/19](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:18
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:19
 
 ## Docker build context
 
@@ -51,6 +51,7 @@ RUN pip install -r extra_requirements.txt
 
 # fix for https://portal.microsofticm.com/imp/v3/incidents/incident/418102604/summary
 RUN pip install cryptography==41.0.3
+RUN pip install langchain==0.0.236
 
 RUN set -eux; \
     apt-get update; \
