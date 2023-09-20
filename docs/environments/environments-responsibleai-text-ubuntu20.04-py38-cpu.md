@@ -4,22 +4,22 @@
 
 **Description**: AzureML Responsible AI Text environment.
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/29](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/30](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:29
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:30
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230919.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai-text
 
@@ -38,11 +38,15 @@ RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 # Install main azureml packages
 RUN pip install 'azureml-core==1.53.0' \
                 'azureml-mlflow==1.53.0' \
-                'azureml-rai-utils==0.0.5'
+                'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-dataset-runtime==1.53.0' \
                 'azureml-telemetry==1.53.0' \
                 'Werkzeug==2.2.3'
+
+# Install huggingface evaluate package from source
+# see issue https://github.com/huggingface/datasets/issues/6182
+RUN pip install git+https://github.com/huggingface/evaluate.git
 
 RUN pip freeze
 
@@ -77,11 +81,11 @@ dependencies:
     - mlflow
     - markupsafe<2.1.0
     - itsdangerous==2.0.1
-    - responsibleai-text==0.2.0
+    - responsibleai-text[qa]==0.2.1
     - click<8.0.0
     - mltable==1.4.1
     - transformers>=4.17.0
-    - ml-wrappers~=0.5.1
+    - ml-wrappers~=0.5.2
     - nlp-feature-extractors==0.1.0
     - datasets
     - typing-extensions<4.6.1

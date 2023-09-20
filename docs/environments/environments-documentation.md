@@ -14,6 +14,8 @@
 
 - [Labeling](environments-Labeling-documentation)
 
+- [Model monitoring](environments-Model-monitoring-documentation)
+
 - [Models](environments-Models-documentation)
 
 - [Olive](environments-Olive-documentation)
@@ -89,7 +91,7 @@
 - [foundation-model-inference](environments-foundation-model-inference)
 
 
-  > Environment used for deploying model to use Huggingface text-generation for inference
+  > Environment used for deploying model to use DS-MII for inference
 
 - [lightgbm-3.3](environments-lightgbm-3.3)
 
@@ -145,6 +147,16 @@
 
 
   > Environment used by Model Management components
+
+- [model-monitor-spark-standalone](environments-model-monitor-spark-standalone)
+
+
+  > Spark environment for running model monitor jobs on AzureML compute clusters.
+
+- [model-monitor-spark-standalone-feature-attribution](environments-model-monitor-spark-standalone-feature-attribution)
+
+
+  > Spark environment for running model monitor feature attribution jobs on AzureML compute clusters.
 
 - [olive-optimizer](environments-olive-optimizer)
 

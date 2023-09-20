@@ -4,6 +4,11 @@
 
 ***
 
+- [benchmark_result_aggregator](components-benchmark_result_aggregator)
+
+
+  > Aggregate quality metrics, performance metrics and all of the metadata from the pipeline. Also add them to the root run.
+
 - [compute_performance_metrics](components-compute_performance_metrics)
 
 

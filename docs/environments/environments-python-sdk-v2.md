@@ -4,22 +4,22 @@
 
 **Description**: Environment containing Azure SDK for Python v2
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/8](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/9](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:8
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:9
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230919.v1
 
 RUN apt-get update -y && apt-get install openssh-server openssh-client curl -y
 
@@ -51,13 +51,13 @@ dependencies:
   - python=3.8
   - pip=21.2.4
   - pip:
-    - azure-ai-ml==1.10.0
+    - azure-ai-ml==1.10.1
     - azure-identity==1.14.0
     # v1 package for fetching run details
     - azureml-core==1.53.0
     # v1 package for logging and telemetry. Switch to using application-insights and implementing custom logging
     - azureml-telemetry==1.53.0
-    - cryptography==41.0.3
+    - cryptography==41.0.4
     - certifi==2023.7.22
 
 ```

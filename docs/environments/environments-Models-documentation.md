@@ -7,7 +7,7 @@
 - [foundation-model-inference](environments-foundation-model-inference)
 
 
-  > Environment used for deploying model to use Huggingface text-generation for inference
+  > Environment used for deploying model to use DS-MII for inference
 
 - [model-evaluation](environments-model-evaluation)
 

@@ -4,22 +4,22 @@
 
 **Description**: AzureML Responsible AI Vision environment.
 
-**Version**: 32
+**Version**: 33
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/32](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/33](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/33)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:32
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:33
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230919.v1
 # Install OpenCV native dependencies
 RUN apt-get update
 RUN apt-get install -y python3-opencv
@@ -42,20 +42,19 @@ RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0'
 # Install azureml packages
 RUN pip install 'azureml-core==1.53.0' \
                 'azureml-mlflow==1.53.0' \
-                'azureml-rai-utils==0.0.5'
+                'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-dataset-runtime==1.53.0' \
                 'azureml-automl-dnn-vision==1.53.0'
 
-RUN pip install 'shap==0.40.0' \
-                'interpret-community==0.29.0' \
+RUN pip install 'shap==0.41.0' \
+                'interpret-community==0.30.0' \
                 'Pillow>=9.1.0' \
                 'Werkzeug==2.2.3' \
                 'setuptools>=65.5.1' \
                 'numpy==1.22.0' \
                 'scipy==1.10.0' \
-                'statsmodels==0.14.0' \
-                'torch==1.13.1'
+                'statsmodels==0.14.0'
 
 RUN pip freeze
 
@@ -95,7 +94,7 @@ dependencies:
     - itsdangerous==2.0.1
     - vision_explanation_methods
     - ml_wrappers
-    - responsibleai-vision==0.3.0
+    - responsibleai-vision==0.3.1
     - opencv-python==4.3.0.36
     - click<8.0.0
     - mltable==1.4.1

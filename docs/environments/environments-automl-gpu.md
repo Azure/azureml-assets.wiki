@@ -15,7 +15,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.1-cudnn8-ubuntu20.04:20230907.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.1-cudnn8-ubuntu20.04:20230919.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/automl
 # Prepend path to AzureML conda environment
@@ -79,7 +79,7 @@ dependencies:
   - azureml-dataset-runtime==1.53.0
   - azureml-contrib-dataset==1.53.0
   - azureml-train-automl==1.53.0
-  - azureml-contrib-automl-dnn-forecasting==1.53.0.post1
+  - azureml-contrib-automl-dnn-forecasting==1.53.0.post2
   - https://aka.ms/automl-resources/packages/en_core_web_sm-2.1.0.tar.gz
   - spacy==2.1.8
   - fbprophet==0.7.1
