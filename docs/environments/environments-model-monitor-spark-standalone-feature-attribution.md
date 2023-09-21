@@ -4,11 +4,11 @@
 
 **Description**: Spark environment for running model monitor feature attribution jobs on AzureML compute clusters.
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-monitor-spark-standalone-feature-attribution/version/1](https://ml.azure.com/registries/azureml/environments/model-monitor-spark-standalone-feature-attribution/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-monitor-spark-standalone-feature-attribution/version/2](https://ml.azure.com/registries/azureml/environments/model-monitor-spark-standalone-feature-attribution/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-monitor-spark-standalone-feature-attribution:1
+**Docker image**: mcr.microsoft.com/azureml/curated/model-monitor-spark-standalone-feature-attribution:2
 
 ## Docker build context
 
