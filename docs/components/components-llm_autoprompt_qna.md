@@ -6,13 +6,13 @@
 
 **Description**: A command component for Zero/Few Shot Learning with GPT based models for Question Answering tasks.
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_autoprompt_qna/version/0.0.21](https://ml.azure.com/registries/azureml/components/llm_autoprompt_qna/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_autoprompt_qna/version/0.0.22](https://ml.azure.com/registries/azureml/components/llm_autoprompt_qna/version/0.0.22)
 
 ## Inputs 
 

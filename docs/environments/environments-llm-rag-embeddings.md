@@ -4,22 +4,22 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 16
+**Version**: 17
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/16](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/17](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/17)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:16
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:17
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230907.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230919.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag-embeddings
@@ -65,8 +65,8 @@ RUN set -eux; \
     arch="$(dpkg --print-architecture)"; \
     case "$arch" in \
         'amd64') \
-            downloadUrl='https://download.java.net/java/early_access/jdk21/34/GPL/openjdk-21-ea+34_linux-x64_bin.tar.gz'; \
-			downloadSha256='d16356385a726320077563c6180f2eabf72ded64b5695f24f3e7a2d3980b1f11'; \
+            downloadUrl='https://download.java.net/java/GA/jdk21/fd2272bbf8e04c3dbaee13770090416c/35/GPL/openjdk-21_linux-x64_bin.tar.gz'; \
+			downloadSha256='a30c454a9bef8f46d5f1bf3122830014a8fbe7ac03b5f8729bc3add4b92a1d0a'; \
             ;; \
         *) echo >&2 "error: unsupported architecture: '$arch'"; exit 1 ;; \
     esac; \
@@ -145,9 +145,9 @@ dependencies:
 - python=3.8
 - pip=21.3.1
 - pip:
-  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]==0.1.24.2
+  - azureml-rag[faiss,cognitive_search,document_parsing,data_generation]==0.2.2
   - langchain==0.0.236
-  - azure-search-documents==11.4.0b6
+  - azure-search-documents==11.4.0b8
   - psutil~=5.8.0
   - pandas~=1.1.5
   - GitPython>=3.1
