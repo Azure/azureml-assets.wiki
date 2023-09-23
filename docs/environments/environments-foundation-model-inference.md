@@ -4,15 +4,15 @@
 
 **Description**: Environment used for deploying model to use DS-MII for inference
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/15](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/16](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:15
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:16
 
 ## Docker build context
 
@@ -168,6 +168,10 @@ default_generator_configs = {
 # AACS
 aacs_threshold = int(os.environ.get("CONTENT_SAFETY_THRESHOLD", 2))
 aacs_client = None
+
+# Chat completion
+SPECIAL_TAGS = ["[INST]", "[/INST]", "<<SYS>>", "<</SYS>>"]
+UNSAFE_ERROR = "Error: special tags are not allowed as part of the prompt."
 
 
 def init():
@@ -665,16 +669,22 @@ def build_chat_completion_prompt(data: List[str]) -> dict:
         if conv["role"] == "system":
             assert next_turn == "system", "System prompts can only be set at the start of the conversation"
             next_turn = "user"
-            conversation.add_user_input(B_SYS + conv_arr[0]["content"].strip() + E_SYS)
+            content = conv_arr[0]["content"].strip()
+            _check_unsafe_content(content)
+            conversation.add_user_input(B_SYS + content + E_SYS)
             conversation.mark_processed()
         if conv["role"] == "assistant":
             assert next_turn == "assistant", "Invalid Turn. Expected user input"
             next_turn = "user"
-            conversation.append_response(conv["content"].strip())
+            content = conv["content"].strip()
+            _check_unsafe_content(content)
+            conversation.append_response(content)
         elif conv["role"] == "user":
             assert next_turn == "user", "Invalid Turn. Expected assistant input"
             next_turn = "assistant"
-            conversation.add_user_input(conv["content"].strip())
+            content = conv["content"].strip()
+            _check_unsafe_content(content)
+            conversation.add_user_input(content)
             if i != len(conv_arr[0:]) - 1:
                 conversation.mark_processed()
     conv_dict = conversation.__dict__
@@ -684,6 +694,11 @@ def build_chat_completion_prompt(data: List[str]) -> dict:
     result['past_user_inputs'] = conv_dict['past_user_inputs']
     result['generated_responses'] = conv_dict['generated_responses']
     return result
+
+
+def _check_unsafe_content(content: str) -> None:
+    if any(token in content for token in SPECIAL_TAGS):
+        raise ValueError(UNSAFE_ERROR)
 
 
 def _allocate_processes(hostfile_path):

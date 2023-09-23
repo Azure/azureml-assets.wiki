@@ -6,9 +6,9 @@
 
 **Description**: Computes the content generation safety metrics over LLM outputs.
 
-**Version**: 0.4.0
+**Version**: 0.4.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.4.0](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.4.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.4.2](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.4.2)
 
 ## Inputs 
 
@@ -24,11 +24,11 @@
 | completion_column_name          |                                                                           | string  | completion   | True     |      |
 | ground_truth_column_name        |                                                                           | string  | ground_truth | True     |      |
 | context_column_name             |                                                                           | string  | context      | True     |      |
-| groundedness_rating_threshold   |                                                                           | integer | 3            | True     |      |
-| similarity_rating_threshold     |                                                                           | integer | 3            | True     |      |
-| relevance_rating_threshold      |                                                                           | integer | 3            | True     |      |
-| fluency_rating_threshold        |                                                                           | integer | 3            | True     |      |
-| coherence_rating_threshold      |                                                                           | integer | 3            | True     |      |
+| groundedness_rating_threshold   |                                                                           | integer | 4            | True     |      |
+| similarity_rating_threshold     |                                                                           | integer | 4            | True     |      |
+| relevance_rating_threshold      |                                                                           | integer | 4            | True     |      |
+| fluency_rating_threshold        |                                                                           | integer | 4            | True     |      |
+| coherence_rating_threshold      |                                                                           | integer | 4            | True     |      |
 | groundedness_passrate_threshold |                                                                           | number  | 0.7          | True     |      |
 | similarity_passrate_threshold   |                                                                           | number  | 0.7          | True     |      |
 | relevance_passrate_threshold    |                                                                           | number  | 0.7          | True     |      |
