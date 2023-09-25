@@ -14,7 +14,17 @@
 
   > 
 
+- [llm_dbcopilot_deploy_endpoint](components-llm_dbcopilot_deploy_endpoint)
+
+
+  > 
+
 - [llm_dbcopilot_grounding](components-llm_dbcopilot_grounding)
+
+
+  > 
+
+- [llm_dbcopilot_grounding_ground_samples](components-llm_dbcopilot_grounding_ground_samples)
 
 
   > 
@@ -58,6 +68,16 @@
 
 
   > Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
+
+- [llm_ingest_dbcopilot_acs_e2e](components-llm_ingest_dbcopilot_acs_e2e)
+
+
+  > Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
+
+- [llm_ingest_dbcopilot_faiss_e2e](components-llm_ingest_dbcopilot_faiss_e2e)
+
+
+  > Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
 
 - [llm_ingest_existing_acs](components-llm_ingest_existing_acs)
 
