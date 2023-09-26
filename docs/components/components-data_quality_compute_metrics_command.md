@@ -6,9 +6,9 @@
 
 **Description**: Compute data quality metrics leveraged by the data quality monitor.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics_command/version/0.0.1](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics_command/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics_command/version/0.0.2](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics_command/version/0.0.2)
 
 ## Inputs 
 
@@ -25,3 +25,7 @@
 | Name           | Description | Type    |
 | -------------- | ----------- | ------- |
 | signal_metrics |             | mltable |
+
+### Environment
+
+azureml:model_monitor_spark_standalone:2

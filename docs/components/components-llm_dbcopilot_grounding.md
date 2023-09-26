@@ -6,13 +6,13 @@
 
 **Description**:
 
-**Version**: 0.0.25
+**Version**: 0.0.26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.25](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.26](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.26)
 
 ## Inputs 
 

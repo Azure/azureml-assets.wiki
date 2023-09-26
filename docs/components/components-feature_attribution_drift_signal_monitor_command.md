@@ -6,9 +6,9 @@
 
 **Description**: Computes the feature attribution between a baseline and production data assets.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_attribution_drift_signal_monitor_command/version/0.0.1](https://ml.azure.com/registries/azureml/components/feature_attribution_drift_signal_monitor_command/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_attribution_drift_signal_monitor_command/version/0.0.2](https://ml.azure.com/registries/azureml/components/feature_attribution_drift_signal_monitor_command/version/0.0.2)
 
 ## Inputs 
 
