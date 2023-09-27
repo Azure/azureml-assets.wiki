@@ -31,11 +31,12 @@ Model Import parameters (See [docs](https://aka.ms/azureml/components/token_clas
 
 Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more)
 
-| Name       | Description                                                                                              | Type    | Default | Optional | Enum |
-| ---------- | -------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| token_key  | Key for tokens in each example line. Special characters like \ and ' are invalid in the parameter value. | string  |         | False    |      |
-| tag_key    | Key for tags in each example line. Special characters like \ and ' are invalid in the parameter value.   | string  |         | False    |      |
-| batch_size | Number of examples to batch before calling the tokenization function                                     | integer | 1000    | True     |      |
+| Name       | Description                                                                                              | Type    | Default                | Optional | Enum                       |
+| ---------- | -------------------------------------------------------------------------------------------------------- | ------- | ---------------------- | -------- | -------------------------- |
+| task_name  | NamedEntityRecognition task type                                                                         | string  | NamedEntityRecognition | False    | ['NamedEntityRecognition'] |
+| token_key  | Key for tokens in each example line. Special characters like \ and ' are invalid in the parameter value. | string  |                        | False    |                            |
+| tag_key    | Key for tags in each example line. Special characters like \ and ' are invalid in the parameter value.   | string  |                        | False    |                            |
+| batch_size | Number of examples to batch before calling the tokenization function                                     | integer | 1000                   | True     |                            |
 
 pad_to_max_length: type: string enum: - "true" - "false" default: "false" optional: true description: If set to True, the returned sequences will be padded according to the model's padding side and padding index, up to their `max_seq_length`. If no `max_seq_length` is specified, the padding is done up to the model's max length.
 

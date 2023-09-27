@@ -22,9 +22,9 @@
 
 ## Outputs 
 
-| Name           | Description              | Type     |
-| -------------- | ------------------------ | -------- |
-| output_dataset | Path to the output file. | uri_file |
+| Name           | Description                                                     | Type     |
+| -------------- | --------------------------------------------------------------- | -------- |
+| output_dataset | Path to the jsonl file where the sampled dataset will be saved. | uri_file |
 
 ### Environment
 

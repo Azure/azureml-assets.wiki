@@ -22,14 +22,14 @@ USER root:root
 # Install Java
 RUN mkdir -p /usr/share/man/man1
 RUN apt-get update -y && \
-    apt-get install -y openjdk-8-jdk libfuse-dev
+    apt-get install -y openjdk-8-jre libfuse-dev
 ENV JAVA_HOME='/usr/lib/jvm/java-8-openjdk-amd64'
 
 # Install Apache Spark
-RUN wget -q https://archive.apache.org/dist/spark/spark-3.4.1/spark-3.4.1-bin-hadoop3.tgz && \
-   tar xzf spark-3.4.1-bin-hadoop3.tgz -C /opt && \
-   mv /opt/spark-3.4.1-bin-hadoop3 /opt/spark && \
-   rm spark-3.4.1-bin-hadoop3.tgz
+RUN wget -q https://archive.apache.org/dist/spark/spark-3.5.0/spark-3.5.0-bin-hadoop3.tgz && \
+   tar xzf spark-3.5.0-bin-hadoop3.tgz -C /opt && \
+   mv /opt/spark-3.5.0-bin-hadoop3 /opt/spark && \
+   rm spark-3.5.0-bin-hadoop3.tgz
 ENV SPARK_HOME=/opt/spark
 ENV PYSPARK_PYTHON=python
 ENV PYTHONPATH=$PYTHONPATH:$SPARK_HOME/python
@@ -69,12 +69,13 @@ fi
 ### requirements.txt
 
 ```txt
-azureml-dataprep~=4.10.0
-azureml-fsspec
-azureml-mlflow~=1.49.0
+azureml-dataprep>=4.12.2
+azureml-fsspec>=1.2.0
+azureml-mlflow>=1.49.0
+cryptography>=41.0.4
 fsspec~=2023.4.0
-mltable~=1.3.0
-numpy~=1.21.0
+mltable>=1.4.1
+numpy~=1.22.0
 pandas~=1.4.3
 py4j~=0.10.9.7
 scipy~=1.10.0
