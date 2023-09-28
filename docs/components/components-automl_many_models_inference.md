@@ -6,9 +6,9 @@
 
 **Description**: Inference components for AutoML many model.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_inference/version/0.0.1](https://ml.azure.com/registries/azureml/components/automl_many_models_inference/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_inference/version/0.0.2](https://ml.azure.com/registries/azureml/components/automl_many_models_inference/version/0.0.2)
 
 ## Inputs 
 

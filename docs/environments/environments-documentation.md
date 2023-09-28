@@ -14,8 +14,6 @@
 
 - [Labeling](environments-Labeling-documentation)
 
-- [Model monitoring](environments-Model-monitoring-documentation)
-
 - [Models](environments-Models-documentation)
 
 - [Olive](environments-Olive-documentation)
@@ -152,16 +150,6 @@
 
 
   > Environment used by Model Management components
-
-- [model-monitor-spark-standalone](environments-model-monitor-spark-standalone)
-
-
-  > Spark environment for running model monitor jobs on AzureML compute clusters.
-
-- [model-monitor-spark-standalone-feature-attribution](environments-model-monitor-spark-standalone-feature-attribution)
-
-
-  > Spark environment for running model monitor feature attribution jobs on AzureML compute clusters.
 
 - [olive-optimizer](environments-olive-optimizer)
 

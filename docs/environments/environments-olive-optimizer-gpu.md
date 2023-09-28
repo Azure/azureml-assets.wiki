@@ -59,5 +59,5 @@ pandas==2.1.1
 plotly==5.17.0
 psutil==5.9.5
 datasets==2.14.5
-transformers==4.33.2
+transformers==4.33.3
 ```
