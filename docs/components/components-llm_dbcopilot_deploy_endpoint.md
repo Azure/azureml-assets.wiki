@@ -6,13 +6,13 @@
 
 **Description**:
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ### Tags 
 
 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.3](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.4](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.4)
 
 ## Inputs 
 

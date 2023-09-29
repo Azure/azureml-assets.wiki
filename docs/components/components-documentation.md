@@ -266,6 +266,11 @@
 
   > Downloads the dataset onto blob store.
 
+- [dataset_preprocessor](components-dataset_preprocessor)
+
+
+  > Dataset Preprocessor
+
 - [dataset_sampler](components-dataset_sampler)
 
 
@@ -390,6 +395,11 @@
 
 
   > Import a model into a workspace or a registry
+
+- [inference_postprocessor](components-inference_postprocessor)
+
+
+  > Inference Postprocessor
 
 - [llm_autoprompt_qna](components-llm_autoprompt_qna)
 

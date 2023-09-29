@@ -4,15 +4,15 @@
 
 **Description**: Environment used for deploying model to use DS-MII for inference
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/17](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/18](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:17
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:18
 
 ## Docker build context
 
@@ -774,7 +774,7 @@ logger.info(f"MII configs: {configs}")
 
 ```txt
 deepspeed~=0.10.0
-deepspeed-mii~=0.0.6
+deepspeed-mii==0.0.6
 aiolimiter~=1.1.0
 torch~=2.0.1
 protobuf~=4.24.0
@@ -793,4 +793,5 @@ cryptography~=41.0.3
 certifi==2023.07.22
 requests~=2.31.0
 aiohttp~=3.8.5
+
 ```

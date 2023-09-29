@@ -34,6 +34,11 @@
 
   > Downloads the dataset onto blob store.
 
+- [dataset_preprocessor](components-dataset_preprocessor)
+
+
+  > Dataset Preprocessor
+
 - [dataset_sampler](components-dataset_sampler)
 
 
@@ -43,3 +48,8 @@
 
 
   > Components for batch endpoint inference
+
+- [inference_postprocessor](components-inference_postprocessor)
+
+
+  > Inference Postprocessor

@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/17](https://ml.azure.com/registries/azureml/environments/llm-rag/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/18](https://ml.azure.com/registries/azureml/environments/llm-rag/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:17
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:18
 
 ## Docker build context
 
@@ -48,7 +48,7 @@ dependencies:
 - pip=21.3.1
 - scikit-learn==0.24.2
 - pip:
-  - azureml-rag[cognitive_search,data_generation]==0.2.2
+  - azureml-rag[cognitive_search,data_generation]==0.2.6
   - azure-search-documents==11.4.0b8
   - langchain==0.0.236
   - tiktoken~=0.3.0

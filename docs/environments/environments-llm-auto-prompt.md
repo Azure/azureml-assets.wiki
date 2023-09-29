@@ -4,15 +4,15 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/13](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/14](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:13
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:14
 
 ## Docker build context
 
@@ -50,7 +50,7 @@ dependencies:
 - python=3.8
 - pip=21.2.4
 - pip:
-  - azureml-rag[cognitive_search,data_generation]==0.2.2
+  - azureml-rag[cognitive_search,data_generation]==0.2.6
   - matplotlib>=3.3,<3.4
   - psutil>=5.8,<5.9
   - tqdm>=4.59,<4.60
