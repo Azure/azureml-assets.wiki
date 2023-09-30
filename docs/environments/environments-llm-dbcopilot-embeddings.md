@@ -4,15 +4,15 @@
 
 **Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/23](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/24](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/24)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:23
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:24
 
 ## Docker build context
 
@@ -50,7 +50,7 @@ COPY ./extra_requirements.txt ./
 RUN pip install -r extra_requirements.txt
 
 # fix for https://portal.microsofticm.com/imp/v3/incidents/incident/418102604/summary
-RUN pip install cryptography==41.0.3
+RUN pip install cryptography==41.0.4
 RUN pip install langchain==0.0.236
 
 RUN set -eux; \
@@ -165,12 +165,12 @@ dependencies:
   - python=3.8
   - pip=21.3.1
   - pip:
-      - azureml-rag[cognitive_search,data_generation]>=0.2.6
+      - azureml-rag[cognitive_search,data_generation]>=0.2.7
       - langchain==0.0.236
       - azureml-contrib-services
       - azure-identity==1.14.0
       - azureml-core==1.53.0
-      - azure-ai-ml~=1.4.0
+      - azure-ai-ml==1.10.1
       - azure-kusto-data==4.2.0
       - plotly~=5.13.1
       - recognizers-text-suite~=1.0.2a2

@@ -6,13 +6,13 @@
 
 **Description**: Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. For default AOAI, it attempts to create the deployments if not valid or present. This validation is done only if customer is using Azure Open AI models or creating an ACS index.
 
-**Version**: 0.0.31
+**Version**: 0.0.32
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.31](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.31)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.32](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.32)
 
 ## Inputs 
 

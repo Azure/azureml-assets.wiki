@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/18](https://ml.azure.com/registries/azureml/environments/llm-rag/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/19](https://ml.azure.com/registries/azureml/environments/llm-rag/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:18
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:19
 
 ## Docker build context
 
@@ -48,20 +48,20 @@ dependencies:
 - pip=21.3.1
 - scikit-learn==0.24.2
 - pip:
-  - azureml-rag[cognitive_search,data_generation]==0.2.6
+  - azureml-rag[cognitive_search,data_generation]>=0.2.7
   - azure-search-documents==11.4.0b8
   - langchain==0.0.236
   - tiktoken~=0.3.0
-  - azure-ai-ml~=1.4.0
+  - azure-ai-ml==1.10.1
   - azure-identity==1.12.0
   - azure-keyvault-secrets==4.6.0
   - azure-mgmt-cognitiveservices~=13.4.0
   - azureml-contrib-services
-  - azureml-core~=1.49
-  - azureml-dataprep~=4.10
+  - azureml-core==1.53.0
+  - azureml-dataprep==4.12.4
   - azureml-fsspec
   - azureml-inference-server-http==0.7.6
-  - azureml-mlflow~=1.49
+  - azureml-mlflow==1.53.0
   - beautifulsoup4~=4.11.2
   - datasets~=2.10.1
   - faiss-cpu~=1.7.3
@@ -82,5 +82,5 @@ dependencies:
   - sentence-transformers
   - sqlalchemy==1.4.46
   - tika~=2.6.0
-  - cryptography>=41.0.3
+  - cryptography>=41.0.4
 ```

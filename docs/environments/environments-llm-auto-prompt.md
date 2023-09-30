@@ -4,15 +4,15 @@
 
 **Description**: An environment for auto prompt components.
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/14](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/15](https://ml.azure.com/registries/azureml/environments/llm-auto-prompt/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:14
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-auto-prompt:15
 
 ## Docker build context
 
@@ -34,7 +34,7 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y
 
-RUN pip install azureml-metrics==0.0.21.post1
+RUN pip install azureml-metrics==0.0.25.post1
 
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
@@ -50,7 +50,7 @@ dependencies:
 - python=3.8
 - pip=21.2.4
 - pip:
-  - azureml-rag[cognitive_search,data_generation]==0.2.6
+  - azureml-rag[cognitive_search,data_generation]>=0.2.7
   - matplotlib>=3.3,<3.4
   - psutil>=5.8,<5.9
   - tqdm>=4.59,<4.60
@@ -67,11 +67,11 @@ dependencies:
   - transformers==4.30.0
   - torch~=1.11
   - openai~=0.27.4
-  - azure-ai-ml~=1.8.0
+  - azure-ai-ml==1.10.1
   - bert_score
   - seaborn
   - sentence-transformers
   - tenacity==8.2.2
-  - cryptography>=41.0.3
+  - cryptography>=41.0.4
   - tornado>=6.3.3
 ```
