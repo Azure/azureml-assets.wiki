@@ -8,7 +8,7 @@
 
 ### Tags 
 
-`Featured`  `Preview`  `evaluation_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `sku_to_num_replicas_map : ordereddict([('Standard_NC24s_v3', 2), ('Standard_ND40rs_v2', 8), ('Standard_ND96asr_v4', 8), ('Standard_ND96amsr_A100_v4', 8), ('Default', 1)])`  `license : custom`  `author : meta`  `disable-batch : true`  `task : chat-completion`  `inference_supported_envs : ['ds_mii']`  `SharedComputeCapacityEnabled` 
+`Featured`  `Preview`  `evaluation_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `sku_to_num_replicas_map : ordereddict([('Standard_NC24s_v3', 1), ('Standard_ND40rs_v2', 4), ('Standard_ND96asr_v4', 8), ('Standard_ND96amsr_A100_v4', 8), ('Default', 1)])`  `license : custom`  `author : meta`  `disable-batch : true`  `task : chat-completion`  `inference_supported_envs : ['ds_mii']`  `SharedComputeCapacityEnabled` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-13b-chat/version/11](https://ml.azure.com/registries/azureml/models/Llama-2-13b-chat/version/11)
 

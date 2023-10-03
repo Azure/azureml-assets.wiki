@@ -57,7 +57,6 @@ dependencies:
 - pyopenssl=23.2.0
 - psutil>=5.2.2,<6.0.0
 - GitPython=3.1.32
-- scipy~=1.7.0
 - tqdm
 - setuptools=65.5.1
 - wheel=0.38.1
@@ -70,14 +69,14 @@ dependencies:
   - azureml-telemetry==1.53.0
   - azureml-interpret==1.53.0
   - azureml-responsibleai==1.53.0
-  - azureml-automl-core==1.53.0
-  - azureml-automl-runtime==1.53.0.post1
+  - azureml-automl-core==1.53.1
+  - azureml-automl-runtime==1.53.1
   - azureml-train-automl-client==1.53.0
-  - azureml-train-automl-runtime==1.53.0
+  - azureml-train-automl-runtime==1.53.1
   - azureml-dataset-runtime==1.53.0
   - azureml-contrib-dataset==1.53.0
   - azureml-train-automl==1.53.0
-  - azureml-contrib-automl-dnn-forecasting==1.53.0.post2
+  - azureml-contrib-automl-dnn-forecasting==1.53.1
   - https://aka.ms/automl-resources/packages/en_core_web_sm-2.1.0.tar.gz
   - spacy==2.1.8
   - prophet==1.1.4
