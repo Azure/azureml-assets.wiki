@@ -96,11 +96,6 @@
 
   > An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-- [llm-auto-prompt](environments-llm-auto-prompt)
-
-
-  > An environment for auto prompt components.
-
 - [llm-dbcopilot-embeddings](environments-llm-dbcopilot-embeddings)
 
 

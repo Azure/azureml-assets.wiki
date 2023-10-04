@@ -4,22 +4,22 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/20](https://ml.azure.com/registries/azureml/environments/llm-rag/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/21](https://ml.azure.com/registries/azureml/environments/llm-rag/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:20
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:21
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20230919.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231002.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag
@@ -48,7 +48,7 @@ dependencies:
 - pip=21.3.1
 - scikit-learn==0.24.2
 - pip:
-  - azureml-rag[cognitive_search,data_generation]>=0.2.8
+  - azureml-rag[cognitive_search,data_generation]>=0.2.9
   - azure-search-documents==11.4.0b8
   - langchain==0.0.236
   - tiktoken~=0.3.0

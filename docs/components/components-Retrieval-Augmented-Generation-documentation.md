@@ -4,11 +4,6 @@
 
 ***
 
-- [llm_autoprompt_qna](components-llm_autoprompt_qna)
-
-
-  > A command component for Zero/Few Shot Learning with GPT based models for Question Answering tasks.
-
 - [llm_dbcopilot_create_promptflow](components-llm_dbcopilot_create_promptflow)
 
 
@@ -29,32 +24,12 @@
 
   > 
 
-- [llm_ingest_dataset_to_acs](components-llm_ingest_dataset_to_acs)
-
-
-  > Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
-
 - [llm_ingest_dataset_to_acs_basic](components-llm_ingest_dataset_to_acs_basic)
 
 
   > Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
 
-- [llm_ingest_dataset_to_acs_qa_only](components-llm_ingest_dataset_to_acs_qa_only)
-
-
-  > Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
-
-- [llm_ingest_dataset_to_faiss](components-llm_ingest_dataset_to_faiss)
-
-
-  > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
-
 - [llm_ingest_dataset_to_faiss_basic](components-llm_ingest_dataset_to_faiss_basic)
-
-
-  > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
-
-- [llm_ingest_dataset_to_faiss_qa_only](components-llm_ingest_dataset_to_faiss_qa_only)
 
 
   > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
@@ -78,51 +53,6 @@
 
 
   > Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
-
-- [llm_ingest_existing_acs](components-llm_ingest_existing_acs)
-
-
-  > Single job pipeline to import embedded data from ACS index, and create MlIndex, generate test/prompt data, and create PF
-
-- [llm_ingest_existing_acs_basic](components-llm_ingest_existing_acs_basic)
-
-
-  > Single job pipeline to import embedded data from ACS index, and create MlIndex, generate test/prompt data, and create PF
-
-- [llm_ingest_existing_acs_qa_only](components-llm_ingest_existing_acs_qa_only)
-
-
-  > Single job pipeline to import embedded data from ACS index, and create MlIndex, generate test/prompt data, and create PF
-
-- [llm_ingest_git_to_acs](components-llm_ingest_git_to_acs)
-
-
-  > Single job pipeline to import data from Github, chunk, and create embeddings index
-
-- [llm_ingest_git_to_acs_basic](components-llm_ingest_git_to_acs_basic)
-
-
-  > Single job pipeline to import data from Github, chunk, and create embeddings index
-
-- [llm_ingest_git_to_acs_qa_only](components-llm_ingest_git_to_acs_qa_only)
-
-
-  > Single job pipeline to import data from Github, chunk, and create embeddings index
-
-- [llm_ingest_git_to_faiss](components-llm_ingest_git_to_faiss)
-
-
-  > Single job pipeline to import data from Github, chunk, and create FAISS embeddings index
-
-- [llm_ingest_git_to_faiss_basic](components-llm_ingest_git_to_faiss_basic)
-
-
-  > Single job pipeline to import data from Github, chunk, and create FAISS embeddings index
-
-- [llm_ingest_git_to_faiss_qa_only](components-llm_ingest_git_to_faiss_qa_only)
-
-
-  > Single job pipeline to import data from Github, chunk, and create FAISS embeddings index
 
 - [llm_rag_crack_and_chunk](components-llm_rag_crack_and_chunk)
 
@@ -192,12 +122,6 @@ If `previous_embeddings` is supplied, input ch...
   > Generates a test dataset of questions and answers based on the input documents.
 
 A chunk of text is read from each input document and sent to the specified LLM with a prompt to create a question and answer based on that text. These question, answer, and context sets are saved as either a csv or j...
-
-- [llm_rag_register_autoprompt_data_asset](components-llm_rag_register_autoprompt_data_asset)
-
-
-  > Registers a QA data csv or json and supporting files as an AzureML data asset
-
 
 - [llm_rag_register_mlindex_asset](components-llm_rag_register_mlindex_asset)
 

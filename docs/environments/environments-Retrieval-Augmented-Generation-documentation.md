@@ -4,11 +4,6 @@
 
 ***
 
-- [llm-auto-prompt](environments-llm-auto-prompt)
-
-
-  > An environment for auto prompt components.
-
 - [llm-dbcopilot-embeddings](environments-llm-dbcopilot-embeddings)
 
 
