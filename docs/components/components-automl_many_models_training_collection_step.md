@@ -26,4 +26,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-gpu/versions/2
+azureml://registries/azureml/environments/automl-gpu/versions/3

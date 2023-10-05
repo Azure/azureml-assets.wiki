@@ -472,6 +472,18 @@ Inference type|Python sample (Notebook)|CLI with YAML
 |--|--|--|
 Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-materials/docs/media/deploy-to-aml-co...
 
+- [tiiuae-falcon-40b](models-tiiuae-falcon-40b)
+
+
+  > # Description
+Falcon-40B is a large language model (LLM) developed by the Technology Innovation Institute (TII) with 40 billion parameters. It is a causal decoder-only model trained on 1 trillion tokens from the RefinedWeb dataset, enhanced with curated corpora. Falcon-40B supports English, Germa...
+
+- [tiiuae-falcon-7b](models-tiiuae-falcon-7b)
+
+
+  > # Description
+Falcon-7B is a large language model with 7 billion parameters. It is a causal decoder-only model developed by TII and trained on 1,500 billion tokens of RefinedWeb dataset, which was enhanced with curated corpora. The model is available under the Apache 2.0 license. It outperforms c...
+
 - [vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco](models-vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco)
 
 

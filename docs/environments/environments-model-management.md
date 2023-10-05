@@ -50,9 +50,9 @@ RUN rm requirements.txt
 
 ```txt
 azure-core==1.29.4
-azure-ai-ml==1.10.1
+azure-ai-ml==1.11.0
 azure-identity==1.14.0
-azureml-evaluate-mlflow==0.0.27
+azureml-evaluate-mlflow==0.0.28
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99

@@ -4,15 +4,15 @@
 
 **Description**: An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/21](https://ml.azure.com/registries/azureml/environments/llm-rag/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/22](https://ml.azure.com/registries/azureml/environments/llm-rag/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:21
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:22
 
 ## Docker build context
 
@@ -52,7 +52,7 @@ dependencies:
   - azure-search-documents==11.4.0b8
   - langchain==0.0.236
   - tiktoken~=0.3.0
-  - azure-ai-ml==1.10.1
+  - azure-ai-ml==1.11.0
   - azure-identity==1.12.0
   - azure-keyvault-secrets==4.6.0
   - azure-mgmt-cognitiveservices~=13.4.0
