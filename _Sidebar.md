@@ -5,11 +5,13 @@
   - [Data](data-documentation)
   - [Environments](environments-documentation)
   - [Models](models-documentation)
+  - [Prompts](prompts-documentation)
 - Contributing
   - [[Assets]]
     - [[Components]]
     - [[Data]]
     - [[Environments]]
     - [[Models]]
+    - [[Prompts]]
   - [[Asset Naming Convention]]
   - [[Adding Test Job]]
