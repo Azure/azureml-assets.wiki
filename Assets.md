@@ -4,6 +4,7 @@ Examples of various asset types are located throughout this repository. Some spe
 - Data: TBD
 - [Environments](https://github.com/Azure/azureml-assets/tree/main/training/general/src/environments)
 - [Models](https://github.com/Azure/azureml-assets/tree/main/models/system)
+- Prompts: TBD
 
 ### Asset names
 Asset names matter! Please refer to the [[Asset naming convention]] for the details.
