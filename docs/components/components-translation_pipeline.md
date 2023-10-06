@@ -6,9 +6,9 @@
 
 **Description**: Pipeline component to finetune Hugging Face pretrained models for translation task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/translation_pipeline) to learn more.
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_pipeline/version/0.0.19](https://ml.azure.com/registries/azureml/components/translation_pipeline/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_pipeline/version/0.0.20](https://ml.azure.com/registries/azureml/components/translation_pipeline/version/0.0.20)
 
 ## Inputs 
 

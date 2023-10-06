@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202310.1
 
 WORKDIR /
 
@@ -52,14 +52,14 @@ RUN rm requirements.txt
 azure-core==1.29.4
 azure-ai-ml==1.11.0
 azure-identity==1.14.0
-azureml-evaluate-mlflow==0.0.28
+azureml-evaluate-mlflow==0.0.29
 ffmpeg-python==0.2.0
 langcodes==3.3.0
 sentencepiece==0.1.99
 accelerate==0.23.0
 wget==3.2
 applicationinsights==0.11.10
-azureml-automl-core==1.53.1
+azureml-automl-core==1.53.2
 azureml-telemetry==1.53.0
 cryptography==41.0.3
 scipy==1.10.0

@@ -36,7 +36,7 @@ ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 ### requirements.txt
 
 ```txt
-azureml-acft-common-components==0.0.28
+azureml-acft-common-components==0.0.29
 azure-ai-ml==1.9.0
 mldesigner
 mlflow

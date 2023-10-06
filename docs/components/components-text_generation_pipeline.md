@@ -6,9 +6,9 @@
 
 **Description**: Pipeline component for text generation
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.19](https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.20](https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.20)
 
 ## Inputs 
 

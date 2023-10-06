@@ -4,15 +4,15 @@
 
 **Description**: Environment used by Hugging Face NLP Finetune components
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/24](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/25](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:24
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:25
 
 ## Docker build context
 
@@ -20,7 +20,7 @@
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202309.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202310.1
 
 USER root
 
@@ -29,7 +29,8 @@ RUN pip install --upgrade pip
 
 COPY requirements.txt .
 
-RUN pip install "azureml-evaluate-mlflow==0.0.28"
+RUN pip install "azureml-metrics[all]==0.0.27" && \
+    pip install "azureml-evaluate-mlflow"
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 
@@ -38,9 +39,9 @@ RUN python -m nltk.downloader punkt
 ### requirements.txt
 
 ```txt
-azureml-acft-accelerator==0.0.28
-azureml_acft_common_components==0.0.28
-azureml-acft-contrib-hf-nlp==0.0.28
+azureml-acft-accelerator==0.0.29
+azureml_acft_common_components==0.0.29
+azureml-acft-contrib-hf-nlp==0.0.29
 mltable==1.5.0
 datasets==2.12.0
 mpi4py==3.1.4

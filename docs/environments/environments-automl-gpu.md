@@ -4,11 +4,11 @@
 
 **Description**: An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 3
+**Version**: 4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/3](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/4](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:3
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:4
 
 ## Docker build context
 
@@ -43,8 +43,8 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 ```yaml
 name: automl-gpu
 channels:
-- anaconda
 - conda-forge
+- anaconda
 dependencies:
 - python=3.8
 - pip=22.1.2
@@ -68,14 +68,14 @@ dependencies:
   - azureml-telemetry==1.53.0
   - azureml-interpret==1.53.0
   - azureml-responsibleai==1.53.0
-  - azureml-automl-core==1.53.1
-  - azureml-automl-runtime==1.53.1
-  - azureml-train-automl-client==1.53.0
-  - azureml-train-automl-runtime==1.53.1
+  - azureml-automl-core==1.53.2
+  - azureml-automl-runtime==1.53.2
+  - azureml-train-automl-client==1.53.2
+  - azureml-train-automl-runtime==1.53.2
   - azureml-dataset-runtime==1.53.0
   - azureml-contrib-dataset==1.53.0
   - azureml-train-automl==1.53.0
-  - azureml-contrib-automl-dnn-forecasting==1.53.1
+  - azureml-contrib-automl-dnn-forecasting==1.53.2
   - https://aka.ms/automl-resources/packages/en_core_web_sm-2.1.0.tar.gz
   - cryptography>=41.0.2
   - scipy==1.10.1

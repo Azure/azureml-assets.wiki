@@ -52,6 +52,12 @@ Code Llama is a collection of pretrained and fine-tuned generative text models r
   > # Description
 Falcon-40B is a large language model (LLM) developed by the Technology Innovation Institute (TII) with 40 billion parameters. It is a causal decoder-only model trained on 1 trillion tokens from the RefinedWeb dataset, enhanced with curated corpora. Falcon-40B supports English, Germa...
 
+- [tiiuae-falcon-40b-instruct](models-tiiuae-falcon-40b-instruct)
+
+
+  > # Description
+Falcon-40B-Instruct is a large language model with 40 billion parameters, developed by TII. It is a causal decoder-only model fine-tuned on a mixture of Baize data and is released under the Apache 2.0 license. This model is optimized for inference and features FlashAttention and mul...
+
 - [tiiuae-falcon-7b](models-tiiuae-falcon-7b)
 
 
