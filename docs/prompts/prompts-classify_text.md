@@ -11,5 +11,3 @@
 ### Tags 
 
 `modality : completion`  `task : classification` 
-
-**View in Studio**: [https://ml.azure.com/registries/azureml/prompts/classify_text/version/0.0.1](https://ml.azure.com/registries/azureml/prompts/classify_text/version/0.0.1)
