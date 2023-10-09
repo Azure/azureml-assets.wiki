@@ -12,4 +12,3 @@ Select asset documentation you are interested in
 * [Data](data-documentation)
 * [Environments](environments-documentation)
 * [Models](models-documentation)
-* [Prompts](prompts-documentation)
