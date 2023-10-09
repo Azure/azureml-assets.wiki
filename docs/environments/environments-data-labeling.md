@@ -46,27 +46,3 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q && \
     conda clean -a -y
 
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: data-labeling
-channels:
-- conda-forge
-- pytorch
-dependencies:
-- python=3.9
-- pip=21.3.1
-- pip:
-  - azureml-core==1.53.0
-  - azureml-contrib-dataset==1.53.0
-  - azureml-dataset-runtime[fuse,pandas]
-  - azureml-defaults==1.53.0
-  - azure-storage-blob==12.14.1
-  - Pillow==10.0.1
-  - pycairo==1.20.1
-  - pydicom==2.4.3
-  - python-rle==0.0.3
-  
-
-```

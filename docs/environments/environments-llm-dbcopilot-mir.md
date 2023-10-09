@@ -53,19 +53,3 @@ RUN pip install plotly~=5.13.1 azure-kusto-data==4.2.0 recognizers-text-suite~=1
 # For GUNICORN_CMD_ARGS, we need to set the timeout to be 0 so that the server will not timeout
 # ENV AML_CORS_ORIGINS="*"
 ```
-
-### extra_requirements.txt
-
-```txt
-## Install dbcopilot
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilot
-dbcopilot==0.4.20230809.3
---extra-index-url https://azuremlsdktestpypi.azureedge.net/dbcopilottool
-db_copilot_tool==0.1.8
-## Install promptflow
---extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
-promptflow-sdk-bundle==0.0.100832450
-## Install embeddingstore
---extra-index-url https://azuremlsdktestpypi.azureedge.net/promptflow/
-promptflow_vectordb==0.1.1
-```

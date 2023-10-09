@@ -38,17 +38,3 @@ RUN pip install --upgrade pip && pip install --upgrade setuptools
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 ```
-
-### requirements.txt
-
-```txt
-olive-ai==0.2.1
-onnxruntime==1.15.1
-pydantic==1.10.10
-azureml.core==1.53.0
-pandas==2.1.1
-plotly==5.17.0
-psutil==5.9.5
-datasets==2.14.5
-transformers==4.34.0
-```

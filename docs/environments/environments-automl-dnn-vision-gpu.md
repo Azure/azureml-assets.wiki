@@ -4,15 +4,15 @@
 
 **Description**: GPU based environment for finetuning AutoML legacy models for image tasks.
 
-**Version**: 4
+**Version**: 3
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/4](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/3](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:4
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:3
 
 ## Docker build context
 
@@ -42,38 +42,4 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
-```
-
-### conda_dependencies.yaml
-
-```yaml
-name: automl-dnn-vision-gpu
-channels:
-- conda-forge
-- cerebis
-dependencies:
-- python=3.8
-- pip=21.3.1
-- numpy~=1.22.3
-- libffi=3.3
-- pycocotools=2.0.4
-- shap=0.39.0
-- recordclass=0.14.3
-- llvmlite=0.36.0
-- setuptools=65.5.1
-- wheel=0.38.1
-- pip:
-  - cryptography>=41.0.2
-  - azureml-mlflow==1.53.0
-  - azureml-dataset-runtime==1.53.0
-  - azureml-telemetry==1.53.0
-  - azureml-responsibleai==1.53.0
-  - azureml-automl-core==1.53.2
-  - azureml-automl-runtime==1.53.2
-  - azureml-train-automl-client==1.53.2
-  - azureml-defaults==1.53.0
-  - azureml-interpret==1.53.0
-  - azureml-train-automl-runtime==1.53.2
-  - azureml-automl-dnn-vision==1.53.2
-  - azureml-dataprep>=2.24.4
 ```

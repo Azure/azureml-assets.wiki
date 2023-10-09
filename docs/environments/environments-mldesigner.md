@@ -38,19 +38,3 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q && \
     conda clean -a -y
 
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: mldesigner
-channels:
-- conda-forge
-dependencies:
-- python=3.8.13
-- pip=21.3.1
-- pip:
-  - azure-ai-ml==1.11.0
-  - azureml-mlflow==1.53.0
-  - mldesigner==0.1.0b15
-
-```

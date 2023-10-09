@@ -133,34 +133,3 @@ RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/
     python -c 'from tika import parser; parser.from_file("/root/.bashrc")'
 
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: llm-rag-embeddings
-channels:
-- conda-forge
-- anaconda
-dependencies:
-- python=3.8
-- pip=21.3.1
-- pip:
-  - azureml-rag[azure,faiss,cognitive_search,document_parsing,data_generation]>=0.2.9
-  - langchain==0.0.236
-  - azureml-core==1.53.0
-  - azureml-telemetry==1.53.0
-  - azureml-mlflow==1.53.0
-  - azure-search-documents==11.4.0b8
-  - psutil~=5.8.0
-  - pandas~=1.1.5
-  - GitPython>=3.1
-  - msrest>=0.6.18
-  - azure-core<2.0.0,>=1.8.0,!=1.22.0
-  - azure-mgmt-core<2.0.0,>=1.3.0
-  - azure-keyvault-secrets==4.6.0
-    # package dependency needed for aml run token authentication
-  - python-dateutil>=2.7.3,<3.0.0
-  - PyJWT<3.0.0
-  - pytz
-  - cryptography>=41.0.4
-```

@@ -46,38 +46,3 @@ ENV LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH
 RUN pip install azureml-acft-common-components["image"]>=0.0.9
 
 ```
-
-### conda.yaml
-
-```yaml
-name: model-evaluation
-channels:
-- conda-forge
-- anaconda
-- pytorch
-- nvidia
-dependencies:
-- python=3.8
-- pip=21.2.4
-- pytorch=1.13.1
-- pytorch-cuda=11.7
-- pip:
-  - matplotlib>=3.3,<3.4
-  - protobuf<4.0.0
-  - psutil>=5.8,<5.9
-  - pandas>=1.1,<1.2
-  - azureml-core==1.53.0
-  - azureml-defaults==1.53.0
-  - azureml-mlflow==1.53.0
-  - azureml-telemetry==1.53.0
-  - azureml-evaluate-mlflow==0.0.29
-  - azureml-metrics==0.0.29
-  - xgboost==1.6.1
-  - statsmodels==0.11.0
-  - lightgbm==3.2.1
-  - msrest==0.6.21
-  - mltable==1.5.0
-  - cryptography==41.0.3
-  - aiohttp==3.8.5
-  - certifi==2023.07.22
-```

@@ -45,25 +45,3 @@ RUN pip list
 RUN rm requirements.txt
 
 ```
-
-### requirements.txt
-
-```txt
-azure-core==1.29.4
-azure-ai-ml==1.11.0
-azure-identity==1.14.0
-azureml-evaluate-mlflow==0.0.29
-ffmpeg-python==0.2.0
-langcodes==3.3.0
-sentencepiece==0.1.99
-accelerate==0.23.0
-wget==3.2
-applicationinsights==0.11.10
-azureml-automl-core==1.53.2
-azureml-telemetry==1.53.0
-cryptography==41.0.3
-scipy==1.10.0
-aiohttp==3.8.5
-certifi==2023.07.22
-
-```

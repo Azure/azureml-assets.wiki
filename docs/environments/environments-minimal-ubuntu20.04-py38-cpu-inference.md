@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2004:20230928.v3
+FROM mcr.microsoft.com/azureml/inference-base-2004:20231006.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
@@ -40,23 +40,4 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 USER dockeruser
 
 CMD [ "runsvdir", "/var/runit" ]
-```
-
-### conda_dependencies.yaml
-
-```yaml
-name: minimal
-channels:
-- anaconda
-- conda-forge
-dependencies:
-- python=3.8.13
-- pip=22.1.2
-- pip:
-  - azureml-inference-server-http==1.0.0
-  # vulnerabilities
-  - cryptography>=41.0.3
-  - requests>=2.31.0
-  - certifi>=2023.07.22
-  - wheel>=0.38.1
 ```

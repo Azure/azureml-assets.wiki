@@ -62,31 +62,3 @@ RUN pip freeze
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: responsibleai
-channels:
-  - conda-forge
-  - defaults
-  - anaconda
-dependencies:
-  - python=3.8
-  - pip
-  - pip:
-    - responsibleai~=0.30.0
-    - raiwidgets~=0.30.0
-    - pyarrow
-    - markupsafe<=2.0.1
-    - itsdangerous==2.0.1
-    - mlflow
-    - scikit-learn<1.1
-    - pdfkit==1.0.0
-    - plotly==5.6.0
-    - kaleido==0.2.1
-    - mltable==1.4.1
-    - responsibleai-tabular-automl==0.7.0
-    - https://publictestdatasets.blob.core.windows.net/packages/pypi/raiwidgets_big_data/raiwidgets_big_data-0.6.0-py3-none-any.whl
-
-```

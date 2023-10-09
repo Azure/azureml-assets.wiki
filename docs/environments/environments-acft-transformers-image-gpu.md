@@ -29,25 +29,3 @@ COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 
 ```
-
-### requirements.txt
-
-```txt
-azureml-metrics[image]==0.0.26
-azureml-evaluate-mlflow==0.0.29
-azureml-acft-accelerator==0.0.29
-azureml-acft-common-components[image]==0.0.26
-azureml-acft-image-components==0.0.29
-azureml-core==1.52.0
-azure-ai-ml==1.5.0
-requests
-datasets==2.14.5
-transformers==4.33.0
-optimum==1.13.1
-accelerate==0.22.0
-diffusers==0.20.2
-numpy==1.22.2
-certifi==2023.07.22
-cryptography==41.0.3
-setuptools==67.6.0
-```

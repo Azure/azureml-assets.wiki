@@ -32,18 +32,3 @@ RUN pip install -r requirements.txt --no-cache-dir
 ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 
 ```
-
-### requirements.txt
-
-```txt
-azureml-acft-common-components==0.0.29
-azure-ai-ml==1.9.0
-mldesigner
-mlflow
-azureml-mlflow
-azureml-core
-requests
-certifi==2023.07.22
-cryptography==41.0.3
-setuptools==67.6.0
-```

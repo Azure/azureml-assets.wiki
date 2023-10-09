@@ -40,24 +40,3 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q && \
     conda clean -a -y
 
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: python-sdk-v2
-channels:
-  - conda-forge
-dependencies:
-  - python=3.8
-  - pip=21.2.4
-  - pip:
-    - azure-ai-ml==1.11.0
-    - azure-identity==1.14.0
-    # v1 package for fetching run details
-    - azureml-core==1.53.0
-    # v1 package for logging and telemetry. Switch to using application-insights and implementing custom logging
-    - azureml-telemetry==1.53.0
-    - cryptography==41.0.4
-    - certifi==2023.7.22
-
-```

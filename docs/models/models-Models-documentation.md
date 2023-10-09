@@ -171,6 +171,11 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
   > The Swin Transformer is a type of Vision Transformer used in both image classification and dense recognition tasks. It builds hierarchical feature maps by merging image patches in deeper layers and has linear computation complexity to input image size due to computation of self-attention only wit...
 
+- [openai-clip-vit-base-patch32](models-openai-clip-vit-base-patch32)
+
+
+  > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-B/32 Transformer architecture as an image...
+
 - [openai-whisper-large](models-openai-whisper-large)
 
 

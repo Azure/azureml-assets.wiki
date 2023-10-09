@@ -6,9 +6,9 @@
 
 **Description**: Component to preprocess data for text generation task
 
-**Version**: 0.0.20
+**Version**: 0.0.21
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.20](https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.21](https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.21)
 
 ## Inputs 
 

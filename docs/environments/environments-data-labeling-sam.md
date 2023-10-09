@@ -41,35 +41,3 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q && \
 RUN apt-get update
 RUN apt-get install -y openssh-server openssh-client
 ```
-
-### conda_dependencies.yaml
-
-```yaml
-name: data-labeling-sam
-channels:
-- conda-forge
-- pytorch
-dependencies:
-- python=3.8.13
-- pip=21.3.1
-- pip:
-  - azureml-core==1.53.0
-  - azureml-contrib-dataset==1.53.0
-  - azureml-dataset-runtime[fuse,pandas]
-  - azureml-defaults==1.53.0
-  - azure-ml-component==0.9.18.post2
-  - azureml-mlflow==1.53.0
-  - azureml-contrib-services==1.53.0
-  - torch-tb-profiler~=0.4.0
-  - azureml-automl-common-tools==1.53.0
-  - azureml-inference-server-http~=0.8.0
-  - inference-schema~=1.5.0
-  - regex
-  - opencv-python-headless
-  - pycocotools
-  - Pillow
-  - torch
-  - torchvision
-  - git+https://github.com/facebookresearch/segment-anything.git
-
-```
