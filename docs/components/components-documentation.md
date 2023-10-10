@@ -191,6 +191,11 @@
 
   > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
+- [batch_benchmark_inference](components-batch_benchmark_inference)
+
+
+  > Components for batch endpoint inference
+
 - [batch_benchmark_score](components-batch_benchmark_score)
 
 
@@ -201,7 +206,7 @@
 
   > Batch deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-- [batch_endpoint_preparer](components-batch_endpoint_preparer)
+- [batch_inference_preparer](components-batch_inference_preparer)
 
 
   > Prepare the jsonl file and endpoint for batch inference component.
@@ -210,6 +215,11 @@
 
 
   > Output Formatter for batch inference output
+
+- [batch_resource_manager](components-batch_resource_manager)
+
+
+  > Resource Manager for batch inference.
 
 - [benchmark_result_aggregator](components-benchmark_result_aggregator)
 
@@ -290,11 +300,6 @@
 
 
   > Downloads a publicly available model
-
-- [endpoint_batch_inference](components-endpoint_batch_inference)
-
-
-  > Components for batch endpoint inference
 
 - [evaluate_model](components-evaluate_model)
 

@@ -4,12 +4,17 @@
 
 ***
 
+- [batch_benchmark_inference](components-batch_benchmark_inference)
+
+
+  > Components for batch endpoint inference
+
 - [batch_benchmark_score](components-batch_benchmark_score)
 
 
   > 
 
-- [batch_endpoint_preparer](components-batch_endpoint_preparer)
+- [batch_inference_preparer](components-batch_inference_preparer)
 
 
   > Prepare the jsonl file and endpoint for batch inference component.
@@ -18,6 +23,11 @@
 
 
   > Output Formatter for batch inference output
+
+- [batch_resource_manager](components-batch_resource_manager)
+
+
+  > Resource Manager for batch inference.
 
 - [benchmark_result_aggregator](components-benchmark_result_aggregator)
 
@@ -43,11 +53,6 @@
 
 
   > Samples a dataset containing JSONL file(s).
-
-- [endpoint_batch_inference](components-endpoint_batch_inference)
-
-
-  > Components for batch endpoint inference
 
 - [inference_postprocessor](components-inference_postprocessor)
 

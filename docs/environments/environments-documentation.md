@@ -18,8 +18,6 @@
 
 - [Olive](environments-Olive-documentation)
 
-- [prompt flow](environments-prompt-flow-documentation)
-
 - [PyTorch](environments-PyTorch-documentation)
 
 - [Responsible AI](environments-Responsible-AI-documentation)
@@ -155,11 +153,6 @@
 
 
   > An environment for olive_optimizer_gpu components.
-
-- [promptflow-runtime](environments-promptflow-runtime)
-
-
-  > Runtime environment for PromptFlow, refer to our [CHANGELOG](https://aka.ms/pf-runtime-changelog) for more details.
 
 - [python-sdk-v2](environments-python-sdk-v2)
 
