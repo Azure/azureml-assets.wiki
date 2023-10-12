@@ -8,7 +8,7 @@
 
 ### Tags 
 
-`Featured`  `Preview`  `inference_supported_envs : ['vllm']`  `evaluation_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `license : custom`  `author : meta`  `disable-batch : true`  `task : chat-completion`  `SharedComputeCapacityEnabled` 
+`Featured`  `Preview`  `inference_supported_envs : ['vllm']`  `evaluation_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `license : custom`  `author : meta`  `disable-batch : true`  `task : chat-completion`  `SharedComputeCapacityEnabled` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/12](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/12)
 
@@ -18,7 +18,7 @@
 
 **datasets**: Publicly available sources
 
-**inference-recommended-sku**: Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_NC96ads_A100_v4
+**inference-recommended-sku**: Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_NC96ads_A100_v4
 
 **languages**: EN
 

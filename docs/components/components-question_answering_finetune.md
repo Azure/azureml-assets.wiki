@@ -68,10 +68,11 @@ Early Stopping Parameters
 
 Deepspeed Parameters Deepspeed config is a JSON file that can be used to configure optimizer, scheduler, batch size and other training related parameters. A default deepspeed config is used when _apply_deepspeed_ is set to `true`. Alternatively, you can pass your custom deepspeed config. Please follow the [deepspeed docs](https://www.deepspeed.ai/docs/config-json/) to create the custom config. Please note that to enable deepspeed, `apply_deepspeed` must be set to true, only passing the `deepspeed input` will not suffice
 
-| Name            | Description                                        | Type     | Default | Optional | Enum              |
-| --------------- | -------------------------------------------------- | -------- | ------- | -------- | ----------------- |
-| apply_deepspeed | If set to true, will enable deepspeed for training | string   | false   | True     | ['true', 'false'] |
-| deepspeed       | Deepspeed config to be used for finetuning         | uri_file |         | True     |                   |
+| Name            | Description                                                                                                                                                                                                                          | Type     | Default | Optional | Enum              |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ----------------- |
+| apply_deepspeed | If set to true, will enable deepspeed for training                                                                                                                                                                                   | string   | false   | True     | ['true', 'false'] |
+| deepspeed       | Deepspeed config to be used for finetuning                                                                                                                                                                                           | uri_file |         | True     |                   |
+| deepspeed_stage | This parameter configures which DEFAULT deepspeed config to be used - stage2 or stage3. The default choice is stage2. Note that, this parameter is ONLY applicable when user doesn't pass any config information via deepspeed port. | string   | 2       | True     | ['2', '3']        |
 
 ORT Parameters ONNX Runtime is a cross-platform machine-learning model accelerator, with a flexible interface to integrate hardware-specific libraries.
 

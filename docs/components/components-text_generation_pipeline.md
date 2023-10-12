@@ -112,10 +112,11 @@ Early Stopping Parameters
 
 Deepspeed Parameters
 
-| Name            | Description                                        | Type     | Default | Optional | Enum              |
-| --------------- | -------------------------------------------------- | -------- | ------- | -------- | ----------------- |
-| apply_deepspeed | If set to true, will enable deepspeed for training | string   | false   | True     | ['true', 'false'] |
-| deepspeed       | Deepspeed config to be used for finetuning         | uri_file |         | True     |                   |
+| Name            | Description                                                                                                                                                                                                                          | Type     | Default | Optional | Enum              |
+| --------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ----------------- |
+| apply_deepspeed | If set to true, will enable deepspeed for training                                                                                                                                                                                   | string   | false   | True     | ['true', 'false'] |
+| deepspeed       | Deepspeed config to be used for finetuning                                                                                                                                                                                           | uri_file |         | True     |                   |
+| deepspeed_stage | This parameter configures which DEFAULT deepspeed config to be used - stage2 or stage3. The default choice is stage2. Note that, this parameter is ONLY applicable when user doesn't pass any config information via deepspeed port. | string   | 2       | True     | ['2', '3']        |
 
 ORT Parameters
 
