@@ -14,6 +14,7 @@
 
 | Name                     | Description                                                                                                                     | Type       | Default | Optional | Enum |
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- | ---- |
+| wait_input               |                                                                                                                                 | uri_file   |         | True     |      |
 | endpoint_name            | The endpoint name or url. If not provided, the endpoint will be created.                                                        | string     |         | True     |      |
 | deployment_name          | The deployment name. If not provided, the deployment will be created.                                                           | string     |         | True     |      |
 | model                    | Model name or model asset path. Only needed for managed deployment.                                                             | string     |         | True     |      |

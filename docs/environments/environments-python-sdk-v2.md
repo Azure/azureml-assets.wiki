@@ -19,7 +19,7 @@
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231002.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231011.v1
 
 RUN apt-get update -y && apt-get install openssh-server openssh-client curl -y
 

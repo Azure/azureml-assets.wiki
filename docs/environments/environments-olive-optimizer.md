@@ -4,18 +4,18 @@
 
 **Description**: An environment for olive_optimizer cpu components.
 
-**Version**: 4
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/4](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/5](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:4
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:5
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231002.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231011.v1
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ACCEPT_EULA=Y
