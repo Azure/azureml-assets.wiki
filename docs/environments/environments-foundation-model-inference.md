@@ -4,15 +4,15 @@
 
 **Description**: Environment used for deploying model to use DS-MII for inference
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/20](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/21](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:20
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:21
 
 ## Docker build context
 
