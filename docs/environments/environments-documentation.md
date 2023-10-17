@@ -87,7 +87,7 @@
 - [foundation-model-inference](environments-foundation-model-inference)
 
 
-  > Environment used for deploying model to use DS-MII for inference
+  > Environment used for deploying model to use DS-MII or vLLM for inference
 
 - [lightgbm-3.3](environments-lightgbm-3.3)
 

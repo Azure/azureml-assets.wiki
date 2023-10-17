@@ -4,15 +4,15 @@
 
 **Description**: Environment used by MMDetection Image Finetune components
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/3](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/4](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:3
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:4
 
 ## Docker build context
 
@@ -20,7 +20,7 @@
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202309.1.v1
+FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202310.3
 
 USER root
 RUN apt-get -y update
@@ -35,5 +35,8 @@ RUN mim install mmcv-full==1.7.1
 # # Note that MMDet installs pycocotools
 # Note: mmdet should be installed via mim to access the model zoo config folder.
 RUN mim install mmdet==2.28.2
+
+# yapf fix - this will be removed once we update to MMDetection's latest version
+RUN pip install yapf==0.40.1
 
 ```

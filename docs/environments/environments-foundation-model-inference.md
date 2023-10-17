@@ -2,24 +2,24 @@
 
 ## Overview 
 
-**Description**: Environment used for deploying model to use DS-MII for inference
+**Description**: Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
-`Preview`  `DS-MII` 
+`Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/21](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/22](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:21
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:22
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202310.1.v2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202310.2
 
 WORKDIR /
 

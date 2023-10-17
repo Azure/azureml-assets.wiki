@@ -24,7 +24,7 @@
 
 **finetune-recommended-sku**: Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 
-**finetuning-tasks**: text-classification
+**finetuning-tasks**: text-generation
 
 **languages**: EN
 
