@@ -336,6 +336,11 @@
 
   > Component to validate the finetune job against Validation Service
 
+- [ft_nlp_model_converter](components-ft_nlp_model_converter)
+
+
+  > Component to convert the finetune job output to pytorch and mlflow model
+
 - [generation_safety_quality_signal_monitor](components-generation_safety_quality_signal_monitor)
 
 

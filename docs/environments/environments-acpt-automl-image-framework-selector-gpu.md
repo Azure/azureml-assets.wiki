@@ -4,15 +4,15 @@
 
 **Description**: Environment used by framework selector component for automl image workloads
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/4](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/5](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:4
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:5
 
 ## Docker build context
 
