@@ -29,14 +29,14 @@ Tokenization params
 
 Inputs
 
-| Name                    | Description                       | Type     | Default | Optional | Enum |
-| ----------------------- | --------------------------------- | -------- | ------- | -------- | ---- |
-| train_file_path         | Enter the train file path         | uri_file |         | True     |      |
-| validation_file_path    | Enter the validation file path    | uri_file |         | True     |      |
-| test_file_path          | Enter the test file path          | uri_file |         | True     |      |
-| train_mltable_path      | Enter the train mltable path      | mltable  |         | True     |      |
-| validation_mltable_path | Enter the validation mltable path | mltable  |         | True     |      |
-| test_mltable_path       | Enter the test mltable path       | mltable  |         | True     |      |
+| Name                    | Description                                                                                                               | Type     | Default | Optional | Enum |
+| ----------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| train_file_path         | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.   | uri_file |         | True     |      |
+| validation_file_path    | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. | uri_file |         | True     |      |
+| test_file_path          | Path to the registered test data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.       | uri_file |         | True     |      |
+| train_mltable_path      | Path to the registered training data asset in `mltable` format.                                                           | mltable  |         | True     |      |
+| validation_mltable_path | Path to the registered validation data asset in `mltable` format.                                                         | mltable  |         | True     |      |
+| test_mltable_path       | Path to the registered test data asset in `mltable` format.                                                               | mltable  |         | True     |      |
 
 Dataset parameters
 
@@ -46,9 +46,9 @@ Dataset parameters
 
 ## Outputs 
 
-| Name       | Description                                        | Type       |
-| ---------- | -------------------------------------------------- | ---------- |
-| output_dir | folder to store preprocessed outputs of input data | uri_folder |
+| Name       | Description                                                                                                                              | Type       |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ---------- |
+| output_dir | The folder contains the tokenized output of the train, validation and test data along with the tokenizer files used to tokenize the data | uri_folder |
 
 ### Environment
 

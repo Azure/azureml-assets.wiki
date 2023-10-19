@@ -31,10 +31,10 @@ ModelSelector parameters
 
 Continual-Finetuning model path
 
-| Name               | Description                                                                                                    | Type         | Default | Optional | Enum |
-| ------------------ | -------------------------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
-| pytorch_model_path | Input folder path containing pytorch model for further finetuning. Proper model/huggingface id must be passed. | custom_model |         | True     |      |
-| mlflow_model_path  | Input folder path containing mlflow model for further finetuning. Proper model/huggingface id must be passed.  | mlflow_model |         | True     |      |
+| Name               | Description                                                                                   | Type         | Default | Optional | Enum |
+| ------------------ | --------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
+| pytorch_model_path | Pytorch model asset path. Special characters like \ and ' are invalid in the parameter value. | custom_model |         | True     |      |
+| mlflow_model_path  | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value.  | mlflow_model |         | True     |      |
 
 Preprocessing parameters
 
@@ -49,14 +49,14 @@ Preprocessing parameters
 
 Dataset path Parameters
 
-| Name                    | Description                       | Type     | Default | Optional | Enum |
-| ----------------------- | --------------------------------- | -------- | ------- | -------- | ---- |
-| train_file_path         | Enter the train file path         | uri_file |         | True     |      |
-| validation_file_path    | Enter the validation file path    | uri_file |         | True     |      |
-| test_file_path          | Enter the test file path          | uri_file |         | True     |      |
-| train_mltable_path      | Enter the train mltable path      | mltable  |         | True     |      |
-| validation_mltable_path | Enter the validation mltable path | mltable  |         | True     |      |
-| test_mltable_path       | Enter the test mltable path       | mltable  |         | True     |      |
+| Name                    | Description                                                                                                                                                                                   | Type     | Default | Optional | Enum |
+| ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
+| train_file_path         | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.   | uri_file |         | True     |      |
+| validation_file_path    | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value. | uri_file |         | True     |      |
+| test_file_path          | Path to the registered test data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.       | uri_file |         | True     |      |
+| train_mltable_path      | Path to the registered training data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                           | mltable  |         | True     |      |
+| validation_mltable_path | Path to the registered validation data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                         | mltable  |         | True     |      |
+| test_mltable_path       | Path to the registered test data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                               | mltable  |         | True     |      |
 
 Finetuning parameters Lora parameters
 
@@ -142,8 +142,8 @@ Compute parameters
 
 ## Outputs 
 
-| Name                 | Description                                              | Type         |
-| -------------------- | -------------------------------------------------------- | ------------ |
-| pytorch_model_folder | Output dir to save the finetune model and other metadata | uri_folder   |
-| mlflow_model_folder  | Output dir to save the finetune model as mlflow model    | mlflow_model |
-| evaluation_result    | Test Data Evaluation Results                             | uri_folder   |
+| Name                 | Description                                                                                                                                                                                                                                                                                                                           | Type         |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
+| pytorch_model_folder | output folder containing _best_ model as defined by _metric_for_best_model_. Along with the best model, output folder contains checkpoints saved after every evaluation which is defined by the _evaluation_strategy_. Each checkpoint contains the model weight(s), config, tokenizer, optimzer, scheduler and random number states. | uri_folder   |
+| mlflow_model_folder  | output folder containing _best_ finetuned model in mlflow format.                                                                                                                                                                                                                                                                     | mlflow_model |
+| evaluation_result    | Test Data Evaluation Results                                                                                                                                                                                                                                                                                                          | uri_folder   |

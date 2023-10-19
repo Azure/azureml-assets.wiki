@@ -6,13 +6,13 @@
 
 **Description**: Deletes an endpoint resource.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ### Tags 
 
 `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.3](https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.4](https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.4)
 
 ## Inputs 
 
@@ -26,4 +26,4 @@ Output of registering component
 
 ### Environment
 
-azureml://registries/azureml/environments/python-sdk-v2/versions/6
+azureml://registries/azureml/environments/python-sdk-v2/versions/9

@@ -6,13 +6,13 @@
 
 **Description**: Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
 ### Tags 
 
 `contact : gpt3finetuning@microsoft.com` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.0.9](https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.0.10](https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.0.10)
 
 ## Inputs 
 
@@ -29,7 +29,6 @@
 
 ## Outputs 
 
-| Name                | Description                                          | Type       |
-| ------------------- | ---------------------------------------------------- | ---------- |
-| output_model        | Dataset with the output model weights (LoRA weights) | uri_folder |
-| output_merged_model | Dataset with the output (merged) model weights       | uri_folder |
+| Name         | Description                                          | Type       |
+| ------------ | ---------------------------------------------------- | ---------- |
+| output_model | Dataset with the output model weights (LoRA weights) | uri_folder |

@@ -6,13 +6,13 @@
 
 **Description**: Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.9](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.10](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.10)
 
 ## Inputs 
 
@@ -36,4 +36,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/python-sdk-v2/versions/7
+azureml://registries/azureml/environments/python-sdk-v2/versions/9

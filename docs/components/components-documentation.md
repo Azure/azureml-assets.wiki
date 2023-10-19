@@ -553,6 +553,18 @@ The Index will have the following fields populated:
 - "content_vector_(open_ai|hugging_face)", Collection(Single)
 - "c...
 
+- [llm_rag_update_pinecone_index](components-llm_rag_update_pinecone_index)
+
+
+  > Uploads `embeddings` into Pinecone index specified in `pinecone_config`. The Index will be created if it doesn't exist.
+
+Each record in the Index will have the following metadata populated:
+- "id", String,
+- "content", String,
+- "sourcepage", String
+- "sourcefile", String
+- "metadata_json_string"...
+
 - [llm_rag_validate_deployments](components-llm_rag_validate_deployments)
 
 
@@ -729,6 +741,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Computes the prediction drift between a baseline and a target data assets.
+
+- [prompt_crafter](components-prompt_crafter)
+
+
+  > This component is used to create prompts from a given dataset. From a given jinja prompt template, it will generate prompts. It can also create few-shot prompts given a few-shot dataset and the number of shots.
 
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
