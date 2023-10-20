@@ -6,9 +6,9 @@
 
 **Description**: Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.21](https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.22](https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.22)
 
 ## Inputs 
 
@@ -67,4 +67,4 @@ Model input
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/25
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/27

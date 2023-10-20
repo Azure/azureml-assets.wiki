@@ -6,9 +6,9 @@
 
 **Description**: Pipeline component for text generation
 
-**Version**: 0.0.23
+**Version**: 0.0.24
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.23](https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.24](https://ml.azure.com/registries/azureml/components/text_generation_pipeline/version/0.0.24)
 
 ## Inputs 
 
@@ -123,6 +123,12 @@ ORT Parameters
 | Name      | Description                                       | Type   | Default | Optional | Enum              |
 | --------- | ------------------------------------------------- | ------ | ------- | -------- | ----------------- |
 | apply_ort | If set to true, will use the ONNXRunTime training | string | false   | True     | ['true', 'false'] |
+
+Validation parameters
+
+| Name              | Description                                     | Type   | Default | Optional | Enum |
+| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
+| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
 
 Model Evaluation parameters
 

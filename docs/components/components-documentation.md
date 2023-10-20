@@ -4,6 +4,8 @@
 
 - [AutoML Image training](components-AutoML-Image-training-documentation)
 
+- [Basic](components-Basic-documentation)
+
 - [Benchmarking](components-Benchmarking-documentation)
 
 - [Demand Forecasting](components-Demand-Forecasting-documentation)
@@ -17,6 +19,12 @@
 - [Foundational Models](components-Foundational-Models-documentation)
 
 - [Foundational Models Finetune](components-Foundational-Models-Finetune-documentation)
+
+- [High](components-High-documentation)
+
+- [Low](components-Low-documentation)
+
+- [Medium](components-Medium-documentation)
 
 - [Model](components-Model-documentation)
 
@@ -36,11 +44,17 @@
 
 - [Olive](components-Olive-documentation)
 
+- [Premium](components-Premium-documentation)
+
 - [Responsible AI](components-Responsible-AI-documentation)
 
 - [Retrieval Augmented Generation](components-Retrieval-Augmented-Generation-documentation)
 
 - [Sample](components-Sample-documentation)
+
+- [Singularity](components-Singularity-documentation)
+
+- [Standard](components-Standard-documentation)
 
 ## All components
 
@@ -843,6 +857,51 @@ This validation is done only if customer is using Azure Open AI models or creati
   > Import PyTorch / MLFlow model
 
 - [text_generation_pipeline](components-text_generation_pipeline)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_basic_high](components-text_generation_pipeline_singularity_basic_high)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_basic_low](components-text_generation_pipeline_singularity_basic_low)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_basic_medium](components-text_generation_pipeline_singularity_basic_medium)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_premium_high](components-text_generation_pipeline_singularity_premium_high)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_premium_low](components-text_generation_pipeline_singularity_premium_low)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_premium_medium](components-text_generation_pipeline_singularity_premium_medium)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_standard_high](components-text_generation_pipeline_singularity_standard_high)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_standard_low](components-text_generation_pipeline_singularity_standard_low)
+
+
+  > Pipeline component for text generation
+
+- [text_generation_pipeline_singularity_standard_medium](components-text_generation_pipeline_singularity_standard_medium)
 
 
   > Pipeline component for text generation

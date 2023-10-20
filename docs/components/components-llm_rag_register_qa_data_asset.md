@@ -6,13 +6,13 @@
 
 **Description**: Registers a QA data csv or json and supporting files as an AzureML data asset
 
-**Version**: 0.0.26
+**Version**: 0.0.27
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_register_qa_data_asset/version/0.0.26](https://ml.azure.com/registries/azureml/components/llm_rag_register_qa_data_asset/version/0.0.26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_register_qa_data_asset/version/0.0.27](https://ml.azure.com/registries/azureml/components/llm_rag_register_qa_data_asset/version/0.0.27)
 
 ## Inputs 
 

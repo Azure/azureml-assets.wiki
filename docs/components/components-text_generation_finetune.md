@@ -6,9 +6,9 @@
 
 **Description**: Component to finetune model for Text Generation task
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.21](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.22](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.22)
 
 ## Inputs 
 
@@ -85,6 +85,12 @@ Dataset parameters
 | preprocess_output     | output folder of preprocessor containing encoded train.jsonl valid.jsonl and the model pretrained info | uri_folder |         | False    |      |
 | model_selector_output | output folder of model selector containing model metadata like config, checkpoints, tokenizer config   | uri_folder |         | False    |      |
 
+Validation parameters
+
+| Name              | Description                                     | Type   | Default | Optional | Enum |
+| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
+| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
+
 ## Outputs 
 
 | Name                 | Description                                              | Type         |
@@ -94,4 +100,4 @@ Dataset parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/25
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/27

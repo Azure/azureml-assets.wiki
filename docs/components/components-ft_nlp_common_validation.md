@@ -6,9 +6,9 @@
 
 **Description**: Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.21](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.22](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.22)
 
 ## Inputs 
 
@@ -28,6 +28,12 @@
 | test_mltable_path               | Path to the registered test data asset in `mltable` format. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                       | mltable      |                           | True     |      |
 | user_column_names               | Comma separated list of column names to be used for training                                                                                                                                                                                                                                          | string       |                           | True     |      |
 
+Validation parameters
+
+| Name              | Description                                     | Type   | Default | Optional | Enum |
+| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
+| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
+
 ## Outputs 
 
 | Name            | Description        | Type     |
@@ -36,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/25
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/27
