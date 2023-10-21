@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Data asset of sample index for Faiss Index Lookup tool.
+Data asset of sample index for Faiss Index Lookup tool.
 
 **Version**: 1.0.0
 

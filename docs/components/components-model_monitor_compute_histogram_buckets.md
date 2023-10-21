@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Compute histogram buckets given up to two datasets.
+Compute histogram buckets given up to two datasets.
 
 **Version**: 0.3.1
 

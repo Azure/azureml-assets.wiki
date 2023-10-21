@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Environment used by Hugging Face NLP Finetune components
+Environment used by Hugging Face NLP Finetune components
 
 **Version**: 27
 

@@ -4,7 +4,8 @@
 
 ## Overview 
 
-**Description**: Registers a QA data csv or json and supporting files as an AzureML data asset
+Registers a QA data csv or json and supporting files as an AzureML data asset
+
 
 **Version**: 0.0.27
 

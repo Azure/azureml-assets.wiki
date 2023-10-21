@@ -4,7 +4,9 @@
 
 ## Overview 
 
-**Description**: Creates a FAISS index from embeddings. The index will be saved to the output folder. The index will be registered as a Data Asset named `asset_name` if `register_output` is set to `True`.
+Creates a FAISS index from embeddings. The index will be saved to the output folder.
+The index will be registered as a Data Asset named `asset_name` if `register_output` is set to `True`.
+
 
 **Version**: 0.0.35
 

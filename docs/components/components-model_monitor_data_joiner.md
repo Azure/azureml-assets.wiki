@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Joins two data assets on the given columns for model monitor.
+Joins two data assets on the given columns for model monitor.
 
 **Version**: 0.3.3
 

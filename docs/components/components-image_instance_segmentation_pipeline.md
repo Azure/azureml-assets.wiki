@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Pipeline component for image instance segmentation.
+Pipeline component for image instance segmentation.
 
 **Version**: 0.0.8
 

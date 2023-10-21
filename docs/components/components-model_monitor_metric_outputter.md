@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Output the computed model monitor metrics.
+Output the computed model monitor metrics.
 
 **Version**: 0.3.10
 

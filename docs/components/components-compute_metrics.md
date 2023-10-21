@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Calculate model performance metrics, given ground truth and prediction data.
+Calculate model performance metrics, given ground truth and prediction data.
 
 **Version**: 0.0.16
 

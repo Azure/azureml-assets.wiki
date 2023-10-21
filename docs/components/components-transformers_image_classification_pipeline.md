@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Pipeline component for image classification using HuggingFace transformers models.
+Pipeline component for image classification using HuggingFace transformers models.
 
 **Version**: 0.0.8
 

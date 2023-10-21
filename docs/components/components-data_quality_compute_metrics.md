@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Compute data quality metrics leveraged by the data quality monitor.
+Compute data quality metrics leveraged by the data quality monitor.
 
 **Version**: 0.3.5
 

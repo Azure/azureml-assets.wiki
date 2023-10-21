@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: AzureML Responsible AI Vision environment.
+AzureML Responsible AI Vision environment.
 
 **Version**: 36
 

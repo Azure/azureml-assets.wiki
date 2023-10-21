@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Pipeline component for AutoML NLP Multilabel Text classification
+Pipeline component for AutoML NLP Multilabel Text classification
 
 **Version**: 0.0.2
 

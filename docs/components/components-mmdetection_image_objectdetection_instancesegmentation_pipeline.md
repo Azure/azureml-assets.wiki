@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Pipeline component for image object detection and instance segmentation using MMDetection models.
+Pipeline component for image object detection and instance segmentation using MMDetection models.
 
 **Version**: 0.0.8
 

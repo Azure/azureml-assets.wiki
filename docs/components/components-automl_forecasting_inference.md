@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Inference component for AutoML Forecasting.
+Inference component for AutoML Forecasting.
 
 **Version**: 0.0.3
 

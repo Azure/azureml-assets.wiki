@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
+Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
 
 **Version**: 0.0.47
 

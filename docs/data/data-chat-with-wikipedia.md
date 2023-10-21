@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Data asset to evaluate Chat With Wikipedia sample.
+Data asset to evaluate Chat With Wikipedia sample.
 
 **Version**: 1.0.0
 

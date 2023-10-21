@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: An environment for olive_optimizer cpu components.
+An environment for olive_optimizer cpu components.
 
 **Version**: 5
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Compute a histogram given an input data and associated histogram buckets.
+Compute a histogram given an input data and associated histogram buckets.
 
 **Version**: 0.3.2
 

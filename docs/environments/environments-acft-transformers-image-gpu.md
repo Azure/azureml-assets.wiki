@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Environment used by HuggingFace Transformers Image Finetune components
+Environment used by HuggingFace Transformers Image Finetune components
 
 **Version**: 5
 

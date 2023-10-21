@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Environment for evaluating mlflow models.
+Environment for evaluating mlflow models. 
 
 **Version**: 14
 
