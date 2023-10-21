@@ -24,6 +24,11 @@
 
   > BERT is a pre-trained language model created by the Hugging Face team that uses masked language modeling (MLM) on a large corpus of English data. Its primary uses are for sequence classification and question answering, and it is not intended for text generation. It is important to note that this ...
 
+- [bytetrack_yolox_x_crowdhuman_mot17-private-half](models-bytetrack_yolox_x_crowdhuman_mot17-private-half)
+
+
+  > `bytetrack_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. This model is <a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/metafile.yml#L24" t...
+
 - [camembert-base](models-camembert-base)
 
 
@@ -171,6 +176,11 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
   > The Swin Transformer is a type of Vision Transformer used in both image classification and dense recognition tasks. It builds hierarchical feature maps by merging image patches in deeper layers and has linear computation complexity to input image size due to computation of self-attention only wit...
 
+- [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
+
+
+  > `ocsort_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. This model is <a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/ocsort/metafile.yml#L24" target=...
+
 - [OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32](models-OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32)
 
 
@@ -180,6 +190,11 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
 
   > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-B/32 Transformer architecture as an image...
+
+- [openai-clip-vit-large-patch14](models-openai-clip-vit-large-patch14)
+
+
+  > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-L/14 Transformer architecture as an image...
 
 - [openai-whisper-large](models-openai-whisper-large)
 
