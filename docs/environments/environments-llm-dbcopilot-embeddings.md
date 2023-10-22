@@ -2,7 +2,7 @@
 
 ## Overview 
 
-An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
+**Description**: An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
 **Version**: 27
 

@@ -4,14 +4,7 @@
 
 ## Overview 
 
-Generates embeddings vectors for data chunks read from `chunks_source`.
-
-`chunks_source` is expected to contain `csv` files containing two columns:
-- "Chunk" - Chunk of text to be embedded
-- "Metadata" - JSON object containing metadata for the chunk
-
-If `previous_embeddings` is supplied, input chunks are compared to existing chunks in the Embeddings Container and only changed/new chunks are embedded, existing chunks being reused.
-
+**Description**: Generates embeddings vectors for data chunks read from `chunks_source`. `chunks_source` is expected to contain `csv` files containing two columns: - "Chunk" - Chunk of text to be embedded - "Metadata" - JSON object containing metadata for the chunk If `previous_embeddings` is supplied, input chunks are compared to existing chunks in the Embeddings Container and only changed/new chunks are embedded, existing chunks being reused.
 
 **Version**: 0.0.36
 

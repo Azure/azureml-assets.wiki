@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Pipeline component for image object detection.
+**Description**: Pipeline component for image object detection.
 
 **Version**: 0.0.8
 

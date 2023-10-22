@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Output Formatter for batch inference output
+**Description**: Output Formatter for batch inference output
 
 **Version**: 0.0.1
 

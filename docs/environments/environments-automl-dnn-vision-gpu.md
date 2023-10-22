@@ -2,7 +2,7 @@
 
 ## Overview 
 
-GPU based environment for finetuning AutoML legacy models for image tasks.
+**Description**: GPU based environment for finetuning AutoML legacy models for image tasks.
 
 **Version**: 4
 

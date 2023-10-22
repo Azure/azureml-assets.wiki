@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Inference components for AutoML many model.
+**Description**: Inference components for AutoML many model.
 
 **Version**: 0.0.2
 

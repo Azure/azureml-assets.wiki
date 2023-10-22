@@ -4,10 +4,7 @@
 
 ## Overview 
 
-Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works.
-For default AOAI, it attempts to create the deployments if not valid or present.
-This validation is done only if customer is using Azure Open AI models or creating an ACS index.
-
+**Description**: Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works. For default AOAI, it attempts to create the deployments if not valid or present. This validation is done only if customer is using Azure Open AI models or creating an ACS index.
 
 **Version**: 0.0.38
 

@@ -2,7 +2,7 @@
 
 ## Overview 
 
-An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
+**Description**: An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
 **Version**: 25
 

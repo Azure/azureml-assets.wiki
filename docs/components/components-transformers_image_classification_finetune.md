@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to finetune HuggingFace transformers models for image classification.
+**Description**: Component to finetune HuggingFace transformers models for image classification.
 
 **Version**: 0.0.8
 

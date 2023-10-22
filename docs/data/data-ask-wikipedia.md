@@ -2,7 +2,7 @@
 
 ## Overview 
 
-Data asset to evaluate Ask Wikipedia sample.
+**Description**: Data asset to evaluate Ask Wikipedia sample.
 
 **Version**: 1.0.0
 

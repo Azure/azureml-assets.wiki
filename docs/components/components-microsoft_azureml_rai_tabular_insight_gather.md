@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+**Description**: Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.9.0
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component for enabling validation of import pipeline.
+**Description**: Component for enabling validation of import pipeline.
 
 **Version**: 0.0.3
 

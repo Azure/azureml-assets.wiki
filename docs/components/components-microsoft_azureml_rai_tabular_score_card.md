@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
+**Description**: Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.9.0
 

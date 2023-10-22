@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Join baseline and target data quality metrics into a single output.
+**Description**: Join baseline and target data quality metrics into a single output.
 
 **Version**: 0.3.2
 

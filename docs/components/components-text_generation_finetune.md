@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to finetune model for Text Generation task
+**Description**: Component to finetune model for Text Generation task
 
 **Version**: 0.0.22
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Computes the content generation safety metrics over LLM outputs.
+**Description**: Computes the content generation safety metrics over LLM outputs.
 
 **Version**: 0.4.3
 

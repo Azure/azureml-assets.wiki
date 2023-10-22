@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to preprocess data for automl nlp multiclass classification task
+**Description**: Component to preprocess data for automl nlp multiclass classification task
 
 **Version**: 0.0.1
 

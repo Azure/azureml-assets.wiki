@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to preprocess data for automl nlp multilabel classification task
+**Description**: Component to preprocess data for automl nlp multilabel classification task
 
 **Version**: 0.0.1
 

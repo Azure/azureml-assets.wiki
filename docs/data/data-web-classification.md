@@ -2,7 +2,7 @@
 
 ## Overview 
 
-Data asset to evaluate Web Classification sample.
+**Description**: Data asset to evaluate Web Classification sample.
 
 **Version**: 1.0.0
 

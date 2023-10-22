@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Pipeline component for image classification.
+**Description**: Pipeline component for image classification.
 
 **Version**: 0.0.8
 

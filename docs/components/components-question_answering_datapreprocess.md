@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
+**Description**: Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
 
 **Version**: 0.0.22
 

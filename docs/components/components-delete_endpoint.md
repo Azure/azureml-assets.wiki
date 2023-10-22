@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Deletes an endpoint resource.
+**Description**: Deletes an endpoint resource.
 
 **Version**: 0.0.4
 

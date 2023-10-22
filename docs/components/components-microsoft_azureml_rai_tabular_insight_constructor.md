@@ -4,7 +4,7 @@
 
 ## Overview 
 
-RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
+**Description**: RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.9.0
 

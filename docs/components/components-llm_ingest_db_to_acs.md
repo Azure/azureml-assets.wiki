@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
+**Description**: Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
 
 **Version**: 0.0.36
 

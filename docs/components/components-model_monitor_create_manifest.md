@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Creates the model monitor metric manifest.
+**Description**: Creates the model monitor metric manifest.
 
 **Version**: 0.3.2
 

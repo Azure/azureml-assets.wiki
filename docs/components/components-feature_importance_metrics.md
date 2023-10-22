@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Feature importance for model monitoring.
+**Description**: Feature importance for model monitoring.
 
 **Version**: 0.3.5
 

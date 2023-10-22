@@ -4,8 +4,7 @@
 
 ## Overview 
 
-Registers a MLIndex yaml and supporting files as an AzureML data asset
-
+**Description**: Registers a MLIndex yaml and supporting files as an AzureML data asset
 
 **Version**: 0.0.34
 

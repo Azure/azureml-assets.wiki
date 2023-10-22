@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Selects features to compute signal metrics on.
+**Description**: Selects features to compute signal metrics on.
 
 **Version**: 0.3.1
 

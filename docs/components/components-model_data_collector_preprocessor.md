@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Filters the data based on the window provided.
+**Description**: Filters the data based on the window provided.
 
 **Version**: 0.3.4
 

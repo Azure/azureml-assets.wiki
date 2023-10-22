@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Enables dataset partitioning for AutoML many models and hierarchical timeseries solution accelerators using spark.
+**Description**: Enables dataset partitioning for AutoML many models and hierarchical timeseries solution accelerators using spark.
 
 **Version**: 0.0.2
 

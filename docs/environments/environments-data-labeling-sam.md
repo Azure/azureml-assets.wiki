@@ -2,7 +2,7 @@
 
 ## Overview 
 
-GPU based environment for AML Data Labeling SAM Embedding Generation.
+**Description**: GPU based environment for AML Data Labeling SAM Embedding Generation.
 
 **Version**: 4
 

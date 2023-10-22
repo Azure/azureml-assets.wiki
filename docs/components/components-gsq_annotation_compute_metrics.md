@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Compute annotation metrics given a deployment's model data input.
+**Description**: Compute annotation metrics given a deployment's model data input.
 
 **Version**: 0.4.0
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to finetune MMDetection models for image object detection and instance segmentation.
+**Description**: Component to finetune MMDetection models for image object detection and instance segmentation.
 
 **Version**: 0.0.8
 

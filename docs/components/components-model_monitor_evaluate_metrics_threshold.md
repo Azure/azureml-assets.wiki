@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Evaluate signal metrics against the threshold provided in the monitoring signal.
+**Description**: Evaluate signal metrics against the threshold provided in the monitoring signal.
 
 **Version**: 0.3.3
 

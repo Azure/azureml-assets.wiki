@@ -2,7 +2,7 @@
 
 ## Overview 
 
-Environment used by MMDetection Image Finetune components
+**Description**: Environment used by MMDetection Image Finetune components
 
 **Version**: 5
 

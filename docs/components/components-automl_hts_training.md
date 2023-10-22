@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Enables AutoML Training for hts components.
+**Description**: Enables AutoML Training for hts components.
 
 **Version**: 0.0.2
 

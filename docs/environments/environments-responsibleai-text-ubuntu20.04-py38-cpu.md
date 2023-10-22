@@ -2,7 +2,7 @@
 
 ## Overview 
 
-AzureML Responsible AI Text environment.
+**Description**: AzureML Responsible AI Text environment.
 
 **Version**: 32
 

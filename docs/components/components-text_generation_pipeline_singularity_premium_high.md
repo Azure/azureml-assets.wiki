@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Pipeline component for text generation
+**Description**: Pipeline component for text generation
 
 **Version**: 0.0.24
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Enables AutoML many models training.
+**Description**: Enables AutoML many models training.
 
 **Version**: 0.0.2
 

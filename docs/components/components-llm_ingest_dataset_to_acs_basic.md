@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
+**Description**: Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
 
 **Version**: 0.0.47
 

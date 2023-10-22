@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Retrieval component to be used to retrieve offline features from feature store.
+**Description**: Retrieval component to be used to retrieve offline features from feature store.
 
 **Version**: 0.4.0
 

@@ -4,8 +4,7 @@
 
 ## Overview 
 
-Clones a git repository to output_data path
-
+**Description**: Clones a git repository to output_data path
 
 **Version**: 0.0.34
 

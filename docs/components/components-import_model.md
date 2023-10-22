@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Import a model into a workspace or a registry
+**Description**: Import a model into a workspace or a registry
 
 **Version**: 0.0.18
 

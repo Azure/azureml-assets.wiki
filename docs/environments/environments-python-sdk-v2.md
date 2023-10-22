@@ -2,7 +2,7 @@
 
 ## Overview 
 
-Environment containing Azure SDK for Python v2
+**Description**: Environment containing Azure SDK for Python v2
 
 **Version**: 9
 

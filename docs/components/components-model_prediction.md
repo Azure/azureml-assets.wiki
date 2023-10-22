@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Generate predictions on a given mlflow model for supported tasks.
+**Description**: Generate predictions on a given mlflow model for supported tasks.
 
 **Version**: 0.0.16
 

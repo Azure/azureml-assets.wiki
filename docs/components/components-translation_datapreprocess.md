@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
+**Description**: Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 
 **Version**: 0.0.22
 

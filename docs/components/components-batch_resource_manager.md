@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Resource Manager for batch inference.
+**Description**: Resource Manager for batch inference.
 
 **Version**: 0.0.1
 

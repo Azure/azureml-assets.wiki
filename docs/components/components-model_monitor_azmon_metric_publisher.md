@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Azure Monitor Publisher for the computed model monitor metrics.
+**Description**: Azure Monitor Publisher for the computed model monitor metrics.
 
 **Version**: 0.3.7
 

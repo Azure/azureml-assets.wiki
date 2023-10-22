@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Compute data drift metrics given a baseline and a deployment's model data input.
+**Description**: Compute data drift metrics given a baseline and a deployment's model data input.
 
 **Version**: 0.3.6
 

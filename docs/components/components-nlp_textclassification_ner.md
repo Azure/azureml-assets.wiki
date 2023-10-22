@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Pipeline component for AutoML NLP NER
+**Description**: Pipeline component for AutoML NLP NER
 
 **Version**: 0.0.2
 

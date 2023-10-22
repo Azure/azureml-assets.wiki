@@ -2,7 +2,7 @@
 
 ## Overview 
 
-CPU based environment for pipelines (ML Designer).
+**Description**: CPU based environment for pipelines (ML Designer).
 
 **Version**: 14
 

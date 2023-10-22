@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Component to preprocess data for automl nlp ner task
+**Description**: Component to preprocess data for automl nlp ner task
 
 **Version**: 0.0.1
 

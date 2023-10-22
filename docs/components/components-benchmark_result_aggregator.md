@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Aggregate quality metrics, performance metrics and all of the metadata from the pipeline. Also add them to the root run.
+**Description**: Aggregate quality metrics, performance metrics and all of the metadata from the pipeline. Also add them to the root run.
 
 **Version**: 0.0.1
 

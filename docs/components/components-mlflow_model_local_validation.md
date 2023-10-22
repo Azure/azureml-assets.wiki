@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
+**Description**: Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
 **Version**: 0.0.5
 

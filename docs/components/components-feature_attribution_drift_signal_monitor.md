@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Computes the feature attribution between a baseline and production data assets.
+**Description**: Computes the feature attribution between a baseline and production data assets.
 
 **Version**: 0.3.7
 

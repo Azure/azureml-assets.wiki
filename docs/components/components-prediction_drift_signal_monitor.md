@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Computes the prediction drift between a baseline and a target data assets.
+**Description**: Computes the prediction drift between a baseline and a target data assets.
 
 **Version**: 0.3.8
 

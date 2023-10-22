@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Downloads the dataset onto blob store.
+**Description**: Downloads the dataset onto blob store.
 
 **Version**: 0.0.1
 

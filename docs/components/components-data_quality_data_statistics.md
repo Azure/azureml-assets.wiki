@@ -4,7 +4,7 @@
 
 ## Overview 
 
-Compute data statistics leveraged by the data quality monitor.
+**Description**: Compute data statistics leveraged by the data quality monitor.
 
 **Version**: 0.3.1
 
