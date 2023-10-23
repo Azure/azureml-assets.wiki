@@ -6,9 +6,9 @@
 
 **Description**: Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 
-**Version**: 0.0.22
+**Version**: 0.0.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.22](https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.23](https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.23)
 
 ## Inputs 
 

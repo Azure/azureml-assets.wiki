@@ -6,13 +6,13 @@
 
 **Description**: Component for enabling validation of model evaluation pipeline.
 
-**Version**: 0.0.16
+**Version**: 0.0.17
 
 ### Tags 
 
 `type : evaluation`  `sub_type : validation`  `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.16](https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.17](https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.17)
 
 ## Inputs 
 
@@ -28,7 +28,7 @@ model prediction
 | task               | Task type                                                                                                                                       | string       | tabular-classification |          | ['tabular-classification', 'tabular-classification-multilabel', 'tabular-regression', 'text-classification', 'text-classification-multilabel', 'text-named-entity-recognition', 'text-summarization', 'question-answering', 'text-translation', 'text-generation', 'fill-mask', 'image-classification', 'image-classification-multilabel', 'image-object-detection', 'image-instance-segmentation'] |
 | test_data          | Test Data                                                                                                                                       | uri_folder   |                        | False    |                                                                                                                                                                                                                                                                                                                                                                                                     |
 | mlflow_model_path  | Mlflow Model (could be a registered model or part of another pipeline                                                                           | mlflow_model |                        | False    |                                                                                                                                                                                                                                                                                                                                                                                                     |
-| label_column_name  | Label column name in provided test dataset (Ex: label)                                                                                          | string       |                        |          |                                                                                                                                                                                                                                                                                                                                                                                                     |
+| label_column_name  | Label column name in provided test dataset (Ex: label)                                                                                          | string       |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                     |
 | input_column_names | Input column names in provided test dataset (Ex : column1). Add comma delimited values in case of multiple input columns (Ex : column1,column2) | string       |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                     |
 | device             |                                                                                                                                                 | string       | auto                   | False    | ['auto', 'cpu', 'gpu']                                                                                                                                                                                                                                                                                                                                                                              |
 | batch_size         |                                                                                                                                                 | integer      |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                     |
@@ -42,10 +42,10 @@ compute metrics
 
 ## Outputs 
 
-| Name            | Description                                                | Type     |
-| --------------- | ---------------------------------------------------------- | -------- |
-| validation_info | Validation status of the model evaluation pipeline inputs. | uri_file |
+| Name   | Description | Type    |
+| ------ | ----------- | ------- |
+| output |             | boolean |
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/13
+azureml://registries/azureml/environments/model-evaluation/versions/14

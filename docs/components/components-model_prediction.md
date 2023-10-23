@@ -6,13 +6,13 @@
 
 **Description**: Generate predictions on a given mlflow model for supported tasks.
 
-**Version**: 0.0.16
+**Version**: 0.0.17
 
 ### Tags 
 
 `type : evaluation`  `sub_type : inference`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.16](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.17](https://ml.azure.com/registries/azureml/components/model_prediction/version/0.0.17)
 
 ## Inputs 
 
@@ -27,7 +27,6 @@
 | evaluation_config_params | JSON Serialized string of evaluation_config                                                                                                     | string       |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | device                   |                                                                                                                                                 | string       | auto                   | False    | ['auto', 'cpu', 'gpu']                                                                                                                                                                                                                                                                                                                                                                                                 |
 | batch_size               |                                                                                                                                                 | integer      |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| validation_info          | Path to the validation info file                                                                                                                | uri_file     |                        | True     |                                                                                                                                                                                                                                                                                                                                                                                                                        |
 
 ## Outputs 
 
@@ -40,4 +39,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/13
+azureml://registries/azureml/environments/model-evaluation/versions/14

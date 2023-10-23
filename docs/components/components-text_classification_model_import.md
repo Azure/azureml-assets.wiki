@@ -6,9 +6,9 @@
 
 **Description**: Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
 
-**Version**: 0.0.22
+**Version**: 0.0.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.22](https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.23](https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.23)
 
 ## Inputs 
 
