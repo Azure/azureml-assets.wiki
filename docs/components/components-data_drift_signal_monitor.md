@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Computes the data drift between a baseline and production data assets.
+Computes the data drift between a baseline and production data assets.
 
 **Version**: 0.3.10
 

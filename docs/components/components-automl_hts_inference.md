@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Enables inference for hts components.
+Enables inference for hts components.
 
 **Version**: 0.0.2
 

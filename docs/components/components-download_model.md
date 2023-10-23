@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Downloads a publicly available model
+Downloads a publicly available model
 
 **Version**: 0.0.16
 

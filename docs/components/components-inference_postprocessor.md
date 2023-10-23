@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Inference Postprocessor
+Inference Postprocessor
 
 **Version**: 0.0.1
 

@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
+AzureML minimal/Ubuntu 20.04/Python 3.8 cpu environment.
 
 **Version**: 17
 

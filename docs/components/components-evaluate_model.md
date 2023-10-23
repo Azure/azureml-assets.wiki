@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Evaluate MLFlow models for supported task types.
+Evaluate MLFlow models for supported task types.
 
 **Version**: 0.0.17
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to convert the finetune job output to pytorch and mlflow model
+Component to convert the finetune job output to pytorch and mlflow model
 
 **Version**: 0.0.23
 

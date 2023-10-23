@@ -4,7 +4,17 @@
 
 ## Overview 
 
-**Description**: Uploads `embeddings` into Pinecone index specified in `pinecone_config`. The Index will be created if it doesn't exist. Each record in the Index will have the following metadata populated: - "id", String, - "content", String, - "sourcepage", String - "sourcefile", String - "metadata_json_string", String "metadata_json_string" contains all metadata for a document/record serialized as a JSON string.
+Uploads `embeddings` into Pinecone index specified in `pinecone_config`. The Index will be created if it doesn't exist.
+
+Each record in the Index will have the following metadata populated:
+- "id", String,
+- "content", String,
+- "sourcepage", String
+- "sourcefile", String
+- "metadata_json_string", String
+
+"metadata_json_string" contains all metadata for a document/record serialized as a JSON string.
+
 
 **Version**: 0.0.2
 

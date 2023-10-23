@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: CPU based environment for AML Data Labeling.
+CPU based environment for AML Data Labeling.
 
 **Version**: 11
 

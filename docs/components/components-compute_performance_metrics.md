@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Performs performance metric post processing using data from a model inference run.
+Performs performance metric post processing using data from a model inference run.
 
 **Version**: 0.0.1
 

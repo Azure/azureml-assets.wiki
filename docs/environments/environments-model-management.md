@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Environment used by Model Management components
+Environment used by Model Management components
 
 **Version**: 18
 

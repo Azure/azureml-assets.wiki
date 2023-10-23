@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to preprocess data for text generation task
+Component to preprocess data for text generation task
 
 **Version**: 0.0.23
 

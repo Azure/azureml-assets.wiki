@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to finetune AutoML legacy models for image classification.
+Component to finetune AutoML legacy models for image classification.
 
 **Version**: 0.0.5
 

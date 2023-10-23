@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Model output selector control flow component for image tasks
+Model output selector control flow component for image tasks
 
 **Version**: 0.0.8
 

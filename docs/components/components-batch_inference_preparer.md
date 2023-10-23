@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Prepare the jsonl file and endpoint for batch inference component.
+Prepare the jsonl file and endpoint for batch inference component.
 
 **Version**: 0.0.1
 

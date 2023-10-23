@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Dataset Preprocessor
+Dataset Preprocessor
 
 **Version**: 0.0.1
 

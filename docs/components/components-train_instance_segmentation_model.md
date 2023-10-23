@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to finetune AutoML legacy models for instance segmentation.
+Component to finetune AutoML legacy models for instance segmentation.
 
 **Version**: 0.0.5
 

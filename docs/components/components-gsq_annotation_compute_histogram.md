@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Compute annotation histogram given a deployment's model data input.
+Compute annotation histogram given a deployment's model data input.
 
 **Version**: 0.4.2
 

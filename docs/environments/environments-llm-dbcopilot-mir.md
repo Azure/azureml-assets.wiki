@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: An environment for Large Language Model MIR endpoint components.
+An environment for Large Language Model MIR endpoint components.
 
 **Version**: 2
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Samples a dataset containing JSONL file(s).
+Samples a dataset containing JSONL file(s).
 
 **Version**: 0.0.1
 

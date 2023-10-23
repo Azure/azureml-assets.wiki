@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Feature attribution drift using model monitoring.
+Feature attribution drift using model monitoring.
 
 **Version**: 0.3.5
 

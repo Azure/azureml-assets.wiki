@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: AzureML Responsible AI environment.
+AzureML Responsible AI environment.
 
 **Version**: 34
 

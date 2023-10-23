@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to finetune AutoML legacy models for object detection.
+Component to finetune AutoML legacy models for object detection.
 
 **Version**: 0.0.5
 

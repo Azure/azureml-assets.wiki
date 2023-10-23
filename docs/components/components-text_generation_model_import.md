@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Import PyTorch / MLFlow model
+Import PyTorch / MLFlow model
 
 **Version**: 0.0.23
 

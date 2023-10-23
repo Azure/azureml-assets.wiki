@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
+Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
 **Version**: 0.2.1
 

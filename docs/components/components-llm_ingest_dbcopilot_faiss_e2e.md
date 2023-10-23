@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
+Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
 
 **Version**: 0.0.7
 

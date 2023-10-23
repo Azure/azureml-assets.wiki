@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component converts models from supported frameworks to MLflow model packaging format
+Component converts models from supported frameworks to MLflow model packaging format
 
 **Version**: 0.0.15
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.9.0
 

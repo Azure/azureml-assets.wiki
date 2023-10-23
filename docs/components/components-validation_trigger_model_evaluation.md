@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component for enabling validation of model evaluation pipeline.
+Component for enabling validation of model evaluation pipeline.
 
 **Version**: 0.0.17
 

@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
 **Version**: 0.9.0
 

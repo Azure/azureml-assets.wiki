@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Output the computed model monitor metrics to the default datastore.
+Output the computed model monitor metrics to the default datastore.
 
 **Version**: 0.3.4
 

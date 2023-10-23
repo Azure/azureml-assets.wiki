@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
+Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
 
 **Version**: 0.0.23
 

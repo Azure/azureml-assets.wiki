@@ -2,7 +2,7 @@
 
 ## Overview 
 
-**Description**: Environment used by framework selector component for automl image workloads
+Environment used by framework selector component for automl image workloads
 
 **Version**: 5
 

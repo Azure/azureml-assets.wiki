@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Computes the data quality of a target dataset with reference to a baseline.
+Computes the data quality of a target dataset with reference to a baseline.
 
 **Version**: 0.3.10
 

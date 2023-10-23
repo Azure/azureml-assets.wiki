@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Command Component that takes in a string input message and prints it out.
+Command Component that takes in a string input message and prints it out.
 
 **Version**: 0.1.0
 

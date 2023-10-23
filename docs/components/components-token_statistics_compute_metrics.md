@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Compute token statistics metrics.
+Compute token statistics metrics.
 
 **Version**: 0.0.1
 

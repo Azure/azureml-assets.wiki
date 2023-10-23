@@ -4,7 +4,7 @@
 
 ## Overview 
 
-**Description**: Components for batch endpoint inference
+Components for batch endpoint inference
 
 **Version**: 0.0.2
 
