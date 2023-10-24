@@ -4,15 +4,15 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/24](https://ml.azure.com/registries/azureml/environments/llm-rag/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/25](https://ml.azure.com/registries/azureml/environments/llm-rag/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:24
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:25
 
 ## Docker build context
 
@@ -24,7 +24,7 @@ FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231011.v1
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag
 
-# Prepend path to AzureML conda environment
+# Prepend the path to AzureML conda environment
 ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
 
 # Create conda environment
@@ -33,5 +33,4 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     rm conda_dependencies.yaml && \
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y
-
 ```

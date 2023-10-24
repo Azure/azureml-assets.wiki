@@ -6,10 +6,6 @@
 
 - [Foundation Models](models-Foundation-Models-documentation)
 
-- [llama](models-llama-documentation)
-
-- [meta](models-meta-documentation)
-
 - [Models](models-Models-documentation)
 
 - [prompt flow](models-prompt-flow-documentation)
@@ -74,70 +70,6 @@
 
 
   > The "Classification Accuracy Evaluation" is a model designed to assess the effectiveness of a data classification system. It involves matching each prediction against the ground truth, subsequently assigning a "Correct" or "Incorrect" score. The cumulative results are then leveraged to generate p...
-
-- [CodeLlama-13b-hf](models-CodeLlama-13b-hf)
-
-
-  > # **Code Llama**
-
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 13B version in the Hugging Face Transformers format. This model is designed for general code synthesis and...
-
-- [CodeLlama-13b-Instruct-hf](models-CodeLlama-13b-Instruct-hf)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-Code Llama family of large language models (LLMs).
-
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
-
-- [CodeLlama-13b-Python-hf](models-CodeLlama-13b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-34b-hf](models-CodeLlama-34b-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-34b-Instruct-hf](models-CodeLlama-34b-Instruct-hf)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-Code Llama family of large language models (LLMs).
-
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
-
-- [CodeLlama-34b-Python-hf](models-CodeLlama-34b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-7b-hf](models-CodeLlama-7b-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 7B version in the Hugging Face Transformers format. This model is designed for general code synthesis and u...
-
-- [CodeLlama-7b-Instruct-hf](models-CodeLlama-7b-Instruct-hf)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-Code Llama family of large language models (LLMs).
-
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. Th...
-
-- [CodeLlama-7b-Python-hf](models-CodeLlama-7b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
 
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
@@ -243,54 +175,6 @@ Code Llama is a collection of pretrained and fine-tuned generative text models r
 
 
   > Summary: camembert-ner is a NER model fine-tuned from camemBERT on the Wikiner-fr dataset and was validated on email/chat data. It shows better performance on entities that do not start with an uppercase. The model has four classes: O, MISC, PER, ORG and LOC. The model can be loaded using Hugging...
-
-- [Llama-2-13b](models-Llama-2-13b)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
-
-- [Llama-2-13b-chat](models-Llama-2-13b-chat)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
-
-- [Llama-2-70b](models-Llama-2-70b)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
-
-- [Llama-2-70b-chat](models-Llama-2-70b-chat)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
-
-- [Llama-2-7b](models-Llama-2-7b)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
-
-- [Llama-2-7b-chat](models-Llama-2-7b-chat)
-
-
-  > # **Model Details**
-Note: Use of this model is governed by the Meta license. Click on View License above.
-
-Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
 
 - [mask_rcnn_swin-t-p4-w7_fpn_1x_coco](models-mask_rcnn_swin-t-p4-w7_fpn_1x_coco)
 

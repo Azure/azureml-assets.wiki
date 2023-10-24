@@ -4,43 +4,6 @@
 
 ***
 
-- [CodeLlama-13b-hf](models-CodeLlama-13b-hf)
-
-
-  > # **Code Llama**
-
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 13B version in the Hugging Face Transformers format. This model is designed for general code synthesis and...
-
-- [CodeLlama-13b-Python-hf](models-CodeLlama-13b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-34b-hf](models-CodeLlama-34b-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-34b-Python-hf](models-CodeLlama-34b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
-- [CodeLlama-7b-hf](models-CodeLlama-7b-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 7B version in the Hugging Face Transformers format. This model is designed for general code synthesis and u...
-
-- [CodeLlama-7b-Python-hf](models-CodeLlama-7b-Python-hf)
-
-
-  > # **Code Llama**
-Code Llama is a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 34 billion parameters. This is the repository for the base 34B version in the Hugging Face Transformers format. This model is designed for general code synthesis and ...
-
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
 

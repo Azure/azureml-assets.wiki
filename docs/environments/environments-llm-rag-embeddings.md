@@ -4,15 +4,15 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/25](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/26](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:25
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:26
 
 ## Docker build context
 
@@ -124,8 +124,8 @@ RUN python3 -m nltk.downloader punkt && \
 
 ENV TIKA_SERVER_JAR file:///tika-server.jar
 
-RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.9.0/tika-server-standard-2.9.0.jar'; \
-    downloadMd5='ef0f13490f3b832a46567a16e82e6b23'; \
+RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.9.1/tika-server-standard-2.9.1.jar'; \
+    downloadMd5='4a0e60c6698b85881a3ef28a68669ac5'; \
     wget --progress=dot:giga -O tika-server.jar "$downloadUrl"; \
     # tika-python looks for tika-server.jar.md5 file along with TIKA_SERVER_JAR
     echo -n "$downloadMd5" > tika-server.jar.md5; \
