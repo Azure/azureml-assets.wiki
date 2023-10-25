@@ -223,6 +223,13 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
   > The Swin Transformer is a type of Vision Transformer used in both image classification and dense recognition tasks. It builds hierarchical feature maps by merging image patches in deeper layers and has linear computation complexity to input image size due to computation of self-attention only wit...
 
+- [mmeft](models-mmeft)
+
+
+  > Multimodal Early Fusion Transformer, MMEFT, is a transformer-based model tailored for processing both structured and unstructured data.
+
+It can be used for multi-class and multi-label multimodal classification tasks, and is capable of handling datasets with features from diverse modes, including ...
+
 - [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
 
 
@@ -329,6 +336,11 @@ Real time|<a href="https://gi...
 
 
   > ___runwayml/stable-diffusion-v1-5___ is a powerful text-to-image latent diffusion model capable of generating photo-realistic images given any text input. The model uses a fixed pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">...
+
+- [Salesforce-BLIP-2-opt-2-7b](models-Salesforce-BLIP-2-opt-2-7b)
+
+
+  > `BLIP-2` is a model consisting of three components: a CLIP-like image encoder, a Querying Transformer (Q-Former), and a large language model. The image encoder and language model are initialized from pre-trained checkpoints and kept frozen while training the Querying Transformer. The model's goal...
 
 - [sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco](models-sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco)
 

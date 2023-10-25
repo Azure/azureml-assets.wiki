@@ -45,4 +45,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/27
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/28

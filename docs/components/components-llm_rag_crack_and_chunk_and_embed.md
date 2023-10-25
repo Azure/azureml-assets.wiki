@@ -16,13 +16,13 @@ Also generates embeddings vectors for data chunks if configured.
 If `embeddings_container` is supplied, input chunks are compared to existing chunks in the Embeddings Container and only changed/new chunks are embedded, existing chunks being reused.
 
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk_and_embed/version/0.0.8](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk_and_embed/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk_and_embed/version/0.0.9](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk_and_embed/version/0.0.9)
 
 ## Inputs 
 
@@ -57,10 +57,13 @@ If adding to previously generated Embeddings
 
 Embeddings settings
 
-| Name                     | Description                                                                                                                                                              | Type   | Default                                                      | Optional | Enum |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ------------------------------------------------------------ | -------- | ---- |
-| embeddings_model         | The model to use to embed data. E.g. 'hugging_face://model/sentence-transformers/all-mpnet-base-v2' or 'azure_open_ai://deployment/{deployment_name}/model/{model_name}' | string | hugging_face://model/sentence-transformers/all-mpnet-base-v2 |          |      |
-| embeddings_connection_id | The connection id of the Embeddings Model provider to use.                                                                                                               | string |                                                              | True     |      |
+| Name                     | Description                                                                                                                                                                                    | Type    | Default                                                      | Optional | Enum |
+| ------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------------------------------------------------------------ | -------- | ---- |
+| embeddings_model         | The model to use to embed data. E.g. 'hugging_face://model/sentence-transformers/all-mpnet-base-v2' or 'azure_open_ai://deployment/{deployment_name}/model/{model_name}'                       | string  | hugging_face://model/sentence-transformers/all-mpnet-base-v2 |          |      |
+| embeddings_connection_id | The connection id of the Embeddings Model provider to use.                                                                                                                                     | string  |                                                              | True     |      |
+| batch_size               | Batch size to use when embedding data.                                                                                                                                                         | integer | 100                                                          |          |      |
+| num_workers              | Number of workers to use when embedding data. -1 defaults to cpus / 2.                                                                                                                         | integer | -1                                                           |          |      |
+| verbosity                | Verbosity level for embedding process, specific to document processing information. 0: Aggregate Source/Document Info, 1: Source Ids logged as processed, 2: Document Ids logged as processed. | integer | 0                                                            |          |      |
 
 ## Outputs 
 

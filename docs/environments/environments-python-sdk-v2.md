@@ -4,22 +4,22 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/9](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/10](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:9
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:10
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231011.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231024.v1
 
 RUN apt-get update -y && apt-get install openssh-server openssh-client curl -y
 

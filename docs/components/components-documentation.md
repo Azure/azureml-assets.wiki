@@ -450,7 +450,17 @@
 
   > Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
 
+- [llm_ingest_dataset_to_acs_user_id](components-llm_ingest_dataset_to_acs_user_id)
+
+
+  > Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
+
 - [llm_ingest_dataset_to_faiss_basic](components-llm_ingest_dataset_to_faiss_basic)
+
+
+  > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
+
+- [llm_ingest_dataset_to_faiss_user_id](components-llm_ingest_dataset_to_faiss_user_id)
 
 
   > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
