@@ -44,6 +44,11 @@
 
   > Environment used by MMDetection Image Finetune components
 
+- [acft-mmtracking-video-gpu](environments-acft-mmtracking-video-gpu)
+
+
+  > Environment used by MMTracking Video Finetune components
+
 - [acft-transformers-image-gpu](environments-acft-transformers-image-gpu)
 
 

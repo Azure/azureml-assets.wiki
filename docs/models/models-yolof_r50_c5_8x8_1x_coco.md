@@ -91,7 +91,7 @@ Note: Please refer to object detection output <a href="https://learn.microsoft.c
 
 ### Tags 
 
-`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict([('apply_deepspeed', 'false'), ('apply_ort', 'false')])`  `task : object-detection` 
+`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : object-detection` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/yolof_r50_c5_8x8_1x_coco/version/7](https://ml.azure.com/registries/azureml/models/yolof_r50_c5_8x8_1x_coco/version/7)
 

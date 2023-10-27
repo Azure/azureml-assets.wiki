@@ -1,4 +1,4 @@
-# openai-clip-vit-large-patch14
+# OpenAI-CLIP-ViT-Large-Patch14
 
 ## Overview 
 
@@ -56,13 +56,13 @@ For a sample image and label text "credit card payment, contactless payment, cas
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_openai-clip-vit-base-patch32_cafe_ZSIC.jpg" alt="zero shot image classification visualization">
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : zero-shot-image-classification` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-clip-vit-large-patch14/version/1](https://ml.azure.com/registries/azureml/models/openai-clip-vit-large-patch14/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Large-Patch14/version/2](https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Large-Patch14/version/2)
 
 **License**: mit
 

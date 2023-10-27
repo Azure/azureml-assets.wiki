@@ -651,6 +651,21 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
 
+- [mmtracking_video_multi_object_tracking_finetune](components-mmtracking_video_multi_object_tracking_finetune)
+
+
+  > Component to finetune MMTracking models for video multi-object tracking task.
+
+- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [mmtracking_video_multi_object_tracking_pipeline](components-mmtracking_video_multi_object_tracking_pipeline)
+
+
+  > Pipeline component for multi-object tracking using MMTracking models.
+
 - [model_data_collector_preprocessor](components-model_data_collector_preprocessor)
 
 

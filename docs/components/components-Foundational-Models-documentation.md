@@ -39,6 +39,21 @@
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
 
+- [mmtracking_video_multi_object_tracking_finetune](components-mmtracking_video_multi_object_tracking_finetune)
+
+
+  > Component to finetune MMTracking models for video multi-object tracking task.
+
+- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [mmtracking_video_multi_object_tracking_pipeline](components-mmtracking_video_multi_object_tracking_pipeline)
+
+
+  > Pipeline component for multi-object tracking using MMTracking models.
+
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
 

@@ -70,7 +70,7 @@ Note: "image1" and "image2" string should be in base64 format or publicly access
 
 ### Tags 
 
-`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict([('apply_deepspeed', 'true'), ('apply_ort', 'true')])`  `task : image-classification` 
+`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_ort': 'true'})`  `task : image-classification` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-beit-base-patch16-224-pt22k-ft22k/version/10](https://ml.azure.com/registries/azureml/models/microsoft-beit-base-patch16-224-pt22k-ft22k/version/10)
 

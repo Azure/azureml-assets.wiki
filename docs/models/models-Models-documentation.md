@@ -188,17 +188,17 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > `ocsort_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. This model is <a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/ocsort/metafile.yml#L24" target=...
 
-- [OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32](models-OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32)
+- [OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32](models-OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32)
 
 
   > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-B/32 Transformer architecture as an image...
 
-- [openai-clip-vit-base-patch32](models-openai-clip-vit-base-patch32)
+- [OpenAI-CLIP-ViT-Base-Patch32](models-OpenAI-CLIP-ViT-Base-Patch32)
 
 
   > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-B/32 Transformer architecture as an image...
 
-- [openai-clip-vit-large-patch14](models-openai-clip-vit-large-patch14)
+- [OpenAI-CLIP-ViT-Large-Patch14](models-OpenAI-CLIP-ViT-Large-Patch14)
 
 
   > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-L/14 Transformer architecture as an image...

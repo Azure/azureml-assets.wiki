@@ -95,7 +95,7 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 ### Tags 
 
-`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict([('apply_deepspeed', 'false'), ('apply_ort', 'false')])`  `task : image-segmentation` 
+`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : image-segmentation` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/7](https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/7)
 

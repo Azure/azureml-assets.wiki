@@ -100,7 +100,7 @@ Note: "video_link" should be a publicly accessible url.
 
 ### Tags 
 
-`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict([('apply_deepspeed', 'false'), ('apply_ort', 'false')])`  `task : multi-object-tracking` 
+`Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : multi-object-tracking` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/1](https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/1)
 
