@@ -337,10 +337,25 @@ Real time|<a href="https://gi...
 
   > ___runwayml/stable-diffusion-v1-5___ is a powerful text-to-image latent diffusion model capable of generating photo-realistic images given any text input. The model uses a fixed pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">...
 
-- [Salesforce-BLIP-2-opt-2-7b](models-Salesforce-BLIP-2-opt-2-7b)
+- [Salesforce-BLIP-2-opt-2-7b-image-to-text](models-Salesforce-BLIP-2-opt-2-7b-image-to-text)
 
 
   > `BLIP-2` is a model consisting of three components: a CLIP-like image encoder, a Querying Transformer (Q-Former), and a large language model. The image encoder and language model are initialized from pre-trained checkpoints and kept frozen while training the Querying Transformer. The model's goal...
+
+- [Salesforce-BLIP-2-opt-2-7b-vqa](models-Salesforce-BLIP-2-opt-2-7b-vqa)
+
+
+  > `BLIP-2` is a model consisting of three components: a CLIP-like image encoder, a Querying Transformer (Q-Former), and a large language model. The image encoder and language model are initialized from pre-trained checkpoints and kept frozen while training the Querying Transformer. The model's goal...
+
+- [Salesforce-BLIP-image-captioning-base](models-Salesforce-BLIP-image-captioning-base)
+
+
+  > The `BLIP` framework is a new Vision-Language Pre-training (VLP) framework that can be used for both vision-language understanding and generation tasks. BLIP effectively utilizes noisy web data by bootstrapping the captions, where a captioner generates synthetic captions and a filter removes the ...
+
+- [Salesforce-BLIP-vqa-base](models-Salesforce-BLIP-vqa-base)
+
+
+  > `BLIP` is a new Vision-Language Pre-training (VLP) framework that excels in both understanding-based and generation-based tasks. It effectively utilizes noisy web data by bootstrapping the captions, where a captioner generates synthetic captions and a filter removes the noisy ones. BLIP achieves ...
 
 - [sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco](models-sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco)
 

@@ -1,4 +1,4 @@
-# Salesforce-BLIP-2-opt-2-7b
+# Salesforce-BLIP-2-opt-2-7b-image-to-text
 
 ## Overview 
 
@@ -10,8 +10,8 @@
 
 Inference type|Python sample (Notebook)|CLI with YAML
 |--|--|--|
-Real time|<a href='https://aka.ms/azureml-infer-sdk-blip2-image-to-text' target='_blank'>image-to-text-online-endpoint.ipynb</a>|<a href='https://aka.ms/azureml-infer-cli-blip2-image-to-text' target='_blank'>image-to-text-online-endpoint.sh</a>
-Batch |<a href='https://aka.ms/azureml-infer-batch-sdk-blip2-image-to-text' target='_blank'>image-to-text-batch-endpoint.ipynb</a>|<a href='https://aka.ms/azureml-infer-batch-cli-blip2-image-to-text' target='_blank'>image-to-text-batch-endpoint.sh</a>
+Real time|<a href='https://aka.ms/azureml-infer-online-sdk-blip-image-to-text' target='_blank'>image-to-text-online-endpoint.ipynb</a>|<a href='https://aka.ms/azureml-infer-online-cli-blip-image-to-text' target='_blank'>image-to-text-online-endpoint.sh</a>
+Batch |<a href='https://aka.ms/azureml-infer-batch-sdk-blip-image-to-text' target='_blank'>image-to-text-batch-endpoint.ipynb</a>|<a href='https://aka.ms/azureml-infer-batch-cli-blip-image-to-text' target='_blank'>image-to-text-batch-endpoint.sh</a>
 
 ### Sample inputs and outputs (for real-time inference)
 
@@ -39,10 +39,10 @@ Note:
 ```json
 [
    {
-      "text": "a carton of milk sitting on a table"
+      "text": "a stream running through a forest with rocks and trees"
    },
    {
-      "text": "a bottle of milk and a carton of milk"
+      "text": "a grassy hillside with trees and a sunset"
    }
 ]
 ```
@@ -57,7 +57,7 @@ Note:
 
 `Preview`  `license : mit`  `task : image-to-text` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-image-to-text/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-image-to-text/version/1)
 
 **License**: mit
 
@@ -65,7 +65,7 @@ Note:
 
 **SHA**: 6e723d92ee91ebcee4ba74d7017632f11ff4217b
 
-**inference-min-sku-spec**: 4|1|32|64
+**inference-min-sku-spec**: 4|0|32|64
 
 **inference-recommended-sku**: Standard_DS5_v2, Standard_D8a_v4, Standard_D8as_v4, Standard_D16a_v4, Standard_D16as_v4, Standard_D32a_v4, Standard_D32as_v4, Standard_D48a_v4, Standard_D48as_v4, Standard_D64a_v4, Standard_D64as_v4, Standard_D96a_v4, Standard_D96as_v4, Standard_FX4mds, Standard_F8s_v2, Standard_FX12mds, Standard_F16s_v2, Standard_F32s_v2, Standard_F48s_v2, Standard_F64s_v2, Standard_F72s_v2, Standard_FX24mds, Standard_FX36mds, Standard_FX48mds, Standard_E4s_v3, Standard_E8s_v3, Standard_E16s_v3, Standard_E32s_v3, Standard_E48s_v3, Standard_E64s_v3, Standard_NC4as_T4_v3, Standard_NC6s_v3, Standard_NC8as_T4_v3, Standard_NC12s_v3, Standard_NC16as_T4_v3, Standard_NC24s_v3, Standard_NC64as_T4_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2
 
