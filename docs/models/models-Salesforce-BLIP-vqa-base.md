@@ -52,13 +52,13 @@ Note:
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_blip_vqa_base.png" alt="Salesforce-BLIP-vqa-base">
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : visual-question-answering` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-vqa-base/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-vqa-base/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-vqa-base/version/2](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-vqa-base/version/2)
 
 **License**: mit
 

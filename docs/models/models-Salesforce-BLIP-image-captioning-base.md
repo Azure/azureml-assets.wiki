@@ -51,13 +51,13 @@ Note:
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_blip_image_captioning_base.png" alt="Salesforce-BLIP-image-captioning-base">
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : image-to-text` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/2](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/2)
 
 **License**: mit
 

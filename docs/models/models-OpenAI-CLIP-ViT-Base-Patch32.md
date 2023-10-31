@@ -56,13 +56,13 @@ For a sample image and label text "credit card payment, contactless payment, cas
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_openai-clip-vit-base-patch32_cafe_ZSIC.jpg" alt="zero shot image classification visualization">
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : zero-shot-image-classification` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Base-Patch32/version/4](https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Base-Patch32/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Base-Patch32/version/5](https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-ViT-Base-Patch32/version/5)
 
 **License**: mit
 

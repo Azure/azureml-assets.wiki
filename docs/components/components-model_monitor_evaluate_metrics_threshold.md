@@ -6,9 +6,9 @@
 
 Evaluate signal metrics against the threshold provided in the monitoring signal.
 
-**Version**: 0.3.3
+**Version**: 0.3.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_evaluate_metrics_threshold/version/0.3.3](https://ml.azure.com/registries/azureml/components/model_monitor_evaluate_metrics_threshold/version/0.3.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_evaluate_metrics_threshold/version/0.3.4](https://ml.azure.com/registries/azureml/components/model_monitor_evaluate_metrics_threshold/version/0.3.4)
 
 ## Inputs 
 

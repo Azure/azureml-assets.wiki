@@ -112,13 +112,13 @@ Note: "image1" and "image2" should be publicly accessible urls or strings in `ba
 ```
 Note: returned embeddings have dimension 512 and are not normalized
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : embeddings` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32/version/4](https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32/version/5](https://ml.azure.com/registries/azureml/models/OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32/version/5)
 
 **License**: mit
 

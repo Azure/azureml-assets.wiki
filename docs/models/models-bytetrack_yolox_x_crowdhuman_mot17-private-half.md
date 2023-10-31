@@ -96,13 +96,13 @@ Note: "video_link" should be a publicly accessible url.
 ```
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : multi-object-tracking` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/1](https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/2](https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/2)
 
 **License**: apache-2.0
 
