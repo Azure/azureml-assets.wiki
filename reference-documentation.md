@@ -4,7 +4,7 @@
 
 AzureML built-in assets are available for every AzureML user from `azureml` registry
 
-There are five types of assets: Components, Models, Environments, Datasets, and Prompts
+There are four types of assets: Components, Datasets, Environments, and Models
 
 Select asset documentation you are interested in
 
