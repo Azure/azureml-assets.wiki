@@ -776,6 +776,21 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
+- [oss_text_generation_data_import](components-oss_text_generation_data_import)
+
+
+  > FTaaS component to copy user training data to output
+
+- [oss_text_generation_finetune](components-oss_text_generation_finetune)
+
+
+  > FTaaS component to finetune model for Text Generation task
+
+- [oss_text_generation_pipeline](components-oss_text_generation_pipeline)
+
+
+  > FTaaS Pipeline component for text generation
+
 - [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
 
 

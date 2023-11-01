@@ -4,6 +4,11 @@
 
 ***
 
+- [oss_text_generation_data_import](components-oss_text_generation_data_import)
+
+
+  > FTaaS component to copy user training data to output
+
 - [question_answering_finetune](components-question_answering_finetune)
 
 

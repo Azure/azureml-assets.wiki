@@ -54,6 +54,16 @@
 
   > Pipeline component for multi-object tracking using MMTracking models.
 
+- [oss_text_generation_finetune](components-oss_text_generation_finetune)
+
+
+  > FTaaS component to finetune model for Text Generation task
+
+- [oss_text_generation_pipeline](components-oss_text_generation_pipeline)
+
+
+  > FTaaS Pipeline component for text generation
+
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
 
