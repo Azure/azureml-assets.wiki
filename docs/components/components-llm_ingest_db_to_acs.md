@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
 
-**Version**: 0.0.39
+**Version**: 0.0.40
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.39](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.39)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.40](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.40)
 
 ## Inputs 
 
