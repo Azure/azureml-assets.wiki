@@ -6,9 +6,9 @@
 
 Filters the data based on the window provided.
 
-**Version**: 0.3.7
+**Version**: 0.3.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.7](https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.8](https://ml.azure.com/registries/azureml/components/model_data_collector_preprocessor/version/0.3.8)
 
 ## Inputs 
 

@@ -2,15 +2,11 @@
 
 ## Categories
 
-- [Conversational](models-Conversational-documentation)
-
 - [Foundation Models](models-Foundation-Models-documentation)
 
 - [Models](models-Models-documentation)
 
 - [prompt flow](models-prompt-flow-documentation)
-
-- [Text Generation](models-Text-Generation-documentation)
 
 ## All models
 
@@ -211,13 +207,6 @@
 
   > DeBERTa is a model that improves on the BERT and RoBERTa models by using disentangled attention and an enhanced mask decoder. It performance better on several NLU tasks than RoBERTa with 80GB training data. The DeBERTa XLarge model has 48 layers and a hidden size of 1024 with 750 million paramete...
 
-- [microsoft-phi-1-5](models-microsoft-phi-1-5)
-
-
-  > # **Microsoft Phi-1.5**
-
-Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It was trained on a combination of data sources, including an additional source of NLP synthetic texts. Phi-1.5 performs exceptionally well on benchmarks testing common sense, language understandin...
-
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 
 
@@ -291,6 +280,16 @@ Real time|<a href="https://gi...
 
 
   > The "QnA Groundedness Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to a...
+
+- [qna-non-rag-metrics-eval](models-qna-non-rag-metrics-eval)
+
+
+  > The Q&A evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with human evaluations compa...
+
+- [qna-rag-metrics-eval](models-qna-rag-metrics-eval)
+
+
+  > The Q&A RAG (Retrieval Augmented Generation) evaluation flow will evaluate the Q&A RAG systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses . Utilizing GPT model to assist with measurements aims to achieve a high agreement with...
 
 - [qna-relevance-eval](models-qna-relevance-eval)
 

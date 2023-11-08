@@ -94,15 +94,17 @@ Note: "video_link" should be a publicly accessible url.
 ]
 ```
 
+#### Model inference - visualization for a video
 
+<img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_mot_b2d502aa-f0b28e3e.gif" alt="mot visualization">
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : multi-object-tracking` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/2](https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/3](https://ml.azure.com/registries/azureml/models/ocsort_yolox_x_crowdhuman_mot17-private-half/version/3)
 
 **License**: apache-2.0
 

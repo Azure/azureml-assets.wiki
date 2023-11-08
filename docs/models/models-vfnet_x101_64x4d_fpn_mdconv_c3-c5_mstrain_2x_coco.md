@@ -87,13 +87,13 @@ Note: Please refer to object detection output <a href="https://learn.microsoft.c
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco_OD.png" alt="od visualization">
 
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : object-detection` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco/version/7](https://ml.azure.com/registries/azureml/models/vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco/version/8](https://ml.azure.com/registries/azureml/models/vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco/version/8)
 
 **License**: apache-2.0
 

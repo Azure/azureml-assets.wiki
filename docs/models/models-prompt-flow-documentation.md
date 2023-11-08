@@ -71,6 +71,16 @@ Real time|<a href="https://gi...
 
   > The "QnA Groundedness Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to a...
 
+- [qna-non-rag-metrics-eval](models-qna-non-rag-metrics-eval)
+
+
+  > The Q&A evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with human evaluations compa...
+
+- [qna-rag-metrics-eval](models-qna-rag-metrics-eval)
+
+
+  > The Q&A RAG (Retrieval Augmented Generation) evaluation flow will evaluate the Q&A RAG systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses . Utilizing GPT model to assist with measurements aims to achieve a high agreement with...
+
 - [qna-relevance-eval](models-qna-relevance-eval)
 
 

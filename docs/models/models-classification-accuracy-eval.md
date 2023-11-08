@@ -33,9 +33,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 4
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/classification-accuracy-eval/version/4](https://ml.azure.com/registries/azureml/models/classification-accuracy-eval/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/classification-accuracy-eval/version/5](https://ml.azure.com/registries/azureml/models/classification-accuracy-eval/version/5)
 
 #### Properties
 
