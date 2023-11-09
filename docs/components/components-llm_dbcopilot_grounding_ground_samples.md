@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
 ### Tags 
 
 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding_ground_samples/version/0.0.8](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding_ground_samples/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding_ground_samples/version/0.0.9](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding_ground_samples/version/0.0.9)
 
 ## Inputs 
 

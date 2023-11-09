@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/1](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/2](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:1
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:2
 
 ## Docker build context
 
@@ -41,4 +41,5 @@ RUN mim install mmdet==2.28.2
 RUN pip install yapf==0.40.1
 RUN pip install pydash==6.0.0
 RUN pip install urllib3==2.0.7
+RUN pip install scipy==1.10.1
 ```

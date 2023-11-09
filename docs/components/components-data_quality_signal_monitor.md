@@ -6,9 +6,9 @@
 
 Computes the data quality of a target dataset with reference to a baseline.
 
-**Version**: 0.3.14
+**Version**: 0.3.15
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.14](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.15](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.15)
 
 ## Inputs 
 
@@ -25,6 +25,7 @@ Computes the data quality of a target dataset with reference to a baseline.
 | numerical_threshold   |             | string  | 0.5                                             |          |      |
 | categorical_threshold |             | string  | 0.5                                             |          |      |
 | target_column         |             | string  |                                                 | True     |      |
+| task_type             |             | string  |                                                 | True     |      |
 | monitor_current_time  |             | string  |                                                 |          |      |
 | notification_emails   |             | string  |                                                 | True     |      |
 

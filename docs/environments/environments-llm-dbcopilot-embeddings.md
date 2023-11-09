@@ -4,15 +4,15 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/27](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/28](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:27
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:28
 
 ## Docker build context
 
@@ -50,7 +50,7 @@ COPY ./extra_requirements.txt ./
 RUN pip install -r extra_requirements.txt
 
 ## Install dbcopilot
-RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.10-py3-none-any.whl
+RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.11-py3-none-any.whl
 
 # fix for https://portal.microsofticm.com/imp/v3/incidents/incident/418102604/summary
 RUN pip install cryptography==41.0.4
