@@ -1,4 +1,4 @@
-# DBCopilot Deploy Endpoint Component
+# LLM - DBCopilot Deploy Endpoint Component
 
 # llm_dbcopilot_deploy_endpoint
 

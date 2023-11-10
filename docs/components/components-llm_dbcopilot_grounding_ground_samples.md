@@ -1,4 +1,4 @@
-# DBCopilot Grounding Ground Samples Component
+# LLM - DBCopilot Grounding Ground Samples Component
 
 # llm_dbcopilot_grounding_ground_samples
 

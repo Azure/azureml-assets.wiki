@@ -52,15 +52,15 @@ For sample image below, the output text is "a stream in the middle of a forest".
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_blip_image_captioning_base.png" alt="Salesforce-BLIP-image-captioning-base">
 
-**Version**: 2
+**Version**: 1
 
 ### Tags 
 
-`Preview`  `license : mit`  `task : image-to-text` 
+`Preview`  `license : bsd-3-clause`  `task : image-to-text` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/2](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-image-captioning-base/version/1)
 
-**License**: mit
+**License**: bsd-3-clause
 
 #### Properties
 

@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.24
+**Version**: 0.0.25
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.24](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.25](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.25)
 
 ## Inputs 
 
@@ -19,6 +19,7 @@ Component to validate the finetune job against Validation Service
 | compute_model_import            | compute to be used for model import component eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used    | string       | serverless                | True     |      |
 | compute_data_preprocess         | compute to be used for data preprocess component eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string       | serverless                | True     |      |
 | task_name                       | Finetuning task type                                                                                                                                                                                                                                                                                  | string       | SingleLabelClassification | True     |      |
+| num_nodes_finetune              | number of nodes to be used for finetuning (used for distributed training)                                                                                                                                                                                                                             | integer      | 1                         | True     |      |
 | number_of_gpu_to_use_finetuning | Number of GPUs to use for finetuning                                                                                                                                                                                                                                                                  | integer      | 1                         | True     |      |
 | train_file_path                 | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.                                                                                                           | uri_file     |                           | True     |      |
 | validation_file_path            | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. Special characters like \ and ' are invalid in the parameter value.                                                                                                         | uri_file     |                           | True     |      |
@@ -42,4 +43,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/28
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/30

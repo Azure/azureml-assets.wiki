@@ -53,13 +53,13 @@ For sample image below and text prompt "what are people doing? Answer: ", the ou
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_blip2_vqa.png" alt="Salesforce-BLIP2-vqa">
 
-**Version**: 2
+**Version**: 1
 
 ### Tags 
 
 `Preview`  `license : mit`  `task : visual-question-answering` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-vqa/version/2](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-vqa/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-vqa/version/1](https://ml.azure.com/registries/azureml/models/Salesforce-BLIP-2-opt-2-7b-vqa/version/1)
 
 **License**: mit
 
