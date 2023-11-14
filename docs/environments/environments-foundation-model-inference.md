@@ -19,7 +19,7 @@ Environment used for deploying model to use DS-MII or vLLM for inference
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202310.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202311.1
 
 WORKDIR /
 
@@ -27,7 +27,9 @@ WORKDIR /
 RUN apt-get update && apt-get -y upgrade
 
 COPY . .
+# upgrade torch
 RUN pip install --no-cache-dir -e .
+RUN pip install --upgrade --index-url https://download.pytorch.org/whl/cu118 torch==2.0.1
 RUN pip list    # show installed packages
 
 # Copy scoring file
