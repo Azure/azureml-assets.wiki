@@ -1,0 +1,31 @@
+# acft-multimodal-gpu
+
+## Overview 
+
+Environment used by Multimodal classification Finetune components
+
+**Version**: 1
+
+### Tags 
+
+`Preview` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/1](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/1)
+
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:1
+
+## Docker build context
+
+### Dockerfile
+
+```dockerfile
+# PTCA image
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202311.2
+
+USER root
+RUN apt-get -y update
+
+# Install required packages from pypi
+COPY requirements.txt .
+RUN pip install -r requirements.txt --no-cache-dir
+```

@@ -19,6 +19,11 @@
 
   > Environment used by MMTracking Video Finetune components
 
+- [acft-multimodal-gpu](environments-acft-multimodal-gpu)
+
+
+  > Environment used by Multimodal classification Finetune components
+
 - [acft-transformers-image-gpu](environments-acft-transformers-image-gpu)
 
 

@@ -54,6 +54,26 @@
 
   > Pipeline component for multi-object tracking using MMTracking models.
 
+- [multimodal_classification_datapreprocessing](components-multimodal_classification_datapreprocessing)
+
+
+  > Component to preprocess data for multimodal classification task
+
+- [multimodal_classification_finetune](components-multimodal_classification_finetune)
+
+
+  > Component to finetune multimodal models for classification using MMEFT
+
+- [multimodal_classification_model_import](components-multimodal_classification_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [multimodal_classification_pipeline](components-multimodal_classification_pipeline)
+
+
+  > Pipeline component for multimodal classification models.
+
 - [oss_text_generation_finetune](components-oss_text_generation_finetune)
 
 

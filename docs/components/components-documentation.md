@@ -726,6 +726,26 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Generate predictions on a given mlflow model for supported tasks.
 
+- [multimodal_classification_datapreprocessing](components-multimodal_classification_datapreprocessing)
+
+
+  > Component to preprocess data for multimodal classification task
+
+- [multimodal_classification_finetune](components-multimodal_classification_finetune)
+
+
+  > Component to finetune multimodal models for classification using MMEFT
+
+- [multimodal_classification_model_import](components-multimodal_classification_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [multimodal_classification_pipeline](components-multimodal_classification_pipeline)
+
+
+  > Pipeline component for multimodal classification models.
+
 - [nlp_multiclass_datapreprocessing](components-nlp_multiclass_datapreprocessing)
 
 
