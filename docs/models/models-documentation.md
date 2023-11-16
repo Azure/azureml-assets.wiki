@@ -227,6 +227,25 @@
 
   > The Swin Transformer is a type of Vision Transformer used in both image classification and dense recognition tasks. It builds hierarchical feature maps by merging image patches in deeper layers and has linear computation complexity to input image size due to computation of self-attention only wit...
 
+- [mistralai-Mistral-7B-Instruct-v01](models-mistralai-Mistral-7B-Instruct-v01)
+
+
+  > # **Model Details**
+
+The Mistral-7B-Instruct-v0.1 Large Language Model (LLM) is a instruct fine-tuned version of the [Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1) generative text model using a variety of publicly available conversation datasets.
+
+For full details of this mod...
+
+- [mistralai-Mistral-7B-v01](models-mistralai-Mistral-7B-v01)
+
+
+  > # **Model Details**
+
+The Mistral-7B-v0.1 Large Language Model (LLM) is a pretrained generative text model with 7 billion parameters. 
+Mistral-7B-v0.1 outperforms Llama 2 13B on all benchmarks tested.
+
+For full details of this model please read [paper](https://arxiv.org/abs/2310.06825) and [releas...
+
 - [mmd-3x-deformable-detr_refine_twostage_r50_16xb2-50e_coco](models-mmd-3x-deformable-detr_refine_twostage_r50_16xb2-50e_coco)
 
 

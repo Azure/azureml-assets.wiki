@@ -4,15 +4,15 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/4](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/5](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:4
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:5
 
 ## Docker build context
 
@@ -53,7 +53,7 @@ RUN pip install -r extra_requirements.txt
 ## Install dbcopilot
 RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.12-py3-none-any.whl
 
-RUN pip install cryptography==41.0.4 langchain==0.0.312
+RUN pip install cryptography==41.0.4 langchain==0.0.317
 
 # RUN pip install plotly~=5.13.1 azure-kusto-data==4.2.0 recognizers-text-suite~=1.0.2a2
 
