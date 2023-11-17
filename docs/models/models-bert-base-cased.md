@@ -35,7 +35,7 @@ Fill Mask|Fill Mask|<a href="https://huggingface.co/datasets/rcds/wikipedia-for-
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "input_string": ["Paris is the [MASK] of France.", "Today is a [MASK] day!"]
     }
 }
@@ -54,13 +54,13 @@ Fill Mask|Fill Mask|<a href="https://huggingface.co/datasets/rcds/wikipedia-for-
 ```
 
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : fill-mask` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/bert-base-cased/version/10](https://ml.azure.com/registries/azureml/models/bert-base-cased/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bert-base-cased/version/11](https://ml.azure.com/registries/azureml/models/bert-base-cased/version/11)
 
 **License**: apache-2.0
 
@@ -76,7 +76,7 @@ Fill Mask|Fill Mask|<a href="https://huggingface.co/datasets/rcds/wikipedia-for-
 
 **finetune-min-sku-spec**: 4|1|28|176
 
-**finetune-recommended-sku**: Standard_NC24rs_v3
+**finetune-recommended-sku**: Standard_NC12s_v3
 
 **finetuning-tasks**: text-classification, token-classification, question-answering
 

@@ -6,9 +6,9 @@
 
 Compute token statistics metrics.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_statistics_compute_metrics/version/0.0.1](https://ml.azure.com/registries/azureml/components/token_statistics_compute_metrics/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_statistics_compute_metrics/version/0.0.2](https://ml.azure.com/registries/azureml/components/token_statistics_compute_metrics/version/0.0.2)
 
 ## Inputs 
 

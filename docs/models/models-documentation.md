@@ -313,6 +313,13 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > Whisper is an OpenAI pre-trained speech recognition model with potential applications for ASR solutions for developers. However, due to weak supervision and large-scale noisy data, it should be used with caution in high-risk domains. The model has been trained on 680k hours of audio data represen...
 
+- [openai-whisper-large-v3](models-openai-whisper-large-v3)
+
+
+  > Whisper is a model that can recognize and translate speech using deep learning. It was trained on a large amount of data from different sources and languages. Whisper models can handle various tasks and domains without needing to adjust the model.
+
+Whisper large-v3 is similar to the previous larg...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 
@@ -518,6 +525,12 @@ Falcon-40B-Instruct is a large language model with 40 billion parameters, develo
 
   > # Description
 Falcon-7B is a large language model with 7 billion parameters. It is a causal decoder-only model developed by TII and trained on 1,500 billion tokens of RefinedWeb dataset, which was enhanced with curated corpora. The model is available under the Apache 2.0 license. It outperforms c...
+
+- [tiiuae-falcon-7b-instruct](models-tiiuae-falcon-7b-instruct)
+
+
+  > # Description
+Falcon-7B-Instruct is a large language model with 7 billion parameters, developed by TII. It is a causal decoder-only model and is released under the Apache 2.0 license. This model is optimized for inference and features FlashAttention and multiquery architectures. It is primarily d...
 
 - [vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco](models-vfnet_r50_fpn_mdconv_c3-c5_mstrain_2x_coco)
 

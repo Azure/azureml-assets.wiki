@@ -9,13 +9,13 @@ Collects documents from Azure Cognitive Search Index, extracts their contents, s
 Documents collected can then be used in other components without having to query the ACS index again, allowing for a consistent dataset for chunking, data generation, etc.
 
 
-**Version**: 0.0.36
+**Version**: 0.0.37
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.36](https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.37](https://ml.azure.com/registries/azureml/components/llm_rag_data_import_acs/version/0.0.37)
 
 ## Inputs 
 
@@ -34,4 +34,4 @@ Documents collected can then be used in other components without having to query
 
 ### Environment
 
-azureml:llm-rag@latest
+azureml:llm-rag-embeddings@latest

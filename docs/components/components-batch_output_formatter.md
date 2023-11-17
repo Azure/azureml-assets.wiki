@@ -6,14 +6,15 @@
 
 Output Formatter for batch inference output
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.2](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.3](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.3)
 
 ## Inputs 
 
 | Name                    | Description                                                      | Type       | Default      | Optional | Enum                        |
 | ----------------------- | ---------------------------------------------------------------- | ---------- | ------------ | -------- | --------------------------- |
+| model_type              | Type of model. Can be one of ('aoai', 'oss', 'vision_oss')       | string     |              | True     |                             |
 | batch_inference_output  | The raw batch inference output.                                  | uri_folder |              | False    |                             |
 | label_column_name       | The label column name.                                           | string     |              | True     |                             |
 | endpoint_url            |                                                                  | string     |              | False    |                             |

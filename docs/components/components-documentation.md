@@ -499,6 +499,18 @@ LLM models have token limits for the prompts passed to them, this is a limiting 
 
 LLM models have token limits for the prompts passed to them, this is a limiting factor at embedding time and even more limiting at prompt completion time as only so much context ca...
 
+- [llm_rag_crack_chunk_embed_index_and_register](components-llm_rag_crack_chunk_embed_index_and_register)
+
+
+  > Creates chunks no larger than `chunk_size` from `input_data`, extracted document titles are prepended to each chunk\n\n
+
+LLM models have token limits for the prompts passed to them, this is a limiting factor at embedding time and even more limiting at prompt completion time as only so much contex...
+
+- [llm_rag_crawl_url](components-llm_rag_crawl_url)
+
+
+  > Crawls the given URL and nested links to `max_crawl_depth`. Data is stored to `output_path`.
+
 - [llm_rag_create_faiss_index](components-llm_rag_create_faiss_index)
 
 

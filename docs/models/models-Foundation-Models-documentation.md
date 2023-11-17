@@ -45,3 +45,9 @@ Falcon-40B-Instruct is a large language model with 40 billion parameters, develo
 
   > # Description
 Falcon-7B is a large language model with 7 billion parameters. It is a causal decoder-only model developed by TII and trained on 1,500 billion tokens of RefinedWeb dataset, which was enhanced with curated corpora. The model is available under the Apache 2.0 license. It outperforms c...
+
+- [tiiuae-falcon-7b-instruct](models-tiiuae-falcon-7b-instruct)
+
+
+  > # Description
+Falcon-7B-Instruct is a large language model with 7 billion parameters, developed by TII. It is a causal decoder-only model and is released under the Apache 2.0 license. This model is optimized for inference and features FlashAttention and multiquery architectures. It is primarily d...

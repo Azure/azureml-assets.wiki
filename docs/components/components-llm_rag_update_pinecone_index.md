@@ -16,13 +16,13 @@ Each record in the Index will have the following metadata populated:
 "metadata_json_string" contains all metadata for a document/record serialized as a JSON string.
 
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.7](https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.8](https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.8)
 
 ## Inputs 
 

@@ -251,6 +251,13 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > Whisper is an OpenAI pre-trained speech recognition model with potential applications for ASR solutions for developers. However, due to weak supervision and large-scale noisy data, it should be used with caution in high-risk domains. The model has been trained on 680k hours of audio data represen...
 
+- [openai-whisper-large-v3](models-openai-whisper-large-v3)
+
+
+  > Whisper is a model that can recognize and translate speech using deep learning. It was trained on a large amount of data from different sources and languages. Whisper models can handle various tasks and domains without needing to adjust the model.
+
+Whisper large-v3 is similar to the previous larg...
+
 - [roberta-base](models-roberta-base)
 
 

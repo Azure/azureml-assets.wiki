@@ -37,7 +37,7 @@ Text Classification|Detecting GPT2 Output|<a href="https://huggingface.co/datase
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "input_string": ["Today was an amazing day!", "It was an unfortunate series of events."]
     }
 }
@@ -56,19 +56,19 @@ Text Classification|Detecting GPT2 Output|<a href="https://huggingface.co/datase
 ```
 
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : mit`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : text-classification` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/10](https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/11](https://ml.azure.com/registries/azureml/models/roberta-base-openai-detector/version/11)
 
 **License**: mit
 
 #### Properties
 
-**SHA**: 8bdaf8823e2e58aaa3716eabc607f05b631b7273
+**SHA**: f5444000d615d1366ab9432a981035c58c57d55f
 
 **datasets**: bookcorpus, wikipedia
 
@@ -78,7 +78,7 @@ Text Classification|Detecting GPT2 Output|<a href="https://huggingface.co/datase
 
 **finetune-min-sku-spec**: 4|1|28|176
 
-**finetune-recommended-sku**: Standard_NC24rs_v3
+**finetune-recommended-sku**: Standard_NC12s_v3
 
 **finetuning-tasks**: text-classification, token-classification, question-answering
 
