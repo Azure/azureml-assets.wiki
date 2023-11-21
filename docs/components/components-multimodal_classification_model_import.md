@@ -14,9 +14,9 @@ Import PyTorch / MLflow model
 
 
 
-| Name            | Description                | Type   | Default    | Optional | Enum                                 |
-| --------------- | -------------------------- | ------ | ---------- | -------- | ------------------------------------ |
-| data_modalities | Modalities to be supported | string | text-image |          | ['text-image', 'text-image-tabular'] |
+| Name            | Description                | Type   | Default            | Optional | Enum                                 |
+| --------------- | -------------------------- | ------ | ------------------ | -------- | ------------------------------------ |
+| data_modalities | Modalities to be supported | string | text-image-tabular |          | ['text-image', 'text-image-tabular'] |
 
 Continual-Finetuning model path
 
