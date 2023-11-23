@@ -68,7 +68,7 @@ Note: "encoded_binary_mask1" string is in base64 format.
 
 ### Tags 
 
-`Preview`  `license : apache-2.0`  `task : mask-generation` 
+`Preview`  `license : apache-2.0`  `task : image-segmentation` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/facebook-sam-vit-large/version/1](https://ml.azure.com/registries/azureml/models/facebook-sam-vit-large/version/1)
 
