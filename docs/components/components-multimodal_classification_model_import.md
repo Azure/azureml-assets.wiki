@@ -33,4 +33,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-multimodal-gpu/versions/1
+azureml://registries/azureml/environments/acft-multimodal-gpu/versions/2

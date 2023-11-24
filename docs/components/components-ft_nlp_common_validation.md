@@ -31,9 +31,17 @@ Component to validate the finetune job against Validation Service
 
 Validation parameters
 
-| Name              | Description                                     | Type   | Default | Optional | Enum |
-| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
-| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
+| Name                        | Description                                     | Type    | Default | Optional | Enum |
+| --------------------------- | ----------------------------------------------- | ------- | ------- | -------- | ---- |
+| system_properties           | Validation parameters propagated from pipeline. | string  |         | True     |      |
+| num_train_epochs            | Number of training epochs                       | integer |         | True     |      |
+| max_steps                   | Maximum number of training steps                | integer |         | True     |      |
+| per_device_train_batch_size | Batch size per GPU/CPU for training             | integer |         | True     |      |
+| per_device_eval_batch_size  | Batch size per GPU/CPU for evaluation           | integer |         | True     |      |
+| learning_rate               | Learning rate for optimizer                     | number  |         | True     |      |
+| adam_beta1                  | Beta1 hyperparameter for the Adam optimizer     | number  |         | True     |      |
+| adam_beta2                  | Beta2 hyperparameter for the Adam optimizer     | number  |         | True     |      |
+| adam_epsilon                | Epsilon hyperparameter for the Adam optimizer   | number  |         | True     |      |
 
 ## Outputs 
 
