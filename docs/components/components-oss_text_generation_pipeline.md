@@ -24,7 +24,7 @@ Continual-Finetuning model path
 
 | Name              | Description                                                                                  | Type         | Default | Optional | Enum |
 | ----------------- | -------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
-| mlflow_model_path | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value. | mlflow_model |         | True     |      |
+| mlflow_model_path | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value. | mlflow_model |         | False    |      |
 
 Preprocessing parameters TODO remove text key if the format is made similar to openai
 
