@@ -6,16 +6,16 @@
 
 Pipeline component for multi-object tracking using MMTracking models.
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.2](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.3](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.3)
 
 ## Inputs 
 
-| Name                 | Description                                                                                          | Type   | Default | Optional | Enum |
-| -------------------- | ---------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| compute_model_import | compute to be used for model_selector eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster' | string |         | False    |      |
-| compute_finetune     | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'       | string |         | False    |      |
+| Name                 | Description                                                                                           | Type   | Default | Optional | Enum |
+| -------------------- | ----------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| compute_model_import | Compute to be used for model_selector eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. | string |         | False    |      |
+| compute_finetune     | Compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.       | string |         | False    |      |
 
 Model Selector Component Model family
 
@@ -38,8 +38,8 @@ optional component input: validation mltable
 | Name            | Description                                                                                                                  | Type    | Default | Optional | Enum                            |
 | --------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ------------------------------- |
 | validation_data | Path to the mltable of the validation dataset.                                                                               | mltable |         | True     |                                 |
-| image_width     | image width that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config.  | integer | -1      | True     |                                 |
-| image_height    | image height that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config. | integer | -1      | True     |                                 |
+| image_width     | Image width that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config.  | integer | -1      | True     |                                 |
+| image_height    | Image height that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config. | integer | -1      | True     |                                 |
 | task_name       | Which task the model is solving.                                                                                             | string  |         |          | ['video-multi-object-tracking'] |
 
 primary metric todo: add MOTA/ MOTP when the metrics are avaialble

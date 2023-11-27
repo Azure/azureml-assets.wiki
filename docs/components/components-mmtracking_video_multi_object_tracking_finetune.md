@@ -31,8 +31,8 @@ optional component input: validation mltable
 | Name              | Description                                                                                                                  | Type    | Default | Optional | Enum                            |
 | ----------------- | ---------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ------------------------------- |
 | validation_data   | Path to the mltable of the validation dataset.                                                                               | mltable |         | True     |                                 |
-| image_width       | image width that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config.  | integer | -1      | True     |                                 |
-| image_height      | image height that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config. | integer | -1      | True     |                                 |
+| image_width       | Image width that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config.  | integer | -1      | True     |                                 |
+| image_height      | Image height that is input to the network. Default is -1 which means it would be overwritten by image_scale in model config. | integer | -1      | True     |                                 |
 | task_name         | Which task the model is solving.                                                                                             | string  |         |          | ['video-multi-object-tracking'] |
 | number_of_workers | Number of subprocesses to use for data loading (PyTorch only). 0 means that the data will be loaded in the main process.     | integer | 8       | True     |                                 |
 

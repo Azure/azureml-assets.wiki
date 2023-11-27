@@ -4,6 +4,11 @@
 
 ***
 
+- [finetune_common_validation](components-finetune_common_validation)
+
+
+  > Component to validate the finetune job against Validation Service
+
 - [ft_nlp_common_validation](components-ft_nlp_common_validation)
 
 

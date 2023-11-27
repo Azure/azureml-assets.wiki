@@ -32,6 +32,7 @@ Continual-Finetuning model path
 | -------------------- | ------------------------------------------------------------------ | ------------ | ------- | -------- | ---- |
 | pytorch_model        | Pytorch Model registered in AzureML Asset.                         | custom_model |         | True     |      |
 | mlflow_model         | Mlflow Model registered in AzureML Asset.                          | mlflow_model |         | True     |      |
+| validation_output    | Validation status.                                                 | uri_file     |         | True     |      |
 | download_from_source | Download model directly from MMTracking instead of system registry | boolean      | False   | True     |      |
 
 ## Outputs 

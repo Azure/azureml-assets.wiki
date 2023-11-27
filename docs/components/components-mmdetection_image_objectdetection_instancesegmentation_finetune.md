@@ -6,9 +6,9 @@
 
 Component to finetune MMDetection models for image object detection and instance segmentation.
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.8](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.9](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_finetune/version/0.0.9)
 
 ## Inputs 
 
@@ -101,10 +101,10 @@ mixed precision training
 
 metric thresholds
 
-| Name                | Description                                                                                                                                                                        | Type   | Default | Optional | Enum |
-| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| iou_threshold       | IOU threshold used during inference in non-maximum suppression post processing.                                                                                                    | number |         | True     |      |
-| box_score_threshold | During inference, only return proposals with a score greater than `box_score_threshold`. \ The score is the multiplication of the objectness score and classification probability. | number |         | True     |      |
+| Name                | Description                                                                                                                                                                      | Type   | Default | Optional | Enum |
+| ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| iou_threshold       | IOU threshold used during inference in non-maximum suppression post processing.                                                                                                  | number |         | True     |      |
+| box_score_threshold | During inference, only return proposals with a score greater than `box_score_threshold`. The score is the multiplication of the objectness score and classification probability. | number |         | True     |      |
 
 random seed
 
@@ -168,4 +168,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/3
+azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/10

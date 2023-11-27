@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_model_import/version/0.0.8](https://ml.azure.com/registries/azureml/components/transformers_image_classification_model_import/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_model_import/version/0.0.9](https://ml.azure.com/registries/azureml/components/transformers_image_classification_model_import/version/0.0.9)
 
 ## Inputs 
 
@@ -32,6 +32,7 @@ Continual-Finetuning model path
 | -------------------- | ------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
 | pytorch_model        | Pytorch Model registered in AzureML Asset.                          | custom_model |         | True     |      |
 | mlflow_model         | Mlflow Model registered in AzureML Asset.                           | mlflow_model |         | True     |      |
+| validation_output    | Validation status.                                                  | uri_file     |         | True     |      |
 | download_from_source | Download model directly from HuggingFace instead of system registry | boolean      | False   | True     |      |
 
 ## Outputs 
@@ -42,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/3
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/10
