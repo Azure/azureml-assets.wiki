@@ -474,6 +474,11 @@ Real time|<a href="https://gi...
 
   > ___stabilityai/stable-diffusion-2-inpainting___ model is a continuation of the stable-diffusion-2-base model, with an additional 200,000 steps of training. It utilizes a mask-generation strategy introduced in LAMA and combines this with latent Variational Autoencoder (VAE) representations of the ...
 
+- [stabilityai-stable-diffusion-xl-refiner-1-0](models-stabilityai-stable-diffusion-xl-refiner-1-0)
+
+
+  > ___stabilityai/stable-diffusion-xl-refiner-1.0___ employs an ensemble of expert modules in a pipeline for latent diffusion. The process involves using a base model to generate noisy latents, which are then refined using a specialized denoising model. The base model can function independently. Alt...
+
 - [t5-base](models-t5-base)
 
 

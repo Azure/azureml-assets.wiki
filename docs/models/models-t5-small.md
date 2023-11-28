@@ -34,7 +34,7 @@ Translation | Translation | <a href="https://huggingface.co/datasets/wmt16/viewe
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "input_string": ["My name is John and I live in Seattle", "Berlin is the capital of Germany."]
     },
     "parameters": {
@@ -56,19 +56,19 @@ Translation | Translation | <a href="https://huggingface.co/datasets/wmt16/viewe
 ```
 
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
-`Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : text-translation` 
+`Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : translation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/t5-small/version/9](https://ml.azure.com/registries/azureml/models/t5-small/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/t5-small/version/10](https://ml.azure.com/registries/azureml/models/t5-small/version/10)
 
 **License**: apache-2.0
 
 #### Properties
 
-**SHA**: 3479082dc36f8a4730936ef1c9b88cd8b0835c53
+**SHA**: df1b051c49625cf57a3d0d8d3863ed4d13564fe4
 
 **datasets**: c4
 

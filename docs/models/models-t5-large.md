@@ -34,7 +34,7 @@ Translation | Translation | <a href="https://huggingface.co/datasets/wmt16/viewe
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "input_string": ["My name is John and I live in Seattle", "Berlin is the capital of Germany."]
     },
     "parameters": {
@@ -56,19 +56,19 @@ Translation | Translation | <a href="https://huggingface.co/datasets/wmt16/viewe
 ```
 
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Preview`  `computes_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : text-translation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/t5-large/version/11](https://ml.azure.com/registries/azureml/models/t5-large/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/t5-large/version/12](https://ml.azure.com/registries/azureml/models/t5-large/version/12)
 
 **License**: apache-2.0
 
 #### Properties
 
-**SHA**: 6ed159b7a9408621a1ed0b9ca39aacc42c694d73
+**SHA**: 150ebc2c4b72291e770f58e6057481c8d2ed331a
 
 **datasets**: c4
 

@@ -35,7 +35,7 @@ Token Classification | Token Classification | <a href="https://huggingface.co/da
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "input_string": ["Je m'appelle jean-baptiste et je vis à montréal", "george washington est allé à washington"]
     }
 }
@@ -54,19 +54,19 @@ Token Classification | Token Classification | <a href="https://huggingface.co/da
 ```
 
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
-`Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : mit`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : text-named-entity-recognition` 
+`Preview`  `computes_allow_list : ['Standard_NV12s_v3', 'Standard_NV24s_v3', 'Standard_NV48s_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : mit`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : token-classification` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/11](https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/12](https://ml.azure.com/registries/azureml/models/Jean-Baptiste-camembert-ner/version/12)
 
 **License**: mit
 
 #### Properties
 
-**SHA**: cc63721791a6e1d60f4764997bbb311667ec75d8
+**SHA**: ef35fe7767c1dad71f5c853838cdd80d0b3441ed
 
 **datasets**: Jean-Baptiste/wikiner_fr
 

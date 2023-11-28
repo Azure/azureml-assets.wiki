@@ -85,13 +85,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 12
+**Version**: 13
 
 ### Tags 
 
 `Featured`  `Preview`  `evaluation_computes_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_E16s_v3', 'Standard_FX36mds', 'Standard_FX48mds', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']`  `author : Databricks, Inc.`  `license : mit`  `task : text-generation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/12](https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/13](https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/13)
 
 **License**: mit
 
