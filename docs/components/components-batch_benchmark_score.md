@@ -27,6 +27,7 @@
 | initial_worker_count    |                                                                                                                                                                                                                                                                    | integer | 5       | False    |      |
 | max_worker_count        | Overrides initial_worker_count if necessary                                                                                                                                                                                                                        | integer | 200     | False    |      |
 | debug_mode              | Enable debug mode will print all the debug logs in the score step.                                                                                                                                                                                                 | boolean | False   | False    |      |
+| mini_batch_size         | The mini batch size for parallel run.                                                                                                                                                                                                                              | string  |         | True     |      |
 
 ## Outputs 
 

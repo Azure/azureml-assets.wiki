@@ -1,4 +1,4 @@
-# LLM – Validate Deployments
+# LLM - Validate Deployments
 
 # llm_rag_validate_deployments
 
@@ -26,7 +26,7 @@ This validation is done only if customer is using Azure Open AI models or creati
 | check_embeddings | Boolean to inform whether to check the embeddings model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
 | check_completion | Boolean to inform whether to check the completion model deployment or not                                                                                                                                                                                                                                                                                     | string | True                                                                                                                             |          | ['True', 'False'] |
 | acs_config       | JSON Configuration for the ACS configuration of Azure Search instance to upload embeddings to. Required params: endpoint, index_name                                                                                                                                                                                                                          | string |                                                                                                                                  | True     |                   |
-| check_acs        | Boolean to inform whether to check the ACS connqection associated with acs_config.                                                                                                                                                                                                                                                                            | string | False                                                                                                                            | True     | ['True', 'False'] |
+| check_acs        | Boolean to inform whether to check the ACS connection associated with acs_config.                                                                                                                                                                                                                                                                             | string | False                                                                                                                            | True     | ['True', 'False'] |
 
 ## Outputs 
 
