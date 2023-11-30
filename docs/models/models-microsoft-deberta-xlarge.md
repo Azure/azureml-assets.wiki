@@ -44,23 +44,23 @@ Fill Mask | Fill Mask | <a href="https://huggingface.co/datasets/rcds/wikipedia-
 #### Sample output
 ```json
 [
-    {
-        "0": "capital"
-    },
-    {
-        "0": "beautiful"
-    }
+  {
+    "0": "ews"
+  },
+  {
+    "0": "rew"
+  }
 ]
 ```
 
 
-**Version**: 12
+**Version**: 13
 
 ### Tags 
 
 `Preview`  `computes_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_NC6s_v2', 'Standard_NC12s_v2', 'Standard_NC24s_v2', 'Standard_NC24rs_v2', 'Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_ND6s', 'Standard_ND12s', 'Standard_ND24s', 'Standard_ND24rs', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : mit`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'})`  `task : fill-mask` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-deberta-xlarge/version/12](https://ml.azure.com/registries/azureml/models/microsoft-deberta-xlarge/version/12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-deberta-xlarge/version/13](https://ml.azure.com/registries/azureml/models/microsoft-deberta-xlarge/version/13)
 
 **License**: mit
 
