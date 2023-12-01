@@ -33,9 +33,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 4
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/web-classification/version/4](https://ml.azure.com/registries/azureml/models/web-classification/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/web-classification/version/5](https://ml.azure.com/registries/azureml/models/web-classification/version/5)
 
 #### Properties
 
@@ -47,7 +47,7 @@ Batch | N/A | N/A
 
 **azureml.promptflow.name**: Web Classification
 
-**azureml.promptflow.description**: Create flows that use large language models to classify URLs into multiple categories.
+**azureml.promptflow.description**: Use LLM to classify URLs into multiple categories.
 
 **inference-min-sku-spec**: 2|0|14|28
 

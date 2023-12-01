@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 6
+**Version**: 7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/6](https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/7](https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/7)
 
 #### Properties
 
@@ -42,11 +42,11 @@ Batch | N/A | N/A
 
 **azureml.promptflow.section**: gallery
 
-**azureml.promptflow.type**: rag
+**azureml.promptflow.type**: standard
 
-**azureml.promptflow.name**: Bring Your Own Data QnA
+**azureml.promptflow.name**: Q&A on Your Data
 
-**azureml.promptflow.description**: Create flows for Q&A with GPT3.5 using data from your own indexed files to make the answer more grounded for entreprise chat scenarios.
+**azureml.promptflow.description**: Use LLM and data from your own indexed files to ground multi-round question and answering capabilities.
 
 **inference-min-sku-spec**: 2|0|14|28
 

@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 5
+**Version**: 6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-chat-qna/version/5](https://ml.azure.com/registries/azureml/models/bring-your-own-data-chat-qna/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-chat-qna/version/6](https://ml.azure.com/registries/azureml/models/bring-your-own-data-chat-qna/version/6)
 
 #### Properties
 
@@ -44,9 +44,9 @@ Batch | N/A | N/A
 
 **azureml.promptflow.type**: chat
 
-**azureml.promptflow.name**: Bring Your Own Data Chat QnA
+**azureml.promptflow.name**: Multi-Round Q&A on Your Data
 
-**azureml.promptflow.description**: Create flow for multi-round Q&A with GPT3.5 using data from your own indexed files to make the answer more grounded for enterprise chat scenarios.
+**azureml.promptflow.description**: Create a chatbot that uses LLM and data from your own indexed files to ground multi-round question and answering capabilities in enterprise chat scenarios.
 
 **inference-min-sku-spec**: 2|0|14|28
 

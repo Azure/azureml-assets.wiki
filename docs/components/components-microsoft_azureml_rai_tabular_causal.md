@@ -48,4 +48,4 @@ Float or JSON encoded list of floats
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/25
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/37

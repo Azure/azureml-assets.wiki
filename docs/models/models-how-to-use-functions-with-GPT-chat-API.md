@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 6
+**Version**: 7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/6](https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/7](https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/7)
 
 #### Properties
 
@@ -44,9 +44,9 @@ Batch | N/A | N/A
 
 **azureml.promptflow.type**: chat
 
-**azureml.promptflow.name**: Use Functions with Chat Models
+**azureml.promptflow.name**: Use GPT Function Calling
 
-**azureml.promptflow.description**: Combining external functions to extend the capabilities of GPT chat models.
+**azureml.promptflow.description**: Learn how to use GPT function calling to extend the capabilities of GPT models with external data sources.
 
 **inference-min-sku-spec**: 2|0|14|28
 

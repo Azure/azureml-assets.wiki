@@ -31,4 +31,4 @@ Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAICom
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/25
+azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/37

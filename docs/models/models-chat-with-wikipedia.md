@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 8
+**Version**: 9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/8](https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/9](https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/9)
 
 #### Properties
 
@@ -46,7 +46,7 @@ Batch | N/A | N/A
 
 **azureml.promptflow.name**: Chat with Wikipedia
 
-**azureml.promptflow.description**: ChatGPT-based chatbot that leverages Wikipedia data to ground the responses.
+**azureml.promptflow.description**: Create a chatbot that leverages Wikipedia data to ground the responses.
 
 **inference-min-sku-spec**: 2|0|14|28
 
