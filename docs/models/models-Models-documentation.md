@@ -19,6 +19,16 @@
 
   > Automated Machine Learning, or AutoML, is a process that automates the repetitive and time-consuming tasks involved in developing machine learning models. This helps data scientists, analysts, and developers to create models more efficiently and with higher quality, resulting in increased product...
 
+- [AutoML-Named-Entity-Recognition](models-AutoML-Named-Entity-Recognition)
+
+
+  > Automated Machine Learning, or AutoML, is a process that automates the repetitive and time-consuming tasks involved in developing machine learning models. This helps data scientists, analysts, and developers to create models more efficiently and with higher quality, resulting in increased product...
+
+- [AutoML-Text-Classification](models-AutoML-Text-Classification)
+
+
+  > Automated Machine Learning, or AutoML, is a process that automates the repetitive and time-consuming tasks involved in developing machine learning models. This helps data scientists, analysts, and developers to create models more efficiently and with higher quality, resulting in increased product...
+
 - [bert-base-cased](models-bert-base-cased)
 
 
@@ -193,6 +203,20 @@
 
 
   > DeBERTa is a model that improves on the BERT and RoBERTa models by using disentangled attention and an enhanced mask decoder. It performance better on several NLU tasks than RoBERTa with 80GB training data. The DeBERTa XLarge model has 48 layers and a hidden size of 1024 with 750 million paramete...
+
+- [microsoft-Orca-2-13b](models-microsoft-Orca-2-13b)
+
+
+  > ## **Microsoft Orca-2 13b**
+
+Orca 2 is a finetuned version of LLAMA-2. Orca 2’s training data is a synthetic dataset that was created to enhance the small model’s reasoning abilities. All synthetic training data was moderated using the Microsoft Azure content filters. More details about the model...
+
+- [microsoft-Orca-2-7b](models-microsoft-Orca-2-7b)
+
+
+  > ## **Microsoft Orca-2 7b**
+
+Orca 2 is a finetuned version of LLAMA-2. Orca 2’s training data is a synthetic dataset that was created to enhance the small model’s reasoning abilities. All synthetic training data was moderated using the Microsoft Azure content filters. More details about the model ...
 
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 

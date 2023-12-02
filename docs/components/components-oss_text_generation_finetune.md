@@ -6,15 +6,15 @@
 
 FTaaS component to finetune model for Text Generation task
 
-**Version**: 0.0.3
+**Version**: 0.0.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.3](https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.5](https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.5)
 
 ## Inputs 
 
 | Name                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                     | Type         | Default  | Optional | Enum                                                                                           |
 | ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | -------- | -------- | ---------------------------------------------------------------------------------------------- |
-| mlflow_model_path               | Input folder path containing mlflow model for further finetuning. Proper model/huggingface id must be passed.                                                                                                                                                                                                                                                                                                                   | mlflow_model |          | False    |                                                                                                |
+| mlflow_model_path               | Input folder path containing mlflow model for further finetuning. Proper model/huggingface id must be passed.                                                                                                                                                                                                                                                                                                                   | mlflow_model |          | True     |                                                                                                |
 | dataset_input                   | Output of data import component. The folder contains train and validation data.                                                                                                                                                                                                                                                                                                                                                 | uri_folder   |          | False    |                                                                                                |
 | text_key                        | key for text in an example. format your data keeping in mind that text is concatenated with ground_truth while finetuning in the form - text + groundtruth. for eg. "text"="knock knock\n", "ground_truth"="who's there"; will be treated as "knock knock\nwho's there"                                                                                                                                                         | string       |          | False    |                                                                                                |
 | ground_truth_key                | key for ground_truth in an example. we take separate column for ground_truth to enable use cases like summarization, translation, question_answering, etc. which can be repurposed in form of text-generation where both text and ground_truth are needed. This separation is useful for calculating metrics. for eg. "text"="Summarize this dialog:\n{input_dialogue}\nSummary:\n", "ground_truth"="{summary of the dialogue}" | string       |          | True     |                                                                                                |
@@ -73,4 +73,4 @@ FTaaS component to finetune model for Text Generation task
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/30
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/33

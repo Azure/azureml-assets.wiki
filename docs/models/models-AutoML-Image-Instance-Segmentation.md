@@ -132,7 +132,7 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 **finetune-recommended-sku**: Standard_NC6s_v3
 
-**finetuning-tasks**: image-object-detection
+**finetuning-tasks**: image-instance-segmentation
 
 **inference-min-sku-spec**: 4|0|14|28
 
