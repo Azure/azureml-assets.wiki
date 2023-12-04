@@ -4,15 +4,15 @@
 
 Environment used by framework selector component for automl image workloads
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/10](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/11](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:10
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:11
 
 ## Docker build context
 
@@ -34,4 +34,6 @@ ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 # Vulnerability fixes
 RUN pip install pydash==6.0.0
 RUN pip install urllib3==2.0.7
+RUN pip install pyarrow==14.0.1
+RUN pip install aiohttp==3.9.1
 ```

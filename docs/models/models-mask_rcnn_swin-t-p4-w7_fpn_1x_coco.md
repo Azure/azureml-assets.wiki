@@ -6,6 +6,8 @@ This paper presents a new vision Transformer, called Swin Transformer, that capa
 
 > The above abstract is from mmdetection website. Review the <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2/configs/swin" target="_blank">original-model-card</a> to understand the data used to train the model, evaluation metrics, license, intended uses, limitations and bias before using the model.
 
+> <b>Deprecation Warning</b>: This model is only compatible with mmdet <= 2.28 and is deprecated. We recommend using `mmd-3x-mask-rcnn_swin-t-p4-w7_fpn_1x_coco`, the corresponding mmdet >= 3.1.0 model instead, from <a href="https://ml.azure.com/model/catalog" target="_blank">the AzureML model catalog</a>. In our model catalog, the models prefixed with mmdet-3x are compatible with mmdet >= 3.1.0.
+
 ### Inference samples
 
 Inference type|Python sample (Notebook)|CLI with YAML
@@ -91,13 +93,13 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_mask_rcnn_swin-t-p4-w7_fpn_1x_coco_IS.png" alt="is visualization">
 
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : image-segmentation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/8](https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/9](https://ml.azure.com/registries/azureml/models/mask_rcnn_swin-t-p4-w7_fpn_1x_coco/version/9)
 
 **License**: apache-2.0
 

@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/11](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/12](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:11
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:12
 
 ## Docker build context
 
@@ -33,4 +33,5 @@ RUN pip install -r requirements.txt --no-cache-dir
 RUN pip install pydash==6.0.0
 RUN pip install urllib3==2.0.7
 RUN pip install pyarrow==14.0.1
+RUN pip install aiohttp==3.9.1
 ```

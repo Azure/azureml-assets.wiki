@@ -4,15 +4,15 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/10](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/11](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:10
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:11
 
 ## Docker build context
 
@@ -39,4 +39,6 @@ RUN mim install mmdet==3.1.0
 # Vulnerability fixes
 RUN pip install pydash==6.0.0
 RUN pip install urllib3==2.0.7
+RUN pip install pyarrow==14.0.1
+RUN pip install aiohttp==3.9.1
 ```

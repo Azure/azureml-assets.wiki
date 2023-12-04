@@ -46,7 +46,7 @@ Finetuning parameters Training parameters
 | --------------------------- | -------------------- | ------- | ------- | -------- | ---- |
 | num_train_epochs            | training epochs      | integer | 1       | True     |      |
 | per_device_train_batch_size | Train batch size     | integer | 1       | True     |      |
-| learning_rate               | Start learning rate. | number  | 2e-05   | True     |      |
+| learning_rate               | Start learning rate. | number  | 0.0003  | True     |      |
 
 Validation parameters
 

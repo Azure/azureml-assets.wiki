@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/2](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/3](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:3
 
 ## Docker build context
 
@@ -31,4 +31,5 @@ RUN pip install -r requirements.txt --no-cache-dir
 
 # Vulnerability fix
 RUN pip install datasets==2.14.7
+RUN pip install pyarrow==14.0.1
 ```
