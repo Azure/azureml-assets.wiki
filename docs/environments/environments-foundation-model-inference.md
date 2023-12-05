@@ -19,7 +19,7 @@ Environment used for deploying model to use DS-MII or vLLM for inference
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202311.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202312.1
 
 WORKDIR /
 

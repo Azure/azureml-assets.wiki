@@ -6,9 +6,9 @@
 
 FTaaS component to copy user training data to output
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.5](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.6](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.6)
 
 ## Inputs 
 
