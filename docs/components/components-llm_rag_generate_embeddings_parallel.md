@@ -13,13 +13,13 @@ Generates embeddings vectors for data chunks read from `chunks_source`.
 If `previous_embeddings` is supplied, input chunks are compared to existing chunks in the Embeddings Container and only changed/new chunks are embedded, existing chunks being reused.
 
 
-**Version**: 0.0.43
+**Version**: 0.0.44
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_generate_embeddings_parallel/version/0.0.43](https://ml.azure.com/registries/azureml/components/llm_rag_generate_embeddings_parallel/version/0.0.43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_generate_embeddings_parallel/version/0.0.44](https://ml.azure.com/registries/azureml/components/llm_rag_generate_embeddings_parallel/version/0.0.44)
 
 ## Inputs 
 

@@ -6,9 +6,9 @@
 
 An CPU version optimizer based on "Olive". "Olive" is an easy-to-use hardware-aware model optimization tool that composes industry-leading techniques across model compression, optimization, and compilation. For detailed info please refer to https://github.com/microsoft/Olive
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/olive_optimizer/version/0.0.6](https://ml.azure.com/registries/azureml/components/olive_optimizer/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/olive_optimizer/version/0.0.7](https://ml.azure.com/registries/azureml/components/olive_optimizer/version/0.0.7)
 
 ## Inputs 
 

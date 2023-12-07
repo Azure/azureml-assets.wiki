@@ -18,13 +18,13 @@ If `embeddings_container` is supplied, input chunks are compared to existing chu
 After indexing completes, a MLIndex yaml and supporting files are registered as an AzureML data asset.\n\n"
 
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_chunk_embed_index_and_register/version/0.0.3](https://ml.azure.com/registries/azureml/components/llm_rag_crack_chunk_embed_index_and_register/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_chunk_embed_index_and_register/version/0.0.4](https://ml.azure.com/registries/azureml/components/llm_rag_crack_chunk_embed_index_and_register/version/0.0.4)
 
 ## Inputs 
 

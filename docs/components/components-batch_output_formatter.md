@@ -17,7 +17,7 @@ Output Formatter for batch inference output
 | model_type              | Type of model. Can be one of ('aoai', 'oss', 'vision_oss')       | string     |              | True     |                             |
 | batch_inference_output  | The raw batch inference output.                                  | uri_folder |              | False    |                             |
 | label_column_name       | The label column name.                                           | string     |              | True     |                             |
-| endpoint_url            |                                                                  | string     |              | False    |                             |
+| endpoint_url            |                                                                  | string     |              | True     |                             |
 | ground_truth_input      | The raw batch inference output.                                  | uri_folder |              | True     |                             |
 | handle_response_failure | The way that the formatter handles the failed response.          | string     | use_fallback | False    | ['use_fallback', 'neglect'] |
 | fallback_value          | The fallback value that can be used when request payload failed. | string     |              | True     |                             |

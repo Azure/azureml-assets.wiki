@@ -7,13 +7,13 @@
 Registers a MLIndex yaml and supporting files as an AzureML data asset
 
 
-**Version**: 0.0.41
+**Version**: 0.0.42
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_register_mlindex_asset/version/0.0.41](https://ml.azure.com/registries/azureml/components/llm_rag_register_mlindex_asset/version/0.0.41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_register_mlindex_asset/version/0.0.42](https://ml.azure.com/registries/azureml/components/llm_rag_register_mlindex_asset/version/0.0.42)
 
 ## Inputs 
 
