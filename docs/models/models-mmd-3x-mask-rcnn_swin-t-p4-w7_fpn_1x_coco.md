@@ -91,13 +91,13 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_mask_rcnn_swin-t-p4-w7_fpn_1x_coco_IS.png" alt="is visualization">
 
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'false', 'apply_ort': 'false'})`  `task : image-segmentation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mmd-3x-mask-rcnn_swin-t-p4-w7_fpn_1x_coco/version/8](https://ml.azure.com/registries/azureml/models/mmd-3x-mask-rcnn_swin-t-p4-w7_fpn_1x_coco/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mmd-3x-mask-rcnn_swin-t-p4-w7_fpn_1x_coco/version/9](https://ml.azure.com/registries/azureml/models/mmd-3x-mask-rcnn_swin-t-p4-w7_fpn_1x_coco/version/9)
 
 **License**: apache-2.0
 
