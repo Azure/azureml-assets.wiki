@@ -66,13 +66,13 @@ Note: "image1" and "image2" string should be in base64 format or publicly access
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/plot_google-vit-base-patch16-224_elephant_MC.png" alt="mc visualization">
 
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview`  `license : apache-2.0`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_ort': 'true'})`  `task : image-classification` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/google-vit-base-patch16-224/version/10](https://ml.azure.com/registries/azureml/models/google-vit-base-patch16-224/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/google-vit-base-patch16-224/version/11](https://ml.azure.com/registries/azureml/models/google-vit-base-patch16-224/version/11)
 
 **License**: apache-2.0
 

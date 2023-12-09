@@ -4,11 +4,11 @@
 
 An environment for olive_optimizer_gpu components.
 
-**Version**: 7
+**Version**: 8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/7](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/8](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:7
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:8
 
 ## Docker build context
 
