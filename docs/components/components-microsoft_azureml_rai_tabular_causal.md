@@ -6,9 +6,9 @@
 
 Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.9.0
+**Version**: 0.10.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_causal/version/0.9.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_causal/version/0.9.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_causal/version/0.10.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_causal/version/0.10.0)
 
 ## Inputs 
 
