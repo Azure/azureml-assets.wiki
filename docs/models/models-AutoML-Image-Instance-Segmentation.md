@@ -114,13 +114,13 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/markrcnn_resnet50_fpn_tao_vis.png" alt="is visualization">
 
-**Version**: 2
+**Version**: 1
 
 ### Tags 
 
 `license : bsd-3-clause`  `task : image-segmentation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/2](https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/1](https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/1)
 
 **License**: bsd-3-clause
 

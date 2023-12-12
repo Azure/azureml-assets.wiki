@@ -6,6 +6,8 @@ ___runwayml/stable-diffusion-v1-5___ is a powerful text-to-image latent diffusio
 
 > The above summary was generated using ChatGPT. Review the <a href="https://huggingface.co/runwayml/stable-diffusion-v1-5" target="_blank">original-model-card</a> to understand the data used to train the model, evaluation metrics, license, intended uses, limitations and bias before using the model.
 
+> Note: The inferencing script of this model is optimized for high-throughput, low latency using <a href="https://github.com/microsoft/DeepSpeed-MII" target="_blank">Deepspedd-mii</a> library. Please use `version 4` of this model for inferencing using default (FP32) diffusion pipeline implementation.
+
 ### Inference samples
 
 Inference type|Python sample (Notebook)|CLI with YAML
@@ -61,13 +63,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_runwayml_stable_diffusion_v1_5.jpg" alt="runwayml_stable_diffusion_v1_5 visualization">
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview`  `license : creativeml-openrail-m`  `task : text-to-image` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/4](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/5](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/5)
 
 **License**: creativeml-openrail-m
 

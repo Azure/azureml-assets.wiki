@@ -6,6 +6,8 @@
 
 - [Basic](components-Basic-documentation)
 
+- [Batch Score](components-Batch-Score-documentation)
+
 - [Benchmarking](components-Benchmarking-documentation)
 
 - [Demand Forecasting](components-Demand-Forecasting-documentation)
@@ -234,6 +236,11 @@
 
 
   > Resource Manager for batch inference.
+
+- [batch_score_llm](components-batch_score_llm)
+
+
+  > 
 
 - [benchmark_result_aggregator](components-benchmark_result_aggregator)
 
@@ -737,6 +744,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Output the computed model monitor metrics to the default datastore.
+
+- [model_performance_compute_metrics](components-model_performance_compute_metrics)
+
+
+  > Compute model performance metrics leveraged by the model performance monitor.
 
 - [model_prediction](components-model_prediction)
 

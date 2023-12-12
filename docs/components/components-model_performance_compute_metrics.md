@@ -1,0 +1,27 @@
+# Model Performance - Compute Metrics
+
+# model_performance_compute_metrics
+
+## Overview 
+
+Compute model performance metrics leveraged by the model performance monitor.
+
+**Version**: 0.0.2
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.2](https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.2)
+
+## Inputs 
+
+| Name                          | Description                                                                                                                        | Type    | Default                | Optional | Enum                                             |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------------- | -------- | ------------------------------------------------ |
+| task                          | Task type                                                                                                                          | string  | tabular-classification |          | ['tabular-classification', 'tabular-regression'] |
+| baseline_data                 |                                                                                                                                    | mltable |                        |          |                                                  |
+| baseline_data_target_column   | Column name which contains ground truths in provided input for baseline_data. (Optional if we have one column name.)               | string  |                        | True     |                                                  |
+| production_data               |                                                                                                                                    | mltable |                        |          |                                                  |
+| production_data_target_column | Column name which contains predictions in provided input for production_data_target_column. (Optional if we have one column name.) | string  |                        | True     |                                                  |
+
+## Outputs 
+
+| Name           | Description | Type    |
+| -------------- | ----------- | ------- |
+| signal_metrics |             | mltable |

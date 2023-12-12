@@ -6,6 +6,8 @@ __stabilityai/stable-diffusion-2-1__ model is a fine-tuned version of the Stable
 
 > The above summary was generated using ChatGPT. Review the <a href="https://huggingface.co/stabilityai/stable-diffusion-2-1" target="_blank">original-model-card</a> to understand the data used to train the model, evaluation metrics, license, intended uses, limitations and bias before using the model.
 
+> Note: The inferencing script of this model is optimized for high-throughput, low latency using <a href="https://github.com/microsoft/DeepSpeed-MII" target="_blank">Deepspedd-mii</a> library. Please use `version 4` of this model for inferencing using default (FP32) diffusion pipeline implementation.
+
 ### Inference samples
 
 Inference type|Python sample (Notebook)|CLI with YAML
@@ -56,13 +58,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_stabilityai_stable_diffusion_2_1.png" alt="stabilityai_stable_diffusion_2_1 visualization">
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview`  `license : creativeml-openrail++-m`  `task : text-to-image` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/4](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/5](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/5)
 
 **License**: creativeml-openrail++-m
 

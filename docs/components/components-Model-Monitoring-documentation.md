@@ -114,6 +114,11 @@
 
   > Output the computed model monitor metrics to the default datastore.
 
+- [model_performance_compute_metrics](components-model_performance_compute_metrics)
+
+
+  > Compute model performance metrics leveraged by the model performance monitor.
+
 - [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
 
 
