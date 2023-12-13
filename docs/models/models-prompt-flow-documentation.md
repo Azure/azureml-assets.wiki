@@ -34,6 +34,11 @@
 
   > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
 
+- [playground-ayod-rag](models-playground-ayod-rag)
+
+
+  > The "Playground AYOD (Add your own data)" is a RAG Flow representation of Azure AI Playground - Add your own data experience, enhanced by Azure Open AI LLM, that leverages your personally indexed data and chat history to deliver more cohesive and relevant answers. It involves processing the raw q...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 

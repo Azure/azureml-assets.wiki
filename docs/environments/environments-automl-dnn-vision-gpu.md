@@ -4,15 +4,15 @@
 
 GPU based environment for finetuning AutoML legacy models for image tasks.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/7](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/8](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:7
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:8
 
 ## Docker build context
 
@@ -44,5 +44,6 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 RUN pip install pyarrow==14.0.1
 
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
+# dummy number to change when needing to force rebuild without changing the definition: 1
 
 ```

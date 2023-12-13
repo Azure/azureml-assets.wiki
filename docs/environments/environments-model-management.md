@@ -4,15 +4,15 @@
 
 Environment used by Model Management components
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/19](https://ml.azure.com/registries/azureml/environments/model-management/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/20](https://ml.azure.com/registries/azureml/environments/model-management/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:19
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:20
 
 ## Docker build context
 
@@ -43,5 +43,6 @@ RUN pip list
 
 ## Delete
 RUN rm requirements.txt
+# dummy number to change when needing to force rebuild without changing the definition: 1
 
 ```

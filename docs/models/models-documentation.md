@@ -363,6 +363,11 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
 Whisper large-v3 is similar to the previous larg...
 
+- [playground-ayod-rag](models-playground-ayod-rag)
+
+
+  > The "Playground AYOD (Add your own data)" is a RAG Flow representation of Azure AI Playground - Add your own data experience, enhanced by Azure Open AI LLM, that leverages your personally indexed data and chat history to deliver more cohesive and relevant answers. It involves processing the raw q...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 
