@@ -9,6 +9,11 @@
 
   > Components for batch endpoint inference
 
+- [batch_benchmark_inference_claude](components-batch_benchmark_inference_claude)
+
+
+  > Components for batch endpoint inference
+
 - [batch_benchmark_score](components-batch_benchmark_score)
 
 

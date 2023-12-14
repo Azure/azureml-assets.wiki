@@ -164,9 +164,31 @@ A chunk of text is read from each input document and sent to the specified LLM w
 
 The Index will have the following fields populated:
 - "id", String, key=True
-- "content", String,
-- "content_vector_(open_ai|hugging_face)", Collection(Single)
-- "c...
+- "content", String
+- "contentVector", Collection(Single)
+- "category", String
+- "url",...
+
+- [llm_rag_update_cosmos_mongo_vcore_index](components-llm_rag_update_cosmos_mongo_vcore_index)
+
+
+  > Uploads `embeddings` into Azure Cosmos Mongo vCore collection/index specified in `azure_cosmos_mongo_vcore_config`. The collection/index will be created if it doesn't exist.
+
+The collection/index will have the following fields populated:
+- "_id", String, key=True
+- "content", String
+- "contentVec...
+
+- [llm_rag_update_milvus_index](components-llm_rag_update_milvus_index)
+
+
+  > Uploads `embeddings` into Milvus collection/index specified in `milvus_config`. The collection/index will be created if it doesn't exist.
+
+The collection/index will have the following fields populated:
+- "id", String, key=True
+- "content", String
+- "contentVector", Collection(Single)
+- "url", Str...
 
 - [llm_rag_update_pinecone_index](components-llm_rag_update_pinecone_index)
 
@@ -174,11 +196,12 @@ The Index will have the following fields populated:
   > Uploads `embeddings` into Pinecone index specified in `pinecone_config`. The Index will be created if it doesn't exist.
 
 Each record in the Index will have the following metadata populated:
-- "id", String,
-- "content", String,
-- "sourcepage", String
-- "sourcefile", String
-- "metadata_json_string"...
+- "id", String
+- "content", String
+- "url", String
+- "filepath", String
+- "title", String
+- "metadata_json_...
 
 - [llm_rag_validate_deployments](components-llm_rag_validate_deployments)
 

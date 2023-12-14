@@ -6,16 +6,16 @@
 
 
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_score/version/0.0.3](https://ml.azure.com/registries/azureml/components/batch_benchmark_score/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_score/version/0.0.4](https://ml.azure.com/registries/azureml/components/batch_benchmark_score/version/0.0.4)
 
 ## Inputs 
 
 | Name                    | Description                                                                                                                                                                                                                                                        | Type     | Default | Optional | Enum |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ---- |
 | data_input_table        | The data to be split and scored in parallel.                                                                                                                                                                                                                       | mltable  |         | False    |      |
-| model_type              | Type of model. Can be one of ('aoai', 'oss', 'vision_oss')                                                                                                                                                                                                         | string   |         | True     |      |
+| model_type              | Type of model. Can be one of ('aoai', 'oss', 'vision_oss', 'claude')                                                                                                                                                                                               | string   |         | True     |      |
 | online_endpoint_url     | Online endpoint url.                                                                                                                                                                                                                                               | string   |         | False    |      |
 | deployment_name         | Deployment name for the model. Can be optional for OAI models.                                                                                                                                                                                                     | string   |         | True     |      |
 | connections_name        | Connections name for the endpoint.                                                                                                                                                                                                                                 | string   |         | False    |      |

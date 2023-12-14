@@ -119,6 +119,11 @@
 
   > Compute model performance metrics leveraged by the model performance monitor.
 
+- [model_performance_signal_monitor](components-model_performance_signal_monitor)
+
+
+  > Computes the model performance
+
 - [prediction_drift_signal_monitor](components-prediction_drift_signal_monitor)
 
 

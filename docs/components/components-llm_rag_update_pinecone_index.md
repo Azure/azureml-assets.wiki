@@ -7,22 +7,23 @@
 Uploads `embeddings` into Pinecone index specified in `pinecone_config`. The Index will be created if it doesn't exist.
 
 Each record in the Index will have the following metadata populated:
-- "id", String,
-- "content", String,
-- "sourcepage", String
-- "sourcefile", String
+- "id", String
+- "content", String
+- "url", String
+- "filepath", String
+- "title", String
 - "metadata_json_string", String
 
 "metadata_json_string" contains all metadata for a document/record serialized as a JSON string.
 
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.11](https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.12](https://ml.azure.com/registries/azureml/components/llm_rag_update_pinecone_index/version/0.0.12)
 
 ## Inputs 
 

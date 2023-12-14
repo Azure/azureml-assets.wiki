@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 26
+**Version**: 25
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/26](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/25](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:26
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:25
 
 ## Docker build context
 
@@ -77,5 +77,5 @@ ENV SVDIR=/var/runit
 ENV WORKER_TIMEOUT=3600
 EXPOSE 5001 8883 8888
 CMD [ "runsvdir", "/var/runit" ]
-
+# dummy number to change when needing to force rebuild without changing the definition: 1
 ```

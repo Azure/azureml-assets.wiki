@@ -6,13 +6,13 @@
 
 Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
-**Version**: 0.1.2
+**Version**: 0.1.3
 
 ### Tags 
 
 `contact : gpt3finetuning@microsoft.com` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.1.2](https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.1.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.1.3](https://ml.azure.com/registries/azureml/components/openai_completions_finetune_pipeline/version/0.1.3)
 
 ## Inputs 
 
