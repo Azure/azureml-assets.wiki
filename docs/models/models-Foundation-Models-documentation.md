@@ -9,10 +9,36 @@
 
   > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inpu...
 
+- [bert-base-uncased](models-bert-base-uncased)
+
+
+  > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it
+was pretrained on the raw texts only, with no humans labeling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate input...
+
 - [bert-large-cased](models-bert-large-cased)
 
 
   > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of publicly available data) with an automatic process to generate inpu...
+
+- [bert-large-uncased](models-bert-large-uncased)
+
+
+  > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it
+was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate inpu...
+
+- [camembert-base](models-camembert-base)
+
+
+  > CamemBERT is a state-of-the-art language model for French based on the RoBERTa model.
+
+It is now available on Hugging Face in 6 different versions with varying number of parameters, amount of pretraining data and pretraining data source domains.
+
+# Training Details
+
+## Training Data
+OSCAR or Open...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -23,6 +49,48 @@
 
 
   > __Deci/DeciDiffusion-v1-0__ DeciDiffusion 1.0 is a diffusion-based text-to-image generation model. While it maintains foundational architecture elements from Stable Diffusion, such as the Variational Autoencoder (VAE) and CLIP's pre-trained Text Encoder, DeciDiffusion introduces significant enhan...
+
+- [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
+
+
+  > # Training Details
+
+## Hyperparameters
+
+```
+seed=42
+batch_size = 12
+n_epochs = 4
+base_LM_model = "microsoft/MiniLM-L12-H384-uncased"
+max_seq_len = 384
+learning_rate = 4e-5
+lr_schedule = LinearWarmup
+warmup_proportion = 0.2
+doc_stride=128
+max_query_length=64
+grad_acc_steps=4
+```
+
+## Evaluation Res...
+
+- [deepset-roberta-base-squad2](models-deepset-roberta-base-squad2)
+
+
+  > This is the [roberta-base](https://huggingface.co/roberta-base) model, fine-tuned using the [SQuAD2.0](https://huggingface.co/datasets/squad_v2) dataset. It's been trained on question-answer pairs, including unanswerable questions, for the task of Question Answering. 
+
+# Training Details
+
+## Hype...
+
+- [distilbert-base-cased-distilled-squad](models-distilbert-base-cased-distilled-squad)
+
+
+  > The DistilBERT model was proposed in the blog post [Smaller, faster, cheaper, lighter: Introducing DistilBERT, adistilled version of BERT](https://medium.com/huggingface/distilbert-8cf3380435b5), and the paper [DistilBERT, adistilled version of BERT: smaller, faster, cheaper and lighter](https://...
+
+- [distilgpt2](models-distilgpt2)
+
+
+  > DistilGPT2 (short for Distilled-GPT2) is an English-language model pre-trained with the supervision of the 124 million parameter version of GPT-2. DistilGPT2, which has 82 million parameters, was developed using [knowledge distillation](#knowledge-distillation) and was designed to be a faster, li...
 
 - [gpt2](models-gpt2)
 
@@ -75,6 +143,30 @@ The Mistral-7B-v0.1 Large Language Model (LLM) is a pretrained generative text m
 Mistral-7B-v0.1 outperforms Llama 2 13B on all benchmarks tested.
 
 For full details of this model please read [paper](https://arxiv.org/abs/2310.06825) and [releas...
+
+- [mistralai-Mixtral-8x7B-v01](models-mistralai-Mixtral-8x7B-v01)
+
+
+  > # **Model Details**
+
+The Mixtral-8x7B-v0.1 Large Language Model (LLM) is a pretrained generative text model with 7 billion parameters. 
+Mixtral-8x7B-v0.1 outperforms Llama 2 70B on most benchmarks with 6x faster inference.
+
+For full details of this model please read [release blog post](https://mi...
+
+- [roberta-base](models-roberta-base)
+
+
+  > RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means
+it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate i...
+
+- [roberta-large](models-roberta-large)
+
+
+  > RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means
+it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate i...
 
 - [t5-base](models-t5-base)
 

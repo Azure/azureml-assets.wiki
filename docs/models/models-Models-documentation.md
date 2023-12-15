@@ -29,40 +29,15 @@
 
   > Automated Machine Learning, or AutoML, is a process that automates the repetitive and time-consuming tasks involved in developing machine learning models. This helps data scientists, analysts, and developers to create models more efficiently and with higher quality, resulting in increased product...
 
-- [bert-base-uncased](models-bert-base-uncased)
-
-
-  > BERT is a pre-trained model in the field of NLP (natural language processing) released by Google. It is an AI language model that has been trained on a large corpus of English data using a self-supervised method, learning to predict masked words in a sentence and to predict if two sentences are c...
-
-- [bert-large-uncased](models-bert-large-uncased)
-
-
-  > BERT is a pre-trained language model created by the Hugging Face team that uses masked language modeling (MLM) on a large corpus of English data. Its primary uses are for sequence classification and question answering, and it is not intended for text generation. It is important to note that this ...
-
 - [bytetrack_yolox_x_crowdhuman_mot17-private-half](models-bytetrack_yolox_x_crowdhuman_mot17-private-half)
 
 
   > `bytetrack_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. This model is <a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/metafile.yml#L24" t...
 
-- [camembert-base](models-camembert-base)
-
-
-  > CamemBERT is a state-of-the-art language model for French developed by a team of researchers. It is based on the RoBERTa model and is available in 6 different versions on Hugging Face. It can be used for fill-in-the-blank tasks. However, it has been pretrained on a subcorpus of OSCAR which may co...
-
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
 
   > ___CompVis/stable-diffusion-v1-4___ is a latent text-to-image diffusion model known for generating highly realistic images from textual input. This model incorporates a fixed, pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">Im...
-
-- [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
-
-
-  > The MiniLM-L12-H384-uncased model is a microsoft language model for extractive question answering in English. It was trained on the SQuAD 2.0 dataset and has been evaluated on the SQuAD 2.0 dev set with the official eval script. The model's performance results were an exact match of 76.13 and F1 ...
-
-- [deepset-roberta-base-squad2](models-deepset-roberta-base-squad2)
-
-
-  > Roberta-base is a fine-tuned language model for extractive Question Answering in English, trained on the SQuAD2.0 dataset. It is based on the "roberta-base" model, developed by deepset and can be used with Haystack and Transformers. The model requires 4 Tesla v100s and has a batch size of 96, 2 e...
 
 - [deformable_detr_twostage_refine_r50_16x2_50e_coco](models-deformable_detr_twostage_refine_r50_16x2_50e_coco)
 
@@ -73,11 +48,6 @@
 
 
   > The DistilBERT model is a smaller, faster version of the BERT model for Transformer-based language modeling with 40% fewer parameters and 60% faster run time while retaining 95% of BERT's performance on the GLUE language understanding benchmark. This English language question answering model has ...
-
-- [distilbert-base-cased-distilled-squad](models-distilbert-base-cased-distilled-squad)
-
-
-  > The DistilBERT model is a distilled, smaller, faster, and cheaper version of the BERT model for Transformer-based language model. It is specifically trained for question answering in English and has been fine-tuned using knowledge distillation on SQuAD v1.1. It has 40% less parameters than bert-b...
 
 - [distilbert-base-uncased](models-distilbert-base-uncased)
 
@@ -93,11 +63,6 @@
 
 
   > This is a fine-tuned version of DistilBERT-base-uncased, trained on SST-2, which reached 91.3 % accuracy on the dev set. Developed by Hugging Face, it's mainly intended to be used for topic classification and can be fine-tuned on downstream tasks, but it's important to keep in mind that it has ce...
-
-- [distilgpt2](models-distilgpt2)
-
-
-  > DistilGPT2 is a distilled version of GPT-2, which is a transformer-based language model with 124 million parameters and an English language license. It is intended to be used for similar uses with the increased functionality of being smaller and easier to run than the base model. DistilGPT2 was t...
 
 - [distilroberta-base](models-distilroberta-base)
 
@@ -258,20 +223,10 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
 Whisper large-v3 is similar to the previous larg...
 
-- [roberta-base](models-roberta-base)
-
-
-  > RoBERTa is a transformer-based language model that was fine-tuned from RoBERTa large model on Multi-Genre Natural Language Inference (MNLI) corpus for English. It can be used for zero-shot classification tasks and can be accessed from GitHub Repo. It is important to note that the model was traine...
-
 - [roberta-base-openai-detector](models-roberta-base-openai-detector)
 
 
   > RoBERTa Base OpenAI Detector is a language model developed by OpenAI that is fine-tuned using outputs from the 1.5B GPT-2 model. It is designed to detect text generated by GPT-2 and is not meant to be used for malicious purposes or to evade detection. The main focus of the model is to aid in synt...
-
-- [roberta-large](models-roberta-large)
-
-
-  > The RoBERTa Large model is a pretrained language model developed by the Hugging Face team, based on the transformer architecture. It was trained on a large corpus of English data in a self-supervised manner using the masked language modeling (MLM) objective. The model is case-sensitive and primar...
 
 - [roberta-large-mnli](models-roberta-large-mnli)
 

@@ -54,7 +54,9 @@
 - [bert-base-uncased](models-bert-base-uncased)
 
 
-  > BERT is a pre-trained model in the field of NLP (natural language processing) released by Google. It is an AI language model that has been trained on a large corpus of English data using a self-supervised method, learning to predict masked words in a sentence and to predict if two sentences are c...
+  > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it
+was pretrained on the raw texts only, with no humans labeling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate input...
 
 - [bert-large-cased](models-bert-large-cased)
 
@@ -64,7 +66,9 @@
 - [bert-large-uncased](models-bert-large-uncased)
 
 
-  > BERT is a pre-trained language model created by the Hugging Face team that uses masked language modeling (MLM) on a large corpus of English data. Its primary uses are for sequence classification and question answering, and it is not intended for text generation. It is important to note that this ...
+  > BERT is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means it
+was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate inpu...
 
 - [bring-your-own-data-chat-qna](models-bring-your-own-data-chat-qna)
 
@@ -84,7 +88,14 @@
 - [camembert-base](models-camembert-base)
 
 
-  > CamemBERT is a state-of-the-art language model for French developed by a team of researchers. It is based on the RoBERTa model and is available in 6 different versions on Hugging Face. It can be used for fill-in-the-blank tasks. However, it has been pretrained on a subcorpus of OSCAR which may co...
+  > CamemBERT is a state-of-the-art language model for French based on the RoBERTa model.
+
+It is now available on Hugging Face in 6 different versions with varying number of parameters, amount of pretraining data and pretraining data source domains.
+
+# Training Details
+
+## Training Data
+OSCAR or Open...
 
 - [chat-with-wikipedia](models-chat-with-wikipedia)
 
@@ -114,12 +125,34 @@
 - [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
 
 
-  > The MiniLM-L12-H384-uncased model is a microsoft language model for extractive question answering in English. It was trained on the SQuAD 2.0 dataset and has been evaluated on the SQuAD 2.0 dev set with the official eval script. The model's performance results were an exact match of 76.13 and F1 ...
+  > # Training Details
+
+## Hyperparameters
+
+```
+seed=42
+batch_size = 12
+n_epochs = 4
+base_LM_model = "microsoft/MiniLM-L12-H384-uncased"
+max_seq_len = 384
+learning_rate = 4e-5
+lr_schedule = LinearWarmup
+warmup_proportion = 0.2
+doc_stride=128
+max_query_length=64
+grad_acc_steps=4
+```
+
+## Evaluation Res...
 
 - [deepset-roberta-base-squad2](models-deepset-roberta-base-squad2)
 
 
-  > Roberta-base is a fine-tuned language model for extractive Question Answering in English, trained on the SQuAD2.0 dataset. It is based on the "roberta-base" model, developed by deepset and can be used with Haystack and Transformers. The model requires 4 Tesla v100s and has a batch size of 96, 2 e...
+  > This is the [roberta-base](https://huggingface.co/roberta-base) model, fine-tuned using the [SQuAD2.0](https://huggingface.co/datasets/squad_v2) dataset. It's been trained on question-answer pairs, including unanswerable questions, for the task of Question Answering. 
+
+# Training Details
+
+## Hype...
 
 - [deformable_detr_twostage_refine_r50_16x2_50e_coco](models-deformable_detr_twostage_refine_r50_16x2_50e_coco)
 
@@ -134,7 +167,7 @@
 - [distilbert-base-cased-distilled-squad](models-distilbert-base-cased-distilled-squad)
 
 
-  > The DistilBERT model is a distilled, smaller, faster, and cheaper version of the BERT model for Transformer-based language model. It is specifically trained for question answering in English and has been fine-tuned using knowledge distillation on SQuAD v1.1. It has 40% less parameters than bert-b...
+  > The DistilBERT model was proposed in the blog post [Smaller, faster, cheaper, lighter: Introducing DistilBERT, adistilled version of BERT](https://medium.com/huggingface/distilbert-8cf3380435b5), and the paper [DistilBERT, adistilled version of BERT: smaller, faster, cheaper and lighter](https://...
 
 - [distilbert-base-uncased](models-distilbert-base-uncased)
 
@@ -154,7 +187,7 @@
 - [distilgpt2](models-distilgpt2)
 
 
-  > DistilGPT2 is a distilled version of GPT-2, which is a transformer-based language model with 124 million parameters and an English language license. It is intended to be used for similar uses with the increased functionality of being smaller and easier to run than the base model. DistilGPT2 was t...
+  > DistilGPT2 (short for Distilled-GPT2) is an English-language model pre-trained with the supervision of the 124 million parameter version of GPT-2. DistilGPT2, which has 82 million parameters, was developed using [knowledge distillation](#knowledge-distillation) and was designed to be a faster, li...
 
 - [distilroberta-base](models-distilroberta-base)
 
@@ -298,6 +331,16 @@ Mistral-7B-v0.1 outperforms Llama 2 13B on all benchmarks tested.
 
 For full details of this model please read [paper](https://arxiv.org/abs/2310.06825) and [releas...
 
+- [mistralai-Mixtral-8x7B-v01](models-mistralai-Mixtral-8x7B-v01)
+
+
+  > # **Model Details**
+
+The Mixtral-8x7B-v0.1 Large Language Model (LLM) is a pretrained generative text model with 7 billion parameters. 
+Mixtral-8x7B-v0.1 outperforms Llama 2 70B on most benchmarks with 6x faster inference.
+
+For full details of this model please read [release blog post](https://mi...
+
 - [mmd-3x-deformable-detr_refine_twostage_r50_16xb2-50e_coco](models-mmd-3x-deformable-detr_refine_twostage_r50_16xb2-50e_coco)
 
 
@@ -437,7 +480,9 @@ Real time|<a href="https://gi...
 - [roberta-base](models-roberta-base)
 
 
-  > RoBERTa is a transformer-based language model that was fine-tuned from RoBERTa large model on Multi-Genre Natural Language Inference (MNLI) corpus for English. It can be used for zero-shot classification tasks and can be accessed from GitHub Repo. It is important to note that the model was traine...
+  > RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means
+it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate i...
 
 - [roberta-base-openai-detector](models-roberta-base-openai-detector)
 
@@ -447,7 +492,9 @@ Real time|<a href="https://gi...
 - [roberta-large](models-roberta-large)
 
 
-  > The RoBERTa Large model is a pretrained language model developed by the Hugging Face team, based on the transformer architecture. It was trained on a large corpus of English data in a self-supervised manner using the masked language modeling (MLM) objective. The model is case-sensitive and primar...
+  > RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means
+it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
+publicly available data) with an automatic process to generate i...
 
 - [roberta-large-mnli](models-roberta-large-mnli)
 
