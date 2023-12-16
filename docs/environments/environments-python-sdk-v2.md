@@ -4,22 +4,22 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/11](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/12](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:11
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:12
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231130.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231215.v1
 
 RUN apt-get update -y && apt-get install libc-bin libc-dev-bin libc6 libc6-dev libcurl3-gnutls tar openssh-server openssh-client openssl curl -y
 

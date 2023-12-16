@@ -49,26 +49,6 @@
 
   > The DistilBERT model is a smaller, faster version of the BERT model for Transformer-based language modeling with 40% fewer parameters and 60% faster run time while retaining 95% of BERT's performance on the GLUE language understanding benchmark. This English language question answering model has ...
 
-- [distilbert-base-uncased](models-distilbert-base-uncased)
-
-
-  > The DistilBERT base model (uncased) is a distilled version of the BERT base model that is smaller and faster than BERT. It was introduced in a specific paper and the code for creating the model can be found on a specific webpage. The model is uncased so it doesn't differentiate between lower and ...
-
-- [distilbert-base-uncased-distilled-squad](models-distilbert-base-uncased-distilled-squad)
-
-
-  > The DistilBERT model is a distilled version of the BERT language model with 40% fewer parameters, 60% faster run time, but with 95% of BERT's performance. It is trained for question answering and has a F1 score of 87.1 on SQuAD V1.1. The model is licensed under the Apache 2.0 license and is devel...
-
-- [distilbert-base-uncased-finetuned-sst-2-english](models-distilbert-base-uncased-finetuned-sst-2-english)
-
-
-  > This is a fine-tuned version of DistilBERT-base-uncased, trained on SST-2, which reached 91.3 % accuracy on the dev set. Developed by Hugging Face, it's mainly intended to be used for topic classification and can be fine-tuned on downstream tasks, but it's important to keep in mind that it has ce...
-
-- [distilroberta-base](models-distilroberta-base)
-
-
-  > DistilRoBERTa base is a distilled version of the RoBERTa-base model, with 6 layers, 768 dimension, and 12 heads, and 82M parameters, it is faster than RoBERTa-base. The model is primarily intended for fine-tuning on whole sentence-based tasks such as sequence classification, token classification,...
-
 - [facebook-bart-large-cnn](models-facebook-bart-large-cnn)
 
 
@@ -94,11 +74,6 @@
 
   > The Segment Anything Model (SAM) is an innovative image segmentation tool capable of creating high-quality object masks from simple input prompts. Trained on a massive dataset comprising 11 million images and 1.1 billion masks, SAM demonstrates strong zero-shot capabilities, effectively adapting ...
 
-- [finiteautomata-bertweet-base-sentiment-analysis](models-finiteautomata-bertweet-base-sentiment-analysis)
-
-
-  > The pysentimiento library is an open-source tool for non-commercial use and scientific research purposes, used for Sentiment Analysis and Social NLP tasks. It was trained on about 40k tweets from the SemEval 2017 corpus, using the BERTweet - a RoBERTa model trained on English tweets and processes...
-
 - [google-vit-base-patch16-224](models-google-vit-base-patch16-224)
 
 
@@ -118,31 +93,6 @@
 
 
   > The BEiT is a vision transformer that is similar to the BERT model, but is also capable of image analysis. The model is pre-trained on a large collection of images, and uses patches to analyze images. It uses relative position embeddings and mean-pooling to classify images, and can be used to ext...
-
-- [microsoft-deberta-base](models-microsoft-deberta-base)
-
-
-  > DeBERTa is a version of the BERT model that has been improved through the use of disentangled attention and enhanced mask decoders. It outperforms BERT and RoBERTa on a majority of NLU tasks using 80GB of training data. It has been fine-tuned on NLU tasks and has achieved dev results on SQuAD 1.1...
-
-- [microsoft-deberta-base-mnli](models-microsoft-deberta-base-mnli)
-
-
-  > DeBERTa is a version of the BERT model that has been improved through the use of disentangled attention and enhanced mask decoders. Compared to BERT and RoBERTa, it outperforms them on a majority of NLU tasks using 80GB of training data. It has been fine-tuned for NLU tasks and has achieved dev r...
-
-- [microsoft-deberta-large](models-microsoft-deberta-large)
-
-
-  > Decoding-enhanced BERT with Disentangled Attention is that it is an improvement of the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. With 80GB training data, it outperforms the BERT and RoBERTa models in many Natural Language Understanding (NLU) tasks. Key result...
-
-- [microsoft-deberta-large-mnli](models-microsoft-deberta-large-mnli)
-
-
-  > DeBERTa is an improvement of BERT and RoBERTa using disentangled attention and enhanced mask decoder. With 80GB training data, it outperforms BERT and RoBERTa on the majority of NLU tasks. The fine-tuned DeBERTa with MNLI task results in the best performance on SQuAD 1.1/2.0 and GLUE benchmark ta...
-
-- [microsoft-deberta-xlarge](models-microsoft-deberta-xlarge)
-
-
-  > DeBERTa is a model that improves on the BERT and RoBERTa models by using disentangled attention and an enhanced mask decoder. It performance better on several NLU tasks than RoBERTa with 80GB training data. The DeBERTa XLarge model has 48 layers and a hidden size of 1024 with 750 million paramete...
 
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 
@@ -227,16 +177,6 @@ Whisper large-v3 is similar to the previous larg...
 
 
   > RoBERTa Base OpenAI Detector is a language model developed by OpenAI that is fine-tuned using outputs from the 1.5B GPT-2 model. It is designed to detect text generated by GPT-2 and is not meant to be used for malicious purposes or to evade detection. The main focus of the model is to aid in synt...
-
-- [roberta-large-mnli](models-roberta-large-mnli)
-
-
-  > Roberta-large-MNLI is a fine-tuned version of the RoBERTa large model on the Multi-Genre Natural Language Inference (MNLI) corpus. It is a transformer-based language model for English. The model is developed on GitHub Repo by some developers, also licensed under MIT. The fine-tuned model can be u...
-
-- [roberta-large-openai-detector](models-roberta-large-openai-detector)
-
-
-  > RoBERTa Large OpenAI Detector is a fine-tuned transformer-based language model developed by OpenAI to detect text generated by GPT-2 models. The model has an accuracy of approximately 95% for detecting 1.5B GPT-2-generated text, but the developers note that accuracy may decrease as model sizes in...
 
 - [runwayml-stable-diffusion-inpainting](models-runwayml-stable-diffusion-inpainting)
 

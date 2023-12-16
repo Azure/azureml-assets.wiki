@@ -82,10 +82,43 @@ grad_acc_steps=4
 
   > The DistilBERT model was proposed in the blog post [Smaller, faster, cheaper, lighter: Introducing DistilBERT, adistilled version of BERT](https://medium.com/huggingface/distilbert-8cf3380435b5), and the paper [DistilBERT, adistilled version of BERT: smaller, faster, cheaper and lighter](https://...
 
+- [distilbert-base-uncased](models-distilbert-base-uncased)
+
+
+  > DistilBERT is a transformers model, smaller and faster than BERT, which was pretrained on the same corpus in a
+self-supervised fashion, using the BERT base model as a teacher. This means it was pretrained on the raw texts only,
+with no humans labelling them in any way (which is why it can use lot...
+
+- [distilbert-base-uncased-distilled-squad](models-distilbert-base-uncased-distilled-squad)
+
+
+  > DistilBERT model was proposed in the blog post [Smaller, faster, cheaper, lighter: Introducing DistilBERT, adistilled version of BERT](https://medium.com/huggingface/distilbert-8cf3380435b5), and the paper [DistilBERT, adistilled version of BERT: smaller, faster, cheaper and lighter](https://arxi...
+
+- [distilbert-base-uncased-finetuned-sst-2-english](models-distilbert-base-uncased-finetuned-sst-2-english)
+
+
+  > **DistilBERT base uncased finetuned SST-2** model is a fine-tune checkpoint of [DistilBERT-base-uncased](https://huggingface.co/distilbert-base-uncased), fine-tuned on SST-2.
+This model reaches an accuracy of 91.3 on the dev set (for comparison, Bert bert-base-uncased version reaches an accuracy ...
+
 - [distilgpt2](models-distilgpt2)
 
 
   > DistilGPT2 (short for Distilled-GPT2) is an English-language model pre-trained with the supervision of the 124 million parameter version of GPT-2. DistilGPT2, which has 82 million parameters, was developed using [knowledge distillation](#knowledge-distillation) and was designed to be a faster, li...
+
+- [distilroberta-base](models-distilroberta-base)
+
+
+  > **distilroberta-base** is a distilled version of the [RoBERTa-base model](https://huggingface.co/roberta-base). It follows the same training procedure as [DistilBERT](https://huggingface.co/distilbert-base-uncased).
+The code for the distillation process can be found [here](https://github.com/hugg...
+
+- [finiteautomata-bertweet-base-sentiment-analysis](models-finiteautomata-bertweet-base-sentiment-analysis)
+
+
+  > Repository: [https://github.com/finiteautomata/pysentimiento/](https://github.com/finiteautomata/pysentimiento/)
+
+Model trained with SemEval 2017 corpus (around ~40k tweets). Base model is [BERTweet](https://github.com/VinAIResearch/BERTweet), a RoBERTa model trained on English tweets.
+
+Uses `POS...
 
 - [gpt2](models-gpt2)
 
@@ -110,6 +143,35 @@ See the [associated paper](https://d4mucfpksywv.cloudfront.net/bet...
 
 See the [associated paper](https://d4mucfpksywv.c...
 
+- [microsoft-deberta-base](models-microsoft-deberta-base)
+
+
+  > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. With those two improvements, DeBERTa out perform RoBERTa on a majority of NLU tasks with 80GB training data...
+
+- [microsoft-deberta-base-mnli](models-microsoft-deberta-base-mnli)
+
+
+  > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. It outperforms BERT and RoBERTa on  majority of NLU tasks with 80GB training data. 
+
+Please check the [offi...
+
+- [microsoft-deberta-large](models-microsoft-deberta-large)
+
+
+  > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. With those two improvements, DeBERTa out perform RoBERTa on a majority of NLU tasks with 80GB training data...
+
+- [microsoft-deberta-large-mnli](models-microsoft-deberta-large-mnli)
+
+
+  > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. It outperforms BERT and RoBERTa on  majority of NLU tasks with 80GB training data. 
+
+Please check the [offi...
+
+- [microsoft-deberta-xlarge](models-microsoft-deberta-xlarge)
+
+
+  > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. With those two improvements, DeBERTa out perform RoBERTa on a majority of NLU tasks with 80GB training data...
+
 - [microsoft-Orca-2-13b](models-microsoft-Orca-2-13b)
 
 
@@ -133,6 +195,16 @@ publicly available data) with an automatic process to generate i...
   > RoBERTa is a transformers model pretrained on a large corpus of English data in a self-supervised fashion. This means
 it was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
 publicly available data) with an automatic process to generate i...
+
+- [roberta-large-mnli](models-roberta-large-mnli)
+
+
+  > **roberta-large-mnli** is the [RoBERTa large model](https://huggingface.co/roberta-large) fine-tuned on the [Multi-Genre Natural Language Inference (MNLI)](https://huggingface.co/datasets/multi_nli) corpus. The model is a pretrained model on English language text using a masked language modeling ...
+
+- [roberta-large-openai-detector](models-roberta-large-openai-detector)
+
+
+  > **RoBERTa large OpenAI Detector** is the GPT-2 output detector model, obtained by fine-tuning a RoBERTa large model with the outputs of the 1.5B-parameter GPT-2 model. The model can be used to predict if text was generated by a GPT-2 model. This model was released by OpenAI at the same time as Op...
 
 - [t5-base](models-t5-base)
 

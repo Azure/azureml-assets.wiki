@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 25
+**Version**: 27
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/25](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/27](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/27)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:25
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:27
 
 ## Docker build context
 
@@ -29,7 +29,7 @@ ENV PYTHONUNBUFFERED=1 \
     DEBIAN_FRONTEND=noninteractive
 
 # Install Python 3.10 and pip
-RUN apt update && apt install software-properties-common -y && add-apt-repository ppa:deadsnakes/ppa -y
+RUN apt update && apt upgrade -y && apt install software-properties-common -y && add-apt-repository ppa:deadsnakes/ppa -y
 RUN apt install python3.10-dev python3.10-distutils -y
 RUN rm /usr/bin/python3 && ln -s /usr/bin/python3.10 /usr/bin/python
 RUN apt install git -y
@@ -78,4 +78,5 @@ ENV WORKER_TIMEOUT=3600
 EXPOSE 5001 8883 8888
 CMD [ "runsvdir", "/var/runit" ]
 # dummy number to change when needing to force rebuild without changing the definition: 1
+
 ```

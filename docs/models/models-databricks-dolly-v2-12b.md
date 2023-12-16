@@ -69,7 +69,7 @@ databricks-dolly-15k: The training data on which dolly-v2-12b is instruction tun
 
 ### Tags 
 
-`Featured`  `Preview`  `author : Databricks`  `license : apache-2.0`  `task : text-generation`  `huggingface_model_id : databricks/dolly-v2-12b`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']` 
+`Featured`  `author : Databricks`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `huggingface_model_id : databricks/dolly-v2-12b`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/15](https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/15)
 
