@@ -19,7 +19,7 @@ Recommended environment for Deep Learning in public preview with PyTorch on Azur
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.2.v2
 
 # Install pip dependencies
 COPY requirements.txt .

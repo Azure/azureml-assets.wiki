@@ -39,6 +39,21 @@
 
   > ___CompVis/stable-diffusion-v1-4___ is a latent text-to-image diffusion model known for generating highly realistic images from textual input. This model incorporates a fixed, pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">Im...
 
+- [Deci-DeciCoder-1b](models-Deci-DeciCoder-1b)
+
+
+  > The Model Card for DeciCoder 1B provides details about a 1 billion parameter decoder-only code completion model developed by Deci. The model was trained on Python, Java, and JavaScript subsets of Starcoder Training Dataset and uses Grouped Query Attention with a context window of 2048 tokens. It ...
+
+- [Deci-DeciLM-7B](models-Deci-DeciLM-7B)
+
+
+  > DeciLM-7B is a decoder-only text generation model with 7.04 billion parameters, released by Deci under the Apache 2.0 license. It is the top-performing 7B base language model on the Open LLM Leaderboard and uses variable Grouped-Query Attention (GQA) to achieve a superior balance between accuracy...
+
+- [Deci-DeciLM-7B-instruct](models-Deci-DeciLM-7B-instruct)
+
+
+  > DeciLM-7B-instruct is a model for short-form instruction following, built by LoRA fine-tuning on the SlimOrca dataset. It is a derivative of the recently released DeciLM-7B language model, a pre-trained, high-efficiency generative text model with 7 billion parameters. DeciLM-7B-instruct is one of...
+
 - [deformable_detr_twostage_refine_r50_16x2_50e_coco](models-deformable_detr_twostage_refine_r50_16x2_50e_coco)
 
 

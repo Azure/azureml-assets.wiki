@@ -117,10 +117,25 @@ OSCAR or Open...
 
   > Databricks' `dolly-v2-12b`, an instruction-following large language model trained on the Databricks machine learning platform that is licensed for commercial use. Based on `pythia-12b`, Dolly is trained on ~15k instruction/response fine tuning records [`databricks-dolly-15k`](https://github.com/d...
 
+- [Deci-DeciCoder-1b](models-Deci-DeciCoder-1b)
+
+
+  > The Model Card for DeciCoder 1B provides details about a 1 billion parameter decoder-only code completion model developed by Deci. The model was trained on Python, Java, and JavaScript subsets of Starcoder Training Dataset and uses Grouped Query Attention with a context window of 2048 tokens. It ...
+
 - [deci-decidiffusion-v1-0](models-deci-decidiffusion-v1-0)
 
 
   > __Deci/DeciDiffusion-v1-0__ DeciDiffusion 1.0 is a diffusion-based text-to-image generation model. While it maintains foundational architecture elements from Stable Diffusion, such as the Variational Autoencoder (VAE) and CLIP's pre-trained Text Encoder, DeciDiffusion introduces significant enhan...
+
+- [Deci-DeciLM-7B](models-Deci-DeciLM-7B)
+
+
+  > DeciLM-7B is a decoder-only text generation model with 7.04 billion parameters, released by Deci under the Apache 2.0 license. It is the top-performing 7B base language model on the Open LLM Leaderboard and uses variable Grouped-Query Attention (GQA) to achieve a superior balance between accuracy...
+
+- [Deci-DeciLM-7B-instruct](models-Deci-DeciLM-7B-instruct)
+
+
+  > DeciLM-7B-instruct is a model for short-form instruction following, built by LoRA fine-tuning on the SlimOrca dataset. It is a derivative of the recently released DeciLM-7B language model, a pre-trained, high-efficiency generative text model with 7 billion parameters. DeciLM-7B-instruct is one of...
 
 - [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
 
