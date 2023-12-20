@@ -48,13 +48,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ]
 ```
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Featured`  `Preview`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `SharedComputeCapacityEnabled`  `task : text-generation`  `license : apache-2.0`  `author : deci-ai`  `huggingface_model_id : Deci/DeciLM-7B-instruct`  `datasets : Open-Orca/SlimOrca` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/1](https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/2](https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/2)
 
 **License**: apache-2.0
 
@@ -71,5 +71,3 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 **evaluation-min-sku-spec**: 12|2|224|1474
 
 **languages**: EN
-
-**azureml.copyRegistryFilesToWorkspace**: True

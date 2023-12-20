@@ -95,13 +95,13 @@ Falcon-7B-Instruct is made available under the Apache 2.0 license.
 ]
 ```
 
-**Version**: 3
+**Version**: 5
 
 ### Tags 
 
-`Featured`  `Preview`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `author : tiiuae`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `finetune_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `model_specific_defaults : ordereddict({'apply_lora': 'true', 'precision': '4'})`  `inference_supported_envs : ['vllm']` 
+`Featured`  `Preview`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `author : tiiuae`  `huggingface_model_id : tiiuae/falcon-7b-instruct`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `finetune_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `model_specific_defaults : ordereddict({'apply_lora': 'true', 'precision': '4'})`  `inference_supported_envs : ['vllm']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/tiiuae-falcon-7b-instruct/version/3](https://ml.azure.com/registries/azureml/models/tiiuae-falcon-7b-instruct/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/tiiuae-falcon-7b-instruct/version/5](https://ml.azure.com/registries/azureml/models/tiiuae-falcon-7b-instruct/version/5)
 
 **License**: apache-2.0
 
@@ -113,9 +113,15 @@ Falcon-7B-Instruct is made available under the Apache 2.0 license.
 
 **languages**: en
 
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
+**inference-min-sku-spec**: 6|1|112|736
+
+**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
+
+**evaluation-min-sku-spec**: 24|4|448|2948
 
 **evaluation-recommended-sku**: Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
+
+**finetune-min-sku-spec**: 24|4|448|2948
 
 **finetune-recommended-sku**: Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 

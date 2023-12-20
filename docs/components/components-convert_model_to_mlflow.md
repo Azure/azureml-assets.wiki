@@ -44,4 +44,4 @@ Component converts models from supported frameworks to MLflow model packaging fo
 
 ### Environment
 
-azureml://registries/azureml/environments/model-management/versions/17
+azureml://registries/azureml/environments/model-management/versions/20

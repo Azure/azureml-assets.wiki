@@ -6,20 +6,20 @@
 
 RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.10.0
+**Version**: 0.11.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.10.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.10.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.11.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.11.0)
 
 ## Inputs 
 
-| Name            | Description | Type         | Default | Optional | Enum                             |
-| --------------- | ----------- | ------------ | ------- | -------- | -------------------------------- |
-| title           |             | string       |         |          |                                  |
-| task_type       |             | string       |         |          | ['classification', 'regression'] |
-| model_info_path |             | path         |         | True     |                                  |
-| model_input     |             | mlflow_model |         | True     |                                  |
-| model_info      |             | string       |         | True     |                                  |
-| train_dataset   |             | path         |         |          |                                  |
+| Name            | Description | Type         | Default | Optional | Enum                                            |
+| --------------- | ----------- | ------------ | ------- | -------- | ----------------------------------------------- |
+| title           |             | string       |         |          |                                                 |
+| task_type       |             | string       |         |          | ['classification', 'regression', 'forecasting'] |
+| model_info_path |             | path         |         | True     |                                                 |
+| model_input     |             | mlflow_model |         | True     |                                                 |
+| model_info      |             | string       |         | True     |                                                 |
+| train_dataset   |             | path         |         |          |                                                 |
 
 Parquet, or MLTable
 

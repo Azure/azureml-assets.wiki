@@ -2,11 +2,17 @@
 
 ## Categories
 
+- [AutoML](models-AutoML-documentation)
+
+- [Conversational](models-Conversational-documentation)
+
 - [Foundation Models](models-Foundation-Models-documentation)
 
 - [MLflow Transformers](models-MLflow-Transformers-documentation)
 
 - [Models](models-Models-documentation)
+
+- [OpenMMLab](models-OpenMMLab-documentation)
 
 - [prompt flow](models-prompt-flow-documentation)
 
@@ -333,6 +339,20 @@ Please check the [offi...
 
 
   > Orca 2 is a finetuned version of LLAMA-2. Orca 2’s training data is a synthetic dataset that was created to enhance the small model’s reasoning abilities. All synthetic training data was moderated using the Microsoft Azure content filters. More details about the model can be found in the [Orca 2 ...
+
+- [microsoft-phi-1-5](models-microsoft-phi-1-5)
+
+
+  > ## **Microsoft Phi-1.5**
+
+Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It was trained on a combination of data sources, including an additional source of NLP synthetic texts. Phi-1.5 performs exceptionally well on benchmarks testing common sense, language understandi...
+
+- [microsoft-phi-2](models-microsoft-phi-2)
+
+
+  > ## **Microsoft Phi-2**
+
+The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was trained using the same data sources as phi-1, augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value). When assesse...
 
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 

@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 34
+**Version**: 35
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/34](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/34)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/35](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/35)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:34
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:35
 
 ## Docker build context
 
@@ -32,11 +32,15 @@ COPY requirements.txt .
 COPY data_import_run.py /azureml/data_import/run.py
 COPY finetune_run.py /azureml/finetune/run.py
 
-RUN pip install "azureml-evaluate-mlflow==0.0.38"
+RUN pip install "azureml-evaluate-mlflow==0.0.40"
 # pyarrow-hotfix is installed to fix the vulnerability CVE-2023-47248
 # This can be removed once datasets is upgraded to >= 2.14.7
+# mlflow==2.9.2 and mlflow-skinny==2.9.2 are installed to fix the vulnerabilities
+# GHSA-cxfr-5q3r-2rc2, GHSA-v945-r3rc-6fjm, GHSA-vwhf-3v6x-wff8 and GHSA-wqxf-447m-6f5f
+# This can be removed once azureml-evaluate-mlflow updates the dependency.
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
+# RUN MAX_JOBS=4 pip install flash-attn==2.3.3 --no-build-isolation
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 

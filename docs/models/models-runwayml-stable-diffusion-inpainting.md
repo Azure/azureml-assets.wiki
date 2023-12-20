@@ -77,13 +77,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image-inpain
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_gridviz_runwayml_stable_diffusion_inpainting.png" alt="runwayml_stable_diffusion_inpainting input image mask image and output visualization">
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
-`Preview`  `license : creativeml-openrail-m`  `task : text-to-image` 
+`Preview`  `SharedComputeCapacityEnabled`  `license : creativeml-openrail-m`  `task : text-to-image`  `training_dataset : LAION aesthetics v2.5+`  `author : Runway`  `huggingface_model_id : runwayml/stable-diffusion-inpainting`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-inpainting/version/4](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-inpainting/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-inpainting/version/5](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-inpainting/version/5)
 
 **License**: creativeml-openrail-m
 
@@ -91,10 +91,6 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image-inpain
 
 **SHA**: 51388a731f57604945fddd703ecb5c50e8e7b49d
 
-**datasets**: LAION aesthetics v2.5+
+**inference-min-sku-spec**: 6|1|112|336
 
-**inference-min-sku-spec**: 4|1|28|176
-
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_NC16as_T4_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC4as_T4_v3, Standard_NC64as_T4_v3, Standard_NC8as_T4_v3, Standard_NC96ads_A100_v4, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
-
-**model_id**: runwayml/stable-diffusion-inpainting
+**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4,Standard_NC96ads_A100_v4, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
