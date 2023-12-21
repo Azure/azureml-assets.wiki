@@ -68,7 +68,7 @@ OSCAR or Open...
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
 
-  > ___CompVis/stable-diffusion-v1-4___ is a latent text-to-image diffusion model known for generating highly realistic images from textual input. This model incorporates a fixed, pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">Im...
+  > Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input. The **Stable-Diffusion-v1-4** checkpoint was initialized with the weights of the Stable-Diffusion-v1-2 checkpoint and subsequently fine-tuned on 225k steps at resolution 5...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -375,12 +375,14 @@ publicly available data) with an automatic process to generate i...
 - [runwayml-stable-diffusion-inpainting](models-runwayml-stable-diffusion-inpainting)
 
 
-  > ___runwayml/stable-diffusion-inpainting___ is a versatile text-to-image model capable of producing realistic images from text input and performing inpainting using masks. It was initialized with Stable-Diffusion-v-1-2 weights and underwent two training phases: 595k steps of regular training and 4...
+  > Stable Diffusion Inpainting is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input, with the extra capability of inpainting the pictures by using a mask.
+
+The **Stable-Diffusion-Inpainting** was initialized with the weights of the Stable-Diffus...
 
 - [runwayml-stable-diffusion-v1-5](models-runwayml-stable-diffusion-v1-5)
 
 
-  > ___runwayml/stable-diffusion-v1-5___ is a powerful text-to-image latent diffusion model capable of generating photo-realistic images given any text input. The model uses a fixed pretrained text encoder (CLIP ViT-L/14) as suggested in the <a href="https://arxiv.org/abs/2205.11487" target="_blank">...
+  > Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input. The **Stable-Diffusion-v1-5** checkpoint was initialized with the weights of the Stable-Diffusion-v1-2 checkpoint and subsequently fine-tuned on 595k steps at resolution 5...
 
 - [Salesforce-BLIP-2-opt-2-7b-image-to-text](models-Salesforce-BLIP-2-opt-2-7b-image-to-text)
 
@@ -415,17 +417,20 @@ publicly available data) with an automatic process to generate i...
 - [stabilityai-stable-diffusion-2-1](models-stabilityai-stable-diffusion-2-1)
 
 
-  > __stabilityai/stable-diffusion-2-1__ model is a fine-tuned version of the Stable Diffusion v2 model, with additional training steps on the same dataset. It's designed for generating and modifying images based on text prompts, utilizing a Latent Diffusion Model with a fixed, pretrained text encode...
+  > This `stable-diffusion-2-1` model is fine-tuned from [stable-diffusion-2](https://huggingface.co/stabilityai/stable-diffusion-2) (`768-v-ema.ckpt`) with an additional 55k steps on the same dataset (with `punsafe=0.1`), and then fine-tuned for another 155k extra steps with `punsafe=0.98`.
+
+The mod...
 
 - [stabilityai-stable-diffusion-2-inpainting](models-stabilityai-stable-diffusion-2-inpainting)
 
 
-  > ___stabilityai/stable-diffusion-2-inpainting___ model is a continuation of the stable-diffusion-2-base model, with an additional 200,000 steps of training. It utilizes a mask-generation strategy introduced in LAMA and combines this with latent Variational Autoencoder (VAE) representations of the ...
+  > This `stable-diffusion-2-inpainting` model is resumed from [stable-diffusion-2-base](https://huggingface.co/stabilityai/stable-diffusion-2-base) (`512-base-ema.ckpt`) and trained for another 200k steps. Follows the mask-generation strategy presented in [LAMA](https://github.com/saic-mdal/lama) wh...
 
 - [stabilityai-stable-diffusion-xl-refiner-1-0](models-stabilityai-stable-diffusion-xl-refiner-1-0)
 
 
-  > ___stabilityai/stable-diffusion-xl-refiner-1.0___ employs an ensemble of expert modules in a pipeline for latent diffusion. The process involves using a base model to generate noisy latents, which are then refined using a specialized denoising model. The base model can function independently. Alt...
+  > [SDXL](https://arxiv.org/abs/2307.01952) consists of an [ensemble of experts](https://arxiv.org/abs/2211.01324) pipeline for latent diffusion: 
+In a first step, the base model (available here: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) is used to generate (noisy) latents, wh...
 
 - [t5-base](models-t5-base)
 

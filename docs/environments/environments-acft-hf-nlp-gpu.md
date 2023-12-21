@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 35
+**Version**: 36
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/35](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/36](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/36)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:35
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:36
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.2.v2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.2.v3
 
 USER root
 
@@ -40,7 +40,7 @@ RUN pip install "azureml-evaluate-mlflow==0.0.40"
 # This can be removed once azureml-evaluate-mlflow updates the dependency.
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
-# RUN MAX_JOBS=4 pip install flash-attn==2.3.3 --no-build-isolation
+RUN MAX_JOBS=4 pip install flash-attn==2.3.3 --no-build-isolation
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 
