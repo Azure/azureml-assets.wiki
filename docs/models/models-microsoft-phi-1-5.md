@@ -122,6 +122,8 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 92557d03bb12543040c8bb5f0475cbdd9968f05f
 
 **datasets**: StackOverflow, Stackv1.2, CodeContests, gpt-3.5-turbo-0301

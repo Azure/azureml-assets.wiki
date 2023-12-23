@@ -78,6 +78,8 @@ Note: "image1" and "image2" string should be in base64 format or publicly access
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: fb2c78a54a5637dec350432794f7b93e31f910c9
 
 **evaluation-min-sku-spec**: 4|1|28|176

@@ -69,6 +69,8 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 10c31ce02b006ae5ceb774dcafdc3a0bcba992ef
 
 **datasets**: LAION-v2

@@ -76,6 +76,8 @@ Note: "encoded_binary_mask1" string is in base64 format.
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 89080d6dcd9a900ebd712b13ff83ecf6f072e798
 
 **inference-min-sku-spec**: 4|0|32|64

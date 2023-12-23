@@ -64,6 +64,8 @@ For sample image below, the output text is "a grassy hillside with trees and a s
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 6e723d92ee91ebcee4ba74d7017632f11ff4217b
 
 **inference-min-sku-spec**: 4|0|32|64

@@ -73,6 +73,8 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 3dc28cf29d2edd31a0a7b8f0b21637059815b4d5
 
 **inference-min-sku-spec**: 12|2|224|1474

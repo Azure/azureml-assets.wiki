@@ -6,9 +6,9 @@
 
 Component to preprocess data for question answering task. See [docs](https://aka.ms/azureml/components/question_answering_datapreprocess) to learn more.
 
-**Version**: 0.0.27
+**Version**: 0.0.28
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_datapreprocess/version/0.0.27](https://ml.azure.com/registries/azureml/components/question_answering_datapreprocess/version/0.0.27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_datapreprocess/version/0.0.28](https://ml.azure.com/registries/azureml/components/question_answering_datapreprocess/version/0.0.28)
 
 ## Inputs 
 
@@ -64,4 +64,4 @@ Model input
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/33
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/37

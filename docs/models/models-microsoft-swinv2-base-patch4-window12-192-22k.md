@@ -79,6 +79,8 @@ Note: The labels provided by swinv2 model are class indices appended to "LABEL_"
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 787136395d17f54db4265d71143193d68107bf49
 
 **evaluation-min-sku-spec**: 4|1|28|176

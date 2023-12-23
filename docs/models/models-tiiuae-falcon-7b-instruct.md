@@ -107,6 +107,8 @@ Falcon-7B-Instruct is made available under the Apache 2.0 license.
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: cf4b3c42ce2fdfe24f753f0f0d179202fea59c99
 
 **datasets**: tiiuae/falcon-refinedweb

@@ -68,6 +68,8 @@ For a sample image and label text "credit card payment, contactless payment, cas
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: e6a30b603a447e251fdaca1c3056b2a16cdfebeb
 
 **inference-min-sku-spec**: 2|0|7|14

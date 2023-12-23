@@ -105,6 +105,8 @@ Note: Please refer to object detection output <a href="https://learn.microsoft.c
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **finetune-min-sku-spec**: 4|1|28|176
 
 **finetuning-tasks**: image-object-detection

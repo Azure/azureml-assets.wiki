@@ -161,6 +161,8 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 3d7c5902f1dc9da830979a826cd96114b3ba4ec1
 
 **datasets**: tiiuae/falcon-refinedweb

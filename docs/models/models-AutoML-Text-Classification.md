@@ -79,6 +79,8 @@ Multilabel Text Classification|[arXiv paper abstract](https://www.kaggle.com/dat
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **finetune-min-sku-spec**: 4|1|28|176
 
 **finetuning-tasks**: token-classification

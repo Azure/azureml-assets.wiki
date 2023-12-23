@@ -65,6 +65,8 @@ For sample image below and text prompt "What is in the picture?", the output tex
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 99909119248dc49e49cd698ad685b3b646595a38
 
 **inference-min-sku-spec**: 2|0|7|14

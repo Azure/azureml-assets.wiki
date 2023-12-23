@@ -98,6 +98,8 @@ Real time|[text-classification-online-endpoint.ipynb](https://aka.ms/text-classi
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 5002d695ecf610d8bbfb1fa0d14f1575185b4915
 
 **inference-min-sku-spec**: 4|0|14|28

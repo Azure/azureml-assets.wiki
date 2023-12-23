@@ -87,7 +87,7 @@ For a sample image below, the top 3 labels are 'African elephant, Loxodonta afri
 
 #### Properties
 
-**SharedComputeCapacityEnabled**:
+**SharedComputeCapacityEnabled**: True
 
 **finetune-min-sku-spec**: 4|1|28|176
 

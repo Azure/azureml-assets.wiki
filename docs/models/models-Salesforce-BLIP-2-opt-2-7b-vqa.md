@@ -65,6 +65,8 @@ For sample image below and text prompt "what are people doing? Answer: ", the ou
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 6e723d92ee91ebcee4ba74d7017632f11ff4217b
 
 **inference-min-sku-spec**: 4|0|32|64

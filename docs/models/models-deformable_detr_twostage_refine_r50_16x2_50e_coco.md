@@ -101,6 +101,8 @@ Note: Please refer to object detection output <a href="https://learn.microsoft.c
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: c709d38a04d1f3ceb13e916a0709089a92d721da
 
 **evaluation-min-sku-spec**: 4|1|28|176

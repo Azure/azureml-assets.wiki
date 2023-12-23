@@ -440,6 +440,11 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > The `CLIP` model was developed by OpenAI researchers to learn about what contributes to robustness in computer vision tasks and to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. The model uses a ViT-B/32 Transformer architecture as an image...
 
+- [OpenAI-CLIP-Image-Text-Embeddings-ViT-Large-Patch14-336](models-OpenAI-CLIP-Image-Text-Embeddings-ViT-Large-Patch14-336)
+
+
+  > The `CLIP` model was developed by researchers at OpenAI to learn about what contributes to robustness in computer vision tasks. The model was also developed to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. It was not developed for general ...
+
 - [OpenAI-CLIP-ViT-Base-Patch32](models-OpenAI-CLIP-ViT-Base-Patch32)
 
 

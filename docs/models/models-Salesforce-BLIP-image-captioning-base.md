@@ -64,6 +64,8 @@ For sample image below, the output text is "a stream in the middle of a forest".
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 89b09ea1789f7addf2f6d6f0dfc4ce10ab58ef84
 
 **inference-min-sku-spec**: 2|0|7|14

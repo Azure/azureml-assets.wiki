@@ -126,6 +126,8 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **finetune-min-sku-spec**: 4|1|28|176
 
 **finetuning-tasks**: image-instance-segmentation

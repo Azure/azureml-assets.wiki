@@ -103,6 +103,8 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: fff646d3dda72d8c794471bfaa75b4db0adb7610
 
 **evaluation-min-sku-spec**: 4|1|28|176

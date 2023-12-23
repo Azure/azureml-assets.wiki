@@ -162,6 +162,8 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image-inpain
 
 #### Properties
 
+**SharedComputeCapacityEnabled**: True
+
 **SHA**: 81a84f49b15956b60b4272a405ad3daef3da4590
 
 **inference-min-sku-spec**: 6|1|112|336
