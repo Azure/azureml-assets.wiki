@@ -4,22 +4,22 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 33
+**Version**: 34
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/33](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/34](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/34)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:33
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:34
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231216.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231226.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/dbcopilot

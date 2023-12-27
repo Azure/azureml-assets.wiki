@@ -4,18 +4,18 @@
 
 An environment for olive_optimizer_gpu components.
 
-**Version**: 8
+**Version**: 9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/8](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/9](https://ml.azure.com/registries/azureml/environments/olive-optimizer-gpu/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:8
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer-gpu:9
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.6-cudnn8-ubuntu20.04:20231216.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.6-cudnn8-ubuntu20.04:20231226.v1
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ACCEPT_EULA=Y

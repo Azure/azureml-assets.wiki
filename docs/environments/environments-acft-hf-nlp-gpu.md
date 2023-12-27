@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 37
+**Version**: 38
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/37](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/37)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/38](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/38)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:37
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:38
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.2.v3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202312.3
 
 USER root
 
