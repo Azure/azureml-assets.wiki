@@ -7,7 +7,7 @@
 - [bytetrack_yolox_x_crowdhuman_mot17-private-half](models-bytetrack_yolox_x_crowdhuman_mot17-private-half)
 
 
-  > `bytetrack_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. This model is <a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/metafile.yml#L24" t...
+  > `bytetrack_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. Multi-object tracking (MOT) aims at estimating bounding boxes and identities of objects in videos. Most methods obtai...
 
 - [Deci-DeciCoder-1b](models-Deci-DeciCoder-1b)
 
