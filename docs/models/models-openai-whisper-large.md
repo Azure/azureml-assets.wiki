@@ -19,7 +19,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 #### Sample input
 ```json
 {
-    "inputs": {
+    "input_data": {
         "audio": ["https://datasets-server.huggingface.co/assets/librispeech_asr/--/all/train.clean.100/84/audio/audio.mp3"],
         "language": ["en"]
     }
@@ -48,9 +48,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
+**SharedComputeCapacityEnabled**:
 
-**SHA**: e80f01dc6f24d14fdb05a0a3cfdb7f0ab2ec17fe
+**SHA**:
 
 **inference-min-sku-spec**: 16|0|56|112
 
