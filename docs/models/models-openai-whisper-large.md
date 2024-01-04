@@ -48,7 +48,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 
 #### Properties
 
-**SharedComputeCapacityEnabled**:
+**SharedComputeCapacityEnabled**: True
 
 **SHA**:
 

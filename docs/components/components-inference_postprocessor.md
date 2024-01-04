@@ -6,9 +6,9 @@
 
 Inference Postprocessor
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.1](https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.2](https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.2)
 
 ## Inputs 
 
@@ -18,6 +18,7 @@ Inference Postprocessor
 | prediction_column_name   | Key in prediction dataset that contains predictions.                                                                                                                                                                                                                                                                                                                                        | string   |         | False    |                   |
 | ground_truth_dataset     | A file that contains the ground truth                                                                                                                                                                                                                                                                                                                                                       | uri_file |         | True     |                   |
 | ground_truth_column_name | Key in ground truth dataset that contains ground truth. If ground_truth_dataset is given, then, this is required input.                                                                                                                                                                                                                                                                     | string   |         | True     |                   |
+| additional_columns       | Name(s) of additional columns that could be helpful for computing some metrics, separated by comma (",").                                                                                                                                                                                                                                                                                   | string   |         | True     |                   |
 | remove_prefixes          | A set of string prefixes separated by comma list of string prefixes to be removed from the inference results in sequence. The prefixes should be separated by a comma. Example: for the inference string - "###>>>Hello world." and prefixes - "###,>>>" will output "Hello world".                                                                                                         | string   |         | True     |                   |
 | separator                | The separator used in few_shot patterns. One common example is "###". If provided, response will be split on this separator, and only the first part will be used. Example: "This is the first part ### This is the second part" will result in "This is the first part".                                                                                                                   | string   |         | True     |                   |
 | find_first               | A list of strings to search for in the inference results. The first occurrence of each string will \ be extracted and the occurrence with minimum index will be returned. Must provide a comma-separated list of strings. Example: >>> find_first = "positive,negative" >>> completion = "This is a positive example, not negative" # Output: "positive"                                    | string   |         | True     |                   |
