@@ -398,6 +398,12 @@ For full details of this model please read [release blog post](https://mi...
 
   > `mask-rcnn_swin-t-p4-w7_fpn_1x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v3.1.0" target="_blank">OpenMMLab's MMDetection library</a>. This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for comp...
 
+- [mmd-3x-rtmdet-ins_x_8xb16-300e_coco](models-mmd-3x-rtmdet-ins_x_8xb16-300e_coco)
+
+
+  > `rtmdet-ins_x_8xb16-300e_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v3.1.0" target="_blank">OpenMMLab's MMDetection library</a>.
+In this paper, we aim to design an efficient real-time object detector that exceeds the YOLO series and is easily extensible for many o...
+
 - [mmd-3x-sparse-rcnn_r101_fpn_300-proposals_crop-ms-480-800-3x_coco](models-mmd-3x-sparse-rcnn_r101_fpn_300-proposals_crop-ms-480-800-3x_coco)
 
 

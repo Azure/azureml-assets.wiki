@@ -58,6 +58,12 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
 The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was trained using the same data sources as phi-1, augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value). When assesse...
 
+- [mmd-3x-rtmdet-ins_x_8xb16-300e_coco](models-mmd-3x-rtmdet-ins_x_8xb16-300e_coco)
+
+
+  > `rtmdet-ins_x_8xb16-300e_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v3.1.0" target="_blank">OpenMMLab's MMDetection library</a>.
+In this paper, we aim to design an efficient real-time object detector that exceeds the YOLO series and is easily extensible for many o...
+
 - [openai-whisper-large](models-openai-whisper-large)
 
 
