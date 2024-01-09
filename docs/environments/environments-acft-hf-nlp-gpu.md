@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202401.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202401.2
 
 USER root
 
@@ -32,7 +32,7 @@ COPY requirements.txt .
 COPY data_import_run.py /azureml/data_import/run.py
 COPY finetune_run.py /azureml/finetune/run.py
 
-RUN pip install "azureml-evaluate-mlflow==0.0.41"
+RUN pip install "azureml-evaluate-mlflow==0.0.42"
 # pyarrow-hotfix is installed to fix the vulnerability CVE-2023-47248
 # This can be removed once datasets is upgraded to >= 2.14.7
 # mlflow==2.9.2 and mlflow-skinny==2.9.2 are installed to fix the vulnerabilities

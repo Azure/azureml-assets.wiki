@@ -6,16 +6,15 @@
 
 Computes the model performance
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.3](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.4](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.4)
 
 ## Inputs 
 
 | Name                               | Description | Type    | Default                | Optional | Enum                                             |
 | ---------------------------------- | ----------- | ------- | ---------------------- | -------- | ------------------------------------------------ |
 | task                               | Task type   | string  | tabular-classification |          | ['tabular-classification', 'tabular-regression'] |
-| baseline_data                      |             | mltable |                        |          |                                                  |
 | baseline_data_target_column        |             | string  |                        |          |                                                  |
 | production_data                    |             | mltable |                        |          |                                                  |
 | production_data_target_column      |             | string  |                        |          |                                                  |
