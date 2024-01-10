@@ -4,22 +4,22 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 36
+**Version**: 37
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/36](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/37](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/37)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:36
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:37
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231226.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240109.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag-embeddings

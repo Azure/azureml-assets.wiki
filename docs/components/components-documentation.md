@@ -576,6 +576,11 @@ If `previous_embeddings` is supplied, input ch...
   > Clones a git repository to output_data path
 
 
+- [llm_rag_image_embed_index](components-llm_rag_image_embed_index)
+
+
+  > Embeds input images and stores it in Azure Cognitive Search index with metadata using Florence embedding resource. MLIndex is stored to `output_path`.
+
 - [llm_rag_qa_data_generation](components-llm_rag_qa_data_generation)
 
 

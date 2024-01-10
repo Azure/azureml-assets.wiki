@@ -19,7 +19,7 @@ CPU based environment for AML Data Labeling.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20231226.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240109.v1
 
 WORKDIR /
 
