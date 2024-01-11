@@ -6,13 +6,13 @@
 
 Import a model into a workspace or a registry
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.21](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.22](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.22)
 
 ## Inputs 
 
@@ -25,10 +25,11 @@ pipeline specific compute
 
 Inputs for download model
 
-| Name         | Description                                                                                                                                                                                                                                  | Type   | Default     | Optional | Enum                                |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------- | -------- | ----------------------------------- |
-| model_source | Storage containers from where model will be sourced from                                                                                                                                                                                     | string | Huggingface |          | ['AzureBlob', 'GIT', 'Huggingface'] |
-| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source` | string |             |          |                                     |
+| Name         | Description                                                                                                                                                                                                                                                                                                                                         | Type   | Default     | Optional | Enum                                |
+| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------- | -------- | ----------------------------------- |
+| model_source | Storage containers from where model will be sourced from                                                                                                                                                                                                                                                                                            | string | Huggingface |          | ['AzureBlob', 'GIT', 'Huggingface'] |
+| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source`                                                                                                        | string |             |          |                                     |
+| token        | If set use it to access the private models or authenticate the user. For example, user can get the token for HF private model by creating account in Huggingface, accept the condition for models that needs to be downloaded and create access token from browser. For more details please visit - https://huggingface.co/docs/hub/security-tokens | string |             | True     |                                     |
 
 Inputs for the MlFLow conversion
 

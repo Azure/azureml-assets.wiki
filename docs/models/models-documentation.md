@@ -378,6 +378,13 @@ Mistral-7B-v0.1 outperforms Llama 2 13B on all benchmarks tested.
 
 For full details of this model please read [paper](https://arxiv.org/abs/2310.06825) and [releas...
 
+- [mistralai-Mixtral-8x7B-Instruct-v01](models-mistralai-Mixtral-8x7B-Instruct-v01)
+
+
+  > The Mixtral-8x7B Large Language Model (LLM) is a pretrained generative Sparse Mixture of Experts. The Mixtral-8x7B outperforms Llama 2 70B on most benchmarks with 6x faster inference.
+
+Mixtral-8x7B-v0.1 is a decoder-only model with 8 distinct groups or the "experts". At every layer, for every tok...
+
 - [mistralai-Mixtral-8x7B-v01](models-mistralai-Mixtral-8x7B-v01)
 
 
