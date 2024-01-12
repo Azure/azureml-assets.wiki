@@ -68,7 +68,7 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **SharedComputeCapacityEnabled**: True
 
-**inference-min-sku-spec**: 40|4|440|256
+**inference-min-sku-spec**: 40|4|672|256
 
 **inference-recommended-sku**: Standard_ND40rs_v2, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 

@@ -114,7 +114,7 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 
 ### Tags 
 
-`Preview`  `SharedComputeCapacityEnabled`  `evaluation_compute_allow_list : ['Standard_DS4_v2', 'Standard_DS5_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `inference_compute_allow_list : ['Standard_DS3_v2', 'Standard_DS4_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : other`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16})`  `task : text-generation` 
+`Preview`  `SharedComputeCapacityEnabled`  `evaluation_compute_allow_list : ['Standard_DS4_v2', 'Standard_DS5_v2', 'Standard_DS12_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `inference_compute_allow_list : ['Standard_DS3_v2', 'Standard_DS4_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : other`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16})`  `task : text-generation` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/5](https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/5)
 
@@ -134,12 +134,12 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 
 **languages**: en
 
-**evaluation-min-sku-spec**: 8|0|28|56
+**evaluation-min-sku-spec**: 4|0|28|56
 
-**evaluation-recommended-sku**: Standard_DS4_v2, Standard_DS5_v2, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4
+**evaluation-recommended-sku**: Standard_DS4_v2, Standard_DS5_v2, Standard_DS12_v2, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4
 
 **finetuning-tasks**: text-generation
 
-**finetune-min-sku-spec**: 4|1|28|176
+**finetune-min-sku-spec**: 12|2|224|672
 
 **finetune-recommended-sku**: Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4

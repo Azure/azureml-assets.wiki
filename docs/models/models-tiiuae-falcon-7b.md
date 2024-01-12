@@ -155,7 +155,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **languages**: en
 
-**inference-min-sku-spec**: 6|1|112|736
+**inference-min-sku-spec**: 6|1|112|336
 
 **inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 
@@ -163,7 +163,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **evaluation-recommended-sku**: Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 
-**finetune-min-sku-spec**: 24|4|448|2948
+**finetune-min-sku-spec**: 24|4|448|1344
 
 **finetune-recommended-sku**: Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 

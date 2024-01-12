@@ -340,7 +340,7 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > `ocsort_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. Multi-Object Tracking (MOT) has rapidly progressed with the development of object detection and re-identification. Howev...
 
-- [OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32](models-OpenAI-CLIP-Image-Text-Embeddings-ViT-Base-Patch32)
+- [OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32](models-OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32)
 
 
   > OpenAI's CLIP (Contrastive Language–Image Pre-training) model was designed to investigate the factors that contribute to the robustness of computer vision tasks. It can seamlessly adapt to a range of image classification tasks without requiring specific training for each, demonstrating efficiency...
@@ -350,12 +350,12 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > The `CLIP` model was developed by researchers at OpenAI to learn about what contributes to robustness in computer vision tasks. The model was also developed to test the ability of models to generalize to arbitrary image classification tasks in a zero-shot manner. It was not developed for general ...
 
-- [OpenAI-CLIP-ViT-Base-Patch32](models-OpenAI-CLIP-ViT-Base-Patch32)
+- [openai-clip-vit-base-patch32](models-openai-clip-vit-base-patch32)
 
 
   > OpenAI's CLIP (Contrastive Language–Image Pre-training) model was designed to investigate the factors that contribute to the robustness of computer vision tasks. It can seamlessly adapt to a range of image classification tasks without requiring specific training for each, demonstrating efficiency...
 
-- [OpenAI-CLIP-ViT-Large-Patch14](models-OpenAI-CLIP-ViT-Large-Patch14)
+- [openai-clip-vit-large-patch14](models-openai-clip-vit-large-patch14)
 
 
   > OpenAI's CLIP (Contrastive Language–Image Pre-training) model was designed to investigate the factors that contribute to the robustness of computer vision tasks. It can seamlessly adapt to a range of image classification tasks without requiring specific training for each, demonstrating efficiency...

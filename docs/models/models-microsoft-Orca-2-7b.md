@@ -119,7 +119,7 @@ analysis is needed to assess potential harm or bias in the proposed application.
 
 **SHA**: 60e31e6bdcf582ad103b807cb74b73ee1d2c4b17
 
-**inference-min-sku-spec**: 24|4|448|2948
+**inference-min-sku-spec**: 24|1|220|64
 
 **inference-recommended-sku**: Standard_NC24s_v3, Standard_NC64as_T4_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2
 
