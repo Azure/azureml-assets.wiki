@@ -6,16 +6,18 @@
 
 Compute histogram buckets given up to two datasets.
 
-**Version**: 0.3.4
+**Version**: 0.3.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.4](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.5](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.5)
 
 ## Inputs 
 
-| Name         | Description | Type    | Default | Optional | Enum |
-| ------------ | ----------- | ------- | ------- | -------- | ---- |
-| input_data_1 |             | mltable |         |          |      |
-| input_data_2 |             | mltable |         | True     |      |
+| Name                          | Description | Type    | Default | Optional | Enum |
+| ----------------------------- | ----------- | ------- | ------- | -------- | ---- |
+| input_data_1                  |             | mltable |         |          |      |
+| input_data_2                  |             | mltable |         | True     |      |
+| override_numerical_features   |             | string  |         | True     |      |
+| override_categorical_features |             | string  |         | True     |      |
 
 ## Outputs 
 

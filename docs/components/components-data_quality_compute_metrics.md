@@ -6,19 +6,21 @@
 
 Compute data quality metrics leveraged by the data quality monitor.
 
-**Version**: 0.3.8
+**Version**: 0.3.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.8](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.9](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.9)
 
 ## Inputs 
 
-| Name                | Description | Type    | Default                                         | Optional | Enum |
-| ------------------- | ----------- | ------- | ----------------------------------------------- | -------- | ---- |
-| input_data          |             | mltable |                                                 |          |      |
-| data_statistics     |             | mltable |                                                 |          |      |
-| feature_names       |             | mltable |                                                 |          |      |
-| categorical_metrics |             | string  | DataTypeErrorRate,NullValueRate,OutOfBoundsRate |          |      |
-| numerical_metrics   |             | string  | DataTypeErrorRate,NullValueRate,OutOfBoundsRate |          |      |
+| Name                          | Description | Type    | Default                                         | Optional | Enum |
+| ----------------------------- | ----------- | ------- | ----------------------------------------------- | -------- | ---- |
+| input_data                    |             | mltable |                                                 |          |      |
+| data_statistics               |             | mltable |                                                 |          |      |
+| feature_names                 |             | mltable |                                                 |          |      |
+| categorical_metrics           |             | string  | DataTypeErrorRate,NullValueRate,OutOfBoundsRate |          |      |
+| numerical_metrics             |             | string  | DataTypeErrorRate,NullValueRate,OutOfBoundsRate |          |      |
+| override_numerical_features   |             | string  |                                                 | True     |      |
+| override_categorical_features |             | string  |                                                 | True     |      |
 
 ## Outputs 
 

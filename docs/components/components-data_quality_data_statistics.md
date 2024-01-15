@@ -6,15 +6,17 @@
 
 Compute data statistics leveraged by the data quality monitor.
 
-**Version**: 0.3.4
+**Version**: 0.3.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.4](https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.5](https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.5)
 
 ## Inputs 
 
-| Name          | Description | Type    | Default | Optional | Enum |
-| ------------- | ----------- | ------- | ------- | -------- | ---- |
-| baseline_data |             | mltable |         |          |      |
+| Name                          | Description | Type    | Default | Optional | Enum |
+| ----------------------------- | ----------- | ------- | ------- | -------- | ---- |
+| baseline_data                 |             | mltable |         |          |      |
+| override_numerical_features   |             | string  |         | True     |      |
+| override_categorical_features |             | string  |         | True     |      |
 
 ## Outputs 
 
