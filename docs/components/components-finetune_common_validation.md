@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.1](https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.2](https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.2)
 
 ## Inputs 
 
@@ -22,21 +22,22 @@ component input: mlflow model path
 
 Data validation component input: training mltable
 
-| Name          | Description                                  | Type    | Default | Optional | Enum |
-| ------------- | -------------------------------------------- | ------- | ------- | -------- | ---- |
-| training_data | Path to the mltable of the training dataset. | mltable |         | False    |      |
+| Name               | Description                                  | Type    | Default | Optional | Enum |
+| ------------------ | -------------------------------------------- | ------- | ------- | -------- | ---- |
+| train_mltable_path | Path to the mltable of the training dataset. | mltable |         | False    |      |
 
 optional component input: validation mltable
 
-| Name            | Description                                    | Type    | Default | Optional | Enum |
-| --------------- | ---------------------------------------------- | ------- | ------- | -------- | ---- |
-| validation_data | Path to the mltable of the validation dataset. | mltable |         | True     |      |
+| Name                    | Description                                    | Type    | Default | Optional | Enum |
+| ----------------------- | ---------------------------------------------- | ------- | ------- | -------- | ---- |
+| validation_mltable_path | Path to the mltable of the validation dataset. | mltable |         | True     |      |
 
 component input: test mltable
 
-| Name      | Description                              | Type    | Default | Optional | Enum |
-| --------- | ---------------------------------------- | ------- | ------- | -------- | ---- |
-| test_data | Path to the mltable of the test dataset. | mltable |         | True     |      |
+| Name              | Description                                                   | Type    | Default | Optional | Enum |
+| ----------------- | ------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| test_mltable_path | Path to the mltable of the test dataset.                      | mltable |         | True     |      |
+| user_column_names | Comma separated list of column names to be used for training. | string  |         | True     |      |
 
 Compute validation
 
@@ -56,20 +57,19 @@ Compute validation
 
 ME validation
 
-| Name                     | Description                                                                                                                                                  | Type     | Default   | Optional | Enum                   |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --------- | -------- | ---------------------- |
-| test_batch_size          | Test batch size.                                                                                                                                             | integer  | 1         | True     |                        |
-| label_column_name        | Label column name in provided test dataset, for example "label".                                                                                             | string   | label     | True     |                        |
-| input_column_names       | Input column names in provided test dataset, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image_url | True     |                        |
-| device                   |                                                                                                                                                              | string   | auto      | False    | ['auto', 'cpu', 'gpu'] |
-| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                 | uri_file |           | True     |                        |
-| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                             | string   |           | True     |                        |
+| Name                     | Description                                                      | Type     | Default | Optional | Enum                   |
+| ------------------------ | ---------------------------------------------------------------- | -------- | ------- | -------- | ---------------------- |
+| test_batch_size          | Test batch size.                                                 | integer  | 1       | True     |                        |
+| label_column_name        | Label column name in provided test dataset, for example "label". | string   | label   | True     |                        |
+| device                   |                                                                  | string   | auto    | False    | ['auto', 'cpu', 'gpu'] |
+| evaluation_config        | Additional parameters for Computing Metrics.                     | uri_file |         | True     |                        |
+| evaluation_config_params | Additional parameters as JSON serialized string.                 | string   |         | True     |                        |
 
 Task Speciffic params validation
 
-| Name                       | Description      | Type   | Default | Optional | Enum |
-| -------------------------- | ---------------- | ------ | ------- | -------- | ---- |
-| task_specific_extra_params | All extra params | string |         | True     |      |
+| Name                       | Description                                                                                                                | Type   | Default | Optional | Enum |
+| -------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| task_specific_extra_params | All extra params. The values should be key values pairs separated by semi-colon. For example "param1=value1;param2=value2" | string |         | True     |      |
 
 ## Outputs 
 

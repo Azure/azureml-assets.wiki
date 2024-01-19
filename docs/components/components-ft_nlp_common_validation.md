@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.29
+**Version**: 0.0.30
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.29](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.30](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.30)
 
 ## Inputs 
 
@@ -51,4 +51,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/37
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/39
