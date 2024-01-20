@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.30
+**Version**: 0.0.31
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.30](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.31](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.31)
 
 ## Inputs 
 
@@ -31,17 +31,22 @@ Component to validate the finetune job against Validation Service
 
 Validation parameters
 
-| Name                        | Description                                     | Type    | Default | Optional | Enum |
-| --------------------------- | ----------------------------------------------- | ------- | ------- | -------- | ---- |
-| system_properties           | Validation parameters propagated from pipeline. | string  |         | True     |      |
-| num_train_epochs            | Number of training epochs                       | integer |         | True     |      |
-| max_steps                   | Maximum number of training steps                | integer |         | True     |      |
-| per_device_train_batch_size | Batch size per GPU/CPU for training             | integer |         | True     |      |
-| per_device_eval_batch_size  | Batch size per GPU/CPU for evaluation           | integer |         | True     |      |
-| learning_rate               | Learning rate for optimizer                     | number  |         | True     |      |
-| adam_beta1                  | Beta1 hyperparameter for the Adam optimizer     | number  |         | True     |      |
-| adam_beta2                  | Beta2 hyperparameter for the Adam optimizer     | number  |         | True     |      |
-| adam_epsilon                | Epsilon hyperparameter for the Adam optimizer   | number  |         | True     |      |
+| Name                        | Description                                                                                                                                                                                                                          | Type    | Default | Optional | Enum              |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- | ------- | -------- | ----------------- |
+| system_properties           | Validation parameters propagated from pipeline.                                                                                                                                                                                      | string  |         | True     |                   |
+| num_train_epochs            | Number of training epochs                                                                                                                                                                                                            | integer |         | True     |                   |
+| max_steps                   | Maximum number of training steps                                                                                                                                                                                                     | integer |         | True     |                   |
+| per_device_train_batch_size | Batch size per GPU/CPU for training                                                                                                                                                                                                  | integer |         | True     |                   |
+| per_device_eval_batch_size  | Batch size per GPU/CPU for evaluation                                                                                                                                                                                                | integer |         | True     |                   |
+| learning_rate               | Learning rate for optimizer                                                                                                                                                                                                          | number  |         | True     |                   |
+| adam_beta1                  | Beta1 hyperparameter for the Adam optimizer                                                                                                                                                                                          | number  |         | True     |                   |
+| adam_beta2                  | Beta2 hyperparameter for the Adam optimizer                                                                                                                                                                                          | number  |         | True     |                   |
+| adam_epsilon                | Epsilon hyperparameter for the Adam optimizer                                                                                                                                                                                        | number  |         | True     |                   |
+| apply_deepspeed             | If set to true, will enable deepspeed for training                                                                                                                                                                                   | string  | false   | True     | ['true', 'false'] |
+| precision                   | Apply mixed precision training. This can reduce memory footprint by performing operations in half-precision.                                                                                                                         | string  | 32      | True     | ['32', '16']      |
+| apply_lora                  | If "true" enables lora.                                                                                                                                                                                                              | string  | false   | True     | ['true', 'false'] |
+| apply_ort                   | If set to true, will use the ONNXRunTime training                                                                                                                                                                                    | string  | false   | True     | ['true', 'false'] |
+| deepspeed_stage             | This parameter configures which DEFAULT deepspeed config to be used - stage2 or stage3. The default choice is stage2. Note that, this parameter is ONLY applicable when user doesn't pass any config information via deepspeed port. | string  | 2       | True     | ['2', '3']        |
 
 ## Outputs 
 

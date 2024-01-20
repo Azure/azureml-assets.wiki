@@ -6,9 +6,9 @@
 
 Computes the prediction drift between a baseline and a target data assets.
 
-**Version**: 0.4.0
+**Version**: 0.4.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.4.0](https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.4.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.4.1](https://ml.azure.com/registries/azureml/components/prediction_drift_signal_monitor/version/0.4.1)
 
 ## Inputs 
 
@@ -26,6 +26,7 @@ Computes the prediction drift between a baseline and a target data assets.
 | filter_type                   |             | string  | All                           |          |      |
 | filter_value                  |             | string  | *                             |          |      |
 | notification_emails           |             | string  |                               | True     |      |
+| instance_type                 |             | string  | standard_e4s_v3               | True     |      |
 | override_numerical_features   |             | string  |                               | True     |      |
 | override_categorical_features |             | string  |                               | True     |      |
 

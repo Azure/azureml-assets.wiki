@@ -27,6 +27,7 @@ Computes the model performance
 | classification_recall_threshold    |             | number  |                        | True     |                                                  |
 | monitor_current_time               |             | string  |                        |          |                                                  |
 | notification_emails                |             | string  |                        | True     |                                                  |
+| instance_type                      |             | string  | standard_e4s_v3        | True     |                                                  |
 
 ## Outputs 
 

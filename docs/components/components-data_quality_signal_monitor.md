@@ -6,9 +6,9 @@
 
 Computes the data quality of a target dataset with reference to a baseline.
 
-**Version**: 0.3.22
+**Version**: 0.3.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.22](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.23](https://ml.azure.com/registries/azureml/components/data_quality_signal_monitor/version/0.3.23)
 
 ## Inputs 
 
@@ -28,6 +28,7 @@ Computes the data quality of a target dataset with reference to a baseline.
 | task_type                     |             | string  |                                                 | True     |      |
 | monitor_current_time          |             | string  |                                                 |          |      |
 | notification_emails           |             | string  |                                                 | True     |      |
+| instance_type                 |             | string  | standard_e4s_v3                                 | True     |      |
 | override_numerical_features   |             | string  |                                                 | True     |      |
 | override_categorical_features |             | string  |                                                 | True     |      |
 

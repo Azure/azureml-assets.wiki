@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/translation_model_import) to learn more.
 
-**Version**: 0.0.30
+**Version**: 0.0.31
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_model_import/version/0.0.30](https://ml.azure.com/registries/azureml/components/translation_model_import/version/0.0.30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_model_import/version/0.0.31](https://ml.azure.com/registries/azureml/components/translation_model_import/version/0.0.31)
 
 ## Inputs 
 
