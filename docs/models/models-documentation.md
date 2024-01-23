@@ -503,9 +503,9 @@ Whisper large-v3 is similar to the previous larg...
 
 ### Inference samples
 
-Inference type|Python sample (Notebook)|CLI with YAML
+Inference type|CLI|VS Code Extension
 |--|--|--|
-Real time|<a href="https://gi...
+Real time|<a href="https://microsoft.github.io...
 
 - [qna-fluency-eval](models-qna-fluency-eval)
 
@@ -666,9 +666,9 @@ In a first step, the base model (available here: https://huggingface.co/stabilit
 
 ### Inference samples
 
-Inference type|Python sample (Notebook)|CLI with YAML
+Inference type|CLI|VS Code Extension
 |--|--|--|
-Real time|<a href="https://github.com/microsoft/promptflow...
+Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/dep...
 
 - [template-eval-flow](models-template-eval-flow)
 
@@ -678,9 +678,9 @@ Real time|<a href="https://github.com/microsoft/promptflow...
 
 ### Inference samples
 
-Inference type|Python sample (Notebook)|CLI with YAML
+Inference type|CLI|VS Code Extension
 |--|--|--|
-Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-materia...
+Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/deploy-a-flow/index.html" tar...
 
 - [template-standard-flow](models-template-standard-flow)
 
@@ -690,9 +690,9 @@ Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-mat
 
 ### Inference samples
 
-Inference type|Python sample (Notebook)|CLI with YAML
+Inference type|CLI|VS Code Extension
 |--|--|--|
-Real time|<a href="https://github.com/microsoft/promptflow/blob/pm/3p-inside-materials/docs/media/deploy-to-aml-co...
+Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/deploy-a-flow/index.html" target="_blank">deploy-promptflow...
 
 - [tiiuae-falcon-40b](models-tiiuae-falcon-40b)
 
@@ -736,7 +736,9 @@ Falcon-7B-Instruct is a large language model with 7 billion parameters, develope
 
 ### Inference samples
 
-Inference type|Python sample (Notebook)|CLI with YAM...
+Inference type|CLI|VS Code Extension
+|--|--|--|
+Real...
 
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 
