@@ -19,7 +19,7 @@ Environment containing Azure SDK for Python v2
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240109.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240123.v1
 
 RUN apt-get update -y && apt-get install libc-bin libc-dev-bin libc6 libc6-dev libcurl3-gnutls tar openssh-server openssh-client openssl curl -y
 
