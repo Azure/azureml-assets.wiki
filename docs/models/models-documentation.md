@@ -527,6 +527,11 @@ Real time|<a href="https://microsoft.github.io...
 
   > The Q&A evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with human evaluations compa...
 
+- [qna-quality-safety-eval](models-qna-quality-safety-eval)
+
+
+  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
+
 - [qna-rag-metrics-eval](models-qna-rag-metrics-eval)
 
 

@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.41
+**Version**: 0.0.42
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.41](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.42](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.42)
 
 ## Inputs 
 
@@ -26,6 +26,7 @@
 | chat_aoai_deployment_name      |             | string     |         | True     |      |
 | example_embedding_uri          |             | uri_folder |         | True     |      |
 | llm_config                     |             | string     |         | True     |      |
+| runtime                        |             | string     |         | False    |      |
 
 ## Outputs 
 
