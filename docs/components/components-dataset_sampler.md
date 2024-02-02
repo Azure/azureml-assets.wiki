@@ -6,9 +6,9 @@
 
 Samples a dataset containing JSONL file(s).
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_sampler/version/0.0.1](https://ml.azure.com/registries/azureml/components/dataset_sampler/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_sampler/version/0.0.2](https://ml.azure.com/registries/azureml/components/dataset_sampler/version/0.0.2)
 
 ## Inputs 
 
