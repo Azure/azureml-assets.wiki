@@ -6,13 +6,13 @@
 
 Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mlflow_model_local_validation/version/0.0.5](https://ml.azure.com/registries/azureml/components/mlflow_model_local_validation/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mlflow_model_local_validation/version/0.0.6](https://ml.azure.com/registries/azureml/components/mlflow_model_local_validation/version/0.0.6)
 
 ## Inputs 
 
@@ -30,4 +30,4 @@ Validates if a MLFLow model can be loaded on a compute and is usable for inferen
 
 ### Environment
 
-azureml://registries/azureml/environments/python-sdk-v2/versions/9
+azureml://registries/azureml/environments/python-sdk-v2/versions/12

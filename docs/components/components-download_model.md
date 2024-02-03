@@ -6,13 +6,13 @@
 
 Downloads a publicly available model
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.19](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/download_model/version/0.0.20](https://ml.azure.com/registries/azureml/components/download_model/version/0.0.20)
 
 ## Inputs 
 
@@ -33,4 +33,4 @@ Downloads a publicly available model
 
 ### Environment
 
-azureml://registries/azureml/environments/model-management/versions/20
+azureml://registries/azureml/environments/model-management/versions/21

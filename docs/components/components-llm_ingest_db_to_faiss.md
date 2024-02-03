@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
 
-**Version**: 0.0.62
+**Version**: 0.0.63
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.62](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.62)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.63](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.63)
 
 ## Inputs 
 
@@ -31,6 +31,7 @@ Single job pipeline to chunk data from AzureML sql data store, and create FAISS 
 | selected_tables                |                                                                                                                                   | string  |                 | True     |      |
 | column_settings                |                                                                                                                                   | string  |                 | True     |      |
 | llm_config                     | The name of the llm config                                                                                                        | string  |                 | True     |      |
+| runtime                        | The name of the runtime                                                                                                           | string  |                 | False    |      |
 | serverless_instance_count      |                                                                                                                                   | integer | 1               | True     |      |
 | serverless_instance_type       |                                                                                                                                   | string  | Standard_DS3_v2 | True     |      |
 | embedding_connection           | Azure OpenAI workspace connection ARM ID for embeddings                                                                           | string  |                 | True     |      |
