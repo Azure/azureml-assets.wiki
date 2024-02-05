@@ -4,22 +4,22 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 35
+**Version**: 36
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/35](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/36](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/36)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:35
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:36
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20231207.v2
+FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20240124.v3
 
 USER root
 # Install necessary tools
@@ -47,7 +47,7 @@ COPY ./requirements.txt ./
 RUN pip install -r requirements.txt
 
 ## Install dbcopilot
-RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.13-py3-none-any.whl
+RUN pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.14-py3-none-any.whl
 
 RUN pip install cryptography==41.0.6 langchain==0.0.348 pyarrow==14.0.1 pymongo==4.6.1 promptflow-image-bundle[azure]==0.2.0
 
