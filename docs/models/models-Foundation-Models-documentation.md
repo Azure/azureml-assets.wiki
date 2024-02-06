@@ -151,6 +151,20 @@ The code for the distillation process can be found [here](https://github.com/hug
 
   > DeiT (Data-efficient image Transformers) is an image transformer that do not require very large amounts of data for training. This is achieved through a novel distillation procedure using teacher-student strategy, which results in high throughput and accuracy. DeiT is pre-trained and fine-tuned o...
 
+- [Facebook-DinoV2-Image-Embeddings-ViT-Base](models-Facebook-DinoV2-Image-Embeddings-ViT-Base)
+
+
+  > The Vision Transformer (ViT) is a transformer encoder model (BERT-like) pretrained on a large collection of images in a self-supervised fashion with the DinoV2 method.
+
+Images are presented to the model as a sequence of fixed-size patches, which are linearly embedded. One also adds a [CLS] token ...
+
+- [Facebook-DinoV2-Image-Embeddings-ViT-Giant](models-Facebook-DinoV2-Image-Embeddings-ViT-Giant)
+
+
+  > The Vision Transformer (ViT) is a transformer encoder model (BERT-like) pretrained on a large collection of images in a self-supervised fashion with the DinoV2 method.
+
+Images are presented to the model as a sequence of fixed-size patches, which are linearly embedded. One also adds a [CLS] token ...
+
 - [facebook-sam-vit-base](models-facebook-sam-vit-base)
 
 

@@ -99,6 +99,11 @@
 
   > GPU based environment for AML Data Labeling SAM Embedding Generation.
 
+- [distillation](environments-distillation)
+
+
+  > Environment used by OpenAI Distillation components
+
 - [foundation-model-inference](environments-foundation-model-inference)
 
 

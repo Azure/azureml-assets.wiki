@@ -19,6 +19,11 @@
 
   > The "Bring your own data QnA" is a pre-trained Q&A model, enhanced by GPT3.5, that leverages your personally indexed data to deliver more concrete and relevant answers. It involves processing the raw query through an embedding procedure, followed by a "Vector Search" to pinpoint the most pertinen...
 
+- [chat-quality-safety-eval](models-chat-quality-safety-eval)
+
+
+  > The chat quality and safety evaluation flow will evaluate the chat systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your LLM responses . Utilizing GPT model to assist with measurements aims to achieve a high agreement with human evaluatio...
+
 - [chat-with-wikipedia](models-chat-with-wikipedia)
 
 

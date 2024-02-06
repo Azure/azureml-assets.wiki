@@ -110,13 +110,13 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 }
 ```
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
-`Preview`  `SharedComputeCapacityEnabled`  `evaluation_compute_allow_list : ['Standard_DS4_v2', 'Standard_DS5_v2', 'Standard_DS12_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `inference_compute_allow_list : ['Standard_DS3_v2', 'Standard_DS4_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : other`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16})`  `task : text-generation` 
+`Preview`  `SharedComputeCapacityEnabled`  `evaluation_compute_allow_list : ['Standard_DS4_v2', 'Standard_DS5_v2', 'Standard_DS12_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_DS3_v2', 'Standard_DS4_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']`  `license : other`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16})`  `task : text-generation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/6](https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/7](https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/7)
 
 **License**: other
 
@@ -136,10 +136,10 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 
 **evaluation-min-sku-spec**: 4|0|28|56
 
-**evaluation-recommended-sku**: Standard_DS4_v2, Standard_DS5_v2, Standard_DS12_v2, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4
+**evaluation-recommended-sku**: Standard_DS4_v2, Standard_DS5_v2, Standard_DS12_v2, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 
 **finetuning-tasks**: text-generation
 
 **finetune-min-sku-spec**: 40|8|672|2900
 
-**finetune-recommended-sku**: Standard_ND40rs_v2, Standard_ND96asr_v4
+**finetune-recommended-sku**: Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
