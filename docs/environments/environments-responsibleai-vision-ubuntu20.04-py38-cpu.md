@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 45
+**Version**: 46
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/45](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/45)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/46](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/46)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:45
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:46
 
 ## Docker build context
 
@@ -41,16 +41,16 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0'
 
 # Install azureml packages
-RUN pip install 'azureml-core==1.54.0.post1' \
-                'azureml-mlflow==1.54.0.post1' \
+RUN pip install 'azureml-core==1.55.0' \
+                'azureml-mlflow==1.55.0' \
                 'azureml-rai-utils==0.0.6'
 
-RUN pip install 'azureml-dataset-runtime==1.54.0.post1' \
-                'azureml-automl-dnn-vision==1.54.0.post1'
+RUN pip install 'azureml-dataset-runtime==1.55.0' \
+                'azureml-automl-dnn-vision==1.55.0'
 
 RUN pip install 'shap==0.41.0' \
                 'interpret-community==0.30.0' \
-                'Pillow>=9.1.0' \
+                'Pillow>=10.2.0' \
                 'Werkzeug==2.2.3' \
                 'setuptools>=65.5.1' \
                 'numpy==1.22.0' \

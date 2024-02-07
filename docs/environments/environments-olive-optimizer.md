@@ -4,11 +4,11 @@
 
 An environment for olive_optimizer cpu components.
 
-**Version**: 10
+**Version**: 11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/10](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/11](https://ml.azure.com/registries/azureml/environments/olive-optimizer/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:10
+**Docker image**: mcr.microsoft.com/azureml/curated/olive-optimizer:11
 
 ## Docker build context
 

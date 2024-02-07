@@ -4,15 +4,15 @@
 
 CPU based environment for AML Data Labeling.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/18](https://ml.azure.com/registries/azureml/environments/data-labeling/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling/version/19](https://ml.azure.com/registries/azureml/environments/data-labeling/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:18
+**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling:19
 
 ## Docker build context
 

@@ -4,15 +4,15 @@
 
 GPU based environment for AML Data Labeling SAM Embedding Generation.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Python : 3.9`  `GPU : Cuda11` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling-sam/version/11](https://ml.azure.com/registries/azureml/environments/data-labeling-sam/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/data-labeling-sam/version/12](https://ml.azure.com/registries/azureml/environments/data-labeling-sam/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling-sam:11
+**Docker image**: mcr.microsoft.com/azureml/curated/data-labeling-sam:12
 
 ## Docker build context
 
