@@ -6,9 +6,9 @@
 
 FTaaS component to copy user training data to output
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.8](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.9](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.9)
 
 ## Inputs 
 
@@ -33,4 +33,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/37
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/39
