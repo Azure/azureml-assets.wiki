@@ -76,9 +76,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/2](https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/3](https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/3)
 
 #### Properties
 

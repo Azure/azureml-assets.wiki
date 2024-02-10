@@ -42,9 +42,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 3
+**Version**: 4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qna-non-rag-metrics-eval/version/3](https://ml.azure.com/registries/azureml/models/qna-non-rag-metrics-eval/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qna-non-rag-metrics-eval/version/4](https://ml.azure.com/registries/azureml/models/qna-non-rag-metrics-eval/version/4)
 
 #### Properties
 

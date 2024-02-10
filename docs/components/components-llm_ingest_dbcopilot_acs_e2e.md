@@ -6,9 +6,9 @@
 
 Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
 
-**Version**: 0.0.35
+**Version**: 0.0.36
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.35](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.36](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.36)
 
 ## Inputs 
 

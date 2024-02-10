@@ -6,9 +6,9 @@
 
 FTaaS component to copy user training data to output
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.9](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.10](https://ml.azure.com/registries/azureml/components/oss_text_generation_data_import/version/0.0.10)
 
 ## Inputs 
 
@@ -21,9 +21,10 @@ Inputs
 
 Validation parameters
 
-| Name              | Description                                     | Type   | Default | Optional | Enum |
-| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
-| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
+| Name              | Description                                                   | Type   | Default | Optional | Enum |
+| ----------------- | ------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| system_properties | Validation parameters propagated from pipeline.               | string |         | True     |      |
+| user_column_names | Comma separated list of column names to be used for training. | string |         | True     |      |
 
 ## Outputs 
 
