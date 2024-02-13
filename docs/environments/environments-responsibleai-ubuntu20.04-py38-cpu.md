@@ -4,22 +4,22 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 42
+**Version**: 43
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/42](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/42)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/43](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/43)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:42
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:43
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240123.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240211.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai
 

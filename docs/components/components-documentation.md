@@ -379,6 +379,11 @@
 
   > Component to convert the finetune job output to pytorch and mlflow model
 
+- [genai_mdc_preprocessor](components-genai_mdc_preprocessor)
+
+
+  > Filters the raw span log based on the window provided, and aggregates it to trace level.
+
 - [generation_safety_quality_signal_monitor](components-generation_safety_quality_signal_monitor)
 
 
