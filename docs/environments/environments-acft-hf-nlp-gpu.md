@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 41
+**Version**: 42
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/41](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/42](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/42)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:41
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:42
 
 ## Docker build context
 
@@ -32,9 +32,6 @@ COPY requirements.txt .
 COPY data_import_run.py /azureml/data_import/run.py
 COPY finetune_run.py /azureml/finetune/run.py
 
-RUN pip install "azureml-evaluate-mlflow==0.0.45"
-# pyarrow-hotfix is installed to fix the vulnerability CVE-2023-47248
-# This can be removed once datasets is upgraded to >= 2.14.7
 RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 RUN MAX_JOBS=4 pip install flash-attn==2.3.3 --no-build-isolation
