@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 42
+**Version**: 43
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/42](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/42)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/43](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/43)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:42
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:43
 
 ## Docker build context
 
@@ -47,6 +47,9 @@ RUN pip install 'azureml-dataset-runtime==1.55.0' \
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0
 # so we install pyarrow in extra step to avoid conflict
 RUN pip install 'pyarrow>=14.0.1'
+
+# To resolve vulnerability issue regarding crytography
+RUN pip install 'cryptography>=42.0.0'
 
 # Install huggingface evaluate package from source
 # see issue https://github.com/huggingface/datasets/issues/6182

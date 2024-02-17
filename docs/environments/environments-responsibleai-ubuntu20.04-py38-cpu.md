@@ -4,15 +4,15 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 43
+**Version**: 44
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/43](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/44](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/44)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:43
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:44
 
 ## Docker build context
 
@@ -60,6 +60,9 @@ RUN pip install 'pyarrow>=14.0.1'
 
 # To resolve vulnerability issue
 RUN pip install 'Werkzeug==2.2.3'
+
+# To resolve vulnerability issue regarding crytography
+RUN pip install 'cryptography>=42.0.0'
 
 # TODO: remove rai-core-flask pin with next raiwidgets release
 RUN pip install 'rai-core-flask==0.7.4'
