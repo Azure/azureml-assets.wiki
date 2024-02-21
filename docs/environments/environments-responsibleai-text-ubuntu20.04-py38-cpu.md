@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 43
+**Version**: 44
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/43](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/44](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/44)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:43
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:44
 
 ## Docker build context
 
@@ -36,7 +36,7 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 
 # Install main azureml packages
-RUN pip install 'azureml-core==1.55.0' \
+RUN pip install 'azureml-core==1.55.0.post1' \
                 'azureml-mlflow==1.55.0' \
                 'azureml-rai-utils==0.0.6'
 
@@ -54,6 +54,9 @@ RUN pip install 'cryptography>=42.0.0'
 # Install huggingface evaluate package from source
 # see issue https://github.com/huggingface/datasets/issues/6182
 RUN pip install git+https://github.com/huggingface/evaluate.git
+
+# TODO: remove rai-core-flask pin with next raiwidgets release
+RUN pip install 'rai-core-flask==0.7.4'
 
 RUN pip freeze
 

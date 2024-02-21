@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.13](https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.14](https://ml.azure.com/registries/azureml/components/rai_vision_insights/version/0.0.14)
 
 ## Inputs 
 
@@ -57,4 +57,4 @@ guided_gradcam doesn't work with transformer vision models and shap isn't suppor
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/44
+azureml://registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/versions/49
