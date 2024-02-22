@@ -399,6 +399,11 @@
 
   > Compute annotation metrics given a deployment's model data input.
 
+- [gsq_input_schema_adaptor](components-gsq_input_schema_adaptor)
+
+
+  > Adapt data to fit into GSQ component.
+
 - [hello_command](components-hello_command)
 
 
