@@ -4,22 +4,22 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 44
+**Version**: 46
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/44](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/44)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/46](https://ml.azure.com/registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/version/46)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:44
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text-ubuntu20.04-py38-cpu:46
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240211.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240226.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai-text
 
@@ -49,7 +49,7 @@ RUN pip install 'azureml-dataset-runtime==1.55.0' \
 RUN pip install 'pyarrow>=14.0.1'
 
 # To resolve vulnerability issue regarding crytography
-RUN pip install 'cryptography>=42.0.0'
+RUN pip install 'cryptography>=42.0.4'
 
 # Install huggingface evaluate package from source
 # see issue https://github.com/huggingface/datasets/issues/6182

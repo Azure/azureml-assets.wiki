@@ -453,6 +453,12 @@ The mod...
 
   > This `stable-diffusion-2-inpainting` model is resumed from [stable-diffusion-2-base](https://huggingface.co/stabilityai/stable-diffusion-2-base) (`512-base-ema.ckpt`) and trained for another 200k steps. Follows the mask-generation strategy presented in [LAMA](https://github.com/saic-mdal/lama) wh...
 
+- [stabilityai-stable-diffusion-xl-base-1-0](models-stabilityai-stable-diffusion-xl-base-1-0)
+
+
+  > [SDXL](https://arxiv.org/abs/2307.01952) consists of an [ensemble of experts](https://arxiv.org/abs/2211.01324) pipeline for latent diffusion: 
+In a first step, the base model (available here: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) is used to generate (noisy) latents, wh...
+
 - [stabilityai-stable-diffusion-xl-refiner-1-0](models-stabilityai-stable-diffusion-xl-refiner-1-0)
 
 
