@@ -41,6 +41,7 @@ Computes the content generation safety metrics over LLM outputs.
 
 ## Outputs 
 
-| Name          | Description | Type       |
-| ------------- | ----------- | ---------- |
-| signal_output |             | uri_folder |
+| Name               | Description | Type       |
+| ------------------ | ----------- | ---------- |
+| signal_output      |             | uri_folder |
+| signal_scored_data |             | mltable    |
