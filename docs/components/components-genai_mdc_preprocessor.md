@@ -6,9 +6,9 @@
 
 Filters the raw span log based on the window provided, and aggregates it to trace level.
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_mdc_preprocessor/version/0.0.2](https://ml.azure.com/registries/azureml/components/genai_mdc_preprocessor/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_mdc_preprocessor/version/0.0.3](https://ml.azure.com/registries/azureml/components/genai_mdc_preprocessor/version/0.0.3)
 
 ## Inputs 
 
