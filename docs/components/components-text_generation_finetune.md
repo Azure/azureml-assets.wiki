@@ -6,9 +6,9 @@
 
 Component to finetune model for Text Generation task
 
-**Version**: 0.0.32
+**Version**: 0.0.33
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.32](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.33](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.33)
 
 ## Inputs 
 
@@ -50,8 +50,8 @@ Training parameters
 | evaluation_strategy         | The evaluation strategy to adopt during training                                                                                                                                                                                                                                   | string  | epoch    | True     | ['epoch', 'steps']                                                                             |
 | evaluation_steps_interval   | The evaluation steps in fraction of an epoch steps to adopt during training. Overwrites evaluation_steps if not 0.                                                                                                                                                                 | number  | 0.0      | True     |                                                                                                |
 | eval_steps                  | Number of update steps between two evals if evaluation_strategy='steps'                                                                                                                                                                                                            | integer | 500      | True     |                                                                                                |
-| logging_strategy            | The logging strategy to adopt during training.                                                                                                                                                                                                                                     | string  | epoch    | True     | ['epoch', 'steps']                                                                             |
-| logging_steps               | Number of update steps between two logs if logging_strategy='steps'                                                                                                                                                                                                                | integer | 500      | True     |                                                                                                |
+| logging_strategy            | The logging strategy to adopt during training.                                                                                                                                                                                                                                     | string  | steps    | True     | ['epoch', 'steps']                                                                             |
+| logging_steps               | Number of update steps between two logs if logging_strategy='steps'                                                                                                                                                                                                                | integer | 10       | True     |                                                                                                |
 | metric_for_best_model       | Specify the metric to use to compare two different models                                                                                                                                                                                                                          | string  | loss     | True     | ['loss']                                                                                       |
 | resume_from_checkpoint      | Loads Optimizer, Scheduler and Trainer state for finetuning if true                                                                                                                                                                                                                | string  | false    | True     | ['true', 'false']                                                                              |
 | save_total_limit            | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints"                                                                                                                           | integer | -1       | True     |                                                                                                |
@@ -93,11 +93,10 @@ Validation parameters
 
 ## Outputs 
 
-| Name                 | Description                                              | Type         |
-| -------------------- | -------------------------------------------------------- | ------------ |
-| pytorch_model_folder | Output dir to save the finetune model and other metadata | uri_folder   |
-| mlflow_model_folder  | Output dir to save the finetune model as mlflow model    | mlflow_model |
+| Name                 | Description                                              | Type       |
+| -------------------- | -------------------------------------------------------- | ---------- |
+| pytorch_model_folder | Output dir to save the finetune model and other metadata | uri_folder |
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/41
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/43

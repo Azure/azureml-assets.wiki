@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.32
+**Version**: 0.0.33
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.32](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.33](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.33)
 
 ## Inputs 
 
@@ -47,6 +47,8 @@ Validation parameters
 | apply_lora                  | If "true" enables lora.                                                                                                                                                                                                              | string  | false   | True     | ['true', 'false'] |
 | apply_ort                   | If set to true, will use the ONNXRunTime training                                                                                                                                                                                    | string  | false   | True     | ['true', 'false'] |
 | deepspeed_stage             | This parameter configures which DEFAULT deepspeed config to be used - stage2 or stage3. The default choice is stage2. Note that, this parameter is ONLY applicable when user doesn't pass any config information via deepspeed port. | string  | 2       | True     | ['2', '3']        |
+| ignore_mismatched_sizes     | Not setting this flag will raise an error if some of the weights from the checkpoint do not have the same size as the weights of the model.                                                                                          | string  | true    | True     | ['true', 'false'] |
+| max_seq_length              | Controls the maximum length to use when pad_to_max_length parameter is set to `true`. Default is -1 which means the padding is done up to the model's max length. Else will be padded to `max_seq_length`.                           | integer | -1      | True     |                   |
 
 ## Outputs 
 
@@ -56,4 +58,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/41
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/43

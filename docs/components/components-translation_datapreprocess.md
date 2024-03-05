@@ -6,9 +6,9 @@
 
 Component to preprocess data for translation task. See [docs](https://aka.ms/azureml/components/translation_datapreprocess) to learn more.
 
-**Version**: 0.0.32
+**Version**: 0.0.33
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.32](https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.33](https://ml.azure.com/registries/azureml/components/translation_datapreprocess/version/0.0.33)
 
 ## Inputs 
 
@@ -70,4 +70,4 @@ Dataset parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/41
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/43
