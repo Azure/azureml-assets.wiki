@@ -64,6 +64,26 @@
 
 ***
 
+- [action_analyzer_correlation_test](components-action_analyzer_correlation_test)
+
+
+  > Perform correlation test on different groups to generate actions.
+
+- [action_analyzer_identify_problem_traffic](components-action_analyzer_identify_problem_traffic)
+
+
+  > Separate bad queries into different groups.
+
+- [action_analyzer_metrics_calculation](components-action_analyzer_metrics_calculation)
+
+
+  > Calculate futher metrics for generating actions.
+
+- [action_analyzer_output_actions](components-action_analyzer_output_actions)
+
+
+  > Merge and output actions.
+
 - [automl_classification](components-automl_classification)
 
 
@@ -209,6 +229,11 @@
 
   > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
+- [batch_benchmark_config_generator](components-batch_benchmark_config_generator)
+
+
+  > Generates the config for the batch score component.
+
 - [batch_benchmark_inference](components-batch_benchmark_inference)
 
 
@@ -218,6 +243,11 @@
 
 
   > Components for batch endpoint inference
+
+- [batch_benchmark_inference_with_inference_compute](components-batch_benchmark_inference_with_inference_compute)
+
+
+  > Components for batch endpoint inference with inference compute support.
 
 - [batch_benchmark_score](components-batch_benchmark_score)
 
@@ -749,6 +779,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
+
+- [model_monitor_action_analyzer](components-model_monitor_action_analyzer)
+
+
+  > Generate and output actions to the default datastore.
 
 - [model_monitor_azmon_metric_publisher](components-model_monitor_azmon_metric_publisher)
 

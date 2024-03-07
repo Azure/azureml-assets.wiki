@@ -9,13 +9,13 @@ For default AOAI, it attempts to create the deployments if not valid or present.
 This validation is done only if customer is using Azure Open AI models or creating an ACS index.
 
 
-**Version**: 0.0.58
+**Version**: 0.0.59
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.58](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.58)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.59](https://ml.azure.com/registries/azureml/components/llm_rag_validate_deployments/version/0.0.59)
 
 ## Inputs 
 

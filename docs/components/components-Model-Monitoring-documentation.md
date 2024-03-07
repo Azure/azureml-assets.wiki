@@ -4,6 +4,26 @@
 
 ***
 
+- [action_analyzer_correlation_test](components-action_analyzer_correlation_test)
+
+
+  > Perform correlation test on different groups to generate actions.
+
+- [action_analyzer_identify_problem_traffic](components-action_analyzer_identify_problem_traffic)
+
+
+  > Separate bad queries into different groups.
+
+- [action_analyzer_metrics_calculation](components-action_analyzer_metrics_calculation)
+
+
+  > Calculate futher metrics for generating actions.
+
+- [action_analyzer_output_actions](components-action_analyzer_output_actions)
+
+
+  > Merge and output actions.
+
 - [data_drift_compute_metrics](components-data_drift_compute_metrics)
 
 
@@ -78,6 +98,11 @@
 
 
   > Filters the data based on the window provided.
+
+- [model_monitor_action_analyzer](components-model_monitor_action_analyzer)
+
+
+  > Generate and output actions to the default datastore.
 
 - [model_monitor_azmon_metric_publisher](components-model_monitor_azmon_metric_publisher)
 

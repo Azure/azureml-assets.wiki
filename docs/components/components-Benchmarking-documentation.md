@@ -4,6 +4,11 @@
 
 ***
 
+- [batch_benchmark_config_generator](components-batch_benchmark_config_generator)
+
+
+  > Generates the config for the batch score component.
+
 - [batch_benchmark_inference](components-batch_benchmark_inference)
 
 
@@ -13,6 +18,11 @@
 
 
   > Components for batch endpoint inference
+
+- [batch_benchmark_inference_with_inference_compute](components-batch_benchmark_inference_with_inference_compute)
+
+
+  > Components for batch endpoint inference with inference compute support.
 
 - [batch_benchmark_score](components-batch_benchmark_score)
 

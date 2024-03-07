@@ -4,15 +4,15 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/14](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/15](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:14
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:15
 
 ## Docker build context
 
