@@ -32,4 +32,4 @@ Prepare the jsonl file and endpoint for batch inference component.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/19
+azureml://registries/azureml/environments/model-evaluation/versions/20

@@ -6,13 +6,13 @@
 
 Component for enabling validation of import pipeline.
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
 ### Tags 
 
 `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.4](https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.5](https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.5)
 
 ## Inputs 
 
@@ -25,10 +25,11 @@ pipeline specific compute
 
 Inputs for download model
 
-| Name         | Description                                                                                                                                                                                                                                  | Type   | Default     | Optional | Enum                                |
-| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ----------- | -------- | ----------------------------------- |
-| model_source | Storage containers from where model will be sourced from                                                                                                                                                                                     | string | Huggingface |          | ['AzureBlob', 'GIT', 'Huggingface'] |
-| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source` | string |             |          |                                     |
+| Name         | Description                                                                                                                                                                                                                                  | Type   | Default          | Optional | Enum                                |
+| ------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------------- | -------- | ----------------------------------- |
+| model_source | Storage containers from where model will be sourced from                                                                                                                                                                                     | string | Huggingface      |          | ['AzureBlob', 'GIT', 'Huggingface'] |
+| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source` | string |                  |          |                                     |
+| model_flavor | Flavor of MLFlow to which model the model is converted to.                                                                                                                                                                                   | string | HFTransformersV2 | False    | ['HFTransformersV2', 'OSS']         |
 
 Inputs for the MlFLow conversion
 

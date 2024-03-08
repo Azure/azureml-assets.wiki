@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/23](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/24](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/24)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:23
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:24
 
 ## Docker build context
 
@@ -28,9 +28,6 @@ RUN apt-get -y update
 # Install required packages from pypi
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
-
-# Vulnerability fixes
-RUN pip install cryptography==42.0.2
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

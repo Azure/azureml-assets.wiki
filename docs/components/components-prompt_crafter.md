@@ -36,4 +36,4 @@ This component is used to create prompts from a given dataset. From a given jinj
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/19
+azureml://registries/azureml/environments/model-evaluation/versions/20

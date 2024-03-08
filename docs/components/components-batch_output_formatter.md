@@ -38,4 +38,4 @@ Output Formatter for batch inference output
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/19
+azureml://registries/azureml/environments/model-evaluation/versions/20

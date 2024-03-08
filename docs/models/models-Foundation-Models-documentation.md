@@ -163,6 +163,12 @@ When fine-tuned fo...
 
   > DeiT (Data-efficient image Transformers) is an image transformer that do not require very large amounts of data for training. This is achieved through a novel distillation procedure using teacher-student strategy, which results in high throughput and accuracy. DeiT is pre-trained and fine-tuned o...
 
+- [facebook-dinov2-base-imagenet1k-1-layer](models-facebook-dinov2-base-imagenet1k-1-layer)
+
+
+  > # Vision Transformer (base-sized model) trained using DINOv2
+Vision Transformer (ViT) model trained using the DINOv2 method. It was introduced in the paper <a href="https://arxiv.org/abs/2304.07193">DINOv2: Learning Robust Visual Features without Supervision by Oquab et al.</a> and first released...
+
 - [Facebook-DinoV2-Image-Embeddings-ViT-Base](models-Facebook-DinoV2-Image-Embeddings-ViT-Base)
 
 

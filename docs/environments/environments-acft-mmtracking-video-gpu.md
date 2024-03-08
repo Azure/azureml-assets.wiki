@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/19](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/20](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:19
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:20
 
 ## Docker build context
 
@@ -39,7 +39,6 @@ RUN mim install mmdet==2.28.2
 
 # vulnerability fixes - this will be removed once we update to MMTracking's latest version
 RUN pip install scipy==1.10.1
-RUN pip install cryptography==42.0.2
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

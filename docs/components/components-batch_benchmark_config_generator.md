@@ -37,4 +37,4 @@ Generates the config for the batch score component.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/labels/latest
+azureml://registries/azureml/environments/model-evaluation/versions/20
