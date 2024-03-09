@@ -6,9 +6,9 @@
 
 Perform correlation test on different groups to generate actions.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_correlation_test/version/0.0.1](https://ml.azure.com/registries/azureml/components/action_analyzer_correlation_test/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_correlation_test/version/0.0.2](https://ml.azure.com/registries/azureml/components/action_analyzer_correlation_test/version/0.0.2)
 
 ## Inputs 
 

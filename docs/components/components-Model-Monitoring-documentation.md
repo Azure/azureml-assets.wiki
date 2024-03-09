@@ -74,6 +74,16 @@
 
   > Filters the raw span log based on the window provided, and aggregates it to trace level.
 
+- [genai_token_statistics_compute_metrics](components-genai_token_statistics_compute_metrics)
+
+
+  > Compute token statistics metrics.
+
+- [genai_token_statistics_signal_monitor](components-genai_token_statistics_signal_monitor)
+
+
+  > Computes the token and cost metrics over LLM outputs.
+
 - [generation_safety_quality_signal_monitor](components-generation_safety_quality_signal_monitor)
 
 
