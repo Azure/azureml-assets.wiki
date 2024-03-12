@@ -6,9 +6,9 @@
 
 Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
 
-**Version**: 0.0.39
+**Version**: 0.0.41
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.39](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.39)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.41](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.41)
 
 ## Inputs 
 
@@ -63,6 +63,7 @@ compute settings
 | top_p                     |                                                         | number  | 0.0             | True     |      |
 | include_builtin_examples  |                                                         | boolean | True            | True     |      |
 | knowledge_pieces          | The list of knowledge pieces to be used for grounding.  | string  |                 | True     |      |
+| include_views             | Whether to turn on views.                               | boolean |                 | True     |      |
 
 ## Outputs 
 

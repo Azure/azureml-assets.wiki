@@ -4,15 +4,15 @@
 
 Environment for evaluating mlflow models. 
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/21](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/22](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:21
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:22
 
 ## Docker build context
 
@@ -40,8 +40,5 @@ ENV PATH=$CONDA_PREFIX/bin:$PATH
 
 # This is needed for mpi to locate libpython
 ENV LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH
-
-# not able to install packages with extra requires in conda.yaml
-RUN pip install azureml-acft-common-components["image"]>=0.0.9
 
 ```

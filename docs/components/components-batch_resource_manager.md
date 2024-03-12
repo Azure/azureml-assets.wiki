@@ -6,9 +6,9 @@
 
 Resource Manager for batch inference.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.3](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.4](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.4)
 
 ## Inputs 
 
@@ -36,6 +36,7 @@ Resource Manager for batch inference.
 | redeploy_model                    | If deploying the same model for OSS endpoint.                                                                                   | boolean  | False   | True     |                |
 | use_max_quota                     | If using max quota or not for AOAI model.                                                                                       | boolean  | True    | True     |                |
 | deployment_metadata               | The deployment metadata directory that contains deployment details.                                                             | uri_file |         | True     |                |
+| finetuned_model_metadata          | The finetuned_model metadata contains finetuned model id.                                                                       | uri_file |         | True     |                |
 | additional_deployment_env_vars    | additional deployment env vars                                                                                                  | string   |         | True     |                |
 | delete_managed_deployment         | If deleting the managed deployment.                                                                                             | boolean  | True    | True     |                |
 | deployment_retries                | The number of retries for deployment.                                                                                           | integer  | 1       | True     |                |

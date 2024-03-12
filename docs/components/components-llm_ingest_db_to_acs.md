@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
 
-**Version**: 0.0.70
+**Version**: 0.0.72
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.70](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.70)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.72](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.72)
 
 ## Inputs 
 
@@ -47,6 +47,7 @@ path: "azureml:samples-test:1" data ingest setting
 | sample_acs_config        | JSON describing the acs index to create or update for samples                                      | string  |         |          |      |
 | include_builtin_examples |                                                                                                    | boolean | True    | True     |      |
 | tools                    | The name of the tools for dbcopilot. Supported tools: "tsql", "python". Format: ["tsql", "python"] | string  |         | True     |      |
+| include_views            | Whether to turn on views.                                                                          | boolean |         | True     |      |
 
 ## Outputs 
 
