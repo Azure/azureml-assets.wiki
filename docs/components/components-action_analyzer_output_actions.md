@@ -6,9 +6,9 @@
 
 Merge and output actions.
 
-**Version**: 0.0.2
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.2](https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.4](https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.4)
 
 ## Inputs 
 
@@ -16,8 +16,8 @@ Merge and output actions.
 | ----------------------------- | ----------- | ------- | ------- | -------- | ---- |
 | action_data                   |             | mltable |         |          |      |
 | data_with_action_metric_score |             | mltable |         |          |      |
-| model_deployment_name         |             | string  |         | False    |      |
 | signal_name                   |             | string  |         |          |      |
+| aml_deployment_id             |             | string  |         |          |      |
 
 ## Outputs 
 

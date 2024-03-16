@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [AOAI](environments-AOAI-documentation)
+
 - [AutoML Image training](environments-AutoML-Image-training-documentation)
 
 - [Common](environments-Common-documentation)
@@ -79,6 +81,11 @@
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
 
+- [aoai-proxy-components](environments-aoai-proxy-components)
+
+
+  > Environment used by proxy AOAI components
+
 - [automl-dnn-vision-gpu](environments-automl-dnn-vision-gpu)
 
 
@@ -98,11 +105,6 @@
 
 
   > GPU based environment for AML Data Labeling SAM Embedding Generation.
-
-- [distillation](environments-distillation)
-
-
-  > Environment used by OpenAI Distillation components
 
 - [foundation-model-inference](environments-foundation-model-inference)
 

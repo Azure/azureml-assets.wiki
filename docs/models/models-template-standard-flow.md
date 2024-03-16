@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/template-standard-flow/version/1](https://ml.azure.com/registries/azureml/models/template-standard-flow/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/template-standard-flow/version/2](https://ml.azure.com/registries/azureml/models/template-standard-flow/version/2)
 
 #### Properties
 

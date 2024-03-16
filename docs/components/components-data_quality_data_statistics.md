@@ -6,9 +6,9 @@
 
 Compute data statistics leveraged by the data quality monitor.
 
-**Version**: 0.3.10
+**Version**: 0.3.11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.10](https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.11](https://ml.azure.com/registries/azureml/components/data_quality_data_statistics/version/0.3.11)
 
 ## Inputs 
 

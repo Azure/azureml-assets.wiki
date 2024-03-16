@@ -33,9 +33,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 5
+**Version**: 6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/web-classification/version/5](https://ml.azure.com/registries/azureml/models/web-classification/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/web-classification/version/6](https://ml.azure.com/registries/azureml/models/web-classification/version/6)
 
 #### Properties
 

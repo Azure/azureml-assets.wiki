@@ -6,9 +6,9 @@
 
 Generate and output actions to the default datastore.
 
-**Version**: 0.0.2
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.2](https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.4](https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.4)
 
 ## Inputs 
 
@@ -22,6 +22,7 @@ Generate and output actions to the default datastore.
 | prompt_column_name          |                                                            | string     | prompt          | True     |      |
 | completion_column_name      |                                                            | string     | completion      | True     |      |
 | instance_type               |                                                            | string     | standard_e4s_v3 | True     |      |
+| aml_deployment_id           | azure ml deployment name                                   | string     |                 |          |      |
 
 ## Outputs 
 

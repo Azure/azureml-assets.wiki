@@ -20,7 +20,7 @@ Environment used by MMTracking Video Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/vision/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202402.4
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py310-torch1131:biweekly.202403.1.v1
 
 USER root
 RUN apt-get -y update
@@ -39,6 +39,9 @@ RUN mim install mmdet==2.28.2
 
 # vulnerability fixes - this will be removed once we update to MMTracking's latest version
 RUN pip install scipy==1.10.1
+
+# It is recommended to upgrade to numpy version 1.23.5 to address the numpy.core.multiarray issue
+RUN pip install numpy==1.23.5
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

@@ -4,11 +4,6 @@
 
 ***
 
-- [data_distillation](components-data_distillation)
-
-
-  > 
-
 - [finetune_common_validation](components-finetune_common_validation)
 
 
@@ -113,11 +108,6 @@
 
 
   > Pipeline component for AutoML NLP NER
-
-- [openai_distillation_finetune_pipeline](components-openai_distillation_finetune_pipeline)
-
-
-  > OpenAI Finetune Pipeline with Distillation
 
 - [oss_text_generation_finetune](components-oss_text_generation_finetune)
 

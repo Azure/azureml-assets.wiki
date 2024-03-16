@@ -76,13 +76,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 12
+**Version**: 13
 
 ### Tags 
 
 `Featured`  `Preview`  `SharedComputeCapacityEnabled`  `huggingface_model_id : mistralai/Mistral-7B-v0.1`  `evaluation_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `batch_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `model_specific_defaults : ordereddict({'precision': '16', 'deepspeed_stage': '2', 'apply_deepspeed': 'true', 'apply_ort': 'true', 'apply_lora': 'true', 'ignore_mismatched_sizes': 'false'})`  `inference_supported_envs : ['vllm', 'ds_mii']`  `license : apache-2.0`  `task : text-generation`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/12](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/13](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/13)
 
 **License**: apache-2.0
 
@@ -90,7 +90,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **SharedComputeCapacityEnabled**: True
 
-**SHA**: f966a600a1f2c35a067dcb16b24bbf9ac3b85799
+**SHA**: 26bca36bde8333b5d7f72e9ed20ccda6a618af24
 
 **inference-min-sku-spec**: 12|1|220|64
 

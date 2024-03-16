@@ -6,9 +6,9 @@
 
 Calculate futher metrics for generating actions.
 
-**Version**: 0.0.2
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_metrics_calculation/version/0.0.2](https://ml.azure.com/registries/azureml/components/action_analyzer_metrics_calculation/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_metrics_calculation/version/0.0.4](https://ml.azure.com/registries/azureml/components/action_analyzer_metrics_calculation/version/0.0.4)
 
 ## Inputs 
 

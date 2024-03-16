@@ -46,8 +46,6 @@
 
 - [Olive](components-Olive-documentation)
 
-- [OpenAI Models](components-OpenAI-Models-documentation)
-
 - [Premium](components-Premium-documentation)
 
 - [Responsible AI](components-Responsible-AI-documentation)
@@ -298,11 +296,6 @@
 
 
   > Component converts models from supported frameworks to MLflow model packaging format
-
-- [data_distillation](components-data_distillation)
-
-
-  > 
 
 - [data_drift_compute_metrics](components-data_drift_compute_metrics)
 
@@ -924,11 +917,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
-
-- [openai_distillation_finetune_pipeline](components-openai_distillation_finetune_pipeline)
-
-
-  > OpenAI Finetune Pipeline with Distillation
 
 - [oss_text_generation_data_import](components-oss_text_generation_data_import)
 
