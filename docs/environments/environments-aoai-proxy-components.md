@@ -4,15 +4,15 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-proxy-components/version/1](https://ml.azure.com/registries/azureml/environments/aoai-proxy-components/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-proxy-components/version/2](https://ml.azure.com/registries/azureml/environments/aoai-proxy-components/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-proxy-components:1
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-proxy-components:2
 
 ## Docker build context
 

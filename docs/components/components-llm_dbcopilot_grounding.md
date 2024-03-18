@@ -4,13 +4,13 @@
 
 
 
-**Version**: 0.0.49
+**Version**: 0.0.50
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.49](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.49)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.50](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.50)
 
 ## Inputs 
 
