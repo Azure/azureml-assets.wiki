@@ -4,15 +4,15 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/17](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/18](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:17
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:18
 
 ## Docker build context
 
@@ -48,7 +48,7 @@ RUN python -m pip install --upgrade pip && \
     # Install promptflow environment
     pip install promptflow-image-bundle[azure]==0.2.0 && \
     ## Install dbcopilot
-    pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.17-py3-none-any.whl
+    pip install https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.18-py3-none-any.whl
 
 # Fix vunerabilities
 RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \

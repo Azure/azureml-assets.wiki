@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/14](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/15](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:14
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:15
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Multimodal classification Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202403.1.v2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202403.2
 
 USER root
 RUN apt-get -y update
@@ -32,7 +32,6 @@ RUN pip install -r requirements.txt --no-cache-dir
 # Vulnerability fix
 RUN pip install datasets==2.15.0
 RUN pip install pyarrow==14.0.1
-RUN pip install urllib3==2.2.0
 RUN pip install cryptography==42.0.5
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

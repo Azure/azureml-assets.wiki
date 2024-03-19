@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
 
-**Version**: 0.0.35
+**Version**: 0.0.36
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.35](https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.36](https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.36)
 
 ## Inputs 
 
