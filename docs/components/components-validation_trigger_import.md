@@ -6,13 +6,13 @@
 
 Component for enabling validation of import pipeline.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
 ### Tags 
 
 `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.5](https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.6](https://ml.azure.com/registries/azureml/components/validation_trigger_import/version/0.0.6)
 
 ## Inputs 
 
@@ -73,4 +73,4 @@ Inputs for Model registration
 
 ### Environment
 
-azureml://registries/azureml/environments/python-sdk-v2/versions/12
+azureml://registries/azureml/environments/python-sdk-v2/versions/14
