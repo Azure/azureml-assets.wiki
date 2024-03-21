@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_pipeline) to learn more.
 
-**Version**: 0.0.38
+**Version**: 0.0.39
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.38](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.38)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.39](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.39)
 
 ## Inputs 
 

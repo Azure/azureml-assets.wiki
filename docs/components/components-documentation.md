@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [AOAI](components-AOAI-documentation)
+
 - [AutoML Image training](components-AutoML-Image-training-documentation)
 
 - [Basic](components-Basic-documentation)
@@ -327,6 +329,11 @@
 
   > Computes the data quality of a target dataset with reference to a baseline.
 
+- [data_upload](components-data_upload)
+
+
+  > Component to upload user's data from AzureML workspace to Azure OpenAI resource
+
 - [dataset_downloader](components-dataset_downloader)
 
 
@@ -391,6 +398,11 @@
 
 
   > Component to validate the finetune job against Validation Service
+
+- [finetune_submit](components-finetune_submit)
+
+
+  > Component to submit FT job to Azure OpenAI resource
 
 - [ft_nlp_common_validation](components-ft_nlp_common_validation)
 

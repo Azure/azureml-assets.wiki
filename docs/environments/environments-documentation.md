@@ -81,6 +81,11 @@
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
 
+- [acpt-pytorch-2.2-cuda12.1](environments-acpt-pytorch-2.2-cuda12.1)
+
+
+  > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
+
 - [aoai-proxy-components](environments-aoai-proxy-components)
 
 
