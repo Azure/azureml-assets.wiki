@@ -6,9 +6,9 @@
 
 Component to preprocess data for multimodal classification task
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_datapreprocessing/version/0.0.1](https://ml.azure.com/registries/azureml/components/multimodal_classification_datapreprocessing/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_datapreprocessing/version/0.0.2](https://ml.azure.com/registries/azureml/components/multimodal_classification_datapreprocessing/version/0.0.2)
 
 ## Inputs 
 
@@ -40,4 +40,4 @@ Inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-multimodal-gpu/versions/2
+azureml://registries/azureml/environments/acft-multimodal-gpu/versions/15

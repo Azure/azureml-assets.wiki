@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_model_import/version/0.0.1](https://ml.azure.com/registries/azureml/components/multimodal_classification_model_import/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_model_import/version/0.0.2](https://ml.azure.com/registries/azureml/components/multimodal_classification_model_import/version/0.0.2)
 
 ## Inputs 
 
@@ -33,4 +33,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-multimodal-gpu/versions/2
+azureml://registries/azureml/environments/acft-multimodal-gpu/versions/15

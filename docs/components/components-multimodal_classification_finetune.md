@@ -6,9 +6,9 @@
 
 Component to finetune multimodal models for classification using MMEFT
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_finetune/version/0.0.1](https://ml.azure.com/registries/azureml/components/multimodal_classification_finetune/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/multimodal_classification_finetune/version/0.0.2](https://ml.azure.com/registries/azureml/components/multimodal_classification_finetune/version/0.0.2)
 
 ## Inputs 
 
@@ -92,4 +92,4 @@ Dataset parameterss
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-multimodal-gpu/versions/2
+azureml://registries/azureml/environments/acft-multimodal-gpu/versions/15

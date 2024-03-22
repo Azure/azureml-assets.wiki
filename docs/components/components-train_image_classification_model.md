@@ -6,9 +6,9 @@
 
 Component to finetune AutoML legacy models for image classification.
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.6](https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.7](https://ml.azure.com/registries/azureml/components/train_image_classification_model/version/0.0.7)
 
 ## Inputs 
 
@@ -58,4 +58,4 @@ Component to finetune AutoML legacy models for image classification.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/5
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/18

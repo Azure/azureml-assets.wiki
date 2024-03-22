@@ -6,9 +6,9 @@
 
 Component to finetune MMTracking models for video multi-object tracking task.
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.2](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.3](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.3)
 
 ## Inputs 
 
@@ -148,4 +148,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/2
+azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/20
