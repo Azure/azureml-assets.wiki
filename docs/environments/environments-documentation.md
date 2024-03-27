@@ -4,6 +4,8 @@
 
 - [AOAI](environments-AOAI-documentation)
 
+- [AssetManagement](environments-AssetManagement-documentation)
+
 - [AutoML Image training](environments-AutoML-Image-training-documentation)
 
 - [Common](environments-Common-documentation)
@@ -115,6 +117,11 @@
 
 
   > Environment used for deploying model to use DS-MII or vLLM for inference
+
+- [general-langchain-app-deployment](environments-general-langchain-app-deployment)
+
+
+  > AzureML general environment to deploy and serve a Langchain app.
 
 - [lightgbm-3.3](environments-lightgbm-3.3)
 

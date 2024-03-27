@@ -15,7 +15,7 @@ An environment for olive_optimizer cpu components.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240322.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240325.v1
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV ACCEPT_EULA=Y
