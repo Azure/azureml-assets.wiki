@@ -4,7 +4,7 @@
 
 ***
 
-- [aoai-proxy-components](environments-aoai-proxy-components)
+- [aoai-data-upload-finetune](environments-aoai-data-upload-finetune)
 
 
   > Environment used by proxy AOAI components

@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.37
+**Version**: 0.0.38
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.37](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.37)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.38](https://ml.azure.com/registries/azureml/components/ft_nlp_common_validation/version/0.0.38)
 
 ## Inputs 
 
@@ -38,6 +38,7 @@ Validation parameters
 | max_steps                   | Maximum number of training steps                                                                                                                                                                                                     | integer |         | True     |                   |
 | per_device_train_batch_size | Batch size per GPU/CPU for training                                                                                                                                                                                                  | integer |         | True     |                   |
 | per_device_eval_batch_size  | Batch size per GPU/CPU for evaluation                                                                                                                                                                                                | integer |         | True     |                   |
+| auto_find_batch_size        | If set to true, will enable auto_find_batch_size for training                                                                                                                                                                        | string  | false   | True     | ['true', 'false'] |
 | learning_rate               | Learning rate for optimizer                                                                                                                                                                                                          | number  |         | True     |                   |
 | adam_beta1                  | Beta1 hyperparameter for the Adam optimizer                                                                                                                                                                                          | number  |         | True     |                   |
 | adam_beta2                  | Beta2 hyperparameter for the Adam optimizer                                                                                                                                                                                          | number  |         | True     |                   |
@@ -58,4 +59,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/45
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/46
