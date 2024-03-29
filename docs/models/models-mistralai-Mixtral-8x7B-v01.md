@@ -13,6 +13,14 @@ For full details of this model please read [release blog post](https://mistral.a
 
 Mixtral-8x7B-v0.1 is a decoder-only model with 8 distinct groups or the "experts". At every layer, for every token, a router network chooses two of these experts to process the token and combine their output additively. Mixtral has 46.7B total parameters but only uses 12.9B parameters per token using this technique. This enables the model to perform with same speed and cost as 12.9B model.
 
+
+
+# Finetuning samples
+
+Task|Use case|Dataset|Python sample (Notebook)|CLI with YAML
+|--|--|--|--|--|
+Text Generation|Summarization|<a href="https://huggingface.co/datasets/samsum" target="_blank">Samsum</a>|<a href="https://github.com/Azure/azureml-examples/blob/main/sdk/python/foundation-models/system/finetune/Llama-notebooks/text-generation/summarization_with_text_gen.ipynb" target="_blank">summarization_with_text_gen.ipynb</a>| <a href="https://github.com/Azure/azureml-examples/blob/main/cli/foundation-models/system/finetune/text-generation/text-generation.sh">text-generation.sh</a>
+
 # **Inference samples**
 
 Inference type|Python sample (Notebook)|CLI with YAML
@@ -53,13 +61,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
-`Featured`  `Preview`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x7B-v0.1`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : text-generation`  `author : mistralai` 
+`Featured`  `Preview`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x7B-v0.1`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `model_specific_defaults : ordereddict({'max_seq_length': 2048, 'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'})`  `license : apache-2.0`  `task : text-generation`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/8](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/9](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/9)
 
 **License**: apache-2.0
 
@@ -72,5 +80,11 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 **inference-min-sku-spec**: 40|8|672|2900
 
 **inference-recommended-sku**: Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+
+**finetune-min-sku-spec**: 40|8|672|2900
+
+**finetune-recommended-sku**: Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+
+**finetuning-tasks**: text-generation
 
 **languages**: EN

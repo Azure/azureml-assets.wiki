@@ -6,16 +6,17 @@
 
 Framework selector control flow component for image tasks
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.11](https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.12](https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.12)
 
 ## Inputs 
 
-| Name       | Description                                                                     | Type   | Default | Optional | Enum                                                                              |
-| ---------- | ------------------------------------------------------------------------------- | ------ | ------- | -------- | --------------------------------------------------------------------------------- |
-| task_type  | Image task type.                                                                | string |         | False    | ['image-classification', 'image-object-detection', 'image-instance-segmentation'] |
-| model_name | Name of the model. Framework will be selected based on the model_name provided. | string |         | True     |                                                                                   |
+| Name              | Description                                                                     | Type     | Default | Optional | Enum                                                                              |
+| ----------------- | ------------------------------------------------------------------------------- | -------- | ------- | -------- | --------------------------------------------------------------------------------- |
+| task_type         | Image task type.                                                                | string   |         | False    | ['image-classification', 'image-object-detection', 'image-instance-segmentation'] |
+| model_name        | Name of the model. Framework will be selected based on the model_name provided. | string   |         | True     |                                                                                   |
+| validation_output | Validation status.                                                              | uri_file |         | True     |                                                                                   |
 
 ## Outputs 
 

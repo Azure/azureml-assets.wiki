@@ -4,6 +4,16 @@
 
 ***
 
+- [aoai_finetune_pipeline](components-aoai_finetune_pipeline)
+
+
+  > Pipeline component for proxy fine-tuning with AOAI
+
+- [data_delete](components-data_delete)
+
+
+  > Delete data file from Azure OpenAI resource
+
 - [data_upload](components-data_upload)
 
 

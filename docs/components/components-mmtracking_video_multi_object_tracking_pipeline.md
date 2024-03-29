@@ -6,16 +6,16 @@
 
 Pipeline component for multi-object tracking using MMTracking models.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.5](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.6](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_pipeline/version/0.0.6)
 
 ## Inputs 
 
-| Name                 | Description                                                                                           | Type   | Default | Optional | Enum |
-| -------------------- | ----------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
-| compute_model_import | Compute to be used for model_selector eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. | string |         | False    |      |
-| compute_finetune     | Compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.       | string |         | False    |      |
+| Name                 | Description                                                                                         | Type   | Default | Optional | Enum |
+| -------------------- | --------------------------------------------------------------------------------------------------- | ------ | ------- | -------- | ---- |
+| compute_model_import | Compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. | string |         | False    |      |
+| compute_finetune     | Compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'.     | string |         | False    |      |
 
 Model Selector Component Model family
 

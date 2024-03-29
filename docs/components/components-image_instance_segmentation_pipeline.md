@@ -6,9 +6,9 @@
 
 Pipeline component for image instance segmentation.
 
-**Version**: 0.0.12
+**Version**: 0.0.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.12](https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.13](https://ml.azure.com/registries/azureml/components/image_instance_segmentation_pipeline/version/0.0.13)
 
 ## Inputs 
 
