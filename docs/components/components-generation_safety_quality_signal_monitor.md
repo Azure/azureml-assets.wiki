@@ -6,9 +6,9 @@
 
 Computes the content generation safety metrics over LLM outputs.
 
-**Version**: 0.5.5
+**Version**: 0.5.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.5](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.6](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.6)
 
 ## Inputs 
 
@@ -29,6 +29,7 @@ Computes the content generation safety metrics over LLM outputs.
 | relevance_rating_threshold      |                                                                           | integer | 4               | True     |      |
 | fluency_rating_threshold        |                                                                           | integer | 4               | True     |      |
 | coherence_rating_threshold      |                                                                           | integer | 4               | True     |      |
+| thresholds                      | a comma-separated dictionary of threshold:value for each metric           | string  |                 | True     |      |
 | groundedness_passrate_threshold |                                                                           | number  | 0.7             | True     |      |
 | similarity_passrate_threshold   |                                                                           | number  | 0.7             | True     |      |
 | relevance_passrate_threshold    |                                                                           | number  | 0.7             | True     |      |

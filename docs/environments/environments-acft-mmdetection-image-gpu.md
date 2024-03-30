@@ -20,7 +20,7 @@ Environment used by MMDetection Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py310-torch201:biweekly.202403.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py310-torch201:biweekly.202403.2.v1
 
 USER root
 RUN apt-get -y update
