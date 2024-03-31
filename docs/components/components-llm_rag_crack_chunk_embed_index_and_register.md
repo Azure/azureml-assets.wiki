@@ -7,7 +7,7 @@
 Creates chunks no larger than `chunk_size` from `input_data`, extracted document titles are prepended to each chunk\n\n
 
 LLM models have token limits for the prompts passed to them, this is a limiting factor at embedding time and even more limiting at prompt completion time as only so much context can be passed along with instructions to the LLM and user queries.\n
-Chunking allows splitting source data of various formats into small but coherent snippets of information which can be 'packed' into LLM prompts when asking for answers to user querys related to the sorce documents.\n\n
+Chunking allows splitting source data of various formats into small but coherent snippets of information which can be 'packed' into LLM prompts when asking for answers to user queries related to the source documents.\n\n
 
 Supported formats: md, txt, html/htm, pdf, ppt(x), doc(x), xls(x), py\n\n
 
@@ -32,7 +32,6 @@ After indexing completes, a MLIndex yaml and supporting files are registered as 
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | ------- | -------- | ---- |
 | input_data                 |                                                                                                                                                                                                                                                        | uri_folder |         | False    |      |
 | embeddings_container       | Folder containing previously generated embeddings. Should be parent folder of the 'embeddings' output path used for for this component. Will compare input data to existing embeddings and only embed changed/new data, reusing existing chunks.       | uri_folder |         | True     |      |
-| asset_uri                  | Where to save MLIndex                                                                                                                                                                                                                                  | uri_folder |         | False    |      |
 | input_glob                 | Limit files opened from `input_data`, defaults to '**/*'                                                                                                                                                                                               | string     | **/*    | False    |      |
 | chunk_size                 | Maximum number of tokens per chunk.                                                                                                                                                                                                                    | integer    | 768     | False    |      |
 | chunk_overlap              | Number of tokens to overlap between chunks.                                                                                                                                                                                                            | integer    | 0       | False    |      |
