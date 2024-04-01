@@ -62,13 +62,13 @@ make the model finely respect guardrails, allowing for deployment in environment
 ```
 
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `Featured`  `Preview`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm', 'ds_mii']`  `license : apache-2.0`  `task : chat-completion`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/7](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/8](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/8)
 
 **License**: apache-2.0
 
@@ -76,7 +76,7 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **SharedComputeCapacityEnabled**: True
 
-**SHA**: 3dc28cf29d2edd31a0a7b8f0b21637059815b4d5
+**SHA**: b70aa86578567ba3301b21c8a27bea4e8f6d6d61
 
 **inference-min-sku-spec**: 12|1|220|64
 
