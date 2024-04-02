@@ -112,13 +112,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Featured`  `Preview`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `author : tiiuae`  `huggingface_model_id : tiiuae/falcon-40b-instruct`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b-instruct/version/4](https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b-instruct/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b-instruct/version/5](https://ml.azure.com/registries/azureml/models/tiiuae-falcon-40b-instruct/version/5)
 
 **License**: apache-2.0
 

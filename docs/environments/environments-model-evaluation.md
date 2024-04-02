@@ -4,15 +4,15 @@
 
 Environment for evaluating mlflow models. 
 
-**Version**: 22
+**Version**: 23
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/22](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/23](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/23)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:22
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:23
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment for evaluating mlflow models.
 
 ```dockerfile
 # PTCA Image (enabling Singularity Support)
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202403.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch201:biweekly.202404.1
 
 RUN apt-get update && apt-get -y upgrade
 
