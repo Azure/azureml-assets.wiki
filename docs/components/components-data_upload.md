@@ -6,9 +6,9 @@
 
 Component to upload user's data from AzureML workspace to Azure OpenAI resource
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_upload/version/0.0.2](https://ml.azure.com/registries/azureml/components/data_upload/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_upload/version/0.0.3](https://ml.azure.com/registries/azureml/components/data_upload/version/0.0.3)
 
 ## Inputs 
 
