@@ -4,22 +4,22 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 49
+**Version**: 50
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/49](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/49)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/50](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/50)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:49
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:50
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240325.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240403.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag-embeddings
@@ -124,11 +124,12 @@ RUN python3 -m nltk.downloader punkt && \
 
 ENV TIKA_SERVER_JAR file:///tika-server.jar
 
-RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.9.1/tika-server-standard-2.9.1.jar'; \
-    downloadMd5='4a0e60c6698b85881a3ef28a68669ac5'; \
+# Install tika server
+RUN downloadUrl='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.9.2/tika-server-standard-2.9.2.jar'; \
+    downloadMd5='http://search.maven.org/remotecontent?filepath=org/apache/tika/tika-server-standard/2.9.2/tika-server-standard-2.9.2.jar.md5'; \
     wget --progress=dot:giga -O tika-server.jar "$downloadUrl"; \
     # tika-python looks for tika-server.jar.md5 file along with TIKA_SERVER_JAR
-    echo -n "$downloadMd5" > tika-server.jar.md5; \
+    wget -O tika-server.jar.md5 "$downloadMd5"; \
     # basic smoke test
     python -c 'from tika import parser; parser.from_file("/root/.bashrc")'
 

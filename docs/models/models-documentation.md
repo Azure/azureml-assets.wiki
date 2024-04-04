@@ -396,6 +396,18 @@ The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was t
 
   > The Swin Transformer V2 model is a type of Vision Transformer, pre-trained on ImageNet-21k with a resolution of 192x192, is introduced in the <a href="https://arxiv.org/abs/2111.09883" target="_blank">research-paper</a> titled "Swin Transformer V2: Scaling Up Capacity and Resolution" authored by ...
 
+- [mistralai-Mistral-7B-Instruct-v0-2](models-mistralai-Mistral-7B-Instruct-v0-2)
+
+
+  > The Mistral-7B-Instruct-v0.2 Large Language Model (LLM) is an instruct fine-tuned version of the Mistral-7B-v0.2.
+
+Mistral-7B-v0.2 has the following changes compared to Mistral-7B-v0.1:
+- 32k context window (vs 8k context in v0.1)
+- Rope-theta = 1e6
+- No Sliding-Window Attention
+
+For full details...
+
 - [mistralai-Mistral-7B-Instruct-v01](models-mistralai-Mistral-7B-Instruct-v01)
 
 
