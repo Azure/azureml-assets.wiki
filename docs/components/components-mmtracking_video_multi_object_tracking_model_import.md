@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/20
+azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/21

@@ -65,4 +65,4 @@ Component to finetune AutoML legacy models for object detection.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/18
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/21

@@ -6,9 +6,9 @@
 
 Joins two data assets on the given columns for model monitor.
 
-**Version**: 0.3.12
+**Version**: 0.3.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_data_joiner/version/0.3.12](https://ml.azure.com/registries/azureml/components/model_monitor_data_joiner/version/0.3.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_data_joiner/version/0.3.13](https://ml.azure.com/registries/azureml/components/model_monitor_data_joiner/version/0.3.13)
 
 ## Inputs 
 

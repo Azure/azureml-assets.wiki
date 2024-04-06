@@ -29,4 +29,4 @@ Model output selector control flow component for image tasks
 
 ### Environment
 
-azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/versions/24
+azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/versions/25

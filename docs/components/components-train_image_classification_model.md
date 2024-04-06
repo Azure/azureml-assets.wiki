@@ -58,4 +58,4 @@ Component to finetune AutoML legacy models for image classification.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/18
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/21

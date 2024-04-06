@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/24
+azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/25

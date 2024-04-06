@@ -172,4 +172,4 @@ save mlflow model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/24
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/25

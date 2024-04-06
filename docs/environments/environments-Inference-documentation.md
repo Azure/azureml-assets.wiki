@@ -4,6 +4,11 @@
 
 ***
 
+- [minimal-py39-inference](environments-minimal-py39-inference)
+
+
+  > AzureML minimal/Ubuntu 20.04/Python 3.9 cpu environment.
+
 - [minimal-ubuntu20.04-py38-cpu-inference](environments-minimal-ubuntu20.04-py38-cpu-inference)
 
 
