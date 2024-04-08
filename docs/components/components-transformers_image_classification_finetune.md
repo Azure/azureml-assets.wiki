@@ -6,9 +6,9 @@
 
 Component to finetune HuggingFace transformers models for image classification.
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.11](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.12](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.12)
 
 ## Inputs 
 

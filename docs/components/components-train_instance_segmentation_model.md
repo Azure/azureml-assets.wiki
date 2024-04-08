@@ -6,9 +6,9 @@
 
 Component to finetune AutoML legacy models for instance segmentation.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.7](https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.8](https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.8)
 
 ## Inputs 
 
