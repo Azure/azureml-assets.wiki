@@ -6,9 +6,9 @@
 
 FTaaS component to finetune model for Text Generation task
 
-**Version**: 0.0.10
+**Version**: 0.0.11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.10](https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.11](https://ml.azure.com/registries/azureml/components/oss_text_generation_finetune/version/0.0.11)
 
 ## Inputs 
 
@@ -76,4 +76,4 @@ FTaaS component to finetune model for Text Generation task
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/47
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/49

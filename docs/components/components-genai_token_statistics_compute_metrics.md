@@ -22,3 +22,4 @@ Compute token statistics metrics.
 | -------------- | ----------- | ------- |
 | signal_metrics |             | mltable |
 | samples_index  |             | mltable |
+| token_count    |             | mltable |
