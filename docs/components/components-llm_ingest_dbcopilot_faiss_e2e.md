@@ -6,9 +6,9 @@
 
 Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
 
-**Version**: 0.0.47
+**Version**: 0.0.48
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.47](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.47)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.48](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_faiss_e2e/version/0.0.48)
 
 ## Inputs 
 
