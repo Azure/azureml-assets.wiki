@@ -4,15 +4,15 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 48
+**Version**: 49
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/48](https://ml.azure.com/registries/azureml/environments/llm-rag/version/48)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/49](https://ml.azure.com/registries/azureml/environments/llm-rag/version/49)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:48
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:49
 
 ## Docker build context
 
