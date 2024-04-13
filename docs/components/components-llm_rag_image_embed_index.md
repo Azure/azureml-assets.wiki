@@ -6,13 +6,13 @@
 
 Embeds input images and stores it in Azure Cognitive Search index with metadata using Florence embedding resource. MLIndex is stored to `output_path`.
 
-**Version**: 0.0.10
+**Version**: 0.0.11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_image_embed_index/version/0.0.10](https://ml.azure.com/registries/azureml/components/llm_rag_image_embed_index/version/0.0.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_image_embed_index/version/0.0.11](https://ml.azure.com/registries/azureml/components/llm_rag_image_embed_index/version/0.0.11)
 
 ## Inputs 
 
