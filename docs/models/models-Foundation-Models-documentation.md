@@ -289,6 +289,16 @@ Please check the [offi...
 
   > The Swin Transformer V2 model is a type of Vision Transformer, pre-trained on ImageNet-21k with a resolution of 192x192, is introduced in the <a href="https://arxiv.org/abs/2111.09883" target="_blank">research-paper</a> titled "Swin Transformer V2: Scaling Up Capacity and Resolution" authored by ...
 
+- [mistral-community-Mixtral-8x22B-v0-1](models-mistral-community-Mixtral-8x22B-v0-1)
+
+
+  > The Mixtral-8x22B Large Language Model (LLM) is a pretrained generative Sparse Mixture of Experts.
+
+Mixtral-8x22B-v0.1 is a pretrained base model and therefore does not have any moderation mechanisms.
+
+# Evaluation Results 
+[Open LLM Leaderboard Evaluation Results](https://huggingface.co/spaces/H...
+
 - [mistralai-Mistral-7B-Instruct-v0-2](models-mistralai-Mistral-7B-Instruct-v0-2)
 
 
