@@ -6,9 +6,9 @@
 
 Output Formatter for batch inference output
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.7](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.8](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.8)
 
 ## Inputs 
 
@@ -24,6 +24,7 @@ Output Formatter for batch inference output
 | fallback_value             | The fallback value that can be used when request payload failed.                                                                                                                                                                                                                                                                    | string     |              | True     |                             |
 | min_endpoint_success_ratio | The minimum value of (successful_requests / total_requests) required for classifying inference as successful. If (successful_requests / total_requests) < min_endpoint_success_ratio, the experiment will be marked as failed. By default it is 0. (0 means all requests are allowed to fail while 1 means no request should fail.) | number     | 0            | False    |                             |
 | is_performance_test        | If true, the performance test will be run.                                                                                                                                                                                                                                                                                          | boolean    | False        | False    |                             |
+| use_tiktoken               | If true, `cl100k_base` encoder is used from tiktoken to calculate token count; overrides any other token count calculation.                                                                                                                                                                                                         | boolean    | False        | True     |                             |
 
 ## Outputs 
 
@@ -38,4 +39,4 @@ Output Formatter for batch inference output
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/20
+azureml://registries/azureml/environments/model-evaluation/versions/22

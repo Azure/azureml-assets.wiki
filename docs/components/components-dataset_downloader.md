@@ -6,9 +6,9 @@
 
 Downloads the dataset onto blob store.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.3](https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.4](https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.4)
 
 ## Inputs 
 
@@ -27,4 +27,4 @@ Downloads the dataset onto blob store.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/20
+azureml://registries/azureml/environments/model-evaluation/versions/22

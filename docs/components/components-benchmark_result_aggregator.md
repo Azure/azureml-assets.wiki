@@ -6,9 +6,9 @@
 
 Aggregate quality metrics, performance metrics and all of the metadata from the pipeline. Also add them to the root run.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/benchmark_result_aggregator/version/0.0.5](https://ml.azure.com/registries/azureml/components/benchmark_result_aggregator/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/benchmark_result_aggregator/version/0.0.6](https://ml.azure.com/registries/azureml/components/benchmark_result_aggregator/version/0.0.6)
 
 ## Inputs 
 
@@ -25,4 +25,4 @@ Aggregate quality metrics, performance metrics and all of the metadata from the 
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/20
+azureml://registries/azureml/environments/model-evaluation/versions/22
