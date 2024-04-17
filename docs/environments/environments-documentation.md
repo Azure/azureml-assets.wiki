@@ -148,6 +148,11 @@
 
   > An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
+- [minimal-app-quickstart](environments-minimal-app-quickstart)
+
+
+  > AzureML minimal app quickstart environment.
+
 - [minimal-py39-inference](environments-minimal-py39-inference)
 
 

@@ -6,13 +6,13 @@
 
 Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-**Version**: 0.0.12
+**Version**: 0.0.13
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.12](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/register_model/version/0.0.13](https://ml.azure.com/registries/azureml/components/register_model/version/0.0.13)
 
 ## Inputs 
 
@@ -26,7 +26,6 @@ Register a model to a workspace or a registry. The component works on compute wi
 | model_path              | Path to the model directory                                                                                                                                         | uri_folder |              | False    |                                  |
 | model_download_metadata | A JSON file which contains information related to model download.                                                                                                   | uri_file   |              | True     |                                  |
 | model_metadata          | JSON/YAML file that contains model metadata confirming to Model V2 [contract](https://azuremlschemas.azureedge.net/latest/model.schema.json)                        | uri_file   |              | True     |                                  |
-| model_import_job_path   | JSON file that contains the job path of model to have lineage.                                                                                                      | uri_file   |              | True     |                                  |
 
 ## Outputs 
 

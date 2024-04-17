@@ -89,6 +89,11 @@
 
   > Pipeline component for proxy fine-tuning with AOAI
 
+- [aoai_finetuning](components-aoai_finetuning)
+
+
+  > Upload data to Azure OpenAI resource, finetune model and delete data
+
 - [automl_classification](components-automl_classification)
 
 
