@@ -4,22 +4,22 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 22
+**Version**: 23
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/22](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/23](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/23)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:22
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:23
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/minimal-ubuntu22.04-py39-cpu-inference:20240415.v2
+FROM mcr.microsoft.com/azureml/minimal-ubuntu22.04-py39-cpu-inference:20240417.v1
 WORKDIR /
 
 USER root
