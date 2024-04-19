@@ -19,7 +19,7 @@ AzureML Responsible AI Vision environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240415.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240418.v1
 # Install OpenCV native dependencies
 RUN apt-get update
 RUN apt-get install -y python3-opencv
@@ -55,7 +55,7 @@ RUN pip install 'azureml-dataset-runtime==1.55.0' \
 # TODO: remove rai-core-flask pin with next raiwidgets release
 RUN pip install 'shap==0.41.0' \
                 'interpret-community==0.30.0' \
-                'Pillow>=10.2.0' \
+                'Pillow>=10.3.0' \
                 'Werkzeug==2.2.3' \
                 'setuptools>=65.5.1' \
                 'numpy==1.22.0' \

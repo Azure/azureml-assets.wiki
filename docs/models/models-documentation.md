@@ -437,6 +437,28 @@ Mistral-7B-v0.1 outperforms Llama 2 13B on all benchmarks tested.
 
 For full details of this model please read [paper](https://arxiv.org/abs/2310.06825) and [releas...
 
+- [mistralai-Mixtral-8x22B-Instruct-v0-1](models-mistralai-Mixtral-8x22B-Instruct-v0-1)
+
+
+  > The Mixtral-8x22B-Instruct-v0.1 Large Language Model (LLM) is an instruct fine-tuned version of the [Mixtral-8x22B-v0.1](https://huggingface.co/mistralai/Mixtral-8x22B-v0.1).
+
+
+# Inference samples
+
+Inference type|Python sample (Notebook)|CLI with YAML
+|--|--|--|
+Real time|<a href="https://aka.ms/...
+
+- [mistralai-Mixtral-8x22B-v0-1](models-mistralai-Mixtral-8x22B-v0-1)
+
+
+  > The Mixtral-8x22B Large Language Model (LLM) is a pretrained generative Sparse Mixture of Experts.
+
+Mixtral-8x22B-v0.1 is a pretrained base model and therefore does not have any moderation mechanisms.
+
+# Evaluation Results 
+[Open LLM Leaderboard Evaluation Results](https://huggingface.co/spaces/H...
+
 - [mistralai-Mixtral-8x7B-Instruct-v01](models-mistralai-Mixtral-8x7B-Instruct-v01)
 
 

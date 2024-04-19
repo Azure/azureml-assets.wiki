@@ -6,9 +6,9 @@
 
 Upload data to Azure OpenAI resource, finetune model and delete data
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.1](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.2](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.2)
 
 ## Inputs 
 
@@ -34,4 +34,4 @@ Upload data to Azure OpenAI resource, finetune model and delete data
 
 ### Environment
 
-azureml://registries/azureml-staging/environments/aoai-data-upload-finetune/versions/1
+azureml://registries/azureml-staging/environments/aoai-data-upload-finetune/versions/2
