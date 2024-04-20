@@ -4,6 +4,21 @@
 
 ***
 
+- [chat_completion_datapreprocess](components-chat_completion_datapreprocess)
+
+
+  > Component to preprocess data for chat completion task. See [docs](https://aka.ms/azureml/components/chat_completion_datapreprocess) to learn more.
+
+- [chat_completion_model_import](components-chat_completion_model_import)
+
+
+  > Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/chat_completion_model_import) to learn more.
+
+- [chat_completion_pipeline](components-chat_completion_pipeline)
+
+
+  > Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
+
 - [finetune_common_validation](components-finetune_common_validation)
 
 
