@@ -4,6 +4,8 @@
 
 - [AutoML](models-AutoML-documentation)
 
+- [Chat Completion](models-Chat-Completion-documentation)
+
 - [Conversational](models-Conversational-documentation)
 
 - [Foundation Models](models-Foundation-Models-documentation)
@@ -13,6 +15,8 @@
 - [Models](models-Models-documentation)
 
 - [OpenMMLab](models-OpenMMLab-documentation)
+
+- [Phi](models-Phi-documentation)
 
 - [prompt flow](models-prompt-flow-documentation)
 
@@ -560,6 +564,20 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
   > Whisper is a model that can recognize and translate speech using deep learning. It was trained on a large amount of data from different sources and languages. Whisper models can handle various tasks and domains without needing to adjust the model.
 
 Whisper large-v3 is similar to the previous larg...
+
+- [Phi-3-mini-128k-instruct](models-Phi-3-mini-128k-instruct)
+
+
+  > ## Model Details
+
+Phi-3 Mini-128K-Instruct is a 3.8B parameters, lightweight, state-of-the-art open model built upon datasets used for Phi-2 - synthetic data and filtered websites - with a focus on very high-quality, reasoning dense data. The model belongs to the Phi-3 model family, and the Mini ...
+
+- [Phi-3-mini-4k-instruct](models-Phi-3-mini-4k-instruct)
+
+
+  > ## Model Details
+
+Phi-3 Mini-4K-Instruct is a 3.8B parameters, lightweight, state-of-the-art open model built upon datasets used for Phi-2 - synthetic data and filtered websites - with a focus on very high-quality, reasoning dense data. The model belongs to the Phi-3 model family, and the Mini ve...
 
 - [playground-ayod-rag](models-playground-ayod-rag)
 

@@ -103,13 +103,13 @@ analysis is needed to assess potential harm or bias in the proposed application.
 ```
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview`  `license : other`  `SharedComputeCapacityEnabled`  `task : text-generation`  `author : microsoft`  `huggingface_model_id : microsoft/Orca-2-13b`  `inference_compute_allow_list : ['Standard_NC24s_v3', 'Standard_NC64as_T4_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-Orca-2-13b/version/2](https://ml.azure.com/registries/azureml/models/microsoft-Orca-2-13b/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-Orca-2-13b/version/3](https://ml.azure.com/registries/azureml/models/microsoft-Orca-2-13b/version/3)
 
 **License**: other
 

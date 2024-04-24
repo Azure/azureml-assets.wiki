@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 33
+**Version**: 34
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/33](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/34](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/34)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:33
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:34
 
 ## Docker build context
 
@@ -70,17 +70,20 @@ RUN pip install git+https://github.com/stanford-futuredata/megablocks.git@5897cd
 # When copied to assets repo, change to install from public pypi
 RUN pip install llm-optimized-inference --no-cache-dir
 
+RUN pip uninstall -y transformers
 RUN pip uninstall -y vllm
+RUN pip uninstall -y deepspeed
 
-COPY ./vllm.patch ./vllm.patch
+RUN pip install git+https://github.com/RezaYazdaniAminabadi/DeepSpeed.git@selective-dequantization
 
-RUN git clone https://github.com/vllm-project/vllm.git && \
+RUN git clone -b yak-staging https://github.com/Snowflake-Labs/vllm.git && \
     cd vllm && \
-    git checkout e95cd879598b834f85e70ebcd23db316ae430540 && \
-    git apply ../vllm.patch && \
-    pip install -r requirements-cuda.txt && \
-    python setup.py bdist_wheel && \
-    pip install dist/*.whl
+    pip install . && \
+    cd ..
+
+RUN git clone -b yak-staging https://github.com/Snowflake-Labs/transformers.git && \
+    cd transformers && \
+    pip install .
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
