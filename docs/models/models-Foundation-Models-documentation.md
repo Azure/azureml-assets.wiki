@@ -512,6 +512,13 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
 
+- [snowflake-arctic](models-snowflake-arctic)
+
+
+  > # Model Overview
+
+Arctic is a dense-MoE Hybrid transformer architecture pre-trained from scratch by the Snowflake AI Research Team. We are releasing model checkpoints for both the base and instruct-tuned versions of Arctic under an Apache-2.0 license. This means you can use them freely in your ow...
+
 - [sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco](models-sparse_rcnn_r101_fpn_300_proposals_crop_mstrain_480-800_3x_coco)
 
 

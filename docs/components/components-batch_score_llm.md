@@ -6,9 +6,9 @@
 
 
 
-**Version**: 1.1.5
+**Version**: 1.1.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_score_llm/version/1.1.5](https://ml.azure.com/registries/azureml/components/batch_score_llm/version/1.1.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_score_llm/version/1.1.6](https://ml.azure.com/registries/azureml/components/batch_score_llm/version/1.1.6)
 
 ## Inputs 
 
