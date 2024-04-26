@@ -4,6 +4,19 @@
 
 ***
 
+- [analyze-conversations](models-analyze-conversations)
+
+
+  > The "Analyze Conversations" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based conversations. Azure AI language hosts pre-trained, task-oriented, and optimized conversation focused ML models, including various summarization aspects, PII entity extraction...
+
+- [analyze-documents](models-analyze-documents)
+
+
+  > The "Analyze Documents" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based documents. Azure AI language hosts pre-trained, task-oriented, and optimized document focused ML models, such as summarization, sentiment analysis, entity extraction, etc. 
+
+
+### ...
+
 - [ask-wikipedia](models-ask-wikipedia)
 
 

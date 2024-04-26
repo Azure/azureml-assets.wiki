@@ -4,7 +4,7 @@
 
 ***
 
-- [snowflake-arctic](models-snowflake-arctic)
+- [snowflake-arctic-instruct](models-snowflake-arctic-instruct)
 
 
   > # Model Overview

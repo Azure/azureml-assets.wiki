@@ -28,6 +28,19 @@
 
 ***
 
+- [analyze-conversations](models-analyze-conversations)
+
+
+  > The "Analyze Conversations" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based conversations. Azure AI language hosts pre-trained, task-oriented, and optimized conversation focused ML models, including various summarization aspects, PII entity extraction...
+
+- [analyze-documents](models-analyze-documents)
+
+
+  > The "Analyze Documents" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based documents. Azure AI language hosts pre-trained, task-oriented, and optimized document focused ML models, such as summarization, sentiment analysis, entity extraction, etc. 
+
+
+### ...
+
 - [ask-wikipedia](models-ask-wikipedia)
 
 
@@ -710,7 +723,7 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
 
-- [snowflake-arctic](models-snowflake-arctic)
+- [snowflake-arctic-instruct](models-snowflake-arctic-instruct)
 
 
   > # Model Overview

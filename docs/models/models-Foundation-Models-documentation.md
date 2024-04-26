@@ -512,7 +512,7 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
 
-- [snowflake-arctic](models-snowflake-arctic)
+- [snowflake-arctic-instruct](models-snowflake-arctic-instruct)
 
 
   > # Model Overview

@@ -1,4 +1,4 @@
-# snowflake-arctic
+# snowflake-arctic-instruct
 
 ## Overview 
 
@@ -11,6 +11,19 @@ Arctic is a dense-MoE Hybrid transformer architecture pre-trained from scratch b
 - **Model Architecture:** Arctic combines a 10B dense transformer model with a residual 128x3.66B MoE MLP resulting in 480B total and 17B active parameters chosen using a top-2 gating. For more details about Arctic's model Architecture, training process, data, etc. [see our series of cookbooks](https://www.snowflake.com/en/data-cloud/arctic/cookbook/).
 - **License:** Apache-2.0.
 - **Model developers:** Snowflake AI Research Team.
+
+## Training Data
+Snowflake Arctic was pretrained on 3.5 trillion tokens of data from publicly available sources. The fine-tuning data includes publicly available instruction datasets.
+
+## Evaluation Results
+
+| Metric                                   | Value  |
+|------------------------------------------|--------|
+| MMLU                                     | 67.3   |
+| GSM8k                                    | 74.2   |
+| Spider                                   | 78.9   |
+| IFEval                                   | 52.4   |
+| Coding - HumanEval+ & MBPP+ -            | 64.3   |
 
 # Inference samples
 Inference type|Python sample (Notebook)|CLI with YAML
@@ -53,13 +66,14 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 }
 ```
 
+
 **Version**: 1
 
 ### Tags 
 
 `Preview`  `huggingface_model_id : Snowflake/snowflake-arctic-instruct`  `license : apache2.0`  `disable-batch : true`  `task : chat-completion`  `SharedComputeCapacityEnabled`  `author : snowflake`  `inference_compute_allow_list : ['Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic/version/1](https://ml.azure.com/registries/azureml/models/snowflake-arctic/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/1](https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/1)
 
 **License**: apache2.0
 

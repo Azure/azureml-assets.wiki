@@ -18,7 +18,7 @@ Phi-3 Mini-128K-Instruct is a 3.8B parameters, lightweight, state-of-the-art ope
 
 Phi-3 Mini-4K-Instruct is a 3.8B parameters, lightweight, state-of-the-art open model built upon datasets used for Phi-2 - synthetic data and filtered websites - with a focus on very high-quality, reasoning dense data. The model belongs to the Phi-3 model family, and the Mini ve...
 
-- [snowflake-arctic](models-snowflake-arctic)
+- [snowflake-arctic-instruct](models-snowflake-arctic-instruct)
 
 
   > # Model Overview
