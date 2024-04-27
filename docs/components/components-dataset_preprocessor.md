@@ -27,4 +27,4 @@ Dataset Preprocessor
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/22
+azureml://registries/azureml/environments/model-evaluation/versions/24

@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
-**Version**: 0.0.44
+**Version**: 0.0.45
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.44](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.44)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.45](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.45)
 
 ## Inputs 
 
