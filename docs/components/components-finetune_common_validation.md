@@ -79,4 +79,4 @@ Task Speciffic params validation
 
 ### Environment
 
-azureml://registries/azureml/environments/acpt-pytorch-2.0-cuda11.7/versions/36
+azureml://registries/azureml/environments/acpt-pytorch-1.13-cuda11.7/versions/36
