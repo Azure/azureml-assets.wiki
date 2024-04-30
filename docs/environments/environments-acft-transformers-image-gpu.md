@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/27](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/28](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:27
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:28
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by HuggingFace Transformers Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202404.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202404.3
 
 USER root
 RUN apt-get -y update

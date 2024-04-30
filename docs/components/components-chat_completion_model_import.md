@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/50
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/51

@@ -30,4 +30,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-gpu/versions/5
+azureml://registries/azureml/environments/automl-gpu/labels/latest
