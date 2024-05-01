@@ -6,9 +6,9 @@
 
 Inference Postprocessor
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.5](https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.6](https://ml.azure.com/registries/azureml/components/inference_postprocessor/version/0.0.6)
 
 ## Inputs 
 
@@ -37,4 +37,4 @@ Inference Postprocessor
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/24
+azureml://registries/azureml/environments/model-evaluation/versions/25

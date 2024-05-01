@@ -46,6 +46,7 @@ path: "azureml:samples-test:1" data ingest setting
 | tools                    | The name of the tools for dbcopilot. Supported tools: "tsql", "python". Format: ["tsql", "python"] | string  |         | True     |      |
 | knowledge_pieces         | The list of knowledge pieces to be used for grounding.                                             | string  |         | True     |      |
 | include_views            | Whether to turn on views.                                                                          | boolean |         | True     |      |
+| instruct_template        | The instruct template for the LLM.                                                                 | string  |         | True     |      |
 
 ## Outputs 
 

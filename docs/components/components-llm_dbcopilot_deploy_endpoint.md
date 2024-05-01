@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.31
+**Version**: 0.0.32
 
 ### Tags 
 
 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.31](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.31)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.32](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.32)
 
 ## Inputs 
 
@@ -38,6 +38,7 @@
 | knowledge_pieces               |             | string     |         | True     |      |
 | sku                            |             | string     |         | True     |      |
 | include_views                  |             | boolean    |         | True     |      |
+| instruct_template              |             | string     |         | True     |      |
 
 ## Outputs 
 
