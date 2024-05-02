@@ -42,3 +42,10 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
   > ## **Microsoft Phi-2**
 
 The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was trained using the same data sources as phi-1, augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value). When assesse...
+
+- [snowflake-arctic-base](models-snowflake-arctic-base)
+
+
+  > # Model Overview
+
+Arctic is a dense-MoE Hybrid transformer architecture pre-trained from scratch by the Snowflake AI Research Team. We are releasing model checkpoints for both the base and instruct-tuned versions of Arctic under an Apache-2.0 license. This means you can use them freely in your ow...

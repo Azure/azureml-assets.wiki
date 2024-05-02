@@ -35,12 +35,12 @@ If adding to previously generated Embeddings
 
 Embeddings settings
 
-| Name                  | Description                                                                                                                                                              | Type     | Default                                                      | Optional | Enum |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------------------------------------------------------------ | -------- | ---- |
-| embeddings_model      | The model to use to embed data. E.g. 'hugging_face://model/sentence-transformers/all-mpnet-base-v2' or 'azure_open_ai://deployment/{deployment_name}/model/{model_name}' | string   | hugging_face://model/sentence-transformers/all-mpnet-base-v2 |          |      |
-| batch_size            | Batch size to use when embedding data                                                                                                                                    | integer  | 100                                                          |          |      |
-| num_workers           | Number of workers to use when embedding data. -1 means use half all available CPUs                                                                                       | integer  | -1                                                           |          |      |
-| deployment_validation | Uri file containing information on if the Azure OpenAI deployments, if used, have been validated                                                                         | uri_file |                                                              | True     |      |
+| Name                  | Description                                                                                                                                                              | Type     | Default | Optional | Enum |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ---- |
+| embeddings_model      | The model to use to embed data. E.g. 'hugging_face://model/sentence-transformers/all-mpnet-base-v2' or 'azure_open_ai://deployment/{deployment_name}/model/{model_name}' | string   |         | True     |      |
+| batch_size            | Batch size to use when embedding data                                                                                                                                    | integer  | 100     |          |      |
+| num_workers           | Number of workers to use when embedding data. -1 means use half all available CPUs                                                                                       | integer  | -1      |          |      |
+| deployment_validation | Uri file containing information on if the Azure OpenAI deployments, if used, have been validated                                                                         | uri_file |         | True     |      |
 
 ## Outputs 
 

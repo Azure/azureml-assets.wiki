@@ -129,6 +129,11 @@ Real time|<a href="https://microsoft.github.io...
 
   > The "QnA with Your Own Data Using Faiss Index" is a Q&A model with GPT3.5 using information from vector search to make the answer more grounded. It involves embedding user's question with LLM, and then using Faiss Index Lookup to find relevant documents based on vectors. By utilizing vector searc...
 
+- [rai-qna-quality-safety-eval](models-rai-qna-quality-safety-eval)
+
+
+  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
+
 - [template-chat-flow](models-template-chat-flow)
 
 

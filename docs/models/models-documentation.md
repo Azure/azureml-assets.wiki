@@ -661,6 +661,11 @@ Real time|<a href="https://microsoft.github.io...
 
   > The "QnA with Your Own Data Using Faiss Index" is a Q&A model with GPT3.5 using information from vector search to make the answer more grounded. It involves embedding user's question with LLM, and then using Faiss Index Lookup to find relevant documents based on vectors. By utilizing vector searc...
 
+- [rai-qna-quality-safety-eval](models-rai-qna-quality-safety-eval)
+
+
+  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
+
 - [roberta-base](models-roberta-base)
 
 
@@ -722,6 +727,13 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
+
+- [snowflake-arctic-base](models-snowflake-arctic-base)
+
+
+  > # Model Overview
+
+Arctic is a dense-MoE Hybrid transformer architecture pre-trained from scratch by the Snowflake AI Research Team. We are releasing model checkpoints for both the base and instruct-tuned versions of Arctic under an Apache-2.0 license. This means you can use them freely in your ow...
 
 - [snowflake-arctic-instruct](models-snowflake-arctic-instruct)
 
