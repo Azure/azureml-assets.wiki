@@ -13,6 +13,8 @@ tasks include
 - Applications in educational or creative tools.
 - Research on generative models.
 
+Stable Diffusion DreamBooth Finetuning is now avalable for this model on AzureML. DreamBooth is a method for personalizing text-to-image models. It fine-tunes these models using 5-10 images of a specific subject, allowing them to generate personalized images based on textual prompts.
+
 # Training Details
 
 ## Training Data
@@ -99,6 +101,12 @@ Using the model to generate content that is cruel to individuals is a misuse of 
 
 The CreativeML OpenRAIL M license is an [Open RAIL M license](https://www.licenses.ai/blog/2022/8/18/naming-convention-of-responsible-ai-licenses), adapted from the work that [BigScience](https://bigscience.huggingface.co/) and [the RAIL Initiative](https://www.licenses.ai/) are jointly carrying in the area of responsible AI licensing. See also [the article about the BLOOM Open RAIL license](https://bigscience.huggingface.co/blog/the-bigscience-rail-license) on which our license is based.
 
+# DreamBooth Finetuning Samples
+
+Task|Use case|Dataset|Python sample (Notebook)|CLI with YAML
+|---|--|--|--|--|
+Text-to-image|Text-to-image|[dog-example](https://huggingface.co/datasets/diffusers/dog-example)|<a href="https://aka.ms/azureml-ft-sdk-dreambooth-text-to-image" target="_blank">diffusers-dreambooth-dog-text-to-image.ipynb</a>|<a href="https://aka.ms/azureml-ft-cli-dreambooth-text-to-image" target="_blank">diffusers-dreambooth-dog-text-to-image.sh</a>
+
 # Inference Samples
 
 > Note: The inferencing script of this model is optimized for high-throughput, low latency using <a href="https://github.com/microsoft/DeepSpeed-MII" target="_blank">Deepspedd-mii</a> library. Please use `version 4` of this model for inferencing using default (FP32) diffusion pipeline implementation.
@@ -167,13 +175,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_runwayml_stable_diffusion_v1_5.jpg" alt="runwayml_stable_diffusion_v1_5 visualization">
 
 
-**Version**: 9
+**Version**: 11
 
 ### Tags 
 
-`Preview`  `SharedComputeCapacityEnabled`  `license : creativeml-openrail-m`  `task : text-to-image`  `huggingface_model_id : runwayml/stable-diffusion-v1-5`  `author : Runway`  `training_dataset : LAION-2B (en)`  `inference_supported_envs : ['ds-mii']`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
+`Preview`  `SharedComputeCapacityEnabled`  `license : creativeml-openrail-m`  `task : text-to-image`  `huggingface_model_id : runwayml/stable-diffusion-v1-5`  `author : Runway`  `training_dataset : LAION-2B (en)`  `inference_supported_envs : ['ds-mii']`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/9](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/11](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/11)
 
 **License**: creativeml-openrail-m
 
@@ -182,6 +190,12 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 **SharedComputeCapacityEnabled**: True
 
 **SHA**: 1d0c4ebf6ff58a5caecab40fa1406526bca4b5b9
+
+**finetuning-tasks**: text-to-image
+
+**finetune-min-sku-spec**: 6|1|112|336
+
+**finetune-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
 **inference-min-sku-spec**: 6|1|112|336
 

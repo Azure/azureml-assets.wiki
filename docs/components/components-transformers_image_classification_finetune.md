@@ -6,9 +6,9 @@
 
 Component to finetune HuggingFace transformers models for image classification.
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.13](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.14](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.14)
 
 ## Inputs 
 
@@ -172,4 +172,4 @@ save mlflow model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/27
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/29

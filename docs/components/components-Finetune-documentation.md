@@ -19,6 +19,21 @@
 
   > Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
+- [diffusers_text_to_image_dreambooth_pipeline](components-diffusers_text_to_image_dreambooth_pipeline)
+
+
+  > Pipeline component for text to image dreambooth training using diffusers library and transformers models.
+
+- [diffusers_text_to_image_finetune](components-diffusers_text_to_image_finetune)
+
+
+  > Component to finetune stable diffusion models using diffusers for text to image.
+
+- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
+
+
+  > Import PyTorch / MLflow model
+
 - [finetune_common_validation](components-finetune_common_validation)
 
 

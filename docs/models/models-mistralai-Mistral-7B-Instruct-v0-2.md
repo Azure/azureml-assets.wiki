@@ -69,13 +69,13 @@ Real time|<a href="https://aka.ms/azureml-infer-online-sdk-text-generation-dolly
 ```
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Featured`  `Preview`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : chat-completion`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/1](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/2](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/2)
 
 **License**: apache-2.0
 

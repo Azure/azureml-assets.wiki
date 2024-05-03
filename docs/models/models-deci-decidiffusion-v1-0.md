@@ -87,13 +87,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 <img src='https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_deci_decidiffusion_v1_0.png' alt='deci_decidiffusion_v1_0 visualization'>
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `Preview`  `SharedComputeCapacityEnabled`  `license : creativeml-openrail++-m`  `task : text-to-image`  `author : deci-ai`  `huggingface_model_id : Deci/DeciDiffusion-v1-0`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC16as_T4_v3', 'Standard_NC4as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC96ads_A100_v4', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/deci-decidiffusion-v1-0/version/5](https://ml.azure.com/registries/azureml/models/deci-decidiffusion-v1-0/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/deci-decidiffusion-v1-0/version/6](https://ml.azure.com/registries/azureml/models/deci-decidiffusion-v1-0/version/6)
 
 **License**: creativeml-openrail++-m
 

@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/25](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/26](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:25
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:26
 
 ## Docker build context
 
@@ -39,6 +39,7 @@ RUN mim install mmdet==2.28.2
 
 # vulnerability fixes - this will be removed once we update to MMTracking's latest version
 RUN pip install scipy==1.10.1
+RUN pip install gunicorn==22.0.0
 
 # It is recommended to upgrade to numpy version 1.23.5 to address the numpy.core.multiarray issue
 RUN pip install numpy==1.23.5

@@ -394,6 +394,21 @@
 
   > Deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
+- [diffusers_text_to_image_dreambooth_pipeline](components-diffusers_text_to_image_dreambooth_pipeline)
+
+
+  > Pipeline component for text to image dreambooth training using diffusers library and transformers models.
+
+- [diffusers_text_to_image_finetune](components-diffusers_text_to_image_finetune)
+
+
+  > Component to finetune stable diffusion models using diffusers for text to image.
+
+- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
+
+
+  > Import PyTorch / MLflow model
+
 - [download_model](components-download_model)
 
 

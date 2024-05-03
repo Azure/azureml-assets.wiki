@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_model_import/version/0.0.6](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_model_import/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_model_import/version/0.0.7](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_model_import/version/0.0.7)
 
 ## Inputs 
 
@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/23
+azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/25

@@ -4,15 +4,15 @@
 
 Environment used by framework selector component for automl image workloads
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/29](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/30](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:29
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:30
 
 ## Docker build context
 
@@ -30,6 +30,9 @@ RUN pip install -r requirements.txt --no-cache-dir
 
 # Flag needed to enable control flow which is in PrP.
 ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
+
+# Vulnerability Fix
+RUN pip install gunicorn==22.0.0
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

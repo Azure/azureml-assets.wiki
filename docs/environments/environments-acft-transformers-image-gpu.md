@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/29](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/30](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:29
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:30
 
 ## Docker build context
 
@@ -28,6 +28,9 @@ RUN apt-get -y update
 # Install required packages from pypi
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
+
+# Vulnerability Fix
+RUN pip install gunicorn==22.0.0
 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

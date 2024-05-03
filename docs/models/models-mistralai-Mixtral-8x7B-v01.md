@@ -61,13 +61,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Featured`  `Preview`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x7B-v0.1`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `model_specific_defaults : ordereddict({'max_seq_length': 2048, 'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'})`  `license : apache-2.0`  `task : text-generation`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/11](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/12](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/12)
 
 **License**: apache-2.0
 
