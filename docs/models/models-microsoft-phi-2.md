@@ -140,13 +140,13 @@ The model is licensed under the MIT license.
 ```
 
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview`  `SharedComputeCapacityEnabled`  `license : mit`  `author : microsoft`  `task : text-generation`  `evaluation_compute_allow_list : ['Standard_DS5_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC6s_v3', 'Standard_NC8as_T4_v3', 'Standard_NC12s_v3', 'Standard_NC16as_T4_v3', 'Standard_NC24s_v3', 'Standard_NC64as_T4_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']`  `inference_supported_envs : ['vllm', 'ds_mii']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 2, 'apply_lora': 'true', 'apply_ort': 'false', 'precision': 16, 'max_seq_length': 2048})` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-2/version/17](https://ml.azure.com/registries/azureml/models/microsoft-phi-2/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-2/version/18](https://ml.azure.com/registries/azureml/models/microsoft-phi-2/version/18)
 
 **License**: mit
 

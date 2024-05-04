@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/chat_completion_model_import) to learn more.
 
-**Version**: 0.0.43
+**Version**: 0.0.44
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.43](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.44](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.44)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/51
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/52

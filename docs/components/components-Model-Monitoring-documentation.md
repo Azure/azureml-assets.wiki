@@ -114,6 +114,11 @@
 
   > Generate and output actions to the default datastore.
 
+- [model_monitor_action_detector](components-model_monitor_action_detector)
+
+
+  > Generate and output actions
+
 - [model_monitor_azmon_metric_publisher](components-model_monitor_azmon_metric_publisher)
 
 
