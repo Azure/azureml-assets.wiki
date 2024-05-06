@@ -6,9 +6,9 @@
 
 Pipeline component for text to image dreambooth training using diffusers library and transformers models.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.1](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.2](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.2)
 
 ## Inputs 
 
@@ -90,14 +90,14 @@ Noise Scheduler
 
 Prior preservation loss
 
-| Name                       | Description                                                                                                                                                                        | Type    | Default | Optional | Enum                            |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ------------------------------- |
-| with_prior_preservation    | Flag to add prior preservation loss.                                                                                                                                               | boolean | True    |          |                                 |
-| class_prompt               | The prompt to specify images in the same class as provided instance images.                                                                                                        | string  |         | True     |                                 |
-| num_class_images           | Minimal class images for prior preservation loss. If there are not enough images already present in class_data_dir, additional images will be sampled with class_prompt.           | integer | 100     | True     |                                 |
-| prior_generation_precision | Choose prior generation precision between fp32, fp16 and bf16 (bfloat16). Bf16 requires PyTorch >= 1.10.and an Nvidia Ampere GPU. Default to fp16 if a GPU is available else fp32. | string  |         | True     | ['no', 'fp32', 'fp16', 'bfp16'] |
-| prior_loss_weight          | The weight of prior preservation loss.                                                                                                                                             | number  | 1.0     | True     |                                 |
-| sample_batch_size          | Batch size (per device) for sampling class images when training with_prior_preservation set to True.                                                                               | integer | 4       | True     |                                 |
+| Name                       | Description                                                                                                                                                                        | Type    | Default | Optional | Enum                           |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ------------------------------ |
+| with_prior_preservation    | Flag to add prior preservation loss.                                                                                                                                               | boolean | True    |          |                                |
+| class_prompt               | The prompt to specify images in the same class as provided instance images.                                                                                                        | string  |         | True     |                                |
+| num_class_images           | Minimal class images for prior preservation loss. If there are not enough images already present in class_data_dir, additional images will be sampled with class_prompt.           | integer | 100     | True     |                                |
+| prior_generation_precision | Choose prior generation precision between fp32, fp16 and bf16 (bfloat16). Bf16 requires PyTorch >= 1.10.and an Nvidia Ampere GPU. Default to fp16 if a GPU is available else fp32. | string  |         | True     | ['no', 'fp32', 'fp16', 'bf16'] |
+| prior_loss_weight          | The weight of prior preservation loss.                                                                                                                                             | number  | 1.0     | True     |                                |
+| sample_batch_size          | Batch size (per device) for sampling class images when training with_prior_preservation set to True.                                                                               | integer | 4       | True     |                                |
 
 Validation parameters
 
