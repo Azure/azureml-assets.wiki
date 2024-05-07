@@ -6,9 +6,9 @@
 
 Prepare the jsonl file and endpoint for batch inference component.
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_inference_preparer/version/0.0.9](https://ml.azure.com/registries/azureml/components/batch_inference_preparer/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_inference_preparer/version/0.0.10](https://ml.azure.com/registries/azureml/components/batch_inference_preparer/version/0.0.10)
 
 ## Inputs 
 

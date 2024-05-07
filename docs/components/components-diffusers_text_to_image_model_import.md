@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.2
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.2](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.4](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.4)
 
 ## Inputs 
 

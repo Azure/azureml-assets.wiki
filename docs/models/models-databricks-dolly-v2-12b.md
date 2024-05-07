@@ -82,7 +82,7 @@ Real time|[text-generation-online-endpoint.ipynb](https://aka.ms/text-generation
 
 ### Tags 
 
-`Featured`  `author : Databricks`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `huggingface_model_id : databricks/dolly-v2-12b`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
+`Featured`  `author : Databricks`  `license : apache-2.0`  `SharedComputeCapacityEnabled`  `task : text-generation`  `hiddenlayerscanned`  `huggingface_model_id : databricks/dolly-v2-12b`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/16](https://ml.azure.com/registries/azureml/models/databricks-dolly-v2-12b/version/16)
 
