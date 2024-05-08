@@ -6,9 +6,9 @@
 
 Component to finetune stable diffusion models using diffusers for text to image.
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_finetune/version/0.0.4](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_finetune/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_finetune/version/0.0.5](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_finetune/version/0.0.5)
 
 ## Inputs 
 
@@ -149,7 +149,7 @@ model checkpointing limit
 
 | Name             | Description                                                                                                                                               | Type    | Default | Optional | Enum |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | -1      | True     |      |
+| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | 5       | True     |      |
 
 Grad Norm
 
@@ -172,4 +172,4 @@ save mlflow model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/29
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/30

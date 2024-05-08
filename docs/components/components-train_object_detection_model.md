@@ -6,9 +6,9 @@
 
 Component to finetune AutoML legacy models for object detection.
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_object_detection_model/version/0.0.9](https://ml.azure.com/registries/azureml/components/train_object_detection_model/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_object_detection_model/version/0.0.10](https://ml.azure.com/registries/azureml/components/train_object_detection_model/version/0.0.10)
 
 ## Inputs 
 
@@ -65,4 +65,4 @@ Component to finetune AutoML legacy models for object detection.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/26
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/27

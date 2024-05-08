@@ -6,9 +6,9 @@
 
 Pipeline component for text to image dreambooth training using diffusers library and transformers models.
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.4](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.5](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_dreambooth_pipeline/version/0.0.5)
 
 ## Inputs 
 
@@ -156,7 +156,7 @@ logging strategy parameters
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ------------------ |
 | logging_strategy | The logging strategy to adopt during training.                                                                                                            | string  | epoch   | True     | ['epoch', 'steps'] |
 | logging_steps    | Number of update steps between two logs if logging_strategy='steps'.                                                                                      | integer | 500     | True     |                    |
-| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | -1      | True     |                    |
+| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | 5       | True     |                    |
 
 save mlflow model
 

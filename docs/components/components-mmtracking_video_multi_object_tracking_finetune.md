@@ -6,9 +6,9 @@
 
 Component to finetune MMTracking models for video multi-object tracking task.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.7](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.8](https://ml.azure.com/registries/azureml/components/mmtracking_video_multi_object_tracking_finetune/version/0.0.8)
 
 ## Inputs 
 
@@ -117,7 +117,7 @@ model checkpointing limit
 
 | Name             | Description                                                                                                                                               | Type    | Default | Optional | Enum |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | -1      | True     |      |
+| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | 5       | True     |      |
 
 Early Stopping Parameters
 
@@ -148,4 +148,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/25
+azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/26

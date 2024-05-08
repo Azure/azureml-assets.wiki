@@ -4,15 +4,15 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/25](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/26](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:25
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:26
 
 ## Docker build context
 
@@ -64,7 +64,7 @@ RUN python -m pip install --upgrade pip && \
 # Fix vunerabilities
 RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \
     conda activate /opt/miniconda/envs/amlenv && \
-    pip install cryptography==42.0.5 langchain==0.1.11 idna==3.7 && \
+    pip install cryptography==42.0.5 langchain==0.1.11 idna==3.7 sqlparse==0.5.0 gunicorn==22.0.0 pydantic==2.7.1 && \
     conda deactivate"
 
 # For GUNICORN_CMD_ARGS, we need to set the timeout to be 0 so that the server will not timeout

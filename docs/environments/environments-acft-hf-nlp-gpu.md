@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 52
+**Version**: 53
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/52](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/52)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/53](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/53)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:52
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:53
 
 ## Docker build context
 
@@ -35,6 +35,6 @@ RUN pip install -r requirements.txt --no-cache-dir
 RUN python -m nltk.downloader punkt
 RUN MAX_JOBS=4 pip install flash-attn==2.5.5 --no-build-isolation
 
-# dummy number to change when needing to force rebuild without changing the definition: 2
+# dummy number to change when needing to force rebuild without changing the definition: 1
 
 ```

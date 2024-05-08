@@ -6,9 +6,9 @@
 
 Component to finetune HuggingFace transformers models for image classification.
 
-**Version**: 0.0.14
+**Version**: 0.0.15
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.14](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.15](https://ml.azure.com/registries/azureml/components/transformers_image_classification_finetune/version/0.0.15)
 
 ## Inputs 
 
@@ -136,7 +136,7 @@ model checkpointing limit
 
 | Name             | Description                                                                                                                                               | Type    | Default | Optional | Enum |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | -1      | True     |      |
+| save_total_limit | If a value is passed, will limit the total amount of checkpoints. Deletes the older checkpoints in output_dir. If the value is -1 saves all checkpoints". | integer | 5       | True     |      |
 
 Early Stopping Parameters
 
@@ -172,4 +172,4 @@ save mlflow model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/29
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/30

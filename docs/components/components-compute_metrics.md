@@ -6,13 +6,13 @@
 
 Calculate model performance metrics, given ground truth and prediction data.
 
-**Version**: 0.0.25
+**Version**: 0.0.26
 
 ### Tags 
 
 `type : evaluation`  `sub_type : compute_metrics` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.25](https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.26](https://ml.azure.com/registries/azureml/components/compute_metrics/version/0.0.26)
 
 ## Inputs 
 
