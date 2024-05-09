@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 55
+**Version**: 56
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/55](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/56](https://ml.azure.com/registries/azureml/environments/responsibleai-vision-ubuntu20.04-py38-cpu/version/56)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:55
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision-ubuntu20.04-py38-cpu:56
 
 ## Docker build context
 
@@ -52,16 +52,14 @@ RUN pip install 'azureml-core==1.56.0' \
 RUN pip install 'azureml-dataset-runtime==1.56.0' \
                 'azureml-automl-dnn-vision==1.56.0'
 
-# TODO: remove rai-core-flask pin with next raiwidgets release
 RUN pip install 'shap==0.41.0' \
-                'interpret-community==0.30.0' \
+                'interpret-community==0.31.0' \
                 'Pillow>=10.3.0' \
-                'Werkzeug==2.2.3' \
+                'Werkzeug==3.0.2' \
                 'setuptools>=65.5.1' \
                 'numpy==1.22.0' \
                 'scipy==1.10.0' \
-                'statsmodels==0.14.0' \
-                'rai-core-flask==0.7.4'
+                'statsmodels==0.14.0'
 
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0
 # so we install pyarrow in extra step to avoid conflict

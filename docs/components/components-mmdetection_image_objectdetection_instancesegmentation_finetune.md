@@ -168,4 +168,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/30
+azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/31

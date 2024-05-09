@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/30
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/31

@@ -44,6 +44,11 @@
 
   > Resource Manager for batch inference.
 
+- [benchmark_embedding_model](components-benchmark_embedding_model)
+
+
+  > Component for benchmarking an embedding model via MTEB.
+
 - [benchmark_result_aggregator](components-benchmark_result_aggregator)
 
 

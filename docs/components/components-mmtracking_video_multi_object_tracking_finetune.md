@@ -148,4 +148,4 @@ resume from the input model
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/26
+azureml://registries/azureml/environments/acft-mmtracking-video-gpu/versions/27
