@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/20](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/21](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:20
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:21
 
 ## Docker build context
 
@@ -34,5 +34,7 @@ RUN pip install datasets==2.15.0
 RUN pip install pyarrow==14.0.1
 RUN pip install cryptography==42.0.5
 RUN pip install gunicorn==22.0.0
+RUN pip install onnxruntime==1.17.3
+RUN pip install onnx==1.16.0 
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

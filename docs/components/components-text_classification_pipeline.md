@@ -6,9 +6,9 @@
 
 Pipeline component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_pipeline) to learn more.
 
-**Version**: 0.0.47
+**Version**: 0.0.48
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_pipeline/version/0.0.47](https://ml.azure.com/registries/azureml/components/text_classification_pipeline/version/0.0.47)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_pipeline/version/0.0.48](https://ml.azure.com/registries/azureml/components/text_classification_pipeline/version/0.0.48)
 
 ## Inputs 
 
