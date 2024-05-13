@@ -235,6 +235,14 @@ See the [associated paper](https://d4mucfpksywv.cloudfront.net/bet...
 
 See the [associated paper](https://d4mucfpksywv.c...
 
+- [Llama-2-7b-chat](models-Llama-2-7b-chat)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
+
 - [mask_rcnn_swin-t-p4-w7_fpn_1x_coco](models-mask_rcnn_swin-t-p4-w7_fpn_1x_coco)
 
 
