@@ -10,6 +10,8 @@
 
 - [Common](environments-Common-documentation)
 
+- [Data Import](environments-Data-Import-documentation)
+
 - [Demand Forecasting](environments-Demand-Forecasting-documentation)
 
 - [Designer](environments-Designer-documentation)
@@ -17,6 +19,8 @@
 - [Inference](environments-Inference-documentation)
 
 - [Labeling](environments-Labeling-documentation)
+
+- [MaaS](environments-MaaS-documentation)
 
 - [Models](environments-Models-documentation)
 
@@ -37,6 +41,11 @@
 ## All environments
 
 ***
+
+- [acft-hf-nlp-data-import](environments-acft-hf-nlp-data-import)
+
+
+  > Environment used by Hugging Face NLP Finetune components
 
 - [acft-hf-nlp-gpu](environments-acft-hf-nlp-gpu)
 

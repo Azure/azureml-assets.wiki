@@ -9,6 +9,11 @@
 
   > Component to preprocess data for chat completion task. See [docs](https://aka.ms/azureml/components/chat_completion_datapreprocess) to learn more.
 
+- [chat_completion_model_converter](components-chat_completion_model_converter)
+
+
+  > Component to convert the chat completion finetune job output from pytorch to mlflow model
+
 - [chat_completion_model_import](components-chat_completion_model_import)
 
 

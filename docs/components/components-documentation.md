@@ -309,6 +309,11 @@
 
   > Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_finetune) to learn more.
 
+- [chat_completion_model_converter](components-chat_completion_model_converter)
+
+
+  > Component to convert the chat completion finetune job output from pytorch to mlflow model
+
 - [chat_completion_model_import](components-chat_completion_model_import)
 
 
