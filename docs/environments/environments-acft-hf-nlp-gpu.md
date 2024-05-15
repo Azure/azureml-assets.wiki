@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 55
+**Version**: 57
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/55](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/57](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/57)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:55
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:57
 
 ## Docker build context
 
@@ -28,7 +28,8 @@ RUN apt-get update && apt-get -y upgrade
 RUN pip install --upgrade pip
 
 COPY requirements.txt .
-# The below file is required for baking the code into the environment
+# The below 2 files are required for baking the code into the environment
+COPY data_import_run.py /azureml/data_import/run.py
 COPY finetune_run.py /azureml/finetune/run.py
 
 RUN pip install -r requirements.txt --no-cache-dir

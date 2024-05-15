@@ -34,6 +34,10 @@ Batch | N/A | N/A
 
 **Version**: 5
 
+### Tags 
+
+`hiddenlayerscanned` 
+
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/template-chat-flow/version/5](https://ml.azure.com/registries/azureml/models/template-chat-flow/version/5)
 
 #### Properties

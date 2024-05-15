@@ -47,6 +47,10 @@ Batch | N/A | N/A
 
 **Version**: 9
 
+### Tags 
+
+`hiddenlayerscanned` 
+
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qna-quality-safety-eval/version/9](https://ml.azure.com/registries/azureml/models/qna-quality-safety-eval/version/9)
 
 #### Properties

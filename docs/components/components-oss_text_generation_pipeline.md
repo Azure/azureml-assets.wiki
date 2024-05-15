@@ -6,9 +6,9 @@
 
 FTaaS Pipeline component for text generation
 
-**Version**: 0.0.11
+**Version**: 0.0.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.11](https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.13](https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.13)
 
 ## Inputs 
 
@@ -60,6 +60,12 @@ Compute parameters
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | --------------- | -------- | ---- |
 | compute_data_import | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | virtual cluster | True     |      |
 | compute_finetune    | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used     | string | virtual cluster | True     |      |
+
+Model parameters
+
+| Name           | Description       | Type   | Default | Optional | Enum |
+| -------------- | ----------------- | ------ | ------- | -------- | ---- |
+| model_asset_id | Asset id of model | string |         | False    |      |
 
 Model registration
 

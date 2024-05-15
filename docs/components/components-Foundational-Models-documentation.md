@@ -114,6 +114,16 @@
 
   > Pipeline component for multimodal classification models.
 
+- [oss_chat_completion_finetune](components-oss_chat_completion_finetune)
+
+
+  > FTaaS component to finetune model for Chat Completion task
+
+- [oss_chat_completion_pipeline](components-oss_chat_completion_pipeline)
+
+
+  > FTaaS Pipeline component for chat completion
+
 - [oss_text_generation_finetune](components-oss_text_generation_finetune)
 
 

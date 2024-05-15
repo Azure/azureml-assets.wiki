@@ -85,6 +85,10 @@ Batch | N/A | N/A
 
 **Version**: 12
 
+### Tags 
+
+`hiddenlayerscanned` 
+
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/12](https://ml.azure.com/registries/azureml/models/chat-quality-safety-eval/version/12)
 
 #### Properties

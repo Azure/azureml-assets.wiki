@@ -995,6 +995,16 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
+- [oss_chat_completion_finetune](components-oss_chat_completion_finetune)
+
+
+  > FTaaS component to finetune model for Chat Completion task
+
+- [oss_chat_completion_pipeline](components-oss_chat_completion_pipeline)
+
+
+  > FTaaS Pipeline component for chat completion
+
 - [oss_text_generation_data_import](components-oss_text_generation_data_import)
 
 

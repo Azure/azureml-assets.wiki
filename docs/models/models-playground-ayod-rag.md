@@ -63,6 +63,10 @@ Batch | N/A | N/A
 
 **Version**: 4
 
+### Tags 
+
+`hiddenlayerscanned` 
+
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/playground-ayod-rag/version/4](https://ml.azure.com/registries/azureml/models/playground-ayod-rag/version/4)
 
 #### Properties
