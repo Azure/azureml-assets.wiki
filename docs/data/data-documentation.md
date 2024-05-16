@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [pipeline](data-pipeline-documentation)
+
 - [prompt flow](data-prompt-flow-documentation)
 
 ## All data
@@ -12,6 +14,11 @@
 
 
   > Data asset to evaluate Ask Wikipedia sample.
+
+- [automobile_price_raw](data-automobile_price_raw)
+
+
+  > Data for Designer Sample "Regression - Automobile Price Prediction (Basic)"
 
 - [chat-with-wikipedia](data-chat-with-wikipedia)
 

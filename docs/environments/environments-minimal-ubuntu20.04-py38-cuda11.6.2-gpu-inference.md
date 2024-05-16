@@ -19,7 +19,7 @@ AzureML minimal/Ubuntu 20.04/Python 3.8 gpu environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-gpu-2004:20240510.v6
+FROM mcr.microsoft.com/azureml/inference-base-gpu-2004:20240515.v1
 
 WORKDIR /
 

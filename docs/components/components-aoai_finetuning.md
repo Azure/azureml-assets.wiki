@@ -6,9 +6,9 @@
 
 Upload data to Azure OpenAI resource, finetune model and delete data
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.6](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.7](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.7)
 
 ## Inputs 
 
@@ -19,8 +19,8 @@ Upload data to Azure OpenAI resource, finetune model and delete data
 | endpoint_subscription    | Subscription for the AOAI resource.                                                                                           | string   |                   | True     |                        |
 | training_file_path       | jsonl source file/folder for training dataset.                                                                                | uri_file |                   | True     |                        |
 | validation_file_path     | source file/folder for validation dataset.                                                                                    | uri_file |                   | True     |                        |
-| training_file_uri_key    | key for the stored training file uri in users workspace keyvault.                                                             | string   |                   | True     |                        |
-| validation_file_uri_key  | key for the stored validation file uri in users workspace keyvault.                                                           | string   |                   | True     |                        |
+| training_import_path     | json file containing training data uri or key for stored uri in keyvault.                                                     | uri_file |                   | True     |                        |
+| validation_import_path   | json file containing validation data uri or key for stored uri in keyvault.                                                   | uri_file |                   | True     |                        |
 | model                    | GPT model engine                                                                                                              | string   | gpt-35-turbo-0613 | False    |                        |
 | task_type                | Dataset type - chat or completion                                                                                             | string   |                   | False    | ['chat', 'completion'] |
 | n_epochs                 | Number of training epochs. If not provided, it will be determined dynamically based on the input data.                        | integer  |                   | True     |                        |
