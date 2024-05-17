@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 38
+**Version**: 39
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/38](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/38)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/39](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/39)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:38
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:39
 
 ## Docker build context
 
@@ -85,6 +85,8 @@ RUN git clone https://github.com/vllm-project/vllm.git && \
     pip install -r requirements-cuda.txt && \
     python setup.py bdist_wheel && \
     pip install dist/*.whl
+# Address pillow vulnerability - torchvision above installs 10.2.0
+RUN pip install pillow==10.3.0
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip

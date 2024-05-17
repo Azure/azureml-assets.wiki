@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 9
+**Version**: 10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/9](https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/10](https://ml.azure.com/registries/azureml/models/how-to-use-functions-with-GPT-chat-API/version/10)
 
 #### Properties
 

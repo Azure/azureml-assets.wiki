@@ -4,15 +4,15 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/6](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/7](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:6
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:7
 
 ## Docker build context
 

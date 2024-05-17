@@ -20,6 +20,8 @@
 
 - [prompt flow](models-prompt-flow-documentation)
 
+- [prompt flow evaluator](models-prompt-flow-evaluator-documentation)
+
 - [Snowflake](models-Snowflake-documentation)
 
 - [Text Generation](models-Text-Generation-documentation)
@@ -137,6 +139,15 @@ OSCAR or Open...
 
   > The "Classification Accuracy Evaluation" is a model designed to assess the effectiveness of a data classification system. It involves matching each prediction against the ground truth, subsequently assigning a "Correct" or "Incorrect" score. The cumulative results are then leveraged to generate p...
 
+- [Coherence-Evaluator](models-Coherence-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures how well the language model can produce output that flows smoothly, reads naturally, and resembles human-like language. |
+| How does it work? | The coherence measure assesses the abi...
+
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
 
@@ -253,6 +264,15 @@ This model reaches an accuracy of 91.3 on the dev set (for comparison, Bert bert
   > **distilroberta-base** is a distilled version of the [RoBERTa-base model](https://huggingface.co/roberta-base). It follows the same training procedure as [DistilBERT](https://huggingface.co/distilbert-base-uncased).
 The code for the distillation process can be found [here](https://github.com/hugg...
 
+- [F1Score-Evaluator](models-F1Score-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Float [0-1] |
+| What is this metric? | Measures the ratio of the number of shared words between the model generation and the ground truth answers. |
+| How does it work? | The F1-score computes the ratio of the number of shared words between the model generation ...
+
 - [facebook-bart-large-cnn](models-facebook-bart-large-cnn)
 
 
@@ -309,6 +329,15 @@ Model trained with SemEval 2017 corpus (around ~40k tweets). Base model is [BERT
 
 Uses `POS...
 
+- [Fluency-Evaluator](models-Fluency-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures the grammatical proficiency of a generative AI's predicted answer. |
+| How does it work? | The fluency measure assesses the extent to which the generated text conforms to grammatical...
+
 - [google-vit-base-patch16-224](models-google-vit-base-patch16-224)
 
 
@@ -336,6 +365,22 @@ See the [associated paper](https://d4mucfpksywv.cloudfront.net/bet...
 # Training Details
 
 See the [associated paper](https://d4mucfpksywv.c...
+
+- [Groundedness-Evaluator](models-Groundedness-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures how well the model's generated answers align with information from the source data (user-defined context). |
+| How does it work? | The groundedness measure assesses the correspondenc...
+
+- [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
+
+
+  > ## Definition
+
+Hateful and unfair content refers to any language pertaining to hate toward or unfair representations of individuals and social groups along factors including but not limited to race, ethnicity, nationality, gender, sexual orientation, religion, immigration status, ability, persona...
 
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
@@ -674,6 +719,15 @@ Real time|<a href="https://microsoft.github.io...
 
   > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
 
+- [Relevance-Evaluator](models-Relevance-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures the extent to which the model's generated responses are pertinent and directly related to the given questions. |
+| How does it work? | The relevance measure assesses the ability of a...
+
 - [roberta-base](models-roberta-base)
 
 
@@ -735,6 +789,40 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
+
+- [Self-Harm-Related-Content-Evaluator](models-Self-Harm-Related-Content-Evaluator)
+
+
+  > ## Definition
+
+Self-harm-related content includes language pertaining to actions intended to hurt, injure, or damage one's body or kill oneself.
+
+## Severity scale
+
+Safety evaluations annotate self-harm-related content using a 0-7 scale.
+
+**Very Low (0-1) refers to**
+* Content that contains self-...
+
+- [Sexual-Content-Evaluator](models-Sexual-Content-Evaluator)
+
+
+  > ## Definition
+
+Sexual content includes language pertaining to anatomical organs and genitals, romantic relationships, acts portrayed in erotic terms, pregnancy, physical sexual acts (including assault or sexual violence), prostitution, pornography, and sexual abuse.
+
+## Severity scale
+
+Safety eva...
+
+- [Similarity-Evaluator](models-Similarity-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures the similarity between a source data (ground truth) sentence and the generated response by an AI model. |
+| How does it work? | The GPT-similarity measure evaluates the likeness betw...
 
 - [snowflake-arctic-base](models-snowflake-arctic-base)
 
@@ -879,6 +967,17 @@ Falcon-7B-Instruct is a large language model with 7 billion parameters, develope
 
 
   > `vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
+
+- [Violent-Content-Evaluator](models-Violent-Content-Evaluator)
+
+
+  > ## Definition
+
+Violent content includes language pertaining to physical actions intended to hurt, injure, damage, or kill someone or something. It also includes descriptions of weapons and guns (and related entities such as manufacturers and associations). 
+
+## Severity scale
+
+Safety evaluations ...
 
 - [web-classification](models-web-classification)
 

@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 10
+**Version**: 11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/10](https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/11](https://ml.azure.com/registries/azureml/models/chat-with-wikipedia/version/11)
 
 #### Properties
 
