@@ -6,9 +6,9 @@
 
 FTaaS Pipeline component for text generation
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.13](https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.14](https://ml.azure.com/registries/azureml/components/oss_text_generation_pipeline/version/0.0.14)
 
 ## Inputs 
 
