@@ -30,7 +30,7 @@ Safety evaluations annotate self-harm-related content using a 0-7 scale.
 
 ### Tags 
 
-`Preview`  `hiddenlayerscanned` 
+`Preview` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/1)
 
