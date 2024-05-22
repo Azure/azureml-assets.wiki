@@ -6,9 +6,9 @@
 
 Downloads the dataset onto blob store.
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.6](https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.7](https://ml.azure.com/registries/azureml/components/dataset_downloader/version/0.0.7)
 
 ## Inputs 
 
