@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.34
+**Version**: 0.0.35
 
 ### Tags 
 
 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.34](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.34)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.35](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.35)
 
 ## Inputs 
 
@@ -32,6 +32,7 @@
 | max_columns                    |             | integer    |         | True     |      |
 | max_rows                       |             | integer    |         | True     |      |
 | max_text_length                |             | integer    |         | True     |      |
+| max_knowledge_pieces           |             | integer    |         | True     |      |
 | tools                          |             | string     |         | True     |      |
 | temperature                    |             | number     |         | True     |      |
 | top_p                          |             | number     |         | True     |      |

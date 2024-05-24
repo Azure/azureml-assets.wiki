@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
 
-**Version**: 0.0.85
+**Version**: 0.0.86
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.85](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.85)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.86](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.86)
 
 ## Inputs 
 
@@ -28,6 +28,7 @@ Single job pipeline to chunk data from AzureML sql data store, and create FAISS 
 | max_rows                       |                                                                                                                                   | integer    |                 | True     |      |
 | max_sampling_rows              |                                                                                                                                   | integer    |                 | True     |      |
 | max_text_length                |                                                                                                                                   | integer    |                 | True     |      |
+| max_knowledge_pieces           |                                                                                                                                   | integer    |                 | True     |      |
 | selected_tables                |                                                                                                                                   | string     |                 | True     |      |
 | column_settings                |                                                                                                                                   | string     |                 | True     |      |
 | llm_config                     | The name of the llm config                                                                                                        | string     |                 | True     |      |

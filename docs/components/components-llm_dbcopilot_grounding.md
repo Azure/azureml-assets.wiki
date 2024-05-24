@@ -4,27 +4,28 @@
 
 
 
-**Version**: 0.0.59
+**Version**: 0.0.60
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.59](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.59)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.60](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_grounding/version/0.0.60)
 
 ## Inputs 
 
-| Name              | Description | Type    | Default | Optional | Enum |
-| ----------------- | ----------- | ------- | ------- | -------- | ---- |
-| asset_uri         |             | string  |         | True     |      |
-| max_tables        |             | integer |         | True     |      |
-| max_columns       |             | integer |         | True     |      |
-| max_rows          |             | integer |         | True     |      |
-| max_sampling_rows |             | integer |         | True     |      |
-| max_text_length   |             | integer |         | True     |      |
-| selected_tables   |             | string  |         | True     |      |
-| column_settings   |             | string  |         | True     |      |
-| include_views     |             | boolean |         | True     |      |
+| Name                 | Description | Type    | Default | Optional | Enum |
+| -------------------- | ----------- | ------- | ------- | -------- | ---- |
+| asset_uri            |             | string  |         | True     |      |
+| max_tables           |             | integer |         | True     |      |
+| max_columns          |             | integer |         | True     |      |
+| max_rows             |             | integer |         | True     |      |
+| max_sampling_rows    |             | integer |         | True     |      |
+| max_text_length      |             | integer |         | True     |      |
+| max_knowledge_pieces |             | integer |         | True     |      |
+| selected_tables      |             | string  |         | True     |      |
+| column_settings      |             | string  |         | True     |      |
+| include_views        |             | boolean |         | True     |      |
 
 ## Outputs 
 

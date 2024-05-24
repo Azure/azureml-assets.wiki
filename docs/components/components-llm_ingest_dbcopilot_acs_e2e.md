@@ -6,9 +6,9 @@
 
 Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
 
-**Version**: 0.0.53
+**Version**: 0.0.54
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.53](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.53)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.54](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.54)
 
 ## Inputs 
 
@@ -27,15 +27,16 @@ path: "azureml:samples-test:1" data ingest setting
 
 grounding settings
 
-| Name              | Description                                                                                                            | Type    | Default | Optional | Enum |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| max_tables        |                                                                                                                        | integer |         | True     |      |
-| max_columns       |                                                                                                                        | integer |         | True     |      |
-| max_rows          |                                                                                                                        | integer |         | True     |      |
-| max_sampling_rows |                                                                                                                        | integer |         | True     |      |
-| max_text_length   |                                                                                                                        | integer |         | True     |      |
-| selected_tables   | The list of tables to be ingested. If not specified, all tables will be ingested. Format: ["table1","table2","table3"] | string  |         | True     |      |
-| column_settings   |                                                                                                                        | string  |         | True     |      |
+| Name                 | Description                                                                                                            | Type    | Default | Optional | Enum |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| max_tables           |                                                                                                                        | integer |         | True     |      |
+| max_columns          |                                                                                                                        | integer |         | True     |      |
+| max_rows             |                                                                                                                        | integer |         | True     |      |
+| max_sampling_rows    |                                                                                                                        | integer |         | True     |      |
+| max_text_length      |                                                                                                                        | integer |         | True     |      |
+| max_knowledge_pieces |                                                                                                                        | integer |         | True     |      |
+| selected_tables      | The list of tables to be ingested. If not specified, all tables will be ingested. Format: ["table1","table2","table3"] | string  |         | True     |      |
+| column_settings      |                                                                                                                        | string  |         | True     |      |
 
 copilot settings
 
