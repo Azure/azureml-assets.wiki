@@ -10,6 +10,10 @@
 
 - [Foundation Models](models-Foundation-Models-documentation)
 
+- [llama](models-llama-documentation)
+
+- [meta](models-meta-documentation)
+
 - [MLflow Transformers](models-MLflow-Transformers-documentation)
 
 - [Models](models-Models-documentation)
@@ -391,6 +395,46 @@ Hateful and unfair content refers to any language pertaining to hate toward or u
 
 
   > Summary: camembert-ner is a NER model fine-tuned from camemBERT on the Wikiner-fr dataset and was validated on email/chat data. It shows better performance on entities that do not start with an uppercase. The model has four classes: O, MISC, PER, ORG and LOC. The model can be loaded using Hugging...
+
+- [Llama-2-13b](models-Llama-2-13b)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
+
+- [Llama-2-13b-chat](models-Llama-2-13b-chat)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
+
+- [Llama-2-70b](models-Llama-2-70b)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
+
+- [Llama-2-70b-chat](models-Llama-2-70b-chat)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
+
+- [Llama-2-7b](models-Llama-2-7b)
+
+
+  > # **Model Details**
+Note: Use of this model is governed by the Meta license. Click on View License above.
+
+Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion ...
 
 - [Llama-2-7b-chat](models-Llama-2-7b-chat)
 
