@@ -19,11 +19,11 @@ Environment used by Model Management components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py39-torch1131:biweekly.202405.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py39-torch1131:biweekly.202405.3
 
 WORKDIR /
 
-RUN apt-get update && apt-get upgrade -y && apt-get install python3-idna -y
+RUN apt-get update && apt-get upgrade -y && apt-get install python3-idna git git-lfs -y
 
 # azcopy install starts
 RUN echo "Downloading azcopy to file azcopy.tar ....";\

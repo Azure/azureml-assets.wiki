@@ -4,15 +4,15 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 32
+**Version**: 33
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/32](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/33](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/33)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:32
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:33
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MMDetection Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202405.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch201:biweekly.202405.3
 
 USER root
 RUN apt-get -y update
