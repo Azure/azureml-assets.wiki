@@ -65,3 +65,88 @@ In this paper, we aim to design an efficient real-time object detector that exce
   > Whisper is a model that can recognize and translate speech using deep learning. It was trained on a large amount of data from different sources and languages. Whisper models can handle various tasks and domains without needing to adjust the model.
 
 Whisper large-v3 is similar to the previous larg...
+
+- [projecte-aina-aguila-7b](models-projecte-aina-aguila-7b)
+
+
+  > ## Model Description
+
+# Aguila-7b
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...
+
+- [projecte-aina-FLOR-1-3B](models-projecte-aina-FLOR-1-3B)
+
+
+  > ## Model Description
+
+# FLOR-1.3B
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...
+
+- [projecte-aina-FLOR-1-3B-Instructed](models-projecte-aina-FLOR-1-3B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-1.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
+
+- [projecte-aina-FLOR-1-6B-Instructed](models-projecte-aina-FLOR-1-6B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-6.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
+
+- [projecte-aina-FLOR-6-3B](models-projecte-aina-FLOR-6-3B)
+
+
+  > ## Model Description
+
+# FLOR-6.3B
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...

@@ -731,6 +731,91 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > This flow template is an advanced RAG flow modeled on the implementation of Azure AI Playground - on Your Data. The flow consists of tools that rewrites user query input into one or more queries based on chat history context using LLM, retrieves data for rewritten queries from the data index and ...
 
+- [projecte-aina-aguila-7b](models-projecte-aina-aguila-7b)
+
+
+  > ## Model Description
+
+# Aguila-7b
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...
+
+- [projecte-aina-FLOR-1-3B](models-projecte-aina-FLOR-1-3B)
+
+
+  > ## Model Description
+
+# FLOR-1.3B
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...
+
+- [projecte-aina-FLOR-1-3B-Instructed](models-projecte-aina-FLOR-1-3B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-1.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
+
+- [projecte-aina-FLOR-1-6B-Instructed](models-projecte-aina-FLOR-1-6B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-6.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
+
+- [projecte-aina-FLOR-6-3B](models-projecte-aina-FLOR-6-3B)
+
+
+  > ## Model Description
+
+# FLOR-6.3B
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)
+- [Training...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 

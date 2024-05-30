@@ -10,6 +10,16 @@
 
 ***
 
+- [adult_census_income_binary_classification](data-adult_census_income_binary_classification)
+
+
+  > Census Income dataset
+
+- [animal_images](data-animal_images)
+
+
+  > This sample dataset is derived from Open Image Dataset and includes 3 animal categories (cat, dog, frog). Each category contains 10 images.
+
 - [ask-wikipedia](data-ask-wikipedia)
 
 
@@ -18,19 +28,84 @@
 - [automobile_price_raw](data-automobile_price_raw)
 
 
-  > Data for Designer Sample "Regression - Automobile Price Prediction (Basic)"
+  > Clean missing data module required. Prices of various automobiles against make, model and technical specifications
 
 - [chat-with-wikipedia](data-chat-with-wikipedia)
 
 
   > Data asset to evaluate Chat With Wikipedia sample.
 
+- [crm_appetency_labels_shared](data-crm_appetency_labels_shared)
+
+
+  > CRM Appetency Labels
+
+- [crm_churn_labels_shared](data-crm_churn_labels_shared)
+
+
+  > CRM Churn Labels
+
+- [crm_shared](data-crm_shared)
+
+
+  > CRM Dataset
+
+- [crm_upselling_labels_shared](data-crm_upselling_labels_shared)
+
+
+  > CRM Upselling Labels
+
 - [faiss-index-lookup](data-faiss-index-lookup)
 
 
   > Data asset of sample index for Faiss Index Lookup tool.
 
+- [flight_delays](data-flight_delays)
+
+
+  > Flight Delays Data
+
+- [german_credit_card_uci](data-german_credit_card_uci)
+
+
+  > German Credit Card UCI dataset
+
+- [imdb_movie_titles](data-imdb_movie_titles)
+
+
+  > IMDB Movie Titles
+
+- [movie_ratings](data-movie_ratings)
+
+
+  > Movie Ratings
+
+- [restaurant_customer](data-restaurant_customer)
+
+
+  > Contains customer features, such as drink_level, dress_preference and marital_status.
+
+- [restaurant_feature](data-restaurant_feature)
+
+
+  > Contains restaurant features, such as name, address and dress_code.
+
+- [restaurant_ratings](data-restaurant_ratings)
+
+
+  > Contains ratings given by customers to restaurants on scale from 0 to 2.
+
+- [weather](data-weather)
+
+
+  > Weather Dataset
+
 - [web-classification](data-web-classification)
 
 
   > Data asset to evaluate Web Classification sample.
+
+- [wikipedia_sp_500](data-wikipedia_sp_500)
+
+
+  > Wikipedia SP 500 Datase

@@ -39,4 +39,4 @@ Generate predictions on a given mlflow model for supported tasks.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/25
+azureml://registries/azureml/environments/model-evaluation/versions/27

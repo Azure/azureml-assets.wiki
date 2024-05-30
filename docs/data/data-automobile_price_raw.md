@@ -2,8 +2,8 @@
 
 ## Overview 
 
-Data for Designer Sample "Regression - Automobile Price Prediction (Basic)"
+Clean missing data module required. Prices of various automobiles against make, model and technical specifications
 
-**Version**: 1.0.0
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/automobile_price_raw/version/1.0.0](https://ml.azure.com/registries/azureml/data/automobile_price_raw/version/1.0.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/automobile_price_raw/version/2](https://ml.azure.com/registries/azureml/data/automobile_price_raw/version/2)

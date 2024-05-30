@@ -4,15 +4,15 @@
 
 Environment for evaluating mlflow models. 
 
-**Version**: 26
+**Version**: 28
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/26](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/28](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:26
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:28
 
 ## Docker build context
 
@@ -40,7 +40,5 @@ ENV PATH=$CONDA_PREFIX/bin:$PATH
 
 # This is needed for mpi to locate libpython
 ENV LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH
-
-RUN pip install mlflow==2.12.2 gunicorn==22.0.0
 
 ```
