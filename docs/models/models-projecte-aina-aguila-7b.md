@@ -213,7 +213,7 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 
 ### Tags 
 
-`Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : text-generation` 
+`Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `disable-batch : true`  `task : text-generation` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/projecte-aina-aguila-7b/version/1](https://ml.azure.com/registries/azureml/models/projecte-aina-aguila-7b/version/1)
 
