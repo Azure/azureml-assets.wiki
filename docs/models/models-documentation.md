@@ -782,23 +782,6 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)...
 
-- [projecte-aina-FLOR-1-6B-Instructed](models-projecte-aina-FLOR-1-6B-Instructed)
-
-
-  > ## Model Description
-
-
-# FLOR-6.3B Instructed
-
-## Table of Contents
-<details>
-<summary>Click to expand</summary>
-
-- [Model description](#model-description)
-- [Intended uses and limitations](#intended-uses-and-limitations)
-- [How to use](#how-to-use)
-- [Limitations and bias](#limitations-and-bias)...
-
 - [projecte-aina-FLOR-6-3B](models-projecte-aina-FLOR-6-3B)
 
 
@@ -815,6 +798,23 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)
 - [Training...
+
+- [projecte-aina-FLOR-6-3B-Instructed](models-projecte-aina-FLOR-6-3B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-6.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
 
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 

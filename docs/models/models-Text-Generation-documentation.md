@@ -94,23 +94,6 @@ The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was t
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)...
 
-- [projecte-aina-FLOR-1-6B-Instructed](models-projecte-aina-FLOR-1-6B-Instructed)
-
-
-  > ## Model Description
-
-
-# FLOR-6.3B Instructed
-
-## Table of Contents
-<details>
-<summary>Click to expand</summary>
-
-- [Model description](#model-description)
-- [Intended uses and limitations](#intended-uses-and-limitations)
-- [How to use](#how-to-use)
-- [Limitations and bias](#limitations-and-bias)...
-
 - [projecte-aina-FLOR-6-3B](models-projecte-aina-FLOR-6-3B)
 
 
@@ -127,6 +110,23 @@ The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was t
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)
 - [Training...
+
+- [projecte-aina-FLOR-6-3B-Instructed](models-projecte-aina-FLOR-6-3B-Instructed)
+
+
+  > ## Model Description
+
+
+# FLOR-6.3B Instructed
+
+## Table of Contents
+<details>
+<summary>Click to expand</summary>
+
+- [Model description](#model-description)
+- [Intended uses and limitations](#intended-uses-and-limitations)
+- [How to use](#how-to-use)
+- [Limitations and bias](#limitations-and-bias)...
 
 - [snowflake-arctic-base](models-snowflake-arctic-base)
 
