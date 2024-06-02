@@ -4,15 +4,15 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/17](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/18](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:17
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:18
 
 ## Docker build context
 
