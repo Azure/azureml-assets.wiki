@@ -19,7 +19,7 @@ An environment for deep learning with Tensorflow containing the Azure ML SDK and
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.3-cudnn8-ubuntu20.04:20240528.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.3-cudnn8-ubuntu20.04:20240603.v1
 
 WORKDIR /
 
