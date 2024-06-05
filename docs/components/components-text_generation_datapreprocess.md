@@ -6,9 +6,9 @@
 
 Component to preprocess data for text generation task
 
-**Version**: 0.0.49
+**Version**: 0.0.50
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.49](https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.49)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.50](https://ml.azure.com/registries/azureml/components/text_generation_datapreprocess/version/0.0.50)
 
 ## Inputs 
 
@@ -58,4 +58,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/54
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/59

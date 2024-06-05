@@ -6,9 +6,9 @@
 
 Join baseline and target data quality metrics into a single output.
 
-**Version**: 0.3.12
+**Version**: 0.3.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_metrics_joiner/version/0.3.12](https://ml.azure.com/registries/azureml/components/data_quality_metrics_joiner/version/0.3.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_metrics_joiner/version/0.3.13](https://ml.azure.com/registries/azureml/components/data_quality_metrics_joiner/version/0.3.13)
 
 ## Inputs 
 

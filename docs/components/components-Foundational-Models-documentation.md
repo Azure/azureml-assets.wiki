@@ -179,6 +179,11 @@
 
   > Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
+- [text_classification_model_converter](components-text_classification_model_converter)
+
+
+  > Component to convert the text classification finetune job output from pytorch to mlflow model
+
 - [text_classification_model_import](components-text_classification_model_import)
 
 
