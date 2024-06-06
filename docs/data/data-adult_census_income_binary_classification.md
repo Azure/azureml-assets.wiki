@@ -4,6 +4,10 @@
 
 Census Income dataset
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/adult_census_income_binary_classification/version/2](https://ml.azure.com/registries/azureml/data/adult_census_income_binary_classification/version/2)
+### Tags 
+
+`azureml.Designer : True`  `azureml.Designer.name : Adult Census Income Binary Classification dataset`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/adult_census_income_binary_classification/version/3](https://ml.azure.com/registries/azureml/data/adult_census_income_binary_classification/version/3)

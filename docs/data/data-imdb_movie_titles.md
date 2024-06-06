@@ -4,6 +4,10 @@
 
 IMDB Movie Titles
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/imdb_movie_titles/version/2](https://ml.azure.com/registries/azureml/data/imdb_movie_titles/version/2)
+### Tags 
+
+`azureml.Designer : True`  `azureml.Designer.name : IMDB Movie Titles`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/imdb_movie_titles/version/3](https://ml.azure.com/registries/azureml/data/imdb_movie_titles/version/3)

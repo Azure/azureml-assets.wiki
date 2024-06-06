@@ -4,6 +4,10 @@
 
 Weather Dataset
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/weather/version/2](https://ml.azure.com/registries/azureml/data/weather/version/2)
+### Tags 
+
+`azureml.Designer : True`  `azureml.Designer.name : Weather Dataset`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/weather/version/3](https://ml.azure.com/registries/azureml/data/weather/version/3)

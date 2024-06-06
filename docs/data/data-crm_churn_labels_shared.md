@@ -4,6 +4,10 @@
 
 CRM Churn Labels
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/crm_churn_labels_shared/version/2](https://ml.azure.com/registries/azureml/data/crm_churn_labels_shared/version/2)
+### Tags 
+
+`azureml.Designer : True`  `azureml.Designer.name : CRM Churn Labels Shared`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/crm_churn_labels_shared/version/3](https://ml.azure.com/registries/azureml/data/crm_churn_labels_shared/version/3)

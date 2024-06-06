@@ -4,6 +4,10 @@
 
 CRM Dataset
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/crm_shared/version/2](https://ml.azure.com/registries/azureml/data/crm_shared/version/2)
+### Tags 
+
+`azureml.Designer : True`  `azureml.Designer.name : CRM Dataset Shared`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/crm_shared/version/3](https://ml.azure.com/registries/azureml/data/crm_shared/version/3)
