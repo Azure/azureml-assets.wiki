@@ -161,7 +161,7 @@ Please see the Responsible Use Guide available at [https://ai.meta.com/llama/res
 
 **languages**: EN
 
-**evaluation-min-sku-spec**: 24|4|448|1344
+**evaluation-min-sku-spec**: 24|4|448|2900
 
 **inference-min-sku-spec**: 40|4|672|256
 

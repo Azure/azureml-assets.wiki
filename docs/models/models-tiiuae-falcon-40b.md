@@ -169,7 +169,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **languages**: en, de, es, fr
 
-**evaluation-min-sku-spec**: 24|4|448|1344
+**evaluation-min-sku-spec**: 24|4|448|2900
 
 **evaluation-recommended-sku**: Standard_NC24s_v3, Standard_NC24rs_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 

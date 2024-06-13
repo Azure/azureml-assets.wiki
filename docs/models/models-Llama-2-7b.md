@@ -173,9 +173,9 @@ Text generation | Text generation | <a href="https://huggingface.co/datasets/cnn
 
 **languages**: EN
 
-**evaluation-min-sku-spec**: 6|1|112|336
+**evaluation-min-sku-spec**: 6|1|112|736
 
-**inference-min-sku-spec**: 12|2|224|672
+**inference-min-sku-spec**: 12|2|224|1474
 
 **finetune-min-sku-spec**: 40|2|440|128
 

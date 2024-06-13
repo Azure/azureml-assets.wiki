@@ -173,7 +173,7 @@ Text generation | Text generation | <a href="https://huggingface.co/datasets/cnn
 
 **languages**: EN
 
-**evaluation-min-sku-spec**: 24|4|448|1344
+**evaluation-min-sku-spec**: 24|4|448|2900
 
 **inference-min-sku-spec**: 40|4|672|256
 
