@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 41
+**Version**: 42
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/41](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/42](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/42)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:41
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:42
 
 ## Docker build context
 
@@ -68,7 +68,7 @@ RUN pip install git+https://github.com/stanford-futuredata/megablocks.git@5897cd
 # RUN pip install -e .
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.1.10 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.0 --no-cache-dir
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
