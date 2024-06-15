@@ -4,18 +4,18 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 19
+**Version**: 20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/19](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/20](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:19
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:20
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.6-cudnn8-ubuntu20.04:20240603.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.6-cudnn8-ubuntu20.04:20240614.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/automl
 # Prepend path to AzureML conda environment

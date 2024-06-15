@@ -6,9 +6,9 @@
 
 Adapt data to fit into GSQ component.
 
-**Version**: 0.0.12
+**Version**: 0.0.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_input_schema_adaptor/version/0.0.12](https://ml.azure.com/registries/azureml/components/gsq_input_schema_adaptor/version/0.0.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_input_schema_adaptor/version/0.0.13](https://ml.azure.com/registries/azureml/components/gsq_input_schema_adaptor/version/0.0.13)
 
 ## Inputs 
 
