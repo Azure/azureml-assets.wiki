@@ -6,9 +6,9 @@
 
 Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
 
-**Version**: 0.0.54
+**Version**: 0.0.55
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.54](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.54)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.55](https://ml.azure.com/registries/azureml/components/llm_ingest_dbcopilot_acs_e2e/version/0.0.55)
 
 ## Inputs 
 
@@ -54,21 +54,22 @@ deploy settings
 
 compute settings
 
-| Name                      | Description                                                      | Type    | Default         | Optional | Enum |
-| ------------------------- | ---------------------------------------------------------------- | ------- | --------------- | -------- | ---- |
-| serverless_instance_count |                                                                  | integer | 1               | True     |      |
-| serverless_instance_type  |                                                                  | string  | Standard_DS3_v2 | True     |      |
-| embedding_connection      | Azure OpenAI workspace connection ARM ID for embeddings          | string  |                 | True     |      |
-| llm_connection            | Azure OpenAI workspace connection ARM ID for llm                 | string  |                 | True     |      |
-| acs_connection            | Azure Cognitive Search workspace connection ARM ID               | string  |                 | True     |      |
-| acs_config_meta           | JSON describing the acs index to create or update for embeddings | string  |                 |          |      |
-| sample_acs_config         | JSON describing the acs index to create or update for samples    | string  |                 |          |      |
-| temperature               |                                                                  | number  | 0.0             | True     |      |
-| top_p                     |                                                                  | number  | 0.0             | True     |      |
-| include_builtin_examples  |                                                                  | boolean | True            | True     |      |
-| knowledge_pieces          | The list of knowledge pieces to be used for grounding.           | string  |                 | True     |      |
-| include_views             | Whether to turn on views.                                        | boolean |                 | True     |      |
-| instruct_template         | The instruct template for the LLM.                               | string  |                 | True     |      |
+| Name                            | Description                                                      | Type    | Default         | Optional | Enum |
+| ------------------------------- | ---------------------------------------------------------------- | ------- | --------------- | -------- | ---- |
+| serverless_instance_count       |                                                                  | integer | 1               | True     |      |
+| serverless_instance_type        |                                                                  | string  | Standard_DS3_v2 | True     |      |
+| embedding_connection            | Azure OpenAI workspace connection ARM ID for embeddings          | string  |                 | True     |      |
+| llm_connection                  | Azure OpenAI workspace connection ARM ID for llm                 | string  |                 | True     |      |
+| acs_connection                  | Azure Cognitive Search workspace connection ARM ID               | string  |                 | True     |      |
+| acs_config_meta                 | JSON describing the acs index to create or update for embeddings | string  |                 |          |      |
+| sample_acs_config               | JSON describing the acs index to create or update for samples    | string  |                 |          |      |
+| temperature                     |                                                                  | number  | 0.0             | True     |      |
+| top_p                           |                                                                  | number  | 0.0             | True     |      |
+| include_builtin_examples        |                                                                  | boolean | True            | True     |      |
+| knowledge_pieces                | The list of knowledge pieces to be used for grounding.           | string  |                 | True     |      |
+| include_views                   | Whether to turn on views.                                        | boolean |                 | True     |      |
+| instruct_template               | The instruct template for the LLM.                               | string  |                 | True     |      |
+| user_managed_identity_client_id | The user identity client_id for the deployment.                  | string  |                 | True     |      |
 
 ## Outputs 
 

@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
 
-**Version**: 0.0.86
+**Version**: 0.0.87
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.86](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.86)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.87](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_acs/version/0.0.87)
 
 ## Inputs 
 
@@ -43,14 +43,15 @@ Single job pipeline to chunk data from AzureML sql data store, and create ACS em
 
 path: "azureml:samples-test:1" data ingest setting
 
-| Name                     | Description                                                                                        | Type    | Default | Optional | Enum |
-| ------------------------ | -------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
-| sample_acs_config        | JSON describing the acs index to create or update for samples                                      | string  |         |          |      |
-| include_builtin_examples |                                                                                                    | boolean | True    | True     |      |
-| tools                    | The name of the tools for dbcopilot. Supported tools: "tsql", "python". Format: ["tsql", "python"] | string  |         | True     |      |
-| knowledge_pieces         | The list of knowledge pieces to be used for grounding.                                             | string  |         | True     |      |
-| include_views            | Whether to turn on views.                                                                          | boolean |         | True     |      |
-| instruct_template        | The instruct template for the LLM.                                                                 | string  |         | True     |      |
+| Name                            | Description                                                                                        | Type    | Default | Optional | Enum |
+| ------------------------------- | -------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| sample_acs_config               | JSON describing the acs index to create or update for samples                                      | string  |         |          |      |
+| include_builtin_examples        |                                                                                                    | boolean | True    | True     |      |
+| tools                           | The name of the tools for dbcopilot. Supported tools: "tsql", "python". Format: ["tsql", "python"] | string  |         | True     |      |
+| knowledge_pieces                | The list of knowledge pieces to be used for grounding.                                             | string  |         | True     |      |
+| include_views                   | Whether to turn on views.                                                                          | boolean |         | True     |      |
+| instruct_template               | The instruct template for the LLM.                                                                 | string  |         | True     |      |
+| user_managed_identity_client_id | The user identity client_id for the deployment.                                                    | string  |         | True     |      |
 
 ## Outputs 
 
