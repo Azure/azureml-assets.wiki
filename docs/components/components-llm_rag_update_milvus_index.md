@@ -18,13 +18,13 @@ The collection/index will have the following fields populated:
 "metadata_json_string" contains all metadata for a document serialized as a JSON string.
 
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_milvus_index/version/0.0.18](https://ml.azure.com/registries/azureml/components/llm_rag_update_milvus_index/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_milvus_index/version/0.0.19](https://ml.azure.com/registries/azureml/components/llm_rag_update_milvus_index/version/0.0.19)
 
 ## Inputs 
 

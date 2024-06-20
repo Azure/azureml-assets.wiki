@@ -6,13 +6,13 @@
 
 Crawls the given URL and nested links to `max_crawl_depth`. Data is stored to `output_path`.
 
-**Version**: 0.0.23
+**Version**: 0.0.24
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crawl_url/version/0.0.23](https://ml.azure.com/registries/azureml/components/llm_rag_crawl_url/version/0.0.23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crawl_url/version/0.0.24](https://ml.azure.com/registries/azureml/components/llm_rag_crawl_url/version/0.0.24)
 
 ## Inputs 
 
