@@ -319,6 +319,15 @@ Mistral-7B-v0.2 has the following changes compared to Mistral-7B-v0.1:
 
 For full details...
 
+- [mistralai-Mistral-7B-Instruct-v0-3](models-mistralai-Mistral-7B-Instruct-v0-3)
+
+
+  > The Mistral-7B-Instruct-v0.3 Large Language Model (LLM) is an instruct fine-tuned version of the Mistral-7B-v0.3.
+
+Mistral-7B-v0.3 has the following changes compared to [Mistral-7B-v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2/edit/main/README.md)
+- Extended vocabulary to 32768
+...
+
 - [mistralai-Mistral-7B-Instruct-v01](models-mistralai-Mistral-7B-Instruct-v01)
 
 
