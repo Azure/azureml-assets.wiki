@@ -66,7 +66,7 @@ compute settings
 | knowledge_pieces          | The list of knowledge pieces to be used for grounding.  | string  |                 | True     |      |
 | include_views             | Whether to turn on views.                               | boolean |                 | True     |      |
 | instruct_template         | The instruct template for the LLM.                      | string  |                 | True     |      |
-| managed_identity_enabled  | Whether to connect using managed identity.              | boolean | flase           | True     |      |
+| managed_identity_enabled  | Whether to connect using managed identity.              | boolean | False           | True     |      |
 
 ## Outputs 
 
