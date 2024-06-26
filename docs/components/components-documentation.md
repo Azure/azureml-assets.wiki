@@ -925,6 +925,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Generate predictions on a given mlflow model for supported tasks.
 
+- [model_prediction_with_container](components-model_prediction_with_container)
+
+
+  > Optimized Distributed inference component for LLMs.
+
 - [multimodal_classification_datapreprocessing](components-multimodal_classification_datapreprocessing)
 
 
