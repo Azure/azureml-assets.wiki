@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/25](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/26](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:25
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:26
 
 ## Docker build context
 
