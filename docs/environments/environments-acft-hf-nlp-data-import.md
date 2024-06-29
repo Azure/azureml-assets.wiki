@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 2
+**Version**: 1
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/2](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/1](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/1)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:1
 
 ## Docker build context
 
@@ -34,7 +34,5 @@ RUN pip install -r requirements.txt --no-cache-dir
 
 # The below file is required for baking the code into the environment
 COPY data_import_run.py /azureml/data_import/run.py
-
-# dummy number to change when needing to force rebuild without changing the definition: 1
 
 ```
