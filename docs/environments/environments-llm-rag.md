@@ -4,22 +4,22 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation components.
 
-**Version**: 62
+**Version**: 63
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/62](https://ml.azure.com/registries/azureml/environments/llm-rag/version/62)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag/version/63](https://ml.azure.com/registries/azureml/environments/llm-rag/version/63)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:62
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag:63
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20240624.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20240701.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag

@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`Preview` 
+`Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/1](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/2](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:1
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:2
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 # openmpi image
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240624.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240701.v1
 
 USER root
 
