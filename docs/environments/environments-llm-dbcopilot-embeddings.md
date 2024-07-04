@@ -4,15 +4,15 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 57
+**Version**: 58
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/57](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/57)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/58](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/58)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:57
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:58
 
 ## Docker build context
 
@@ -49,7 +49,7 @@ RUN apt-get update \
 ENV LANG C.UTF-8
 
 # Set the shared environment path
-ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/prompt-flow/runtime/
+ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/prompt-flow/runtime
 ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
 
 # Copy the environment file
@@ -61,14 +61,16 @@ RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \
     pip install --upgrade pip && \
     pip install  -r requirements.txt && \
     pip install  promptflow-vectordb==0.2.10 && \
-    pip install  https://ragsample.blob.core.windows.net/ragdata/wheels/dbcopilot/db_copilot_tool-0.1.23-py3-none-any.whl &&\
+    pip install  db-copilot-tool==0.0.3 &&\
     pip install  cryptography==42.0.5 langchain==0.1.11 idna==3.7 sqlparse==0.5.0 gunicorn==22.0.0 Werkzeug==3.0.3 requests==2.32.0"
 
 # Fix vunerabilities
 RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \
     conda activate /opt/miniconda && \
-    pip install cryptography==42.0.5 idna==3.7 sqlparse==0.5.0 gunicorn==22.0.0 tqdm==4.66.3 requests==2.32.0 && \
+    pip install cryptography==42.0.5 idna==3.7 sqlparse==0.5.0 gunicorn==22.0.0 tqdm==4.66.3 requests==2.32.0 azure-identity==1.16.1&& \
     conda deactivate"
+
+ENV DBCOPILOT_GROUNDING_LEMMA_PATH=$AZUREML_CONDA_ENVIRONMENT_PATH/lib/python3.9/site-packages/db_copilot_tool/resource/lemma.map.txt
 
 # Install certificates and other utilities
 RUN set -eux; \
