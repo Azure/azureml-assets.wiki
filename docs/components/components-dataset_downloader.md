@@ -27,4 +27,4 @@ Downloads the dataset onto blob store.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/25
+azureml://registries/azureml/environments/model-evaluation/versions/30
