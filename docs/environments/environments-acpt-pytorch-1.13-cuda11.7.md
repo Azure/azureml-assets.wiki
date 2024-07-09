@@ -19,7 +19,7 @@ Recommended environment for Deep Learning with PyTorch on Azure containing the A
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202407.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu117-py38-torch1131:biweekly.202407.2
 
 # Install pip dependencies
 COPY requirements.txt .
