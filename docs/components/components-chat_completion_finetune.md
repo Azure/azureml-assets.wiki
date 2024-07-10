@@ -6,9 +6,9 @@
 
 Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_finetune) to learn more.
 
-**Version**: 0.0.50
+**Version**: 0.0.51
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_finetune/version/0.0.50](https://ml.azure.com/registries/azureml/components/chat_completion_finetune/version/0.0.50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_finetune/version/0.0.51](https://ml.azure.com/registries/azureml/components/chat_completion_finetune/version/0.0.51)
 
 ## Inputs 
 
@@ -95,4 +95,4 @@ Data and Model inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/59
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/62

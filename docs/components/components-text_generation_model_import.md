@@ -6,9 +6,9 @@
 
 Import PyTorch / MLFlow model
 
-**Version**: 0.0.50
+**Version**: 0.0.51
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.50](https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.51](https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.51)
 
 ## Inputs 
 
@@ -45,4 +45,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/59
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/62

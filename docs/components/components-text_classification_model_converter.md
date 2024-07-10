@@ -6,9 +6,9 @@
 
 Component to convert the text classification finetune job output from pytorch to mlflow model
 
-**Version**: 0.0.50
+**Version**: 0.0.51
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_converter/version/0.0.50](https://ml.azure.com/registries/azureml/components/text_classification_model_converter/version/0.0.50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_converter/version/0.0.51](https://ml.azure.com/registries/azureml/components/text_classification_model_converter/version/0.0.51)
 
 ## Inputs 
 
@@ -30,4 +30,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/59
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/62
