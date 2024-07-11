@@ -4,15 +4,15 @@
 
 AzureML minimal app quickstart environment.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Python : 3.11`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/4](https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/5](https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-app-quickstart:4
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-app-quickstart:5
 
 ## Docker build context
 
@@ -44,5 +44,6 @@ USER dockeruser
 COPY . .
 
 CMD ["/bin/sh", "entrypoint.sh"]
+
 
 ```
