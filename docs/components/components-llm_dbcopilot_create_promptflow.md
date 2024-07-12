@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.64
+**Version**: 0.0.65
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.64](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.64)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.65](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_create_promptflow/version/0.0.65)
 
 ## Inputs 
 

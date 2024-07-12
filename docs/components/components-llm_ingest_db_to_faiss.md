@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
 
-**Version**: 0.0.90
+**Version**: 0.0.91
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.90](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.90)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.91](https://ml.azure.com/registries/azureml/components/llm_ingest_db_to_faiss/version/0.0.91)
 
 ## Inputs 
 
