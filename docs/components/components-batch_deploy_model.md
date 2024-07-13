@@ -6,13 +6,13 @@
 
 Batch deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
 ### Tags 
 
 `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_deploy_model/version/0.0.4](https://ml.azure.com/registries/azureml/components/batch_deploy_model/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_deploy_model/version/0.0.5](https://ml.azure.com/registries/azureml/components/batch_deploy_model/version/0.0.5)
 
 ## Inputs 
 
@@ -48,4 +48,4 @@ Output of registering component
 
 ### Environment
 
-azureml://registries/azureml/environments/python-sdk-v2/versions/15
+azureml://registries/azureml/environments/python-sdk-v2/versions/19
