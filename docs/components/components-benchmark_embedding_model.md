@@ -31,4 +31,4 @@ Component for benchmarking an embedding model via MTEB.
 
 ### Environment
 
-azureml://registries/azureml-preview-test1/environments/model-benchmark/versions/0.1
+azureml://registries/azureml/environments/model-evaluation/versions/30

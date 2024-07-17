@@ -7,13 +7,13 @@
 This component is used to create a RAG flow based on your mlindex data and best prompts. The flow will look into your indexed data and give answers based on your own data context. The flow also provides the capability to bulk test with any built-in or custom evaluation flows.
 
 
-**Version**: 0.0.76
+**Version**: 0.0.77
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_create_promptflow/version/0.0.76](https://ml.azure.com/registries/azureml/components/llm_rag_create_promptflow/version/0.0.76)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_create_promptflow/version/0.0.77](https://ml.azure.com/registries/azureml/components/llm_rag_create_promptflow/version/0.0.77)
 
 ## Inputs 
 

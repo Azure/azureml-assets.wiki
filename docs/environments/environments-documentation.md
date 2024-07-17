@@ -24,8 +24,6 @@
 
 - [Models](environments-Models-documentation)
 
-- [Olive](environments-Olive-documentation)
-
 - [PyTorch](environments-PyTorch-documentation)
 
 - [Responsible AI](environments-Responsible-AI-documentation)
@@ -186,16 +184,6 @@
 
 
   > Environment used by Model Management components
-
-- [olive-optimizer](environments-olive-optimizer)
-
-
-  > An environment for olive_optimizer cpu components.
-
-- [olive-optimizer-gpu](environments-olive-optimizer-gpu)
-
-
-  > An environment for olive_optimizer_gpu components.
 
 - [python-sdk-v2](environments-python-sdk-v2)
 

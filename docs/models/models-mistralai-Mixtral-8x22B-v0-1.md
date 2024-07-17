@@ -61,13 +61,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Featured`  `Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x22B-v0.1`  `inference_compute_allow_list : ['Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : text-generation`  `author : mistralai` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/3](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/4](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/4)
 
 **License**: apache-2.0
 
