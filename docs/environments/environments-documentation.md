@@ -190,17 +190,17 @@
 
   > Environment containing Azure SDK for Python v2
 
-- [responsibleai-text-ubuntu20.04-py38-cpu](environments-responsibleai-text-ubuntu20.04-py38-cpu)
-
-
-  > AzureML Responsible AI Text environment.
-
-- [responsibleai-ubuntu20.04-py38-cpu](environments-responsibleai-ubuntu20.04-py38-cpu)
+- [responsibleai-tabular](environments-responsibleai-tabular)
 
 
   > AzureML Responsible AI environment.
 
-- [responsibleai-vision-ubuntu20.04-py38-cpu](environments-responsibleai-vision-ubuntu20.04-py38-cpu)
+- [responsibleai-text](environments-responsibleai-text)
+
+
+  > AzureML Responsible AI Text environment.
+
+- [responsibleai-vision](environments-responsibleai-vision)
 
 
   > AzureML Responsible AI Vision environment.
@@ -211,6 +211,11 @@
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
 - [sklearn-1.1](environments-sklearn-1.1)
+
+
+  > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
+
+- [sklearn-1.5](environments-sklearn-1.5)
 
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.

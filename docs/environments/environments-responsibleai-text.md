@@ -1,18 +1,18 @@
-# responsibleai-ubuntu20.04-py38-cpu
+# responsibleai-text
 
 ## Overview 
 
-AzureML Responsible AI environment.
+AzureML Responsible AI Text environment.
 
-**Version**: 56
+**Version**: 1
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/56](https://ml.azure.com/registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/version/56)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/1](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/1)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-ubuntu20.04-py38-cpu:56
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:1
 
 ## Docker build context
 
@@ -21,10 +21,7 @@ AzureML Responsible AI environment.
 ```dockerfile
 FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20240712.v1
 
-ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai
-
-# Install wkhtmltopdf for pdf rendering from html
-RUN apt-get -y update && apt-get -y install wkhtmltopdf
+ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai-text
 
 # Prepend path to AzureML conda environment
 ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
@@ -42,21 +39,14 @@ RUN conda remove cryptography
 
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 
-# no-deps install for domonic due to unresolvable dependencies requirment on urllib3 and requests.
-# score card rendering is using domonic only for the html elements composer which does not involve requests or urllib3
-RUN pip install --no-deps 'charset-normalizer==2.0.12' \
-                          'cssselect==1.1.0' \
-                          'elementpath==2.5.0' \
-                          'html5lib==1.1' \
-                          'webencodings==0.5.1' \
-                          'domonic==0.9.10'
-
-# Install azureml packages
-RUN pip install 'azureml-dataset-runtime==1.56.0' \
-                'azureml-core==1.56.0' \
+# Install main azureml packages
+RUN pip install 'azureml-core==1.56.0' \
                 'azureml-mlflow==1.56.0' \
-                'azureml-telemetry==1.56.0' \
                 'azureml-rai-utils==0.0.6'
+
+RUN pip install 'azureml-dataset-runtime==1.56.0' \
+                'azureml-telemetry==1.56.0' \
+                'gunicorn>=22.0.0'
 
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0
 # so we install pyarrow in extra step to avoid conflict
@@ -65,11 +55,11 @@ RUN pip install 'pyarrow>=14.0.1'
 # To resolve vulnerability issue regarding crytography
 RUN pip install 'cryptography>=42.0.4'
 
-# TODO: remove rai-core-flask pin with next raiwidgets release
-RUN pip install 'rai-core-flask==0.7.6'
+# Install huggingface evaluate package from source
+# see issue https://github.com/huggingface/datasets/issues/6182
+RUN pip install git+https://github.com/huggingface/evaluate.git
 
 # To resolve vulnerability issue
-RUN pip install 'gunicorn>=22.0.0'
 RUN pip install 'Werkzeug>=3.0.3'
 RUN pip install 'tqdm>=4.66.3'
 

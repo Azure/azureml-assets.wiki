@@ -18,3 +18,8 @@
 
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
+
+- [sklearn-1.5](environments-sklearn-1.5)
+
+
+  > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
