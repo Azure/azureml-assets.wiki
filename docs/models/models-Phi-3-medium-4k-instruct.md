@@ -193,13 +193,13 @@ The model is licensed under the MIT license.
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft’s Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party’s policies.
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Featured`  `Preview`  `huggingface_model_id`  `SharedComputeCapacityEnabled`  `maas-inference : True`  `hiddenlayerscanned`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : microsoft`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096})` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/3](https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/3)
 
 **License**: mit
 
