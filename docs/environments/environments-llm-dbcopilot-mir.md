@@ -4,15 +4,15 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 37
+**Version**: 38
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/37](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/37)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/38](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/38)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:37
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:38
 
 ## Docker build context
 
@@ -48,7 +48,7 @@ RUN python -m pip install --upgrade pip && \
     pip install promptflow-image-bundle[azure]==0.3.0 && \
     pip install promptflow-vectordb==0.2.10 && \
     ## Install dbcopilot
-    pip install db-copilot-tool==0.0.6
+    pip install db-copilot-tool==0.0.7
 
 # Fix vunerabilities
 RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \

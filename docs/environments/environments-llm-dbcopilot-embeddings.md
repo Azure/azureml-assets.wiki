@@ -4,15 +4,15 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 61
+**Version**: 62
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/61](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/61)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/62](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/62)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:61
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:62
 
 ## Docker build context
 
@@ -61,7 +61,7 @@ RUN /bin/bash -c "source /opt/miniconda/etc/profile.d/conda.sh && \
     pip install --upgrade pip && \
     pip install  -r requirements.txt && \
     pip install  promptflow-vectordb==0.2.10 && \
-    pip install  db-copilot-tool==0.0.6 &&\
+    pip install  db-copilot-tool==0.0.7 &&\
     pip install  cryptography==42.0.5 langchain==0.1.11 idna==3.7 sqlparse==0.5.0 gunicorn==22.0.0 Werkzeug==3.0.3 requests==2.32.0 azure-identity==1.16.1"
 
 # Fix vunerabilities

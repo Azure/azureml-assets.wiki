@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.41
+**Version**: 0.0.42
 
 ### Tags 
 
 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.41](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.42](https://ml.azure.com/registries/azureml/components/llm_dbcopilot_deploy_endpoint/version/0.0.42)
 
 ## Inputs 
 
@@ -40,6 +40,7 @@
 | sku                            |             | string     |         | True     |      |
 | include_views                  |             | boolean    |         | True     |      |
 | instruct_template              |             | string     |         | True     |      |
+| egress_public_network_access   |             | string     | enabled | True     |      |
 
 ## Outputs 
 
