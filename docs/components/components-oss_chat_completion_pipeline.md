@@ -6,9 +6,9 @@
 
 FTaaS Pipeline component for chat completion
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.19](https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.20](https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.20)
 
 ## Inputs 
 
@@ -38,6 +38,7 @@ Finetuning parameters Training parameters
 
 | Name                        | Description          | Type    | Default | Optional | Enum |
 | --------------------------- | -------------------- | ------- | ------- | -------- | ---- |
+| max_seq_length              | Default is 8192.     | integer | 8192    | True     |      |
 | num_train_epochs            | training epochs      | integer | 1       | True     |      |
 | per_device_train_batch_size | Train batch size     | integer | 1       | True     |      |
 | learning_rate               | Start learning rate. | number  | 0.0003  | True     |      |

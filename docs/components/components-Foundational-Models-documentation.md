@@ -204,6 +204,11 @@
 
   > Component to finetune model for Text Generation task
 
+- [text_generation_model_converter](components-text_generation_model_converter)
+
+
+  > Component to convert the text generation finetune job output from pytorch to mlflow model
+
 - [text_generation_model_import](components-text_generation_model_import)
 
 

@@ -42,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-text-ubuntu20.04-py38-cpu/versions/55
+azureml://registries/azureml/environments/responsibleai-text/versions/1

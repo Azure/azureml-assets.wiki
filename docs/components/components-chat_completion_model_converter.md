@@ -6,9 +6,9 @@
 
 Component to convert the chat completion finetune job output from pytorch to mlflow model
 
-**Version**: 0.0.52
+**Version**: 0.0.53
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_converter/version/0.0.52](https://ml.azure.com/registries/azureml/components/chat_completion_model_converter/version/0.0.52)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_converter/version/0.0.53](https://ml.azure.com/registries/azureml/components/chat_completion_model_converter/version/0.0.53)
 
 ## Inputs 
 
