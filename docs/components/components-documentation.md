@@ -16,6 +16,8 @@
 
 - [Deployment](components-Deployment-documentation)
 
+- [Distillation](components-Distillation-documentation)
+
 - [Feature Store](components-Feature-Store-documentation)
 
 - [Finetune](components-Finetune-documentation)
@@ -1009,6 +1011,16 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > FTaaS Pipeline component for chat completion
+
+- [oss_distillation_generate_data](components-oss_distillation_generate_data)
+
+
+  > Component to generate data from teacher model enpoint
+
+- [oss_distillation_pipeline](components-oss_distillation_pipeline)
+
+
+  > Component to generate data from teacher model enpoint and finetune student model on generated dataset
 
 - [oss_text_generation_data_import](components-oss_text_generation_data_import)
 

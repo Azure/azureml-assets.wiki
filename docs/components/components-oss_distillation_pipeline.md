@@ -1,0 +1,88 @@
+# OSS Distillation Pipeline
+
+# oss_distillation_pipeline
+
+## Overview 
+
+Component to generate data from teacher model enpoint and finetune student model on generated dataset
+
+**Version**: 0.0.1
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.1](https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.1)
+
+## Inputs 
+
+Compute parameters
+
+| Name                          | Description                                                                                                                                                                                                                                                                              | Type   | Default                      | Optional | Enum |
+| ----------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------------------------- | -------- | ---- |
+| instance_type_data_generation | Instance type to be used for finetune component in case of virtual cluster compute, eg. Singularity.ND40_v2. The parameter compute_finetune must be set to 'serverless' for instance_type to be used                                                                                     | string | Standard_D4as_v4             | True     |      |
+| instance_type_data_import     | Instance type to be used for data_import component in case of virtual cluster compute, eg. Singularity.D8_v3. The parameter compute_data_import must be set to 'serverless' for instance_type to be used                                                                                 | string | Singularity.ND96amrs_A100_v4 | True     |      |
+| instance_type_finetune        | Instance type to be used for finetune component in case of virtual cluster compute, eg. Singularity.ND40_v2. The parameter compute_finetune must be set to 'serverless' for instance_type to be used                                                                                     | string | Singularity.ND96amrs_A100_v4 | True     |      |
+| compute_data_generation       | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | serverless                   | True     |      |
+| compute_data_import           | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | serverless                   | True     |      |
+| compute_finetune              | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used     | string | serverless                   | True     |      |
+
+OSS Data generator Input Parameters
+
+| Name                            | Description                                                                                                                                                                                                                                                                                                                          | Type     | Default | Optional | Enum |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ---- |
+| train_file_path                 | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.                                                                                                                                                                                                              | uri_file |         |          |      |
+| validation_file_path            | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.                                                                                                                                                                                                            | uri_file |         | True     |      |
+| teacher_model_endpoint_name     | Teacher model endpoint name                                                                                                                                                                                                                                                                                                          | string   |         | True     |      |
+| teacher_model_endpoint_url      | Teacher model endpoint URL                                                                                                                                                                                                                                                                                                           | string   |         | True     |      |
+| teacher_model_endpoint_key      | Teacher model endpoint key                                                                                                                                                                                                                                                                                                           | string   |         | True     |      |
+| teacher_model_max_new_tokens    | Teacher model max_new_tokens inference parameter                                                                                                                                                                                                                                                                                     | integer  | 128     |          |      |
+| teacher_model_temperature       | Teacher model temperature inference parameter                                                                                                                                                                                                                                                                                        | number   | 0.2     |          |      |
+| teacher_model_top_p             | Teacher model top_p inference parameter                                                                                                                                                                                                                                                                                              | number   | 0.1     |          |      |
+| teacher_model_frequency_penalty | Teacher model frequency penalty inference parameter                                                                                                                                                                                                                                                                                  | number   | 0.0     |          |      |
+| teacher_model_presence_penalty  | Teacher model presence penalty inference parameter                                                                                                                                                                                                                                                                                   | number   | 0.0     |          |      |
+| teacher_model_stop              | Teacher model stop inference parameter                                                                                                                                                                                                                                                                                               | string   |         | True     |      |
+| request_batch_size              | No of data records to hit teacher model endpoint in one go                                                                                                                                                                                                                                                                           | integer  | 10      |          |      |
+| min_endpoint_success_ratio      | The minimum value of (successful_requests / total_requests) required for classifying inference as successful. If (successful_requests / total_requests) < min_endpoint_success_ratio, the experiment will be marked as failed. By default it is 0.7 (0 means all requests are allowed to fail while 1 means no request should fail.) | number   | 0.7     |          |      |
+| enable_chain_of_thought         | Enable Chain of thought for data generation                                                                                                                                                                                                                                                                                          | string   | false   |          |      |
+
+OSS Finetune Input Parameters
+
+| Name                            | Description                                                                                                                       | Type    | Default | Optional | Enum |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------- | ------- | -------- | ---- |
+| number_of_gpu_to_use_finetuning | number of gpus to be used per node for finetuning, should be equal to number of gpu per node in the compute SKU used for finetune | integer | 1       | True     |      |
+
+Continual-Finetuning model path
+
+| Name               | Description                                                                                   | Type         | Default | Optional | Enum |
+| ------------------ | --------------------------------------------------------------------------------------------- | ------------ | ------- | -------- | ---- |
+| mlflow_model_path  | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value.  | mlflow_model |         | True     |      |
+| pytorch_model_path | Pytorch model asset path. Special characters like \ and ' are invalid in the parameter value. | custom_model |         | True     |      |
+
+Training parameters
+
+| Name                        | Description          | Type    | Default | Optional | Enum |
+| --------------------------- | -------------------- | ------- | ------- | -------- | ---- |
+| num_train_epochs            | training epochs      | integer | 1       | True     |      |
+| per_device_train_batch_size | Train batch size     | integer | 1       | True     |      |
+| learning_rate               | Start learning rate. | number  | 0.0003  | True     |      |
+
+Validation parameters
+
+| Name              | Description                                     | Type   | Default | Optional | Enum |
+| ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
+| system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
+
+Model parameters
+
+| Name           | Description       | Type   | Default | Optional | Enum |
+| -------------- | ----------------- | ------ | ------- | -------- | ---- |
+| model_asset_id | Asset id of model | string |         | False    |      |
+
+Model registration
+
+| Name                  | Description                  | Type   | Default | Optional | Enum |
+| --------------------- | ---------------------------- | ------ | ------- | -------- | ---- |
+| registered_model_name | Name of the registered model | string |         | True     |      |
+
+## Outputs 
+
+| Name         | Description                                   | Type       |
+| ------------ | --------------------------------------------- | ---------- |
+| output_model | Output dir to save the finetuned lora weights | uri_folder |

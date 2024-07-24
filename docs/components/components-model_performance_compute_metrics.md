@@ -6,9 +6,9 @@
 
 Compute model performance metrics leveraged by the model performance monitor.
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.18](https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.19](https://ml.azure.com/registries/azureml/components/model_performance_compute_metrics/version/0.0.19)
 
 ## Inputs 
 
