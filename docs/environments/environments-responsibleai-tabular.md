@@ -4,15 +4,15 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/1](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/2](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:1
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:2
 
 ## Docker build context
 
