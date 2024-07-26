@@ -26,4 +26,4 @@ Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-ubuntu20.04-py38-cpu/versions/55
+azureml://registries/azureml/environments/responsibleai-tabular/versions/1

@@ -32,6 +32,8 @@
 
 - [Scikit-learn](environments-Scikit-learn-documentation)
 
+- [System](environments-System-documentation)
+
 - [Tensorflow](environments-Tensorflow-documentation)
 
 - [Training](environments-Training-documentation)
@@ -114,6 +116,11 @@
 
 
   > GPU based environment for AML Data Labeling SAM Embedding Generation.
+
+- [docker-tools](environments-docker-tools)
+
+
+  > System environment with docker tools including Oras, Trivy.
 
 - [foundation-model-inference](environments-foundation-model-inference)
 

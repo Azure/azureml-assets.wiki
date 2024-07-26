@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/1](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/2](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:1
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:2
 
 ## Docker build context
 
@@ -73,6 +73,9 @@ RUN pip install 'cryptography>=42.0.4'
 RUN pip install 'Werkzeug>=3.0.3' \
                 'tqdm>=4.66.3' \
                 'onnx>=1.16.0'
+
+# To resolve CVE-2024-5480 vulnerability issue for torch < 2.2.2
+RUN pip install 'torch>=2.2.2'
 
 RUN pip freeze
 
