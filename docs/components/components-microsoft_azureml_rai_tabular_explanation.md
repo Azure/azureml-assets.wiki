@@ -25,4 +25,4 @@ Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAICompone
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/1
+azureml://registries/azureml/environments/responsibleai-tabular/versions/2

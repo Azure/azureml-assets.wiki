@@ -28,4 +28,4 @@ Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComp
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/1
+azureml://registries/azureml/environments/responsibleai-tabular/versions/2
