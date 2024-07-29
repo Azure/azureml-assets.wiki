@@ -6,9 +6,9 @@
 
 Pipeline component for image object detection.
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_object_detection_pipeline/version/0.0.19](https://ml.azure.com/registries/azureml/components/image_object_detection_pipeline/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_object_detection_pipeline/version/0.0.20](https://ml.azure.com/registries/azureml/components/image_object_detection_pipeline/version/0.0.20)
 
 ## Inputs 
 

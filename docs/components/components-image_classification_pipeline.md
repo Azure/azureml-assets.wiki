@@ -6,9 +6,9 @@
 
 Pipeline component for image classification.
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_classification_pipeline/version/0.0.18](https://ml.azure.com/registries/azureml/components/image_classification_pipeline/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_classification_pipeline/version/0.0.19](https://ml.azure.com/registries/azureml/components/image_classification_pipeline/version/0.0.19)
 
 ## Inputs 
 
