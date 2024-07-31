@@ -159,13 +159,13 @@ Text generation | Text generation | <a href="https://huggingface.co/datasets/cnn
 ```
 
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `Featured`  `Preview`  `author : meta`  `license : custom`  `task : text-generation`  `hiddenlayerscanned`  `training_datasets : Publicly available sources`  `maas-inference : True`  `maas-finetuning : True`  `SharedComputeCapacityEnabled`  `inference_supported_envs : ['vllm']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `model_specific_defaults : ordereddict({'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'})` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b/version/23](https://ml.azure.com/registries/azureml/models/Llama-2-70b/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b/version/24](https://ml.azure.com/registries/azureml/models/Llama-2-70b/version/24)
 
 **License**: custom
 

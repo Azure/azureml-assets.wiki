@@ -147,13 +147,13 @@ Please see the Responsible Use Guide available at [https://ai.meta.com/llama/res
 ```
 
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `Featured`  `Preview`  `author : meta`  `license : custom`  `task : chat-completion`  `hiddenlayerscanned`  `disable-batch : true`  `training_datasets : Publicly available sources`  `maas-inference : True`  `SharedComputeCapacityEnabled`  `inference_supported_envs : ['vllm']`  `evaluation_compute_allow_list : ['Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/19](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/20](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/20)
 
 **License**: custom
 

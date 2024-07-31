@@ -6,9 +6,9 @@
 
 Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_finetune) to learn more.
 
-**Version**: 0.0.53
+**Version**: 0.0.54
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_finetune/version/0.0.53](https://ml.azure.com/registries/azureml/components/summarization_finetune/version/0.0.53)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_finetune/version/0.0.54](https://ml.azure.com/registries/azureml/components/summarization_finetune/version/0.0.54)
 
 ## Inputs 
 

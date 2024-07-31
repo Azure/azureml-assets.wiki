@@ -146,13 +146,13 @@ Please see the Responsible Use Guide available at [https://ai.meta.com/llama/res
 ```
 
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `Featured`  `Preview`  `license : custom`  `author : meta`  `task : chat-completion`  `hiddenlayerscanned`  `disable-batch : true`  `maas-inference : True`  `SharedComputeCapacityEnabled`  `training_datasets : Publicly available sources`  `finetune_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC12s_v3': 1, 'Standard_NC24s_v3': 2, 'Standard_ND40rs_v2': 8, 'Standard_ND96asr_v4': 8, 'Standard_ND96amsr_A100_v4': 8, 'Default': 1})`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'apply_lora': 'true'})`  `inference_supported_envs : ['vllm', 'ds_mii']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/23](https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/24](https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/24)
 
 **License**: custom
 

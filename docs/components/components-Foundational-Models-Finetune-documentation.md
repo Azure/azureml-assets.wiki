@@ -18,3 +18,8 @@
 
 
   > Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_finetune) to learn more.
+
+- [question_answering_model_converter](components-question_answering_model_converter)
+
+
+  > Component to convert the question answering finetune job output from pytorch to mlflow model.

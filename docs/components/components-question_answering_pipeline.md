@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
 
-**Version**: 0.0.55
+**Version**: 0.0.56
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.55](https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.56](https://ml.azure.com/registries/azureml/components/question_answering_pipeline/version/0.0.56)
 
 ## Inputs 
 
