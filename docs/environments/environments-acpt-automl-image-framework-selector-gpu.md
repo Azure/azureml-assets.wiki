@@ -4,15 +4,15 @@
 
 Environment used by framework selector component for automl image workloads
 
-**Version**: 36
+**Version**: 38
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/36](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/38](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/38)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:36
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:38
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by framework selector component for automl image workloads
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202407.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202407.2.v1
 
 RUN apt-get -y update
 
@@ -33,6 +33,6 @@ ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 
 # Vulnerability Fix
 RUN pip install gunicorn==22.0.0
-
+RUN pip install certifi==2024.07.04
 # dummy number to change when needing to force rebuild without changing the definition: 1
 ```

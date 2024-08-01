@@ -6,9 +6,9 @@
 
 
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_training_setup_step/version/0.0.3](https://ml.azure.com/registries/azureml/components/automl_hts_training_setup_step/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_training_setup_step/version/0.0.4](https://ml.azure.com/registries/azureml/components/automl_hts_training_setup_step/version/0.0.4)
 
 ## Inputs 
 

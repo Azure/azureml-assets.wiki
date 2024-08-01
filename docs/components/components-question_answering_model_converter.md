@@ -16,7 +16,7 @@ Component to convert the question answering finetune job output from pytorch to 
 | ---------- | --------------------------------------------------------------------- | ---------- | ------- | -------- | ---- |
 | model_path | Pytorch model asset path. Pass the finetune job pytorch model output. | uri_folder |         | False    |      |
 
-Validation parameters
+validation parameters
 
 | Name              | Description                                     | Type   | Default | Optional | Enum |
 | ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
