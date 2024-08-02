@@ -6,9 +6,9 @@
 
 Import PyTorch / MLFlow model
 
-**Version**: 0.0.54
+**Version**: 0.0.55
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.54](https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.54)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.55](https://ml.azure.com/registries/azureml/components/text_generation_model_import/version/0.0.55)
 
 ## Inputs 
 

@@ -6,13 +6,13 @@
 
 Component for enabling validation of model evaluation pipeline.
 
-**Version**: 0.0.30
+**Version**: 0.0.31
 
 ### Tags 
 
 `type : evaluation`  `sub_type : validation`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.30](https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.31](https://ml.azure.com/registries/azureml/components/validation_trigger_model_evaluation/version/0.0.31)
 
 ## Inputs 
 

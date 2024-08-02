@@ -6,13 +6,13 @@
 
 Optimized Distributed inference component for LLMs.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
 ### Tags 
 
 `type : evaluation`  `sub_type : subgraph`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.1](https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.2](https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.2)
 
 ## Inputs 
 
@@ -44,4 +44,4 @@ TODO: Not implemented yet in this component
 
 ### Environment
 
-azureml://registries/azureml/environments/foundation-model-inference/versions/42
+azureml://registries/azureml/environments/foundation-model-inference/versions/46
