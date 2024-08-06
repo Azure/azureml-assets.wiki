@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/2](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/3](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:2
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:3
 
 ## Docker build context
 
@@ -40,12 +40,12 @@ RUN conda remove cryptography
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 
 # Install main azureml packages
-RUN pip install 'azureml-core==1.56.0' \
-                'azureml-mlflow==1.56.0' \
+RUN pip install 'azureml-core==1.57.0' \
+                'azureml-mlflow==1.57.0' \
                 'azureml-rai-utils==0.0.6'
 
-RUN pip install 'azureml-dataset-runtime==1.56.0' \
-                'azureml-telemetry==1.56.0' \
+RUN pip install 'azureml-dataset-runtime==1.57.0' \
+                'azureml-telemetry==1.57.0' \
                 'gunicorn>=22.0.0'
 
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0

@@ -4,15 +4,15 @@
 
 GPU based environment for finetuning AutoML legacy models for image tasks.
 
-**Version**: 34
+**Version**: 35
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/34](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/34)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/35](https://ml.azure.com/registries/azureml/environments/automl-dnn-vision-gpu/version/35)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:34
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-dnn-vision-gpu:35
 
 ## Docker build context
 

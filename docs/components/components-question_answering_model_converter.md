@@ -6,9 +6,9 @@
 
 Component to convert the question answering finetune job output from pytorch to mlflow model.
 
-**Version**: 0.0.55
+**Version**: 0.0.56
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_converter/version/0.0.55](https://ml.azure.com/registries/azureml/components/question_answering_model_converter/version/0.0.55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_converter/version/0.0.56](https://ml.azure.com/registries/azureml/components/question_answering_model_converter/version/0.0.56)
 
 ## Inputs 
 
@@ -30,4 +30,4 @@ validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/64
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/50

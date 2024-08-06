@@ -4,15 +4,15 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/2](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/3](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:2
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:3
 
 ## Docker build context
 
@@ -52,10 +52,10 @@ RUN pip install --no-deps 'charset-normalizer==2.0.12' \
                           'domonic==0.9.10'
 
 # Install azureml packages
-RUN pip install 'azureml-dataset-runtime==1.56.0' \
-                'azureml-core==1.56.0' \
-                'azureml-mlflow==1.56.0' \
-                'azureml-telemetry==1.56.0' \
+RUN pip install 'azureml-dataset-runtime==1.57.0' \
+                'azureml-core==1.57.0' \
+                'azureml-mlflow==1.57.0' \
+                'azureml-telemetry==1.57.0' \
                 'azureml-rai-utils==0.0.6'
 
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0

@@ -6,9 +6,9 @@
 
 Component to preprocess data for summarization task. See [docs](https://aka.ms/azureml/components/summarization_datapreprocess) to learn more.
 
-**Version**: 0.0.55
+**Version**: 0.0.56
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.55](https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.56](https://ml.azure.com/registries/azureml/components/summarization_datapreprocess/version/0.0.56)
 
 ## Inputs 
 
