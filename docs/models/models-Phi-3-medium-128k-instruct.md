@@ -197,7 +197,28 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`freePlayground : true`  `Featured`  `Preview`  `huggingface_model_id`  `maas-inference : True`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `maas-finetuning : True`  `maas-finetuning-offer : True`  `maas-finetuning-regions : eastus2`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096})` 
+`freePlayground : true`  `displayName : Phi-3 medium instruct (128k)`  `summary : Same Phi-3-medium model, but with a larger context size for RAG or few shot prompting.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Oct 2023`  `keywords : Reasoning,Understanding,Large context`  `licenseDescription : Microsoft.
+Copyright (c) Microsoft Corporation.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `Preview`  `huggingface_model_id`  `maas-inference : True`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `maas-finetuning : True`  `maas-finetuning-offer : True`  `maas-finetuning-regions : eastus2`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096})` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/3](https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/3)
 
