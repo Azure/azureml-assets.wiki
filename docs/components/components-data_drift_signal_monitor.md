@@ -6,9 +6,9 @@
 
 Computes the data drift between a baseline and production data assets.
 
-**Version**: 0.3.45
+**Version**: 0.3.46
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_drift_signal_monitor/version/0.3.45](https://ml.azure.com/registries/azureml/components/data_drift_signal_monitor/version/0.3.45)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_drift_signal_monitor/version/0.3.46](https://ml.azure.com/registries/azureml/components/data_drift_signal_monitor/version/0.3.46)
 
 ## Inputs 
 

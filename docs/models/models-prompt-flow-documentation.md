@@ -62,6 +62,11 @@
 
   > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
 
+- [multi-index-rerank-qna](models-multi-index-rerank-qna)
+
+
+  > This "Multi-Source Rerank Q&A" demonstrates Q&A application, enabled by reranking data from multiple sources and powered by GPT. It utilizes indexed files and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
+
 - [playground-ayod-rag](models-playground-ayod-rag)
 
 
@@ -133,6 +138,11 @@ Real time|<a href="https://microsoft.github.io...
 
 
   > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
+
+- [rerank-qna](models-rerank-qna)
+
+
+  > This "Index Data Rerank Q&A" demonstrates Q&A application, enabled by reranking data from vector index stores and powered by GPT. It utilizes index stores and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
 
 - [template-chat-flow](models-template-chat-flow)
 

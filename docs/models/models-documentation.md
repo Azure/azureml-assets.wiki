@@ -649,6 +649,11 @@ In this paper, we aim to design an efficient real-time object detector that exce
 
 It can be used for multi-class and multi-label multimodal classification tasks, and is capable of handling datasets with features from diverse modes, includ...
 
+- [multi-index-rerank-qna](models-multi-index-rerank-qna)
+
+
+  > This "Multi-Source Rerank Q&A" demonstrates Q&A application, enabled by reranking data from multiple sources and powered by GPT. It utilizes indexed files and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
+
 - [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
 
 
@@ -902,6 +907,11 @@ Real time|<a href="https://microsoft.github.io...
 | Score range |	Integer [1-5]: where 1 is bad and 5 is good |
 | What is this metric? | Measures the extent to which the model's generated responses are pertinent and directly related to the given questions. |
 | How does it work? | The relevance measure assesses the ability of a...
+
+- [rerank-qna](models-rerank-qna)
+
+
+  > This "Index Data Rerank Q&A" demonstrates Q&A application, enabled by reranking data from vector index stores and powered by GPT. It utilizes index stores and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
 
 - [roberta-base](models-roberta-base)
 
