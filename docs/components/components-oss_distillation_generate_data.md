@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.3](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.4](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.4)
 
 ## Inputs 
 

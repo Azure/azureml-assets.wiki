@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint and finetune student model on generated dataset
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.3](https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.4](https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.4)
 
 ## Inputs 
 

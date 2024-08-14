@@ -2,6 +2,8 @@
 
 ## Categories
 
+- [AI Studio](environments-AI-Studio-documentation)
+
 - [AOAI](environments-AOAI-documentation)
 
 - [AssetManagement](environments-AssetManagement-documentation)
@@ -91,6 +93,11 @@
 
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
+
+- [ai-studio-dev](environments-ai-studio-dev)
+
+
+  > (Public Preview) Environment for Generative AI on Azure containing the Prompt flow SDK with the latest compatible versions of Debian Linux and Python. This environment is part of a preview feature, and subject to the supplemental terms of use for [Microsoft Azure Previews](https://azure.microsoft...
 
 - [aoai-data-upload-finetune](environments-aoai-data-upload-finetune)
 
