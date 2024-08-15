@@ -33,4 +33,4 @@ Downloads a publicly available model
 
 ### Environment
 
-azureml://registries/azureml/environments/model-management/versions/30
+azureml://registries/azureml/environments/model-management/versions/31

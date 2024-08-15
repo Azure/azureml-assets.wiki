@@ -19,13 +19,13 @@ The Index will have the following fields populated:
 "meta_json_string" contains all metadata for a document serialized as a JSON string.
 
 
-**Version**: 0.0.66
+**Version**: 0.0.67
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.66](https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.66)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.67](https://ml.azure.com/registries/azureml/components/llm_rag_update_acs_index/version/0.0.67)
 
 ## Inputs 
 
