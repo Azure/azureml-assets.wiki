@@ -61,7 +61,7 @@ Batch | N/A | N/A
 
 **azureml.promptflow.type**: evaluate
 
-**azureml.promptflow.name**: QnA Quality & Safety Evaluation
+**azureml.promptflow.name**: QnA Quality and Safety Evaluation (deprecated)
 
 **azureml.promptflow.description**: Compute the quality and safety of the answer for the given question based on the ground_truth and the context
 
