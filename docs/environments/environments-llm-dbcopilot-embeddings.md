@@ -19,7 +19,7 @@ An environment for Large Language Model Retrieval Augmented Generation standard 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20240731.v1
+FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20240814.v1
 WORKDIR /
 
 USER root

@@ -4,15 +4,15 @@
 
 Environment used by Model Management components
 
-**Version**: 31
+**Version**: 32
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/31](https://ml.azure.com/registries/azureml/environments/model-management/version/31)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/32](https://ml.azure.com/registries/azureml/environments/model-management/version/32)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:31
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:32
 
 ## Docker build context
 
