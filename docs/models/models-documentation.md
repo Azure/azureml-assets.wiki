@@ -734,6 +734,21 @@ The model belongs to the Phi-3...
 
 Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon datasets which include - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data both on text and vision.  The model belongs to the Phi-3 mo...
 
+- [Phi-3.5-mini-instruct](models-Phi-3.5-mini-instruct)
+
+
+  > Phi-3.5-mini is a lightweight, state-of-the-art open model built upon datasets used for Phi-3 - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data. The model belongs to the Phi-3 model family and supports 128K token context length. Th...
+
+- [Phi-3.5-MoE-instruct](models-Phi-3.5-MoE-instruct)
+
+
+  > Phi-3.5-MoE is a lightweight, state-of-the-art open model built upon datasets used for Phi-3 - synthetic data and filtered publicly available documents - with a focus on very high-quality, reasoning dense data. The model supports multilingual and comes with 128K context length (in tokens). The mo...
+
+- [Phi-3.5-vision-instruct](models-Phi-3.5-vision-instruct)
+
+
+  > Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built upon datasets which include - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data both on text and vision. The model belongs to the Phi-3 model family, and t...
+
 - [playground-ayod-rag](models-playground-ayod-rag)
 
 
