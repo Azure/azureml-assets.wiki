@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 66
+**Version**: 67
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/66](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/66)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/67](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/67)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:66
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:67
 
 ## Docker build context
 
