@@ -34,13 +34,13 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/detect-defects/version/2](https://ml.azure.com/registries/azureml/models/detect-defects/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/detect-defects/version/3](https://ml.azure.com/registries/azureml/models/detect-defects/version/3)
 
 #### Properties
 
