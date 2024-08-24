@@ -163,7 +163,7 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`freePlayground : true`  `displayName : Phi-3.5 vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
+`freePlayground : false`  `displayName : Phi-3.5 vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

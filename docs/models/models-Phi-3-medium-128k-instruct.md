@@ -125,7 +125,7 @@ We take a closer look at different categories across 80 public benchmark dataset
 | Math                         | 52.9 | 45.3 | 52.5 | 59.7 | 52.8 | 50.9 | 67.1 |
 | Factual knowledge           | 47.5 | 60.3 | 60.6 | 52.4 | 63.4 | 54.6 | 45.9 |
 | Multilingual                | 62.2 | 67.8 | 69.8 | 62.0 | 67.0 | 73.4 | 78.2 |
-| Robustness                  | 70.2 | 57.9 | 65.5 | 78.7 | 69.3 | 69.7 | 84.6 |`  `freePlayground : true`  `displayName : Phi-3 medium instruct (128k)`  `summary : Same Phi-3-medium model, but with a larger context size for RAG or few shot prompting.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Oct 2023`  `keywords : Reasoning,Understanding,Large context`  `licenseDescription : Microsoft.
+| Robustness                  | 70.2 | 57.9 | 65.5 | 78.7 | 69.3 | 69.7 | 84.6 |`  `freePlayground : true`  `displayName : Phi-3 medium instruct (128k)`  `summary : Same Phi-3-medium model, but with a larger context size for RAG or few shot prompting.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `outputModalities : text`  `trainingDataDate : Oct 2023`  `keywords : Reasoning,Understanding,Large context`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

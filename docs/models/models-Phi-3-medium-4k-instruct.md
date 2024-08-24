@@ -125,7 +125,7 @@ We take a closer look at different categories across 80 public benchmark dataset
 |Math|52.8|45.3|52.5|59.7|52.8|50.9|67.1|
 |Factual knowledge|48.3|60.3|60.6|52.4|63.4|54.6|45.9|
 |Multilingual|62.9|67.8|69.8|62.0|67.0|73.4|78.2|
-|Robustness|66.5|57.9|65.5|78.7|69.3|69.7|84.6|`  `freePlayground : true`  `displayName : Phi-3 medium instruct (4k)`  `summary : A 14B parameters model, proves better quality than Phi-3-mini, with a focus on high-quality, reasoning-dense data.`  `keywords : Reasoning,Understanding`  `inputModalities : text`  `languages : en`  `textContextWindow : 4096`  `maxOutputTokens : 4096`  `trainingDataDate : Oct 2023`  `licenseDescription : Microsoft.
+|Robustness|66.5|57.9|65.5|78.7|69.3|69.7|84.6|`  `freePlayground : true`  `displayName : Phi-3 medium instruct (4k)`  `summary : A 14B parameters model, proves better quality than Phi-3-mini, with a focus on high-quality, reasoning-dense data.`  `keywords : Reasoning,Understanding`  `inputModalities : text`  `outputModalities : text`  `languages : en`  `textContextWindow : 4096`  `maxOutputTokens : 4096`  `trainingDataDate : Oct 2023`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

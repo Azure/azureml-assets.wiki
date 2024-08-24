@@ -4,11 +4,11 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 25
+**Version**: 26
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/25](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/26](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:25
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:26
 
 ## Docker build context
 
@@ -35,6 +35,6 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     rm conda_dependencies.yaml && \
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y
-# dummy number to change when needing to force rebuild without changing the definition: 1
+# dummy number to change when needing to force rebuild without changing the definition: 2
 
 ```
