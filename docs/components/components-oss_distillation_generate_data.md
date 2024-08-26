@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.4](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.5](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.5)
 
 ## Inputs 
 
@@ -32,6 +32,12 @@ Inputs
 | enable_chain_of_thought         | Enable Chain of thought for data generation                                                                                                                                                                                                                                                                                          | string   | true    |          |                                   |
 | data_generation_task_type       | Data generation task type. Supported values are: 1. NLI: Generate Natural Language Inference data 2. CONVERSATION: Generate conversational data (multi/single turn) 3. NLU_QA: Generate Natural Language Understanding data for Question Answering data                                                                              | string   |         |          | ['NLI', 'CONVERSATION', 'NLU_QA'] |
 
+Output of validation component.
+
+| Name              | Description        | Type     | Default | Optional | Enum |
+| ----------------- | ------------------ | -------- | ------- | -------- | ---- |
+| validation_output | Validation status. | uri_file |         | True     |      |
+
 ## Outputs 
 
 | Name                           | Description               | Type     |
@@ -41,4 +47,4 @@ Inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/63
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/66
