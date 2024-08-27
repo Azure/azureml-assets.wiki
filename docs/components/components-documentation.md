@@ -309,11 +309,6 @@
 
   > Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_finetune) to learn more.
 
-- [chat_completion_model_converter](components-chat_completion_model_converter)
-
-
-  > Component to convert the chat completion finetune job output from pytorch to mlflow model
-
 - [chat_completion_model_import](components-chat_completion_model_import)
 
 
@@ -1050,11 +1045,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_finetune) to learn more.
 
-- [question_answering_model_converter](components-question_answering_model_converter)
-
-
-  > Component to convert the question answering finetune job output from pytorch to mlflow model.
-
 - [question_answering_model_import](components-question_answering_model_import)
 
 
@@ -1115,11 +1105,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
-- [text_classification_model_converter](components-text_classification_model_converter)
-
-
-  > Component to convert the text classification finetune job output from pytorch to mlflow model
-
 - [text_classification_model_import](components-text_classification_model_import)
 
 
@@ -1139,11 +1124,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Component to finetune model for Text Generation task
-
-- [text_generation_model_converter](components-text_generation_model_converter)
-
-
-  > Component to convert the text generation finetune job output from pytorch to mlflow model
 
 - [text_generation_model_import](components-text_generation_model_import)
 

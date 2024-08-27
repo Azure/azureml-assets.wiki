@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/summarization_model_import) to learn more.
 
-**Version**: 0.0.56
+**Version**: 0.0.57
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.56](https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.56)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.57](https://ml.azure.com/registries/azureml/components/summarization_model_import/version/0.0.57)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/50
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/67
