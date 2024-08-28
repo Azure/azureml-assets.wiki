@@ -4,15 +4,15 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 65
+**Version**: 66
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/65](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/65)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/66](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/66)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:65
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:66
 
 ## Docker build context
 
@@ -43,7 +43,11 @@ RUN apt-get update && apt-get install -y \
     openssl=1.1.1f-1ubuntu2.23  \
     curl=7.68.0-1ubuntu2.23 \
     libcurl3-gnutls=7.68.0-1ubuntu2.23 \
-    libcurl4=7.68.0-1ubuntu2.23 &&\
+    libcurl4=7.68.0-1ubuntu2.23 \
+    libgssapi-krb5-2=1.17-6ubuntu4.6 \
+    libkrb5support0=1.17-6ubuntu4.6 \
+    libkrb5-3=1.17-6ubuntu4.6 \
+    libk5crypto3=1.17-6ubuntu4.6 &&\
     rm -rf /var/lib/apt/lists/*
 
 # Install MS SQL ODBC Driver

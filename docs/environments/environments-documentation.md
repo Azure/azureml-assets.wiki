@@ -8,6 +8,8 @@
 
 - [AssetManagement](environments-AssetManagement-documentation)
 
+- [AutoML](environments-AutoML-documentation)
+
 - [AutoML Image training](environments-AutoML-Image-training-documentation)
 
 - [Common](environments-Common-documentation)
@@ -93,6 +95,11 @@
 
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
+
+- [ai-ml-automl](environments-ai-ml-automl)
+
+
+  > An environment used by Azure ML AutoML for training models.
 
 - [ai-studio-dev](environments-ai-studio-dev)
 

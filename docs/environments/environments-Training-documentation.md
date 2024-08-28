@@ -54,6 +54,11 @@
 
   > Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly release...
 
+- [ai-ml-automl](environments-ai-ml-automl)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
 - [lightgbm-3.3](environments-lightgbm-3.3)
 
 
