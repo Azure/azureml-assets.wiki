@@ -12,12 +12,11 @@ FTaaS component to copy user training data to output
 
 ## Inputs 
 
-Inputs
-
-| Name                 | Description                                                                                                               | Type     | Default | Optional | Enum |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | ------- | -------- | ---- |
-| train_file_path      | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.   | uri_file |         |          |      |
-| validation_file_path | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. | uri_file |         | True     |      |
+| Name                 | Description                                                                                                               | Type     | Default        | Optional | Enum                                 |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------- | -------- | -------------- | -------- | ------------------------------------ |
+| task_name            | Finetune task name.                                                                                                       | string   | ChatCompletion |          | ['ChatCompletion', 'TextGeneration'] |
+| train_file_path      | Path to the registered training data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`.   | uri_file |                |          |                                      |
+| validation_file_path | Path to the registered validation data asset. The supported data formats are `jsonl`, `json`, `csv`, `tsv` and `parquet`. | uri_file |                | True     |                                      |
 
 Validation parameters
 
