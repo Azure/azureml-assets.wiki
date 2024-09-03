@@ -6,9 +6,9 @@
 
 Dataset Preprocessor
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_preprocessor/version/0.0.7](https://ml.azure.com/registries/azureml/components/dataset_preprocessor/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/dataset_preprocessor/version/0.0.8](https://ml.azure.com/registries/azureml/components/dataset_preprocessor/version/0.0.8)
 
 ## Inputs 
 
@@ -27,4 +27,4 @@ Dataset Preprocessor
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/30
+azureml://registries/azureml/environments/model-evaluation/versions/34

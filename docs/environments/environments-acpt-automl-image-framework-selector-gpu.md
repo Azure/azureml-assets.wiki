@@ -4,15 +4,15 @@
 
 Environment used by framework selector component for automl image workloads
 
-**Version**: 40
+**Version**: 41
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/40](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/40)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/41](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/41)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:40
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:41
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by framework selector component for automl image workloads
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202408.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202409.1
 
 RUN apt-get -y update
 

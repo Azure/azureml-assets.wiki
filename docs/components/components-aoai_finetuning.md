@@ -6,9 +6,9 @@
 
 Upload data to Azure OpenAI resource, finetune model and delete data
 
-**Version**: 0.0.10
+**Version**: 0.0.11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.10](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.11](https://ml.azure.com/registries/azureml/components/aoai_finetuning/version/0.0.11)
 
 ## Inputs 
 
@@ -30,6 +30,7 @@ Upload data to Azure OpenAI resource, finetune model and delete data
 | lora_dim                 | The size of LoRA dimensions in self attention layer. If not provided, it will be determined dynamically.                      | integer  |                   | True     |                        |
 | n_ctx                    | Context length of the model. If not provided, context window will be determined dynamically.                                  | integer  |                   | True     |                        |
 | weight_decay_multiplier  | Weight Decay Multiplier for training. Not applicable for embedding finetuning                                                 | number   |                   | True     |                        |
+| completion_override      |                                                                                                                               | boolean  |                   | True     |                        |
 
 ## Outputs 
 

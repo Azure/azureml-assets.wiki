@@ -6,9 +6,9 @@
 
 Generates the config for the batch score component.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_config_generator/version/0.0.5](https://ml.azure.com/registries/azureml/components/batch_benchmark_config_generator/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_config_generator/version/0.0.6](https://ml.azure.com/registries/azureml/components/batch_benchmark_config_generator/version/0.0.6)
 
 ## Inputs 
 
@@ -37,4 +37,4 @@ Generates the config for the batch score component.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/30
+azureml://registries/azureml/environments/model-evaluation/versions/34

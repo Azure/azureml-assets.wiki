@@ -4,22 +4,22 @@
 
 An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
 
-**Version**: 66
+**Version**: 67
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/66](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/66)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/67](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-embeddings/version/67)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:66
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-embeddings:67
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20240814.v1
+FROM mcr.microsoft.com/azureml/promptflow/promptflow-runtime-stable:20240829.v3
 WORKDIR /
 
 USER root
