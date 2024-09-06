@@ -65,7 +65,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`Featured`  `Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x22B-v0.1`  `inference_compute_allow_list : ['Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : text-generation`  `author : Mistral` 
+`Featured`  `Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `disable-batch : true`  `huggingface_model_id : mistralai/Mixtral-8x22B-v0.1`  `inference_compute_allow_list : ['Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : text-generation`  `author : Mistral AI` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/4](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/4)
 
@@ -81,4 +81,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **inference-recommended-sku**: Standard_ND96amsr_A100_v4
 
-**languages**: moe, fr, it, de, es, en
+**languages**: fr, it, de, es, en

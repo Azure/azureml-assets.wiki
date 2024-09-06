@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 50
+**Version**: 51
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/50](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/51](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/51)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:50
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:51
 
 ## Docker build context
 
@@ -68,11 +68,7 @@ RUN pip install git+https://github.com/stanford-futuredata/megablocks.git@5897cd
 # RUN pip install -e ./ --no-cache-dir
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.8 --no-cache-dir
-
-RUN pip uninstall -y vllm
-RUN pip uninstall transformers -y
-RUN pip install https://automlsamplenotebookdata.blob.core.windows.net/vllm/vllm-0.4.1-cp310-cp310-linux_x86_64.whl
+RUN pip install llm-optimized-inference==0.2.9 --no-cache-dir
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
@@ -85,4 +81,5 @@ ENV SVDIR=/var/runit
 ENV WORKER_TIMEOUT=3600
 EXPOSE 5001
 CMD [ "runsvdir", "/var/runit" ]
+
 ```
