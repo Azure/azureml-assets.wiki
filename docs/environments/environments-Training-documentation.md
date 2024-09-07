@@ -59,6 +59,41 @@
 
   > An environment used by Azure ML AutoML for training models.
 
+- [ai-ml-automl-dnn](environments-ai-ml-automl-dnn)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-dnn-forecasting-gpu](environments-ai-ml-automl-dnn-forecasting-gpu)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-dnn-gpu](environments-ai-ml-automl-dnn-gpu)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-dnn-text-gpu](environments-ai-ml-automl-dnn-text-gpu)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-dnn-text-gpu-ptca](environments-ai-ml-automl-dnn-text-gpu-ptca)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-dnn-vision-gpu](environments-ai-ml-automl-dnn-vision-gpu)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
+- [ai-ml-automl-gpu](environments-ai-ml-automl-gpu)
+
+
+  > An environment used by Azure ML AutoML for training models.
+
 - [lightgbm-3.3](environments-lightgbm-3.3)
 
 
@@ -78,16 +113,6 @@
 
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
-
-- [tensorflow-2.11-cuda11](environments-tensorflow-2.11-cuda11)
-
-
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
-
-- [tensorflow-2.12-cuda11](environments-tensorflow-2.12-cuda11)
-
-
-  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
 - [tensorflow-2.16-cuda11](environments-tensorflow-2.16-cuda11)
 

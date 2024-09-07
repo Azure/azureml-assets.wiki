@@ -76,4 +76,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **inference-recommended-sku**: Standard_ND96isr_H100_v5
 
-**languages**: fr, it, de, es, en
+**languages**: moe, fr, it, de, es, en
