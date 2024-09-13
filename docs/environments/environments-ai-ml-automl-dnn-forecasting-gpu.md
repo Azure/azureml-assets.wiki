@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/2](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/3](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:2
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:3
 
 ## Docker build context
 
@@ -63,7 +63,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # GitPython>=3.1.41 is required for https://github.com/advisories/GHSA-2mqj-m65w-jghx and is not available in conda
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.57.0 \
+                azureml-core==1.57.0.post1 \
                 azureml-mlflow==1.57.0.post1 \
                 azureml-defaults==1.57.0 \
                 azureml-telemetry==1.57.0 \

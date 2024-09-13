@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/2](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/3](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:2
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:3
 
 ## Docker build context
 
@@ -63,7 +63,7 @@ RUN conda install pytorch=1.13.1 pytorch-cuda=11.6 -c pytorch -c nvidia && conda
 # and earlier versions of tokenizers cause log spam with transformers==4.16.0.
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.57.0 \
+                azureml-core==1.57.0.post1 \
                 azureml-mlflow==1.57.0.post1 \
                 azureml-automl-core==1.57.0 \
                 azureml-automl-dnn-nlp==1.57.0 \

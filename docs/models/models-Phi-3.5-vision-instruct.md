@@ -25,9 +25,12 @@ Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built up
 | **Release date** | August 20, 2024 |
 | **License** | MIT |
 
-## Release Notes 
 
-In this release, the model enables multi-frame image understanding and reasoning which is based on valuable customer feedback. The hero example multi-frame capabilities include detailed image comparison, multi-image summarization/storytelling and video summarization, which have broad applications in many scenarios. We also observed performance improvement on most single image benchmarks, e.g., boosting MMMU performance from 40.2 to 43.0, MMBench performance from 80.5 to 81.9, document understanding benchmark TextVQA from 70.9 to 72.0. We believe most use cases will benefit from this release, but we encourage users to test the new model in their AI applications. We appreciate the enthusiastic adoption of the Phi-3 model family and continue to welcome all the feedback from the community.
+**Version**: 2
+
+### Tags 
+
+`evaluation : In this release, the model enables multi-frame image understanding and reasoning which is based on valuable customer feedback. The hero example multi-frame capabilities include detailed image comparison, multi-image summarization/storytelling and video summarization, which have broad applications in many scenarios. We also observed performance improvement on most single image benchmarks, e.g., boosting MMMU performance from 40.2 to 43.0, MMBench performance from 80.5 to 81.9, document understanding benchmark TextVQA from 70.9 to 72.0. We believe most use cases will benefit from this release, but we encourage users to test the new model in their AI applications. We appreciate the enthusiastic adoption of the Phi-3 model family and continue to welcome all the feedback from the community.
 
 Below are the comparison results on existing multi-image benchmarks. On average, our model outperforms competitor models on the same size and competitive with much bigger models on multi-frame capabilities and video summarization.
 
@@ -59,9 +62,7 @@ Video-MME: comprehensively assess the capabilities of MLLMs in processing video 
 | medium (4-15min) | 47.7 | 47.1 | 46.4 | 49.6 | 62.7 | 59.6 | 54.7 | 61.2 | 68.0 |
 | long (30-60) | 43.8 | 41.2 | 42.6 | 46.6 | 52.1 | 53.9 | 46.6 | 53.2 | 59.6 |
 | **Overall** | **50.8** | **50.2** | **49.9** | **52.6** | **62.3** | **61.2** | **55.9** | **62.6** | **68.4** |
-
-
-## Intended Use
+`  `notes : ## Intended Use
 
 ### Primary Use Cases
 
@@ -157,13 +158,7 @@ The data collection process involved sourcing information from publicly availabl
 
 ## Trademarks
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft’s Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party’s policies.
-
-
-**Version**: 2
-
-### Tags 
-
-`freePlayground : false`  `displayName : Phi-3.5 vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
+`  `freePlayground : true`  `displayName : Phi-3.5 vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text,image`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License
