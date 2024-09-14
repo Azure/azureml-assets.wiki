@@ -6,9 +6,9 @@
 
 Enables AutoML many models training.
 
-**Version**: 0.0.4
+**Version**: 0.0.5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_training/version/0.0.4](https://ml.azure.com/registries/azureml/components/automl_many_models_training/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_training/version/0.0.5](https://ml.azure.com/registries/azureml/components/automl_many_models_training/version/0.0.5)
 
 ## Inputs 
 
