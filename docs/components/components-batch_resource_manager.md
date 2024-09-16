@@ -6,9 +6,9 @@
 
 Resource Manager for batch inference.
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.5](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.6](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.6)
 
 ## Inputs 
 
@@ -52,4 +52,4 @@ Resource Manager for batch inference.
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/labels/latest
+azureml://registries/azureml/environments/model-evaluation/versions/35
