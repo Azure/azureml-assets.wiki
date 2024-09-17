@@ -4,6 +4,8 @@
 
 - [AOAI](components-AOAI-documentation)
 
+- [AutoML](components-AutoML-documentation)
+
 - [AutoML Image training](components-AutoML-Image-training-documentation)
 
 - [Basic](components-Basic-documentation)
