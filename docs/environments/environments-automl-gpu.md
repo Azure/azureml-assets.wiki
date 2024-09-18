@@ -4,11 +4,11 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 28
+**Version**: 29
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/28](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/28)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/29](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/29)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:28
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:29
 
 ## Docker build context
 
@@ -36,5 +36,8 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y
 # dummy number to change when needing to force rebuild without changing the definition: 2
+
+# Avoid ImportError: /lib/x86_64-linux-gnu/libstdc++.so.6: version `GLIBCXX_3.4.29' not found
+ENV LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$AZUREML_CONDA_ENVIRONMENT_PATH
 
 ```

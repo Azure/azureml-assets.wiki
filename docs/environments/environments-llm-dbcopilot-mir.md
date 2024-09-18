@@ -4,22 +4,22 @@
 
 An environment for Large Language Model MIR endpoint components.
 
-**Version**: 42
+**Version**: 43
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/42](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/42)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/43](https://ml.azure.com/registries/azureml/environments/llm-dbcopilot-mir/version/43)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:42
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-dbcopilot-mir:43
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/minimal-ubuntu22.04-py39-cpu-inference:20240909.v1
+FROM mcr.microsoft.com/azureml/minimal-ubuntu22.04-py39-cpu-inference:20240916.v1
 WORKDIR /
 
 USER root
@@ -34,8 +34,8 @@ RUN apt-get update \
     python3.10 \
     libpython3.10-minimal \
     libpython3.10-stdlib  \
-    curl=7.81.0-1ubuntu1.17 \
-    libcurl4=7.81.0-1ubuntu1.17 \
+    curl \
+    libcurl4 \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/*
 

@@ -6,9 +6,9 @@
 
 
 
-**Version**: 0.0.5
+**Version**: 0.0.6
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_training_collect_step/version/0.0.5](https://ml.azure.com/registries/azureml/components/automl_hts_training_collect_step/version/0.0.5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_training_collect_step/version/0.0.6](https://ml.azure.com/registries/azureml/components/automl_hts_training_collect_step/version/0.0.6)
 
 ## Inputs 
 
