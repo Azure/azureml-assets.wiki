@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/3](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/4](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:3
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:4
 
 ## Docker build context
 
@@ -50,8 +50,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
     # Install pytorch separately to speed up image build
     -c conda-forge -c pytorch -c anaconda && \
     conda install -p $AZUREML_CONDA_ENVIRONMENT_PATH \
-    pytorch=1.13.1 \
-    pytorch-cuda=11.6 \
+    pytorch=2.2.2 \
     -c pytorch -c nvidia -y && \
     # end conda dependencies
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH && \
@@ -75,10 +74,9 @@ RUN pip install \
                 azureml-train-automl-runtime==1.57.0 \
                 azureml-dataset-runtime==1.57.0 \
                 azureml-train-automl==1.57.0 \
-                azureml-contrib-automl-dnn-forecasting==1.57.0 \
+                azureml-contrib-automl-dnn-forecasting==1.57.0.post1 \
                 'azure-identity>=1.16.1' \
                 'inference-schema' \
-                'horovod==0.28.1' \
                 'xgboost==1.5.2' \
                 'cryptography>=42.0.5' \
                 'requests>=2.31.0' \
@@ -88,6 +86,8 @@ RUN pip install \
                 'https://aka.ms/automl-resources/packages/en_core_web_sm-3.7.1.tar.gz' \
                 'py-cpuinfo==5.0.0'
                 # end pypi dependencies
+
+RUN HOROVOD_WITH_PYTORCH=1 pip install --no-cache-dir git+https://github.com/horovod/horovod@3a31d933a13c7c885b8a673f4172b17914ad334d
 # end pip install
 
 ```
