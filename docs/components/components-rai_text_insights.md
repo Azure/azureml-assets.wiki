@@ -6,13 +6,13 @@
 
 
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.18](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.19](https://ml.azure.com/registries/azureml/components/rai_text_insights/version/0.0.19)
 
 ## Inputs 
 
@@ -42,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-text/versions/5
+azureml://registries/azureml/environments/responsibleai-text/versions/6

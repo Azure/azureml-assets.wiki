@@ -6,9 +6,9 @@
 
 Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.16.0
+**Version**: 0.17.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_explanation/version/0.16.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_explanation/version/0.16.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_explanation/version/0.17.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_explanation/version/0.17.0)
 
 ## Inputs 
 
@@ -25,4 +25,4 @@ Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAICompone
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/5
+azureml://registries/azureml/environments/responsibleai-tabular/versions/6

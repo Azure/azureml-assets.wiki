@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/3](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/4](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-gpu:3
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-gpu:4
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.1-cudnn8-ubuntu20.04:20240908.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.1-cudnn8-ubuntu20.04:20240918.v1
 
 USER root
 
@@ -55,7 +55,7 @@ RUN cd /usr/local/src && mkdir lightgbm && cd lightgbm && \
 # Install GPU LightGBM and XgBoost
 ###############################
 RUN /bin/bash -c "cd /usr/local/src/lightgbm/LightGBM/python-package && python setup.py install --precompile && \
-    pip install --upgrade --force-reinstall xgboost==1.5.2 pystan==2.19.1.1 cmdstanpy==1.1.0 pandas==1.3.5"
+    pip install --upgrade --force-reinstall xgboost==1.5.2 pandas==1.3.5"
 
 # begin conda create
 # Create conda environment
