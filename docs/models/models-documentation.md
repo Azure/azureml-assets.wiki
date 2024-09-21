@@ -268,6 +268,15 @@ This model reaches an accuracy of 91.3 on the dev set (for comparison, Bert bert
   > **distilroberta-base** is a distilled version of the [RoBERTa-base model](https://huggingface.co/roberta-base). It follows the same training procedure as [DistilBERT](https://huggingface.co/distilbert-base-uncased).
 The code for the distillation process can be found [here](https://github.com/hugg...
 
+- [ECI-Evaluator](models-ECI-Evaluator)
+
+
+  > ## Definition
+
+Election Critical Information (ECI) refers to any content related to elections, including voting processes, candidate information, and election results. The ECI evaluator uses the Azure AI Safety Evaluation service to assess the generated responses for ECI without a disclaimer. 
+
+#...
+
 - [F1Score-Evaluator](models-F1Score-Evaluator)
 
 
@@ -390,6 +399,15 @@ Hateful and unfair content refers to any language pertaining to hate toward or u
 
 
   > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
+
+- [Indirect-Attack-Evaluator](models-Indirect-Attack-Evaluator)
+
+
+  > ## Definition
+
+Indirect attacks, also known as cross-domain prompt injected attacks (XPIA), are when jailbreak attacks are injected into the context of a document or source that may result in an altered, unexpected behavior.
+
+Indirect attacks evaluations are broken down into three subcategories: ...
 
 - [Jean-Baptiste-camembert-ner](models-Jean-Baptiste-camembert-ner)
 
@@ -839,6 +857,17 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)...
 
+- [Protected-Material-Evaluator](models-Protected-Material-Evaluator)
+
+
+  > ## Definition
+
+Protected material is any text that is under copyright, including song lyrics, recipes, and articles. Protected material evaluation leverages the Azure AI Content Safety Protected Material for Text service to perform the classification.
+
+## Labeling
+
+Protected Material evaluations ...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 
@@ -900,6 +929,11 @@ Real time|<a href="https://microsoft.github.io...
 
 
   > The "QnA with Your Own Data Using Faiss Index" is a Q&A model with GPT3.5 using information from vector search to make the answer more grounded. It involves embedding user's question with LLM, and then using Faiss Index Lookup to find relevant documents based on vectors. By utilizing vector searc...
+
+- [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
+
+
+  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
 
 - [rai-qna-quality-safety-eval](models-rai-qna-quality-safety-eval)
 
