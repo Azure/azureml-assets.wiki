@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda11`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda11/version/14](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda11/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda11/version/15](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda11/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda11:14
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda11:15
 
 ## Docker build context
 
@@ -26,6 +26,10 @@ WORKDIR /
 ENV CONDA_PREFIX=/azureml-envs/tensorflow-2.16-cuda11
 ENV CONDA_DEFAULT_ENV=$CONDA_PREFIX
 ENV PATH=$CONDA_PREFIX/bin:$PATH
+
+# Enable debug
+RUN apt-get update
+RUN apt-get install -y openssh-server openssh-client
 
 # Create conda environment
 COPY conda_dependencies.yaml .

@@ -7,13 +7,13 @@
 Clones a git repository to output_data path
 
 
-**Version**: 0.0.68
+**Version**: 0.0.69
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.68](https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.68)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.69](https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.69)
 
 ## Inputs 
 

@@ -947,6 +947,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline component for multimodal classification models.
 
+- [my_sample](components-my_sample)
+
+
+  > 
+
 - [nlp_multiclass_datapreprocessing](components-nlp_multiclass_datapreprocessing)
 
 
@@ -1071,11 +1076,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
-
-- [sample_component](components-sample_component)
-
-
-  > 
 
 - [summarization_datapreprocess](components-summarization_datapreprocess)
 

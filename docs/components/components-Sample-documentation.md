@@ -13,3 +13,8 @@
 
 
   > Pipeline Component that takes in a string input message and passes it to the Hello World Command Component to be printed out.
+
+- [my_sample](components-my_sample)
+
+
+  > 
