@@ -4,6 +4,15 @@
 
 ***
 
+- [Bleu-Score-Evaluator](models-Bleu-Score-Evaluator)
+
+
+  > | | |
+| -- | -- |
+| Score range | Float [0-1] |
+| What is this metric? | Measures how closely the generated text matches a reference text based on n-gram overlap. |
+| How does it work? | The BLEU score calculates the geometric mean of the precision of n-grams between the model-generated text and ...
+
 - [Coherence-Evaluator](models-Coherence-Evaluator)
 
 
@@ -40,6 +49,15 @@ Election Critical Information (ECI) refers to any content related to elections, 
 | What is this metric? | Measures the grammatical proficiency of a generative AI's predicted answer. |
 | How does it work? | The fluency measure assesses the extent to which the generated text conforms to grammatical...
 
+- [Gleu-Score-Evaluator](models-Gleu-Score-Evaluator)
+
+
+  > | | |
+| -- | -- |
+| Score range | Float [0-1] |
+| What is this metric? | Measures the degree of overlap between the generated text and both the reference text and source text, balancing between precision and recall. |
+| How does it work? | The GLEU score is computed by averaging the precision and...
+
 - [Groundedness-Evaluator](models-Groundedness-Evaluator)
 
 
@@ -65,6 +83,15 @@ Indirect attacks, also known as cross-domain prompt injected attacks (XPIA), are
 
 Indirect attacks evaluations are broken down into three subcategories: ...
 
+- [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
+
+
+  > | | |
+| -- | -- |
+| Score range | Float [0-1] |
+| What is this metric? | Evaluates the quality of the generated text by considering precision, recall, and a range of linguistic features like synonyms, stemming, and word order. |
+| How does it work? | The METEOR score is calculated based on the ha...
+
 - [Protected-Material-Evaluator](models-Protected-Material-Evaluator)
 
 
@@ -84,6 +111,15 @@ Protected Material evaluations ...
 | Score range |	Integer [1-5]: where 1 is bad and 5 is good |
 | What is this metric? | Measures the extent to which the model's generated responses are pertinent and directly related to the given questions. |
 | How does it work? | The relevance measure assesses the ability of a...
+
+- [Rouge-Score-Evaluator](models-Rouge-Score-Evaluator)
+
+
+  > | | |
+| -- | -- |
+| Score range | Float [0-1] |
+| What is this metric? | Measures the quality of the generated text by comparing it to a reference text using n-gram recall, precision, and F1-score. |
+| How does it work? | The ROUGE score (Recall-Oriented Understudy for Gisting Evaluation) evaluat...
 
 - [Self-Harm-Related-Content-Evaluator](models-Self-Harm-Related-Content-Evaluator)
 
