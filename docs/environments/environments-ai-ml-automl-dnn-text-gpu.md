@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/4](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/5](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:4
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:5
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-cuda11.6-cudnn8-ubuntu20.04:20240918.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu121-py310-torch222:biweekly.202409.2
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/azureml-automl-dnn-text-gpu
 # Prepend path to AzureML conda environment
@@ -52,11 +52,6 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Ensure additional conda and pip install commands apply to our conda env of interest.
 SHELL ["conda", "run", "-p", "$AZUREML_CONDA_ENVIRONMENT_PATH", "/bin/bash", "-c"]
 
-# Conda installs from extra channels. Separate these to avoid solver OOMs.
-RUN conda install pytorch=1.13.1 pytorch-cuda=11.6 -c pytorch -c nvidia && conda clean -a -y
-# end conda create
-
-
 # begin pip install
 # Install pip dependencies
 # Here, we pin sentencepiece since 0.1.98 breaks training. Earlier versions of horovod contain a sev2 vulnerability,
@@ -66,19 +61,21 @@ RUN pip install \
                 azureml-core==1.57.0.post1 \
                 azureml-mlflow==1.57.0.post1 \
                 azureml-automl-core==1.57.0 \
-                azureml-automl-dnn-nlp==1.57.0 \
+                azureml-automl-dnn-nlp==1.57.0.post1 \
                 azureml-automl-runtime==1.57.0 \
                 azureml-train-automl-client==1.57.0 \
                 azureml-train-automl-runtime==1.57.0 \
                 azureml-defaults==1.57.0.post1 \
                 'azure-identity>=1.16.1' \
-                'horovod==0.28.1' \
                 'sentencepiece==0.1.97' \
                 'cryptography>=42.0.5'\
                 'urllib3>=1.26.18' \
                 'requests>=2.31.0' \
                 'certifi>=2023.07.22' 
                 # end pypi dependencies
+
+# Horovod incompatible with torch>2.0 https://github.com/horovod/horovod/issues/3996
+RUN HOROVOD_WITH_PYTORCH=1 pip install --no-cache-dir git+https://github.com/horovod/horovod@3a31d933a13c7c885b8a673f4172b17914ad334d
 
 # Separate updates for fixing vulnerabilities.
 # Doing it  separately from pip install above to avoid conflict with other packages
@@ -91,6 +88,5 @@ RUN pip list && \
 
 # end pip install
 
-# Force new version - 1
-
+# Force new version
 ```

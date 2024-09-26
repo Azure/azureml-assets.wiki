@@ -10,26 +10,18 @@ Phi-3.5-MoE is a lightweight, state-of-the-art open model built upon datasets us
 📖 [Phi-3 Technical Report](https://arxiv.org/abs/2404.14219) <br>
 👩‍🍳 [Phi-3 Cookbook](https://github.com/microsoft/Phi-3CookBook) <br>
 
-### Model Summary
-|      |      |
-|------|------|
-| **Architecture** | Phi-3.5-MoE has 16x3.8B parameters with 6.6B active parameters when using 2 experts. The model is a mixture-of-expert decoder-only Transformer model using the tokenizer with vocabulary size of 32,064. |
-| **Inputs**  | Text. It is best suited for prompts using chat format. |
-| **Context length** | 128K tokens |
-| **GPUs** | 512 H100-80G |
-| **Training time** | 23 days |
-| **Training data** | 4.9T tokens |
-| **Outputs** | Generated text in response to the input |
-| **Dates** | Trained between April and August 2024 |
-| **Status** | This is a static model trained on an offline dataset with cutoff date October 2023 for publicly available data. Future versions of the tuned models may be released as we improve models. |
-| **Supported languages** | Arabic, Chinese, Czech, Danish, Dutch, English, Finnish, French, German, Hebrew, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish, Ukrainian |
-| **Release date** | August 20, 2024 |
-| **License** | MIT |
+### Model Architecture
+Phi-3.5-MoE has 16x3.8B parameters with 6.6B active parameters when using 2 experts. The model is a mixture-of-expert decoder-only Transformer model using the tokenizer with vocabulary size of 32,064.
+
+### Training Data
+This is a static model trained on an offline dataset with 4.9T tokens and a cutoff date October 2023 for publicly available data. Future versions of the tuned models may be released as we improve models.
 
 
-## Benchmarks
+**Version**: 2
 
-To understand the capabilities, we compare Phi-3.5-MoE with a set of models over a variety of benchmarks using our internal benchmark platform. At the high-level overview of the model quality on representative benchmarks:
+### Tags 
+
+`evaluation : To understand the capabilities, we compare Phi-3.5-MoE with a set of models over a variety of benchmarks using our internal benchmark platform. At the high-level overview of the model quality on representative benchmarks:
 
 | Category | Benchmark | Phi-3.5-MoE-instruct | Mistral-Nemo-12B-instruct-2407 | Llama-3.1-8B-instruct | Gemma-2-9b-It | Gemini-1.5-Flash | GPT-4o-mini-2024-07-18 (Chat) |
 |--|--|--|--|--|--|--|--|
@@ -112,9 +104,7 @@ RepoQA: a benchmark for long context code understanding
 | Phi-3.5-MoE-instruct | 89 | 74 | 81 | 88 | 95 | **85** |
 | Llama-3.1-8B-instruct | 80 | 65 | 73 | 76 | 63 | **71** |
 | Mistral-7B-instruct-v0.3 | 61 | 57 | 51 | 61 | 80 | **62** |
-
-
-## Intended Use
+`  `notes : ## Intended Use
 
 ### Primary Use Cases
 The model is intended for broad commercial and research use in English. The model provides uses for general purpose AI systems and applications which require:
@@ -159,46 +149,12 @@ Our training data includes a wide variety of sources, totaling 4.9 trillion toke
 
 We are focusing on the quality of data that could potentially improve the reasoning ability for the model, and we filter the publicly available documents to contain the correct level of knowledge. As an example, the result of a game in premier league in a particular day might be good training data for frontier models, but we need to remove such information to leave more model capacity for reasoning for the small size models. More details about data can be found in the [Phi-3 Technical Report](https://arxiv.org/pdf/2404.14219).
 
-## Sample Inputs and Outputs (for real-time inference)
-
-### **Sample input**
-```json
-{
-  "input_data": {
-    "input_string": [
-      {
-        "role": "user",
-        "content": "I am going to Paris, give me a list of 10 places to visit"
-      }
-    ],
-    "parameters": {
-      "temperature": 0.7,
-      "top_p": 0.9,
-      "do_sample": true,
-      "max_new_tokens": 1000
-    }
-  }
-}
-``` 
-
-### **Sample output**
-```json
-{
-  "output": " 1. Eiffel Tower: Visit the iconic symbol of Paris, offering breathtaking views of the city.\n\n2. Louvre Museum: Explore one of the world's largest and most visited museums, home to thousands of works of art, including the Mona Lisa.\n\n3. Notre-Dame Cathedral: Marvel at the stunning Gothic architecture of this famous cathedral, although note that it is currently under renovation due to the 2019 fire.\n\n4. Montmartre: Discover this historic and artistic neighborhood, famous for its bohemian past and the stunning Sacré-Cœur Basilica.\n\n5. Seine River Cruise: Take a relaxing cruise on the Seine River, seeing some of the city's most famous landmarks like the Louvre, Notre-Dame, and the Eiffel Tower from a unique perspective.\n\n6. Champs-Élysées: Visit this famous avenue lined with shops, cafes, and theaters. Don't forget to check out the Arc de Triomphe at its end.\n\n7. Palace of Versailles: Take a day trip from Paris to explore the opulent palace and gardens of Versailles, a UNESCO World Heritage site.\n\n8. Sacré-Cœur Basilica: Located at the highest point in the city, this basilica offers panoramic views of Paris.\n\n9. Latin Quarter: Stroll through this historic and vibrant neighborhood, famous for its student life, lively atmosphere, and cafes.\n\n10. Musée d'Orsay: Visit this museum, housing an impressive collection of Impressionist and Post-Impressionist art, including works by Monet, Degas, Renoir, and Van Gogh."
-}
-```
-
 
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft’s Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party’s policies.
 
-
-**Version**: 2
-
-### Tags 
-
-`freePlayground : false`  `displayName : Phi-3.5 MoE instruct (128k)`  `summary : A new mixture of experts model`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
+`  `freePlayground : false`  `displayName : Phi-3.5 MoE instruct (128k)`  `summary : A new mixture of experts model`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en,ar,zh,cs,da,nl,fi,fr,de,he,hu,it,ja,ko,no,pl,pt,ru,es,sv,th,tr,uk`  `inputModalities : text`  `outputModalities : text`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

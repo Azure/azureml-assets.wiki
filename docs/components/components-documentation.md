@@ -291,6 +291,11 @@
 
   > 
 
+- [batch_score_oss](components-batch_score_oss)
+
+
+  > 
+
 - [benchmark_embedding_model](components-benchmark_embedding_model)
 
 
