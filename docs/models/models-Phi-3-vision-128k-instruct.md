@@ -172,7 +172,7 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`Featured`  `Preview`  `huggingface_model_id`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `hiddenlayerscanned`  `author : microsoft`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']` 
+`Featured`  `Preview`  `huggingface_model_id`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `hiddenlayerscanned`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/3](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/3)
 

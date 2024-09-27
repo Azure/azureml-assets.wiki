@@ -6,13 +6,13 @@
 
 Optimized Distributed inference component for LLMs.
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
 ### Tags 
 
 `type : evaluation`  `sub_type : subgraph`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.3](https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.4](https://ml.azure.com/registries/azureml/components/model_prediction_with_container/version/0.0.4)
 
 ## Inputs 
 

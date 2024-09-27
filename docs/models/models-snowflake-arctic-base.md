@@ -60,7 +60,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`Featured`  `Preview`  `huggingface_model_id : Snowflake/snowflake-arctic-base`  `license : apache2.0`  `disable-batch : true`  `task : text-generation`  `SharedComputeCapacityEnabled`  `author : snowflake`  `inference_compute_allow_list : ['Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
+`Featured`  `Preview`  `huggingface_model_id : Snowflake/snowflake-arctic-base`  `license : apache2.0`  `disable-batch : true`  `task : text-generation`  `SharedComputeCapacityEnabled`  `author : Snowflake`  `inference_compute_allow_list : ['Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-base/version/1](https://ml.azure.com/registries/azureml/models/snowflake-arctic-base/version/1)
 
