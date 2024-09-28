@@ -4,15 +4,15 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 70
+**Version**: 71
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/70](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/70)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/71](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/71)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:70
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:71
 
 ## Docker build context
 

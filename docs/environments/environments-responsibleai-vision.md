@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/7](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/8](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:7
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:8
 
 ## Docker build context
 
@@ -45,7 +45,7 @@ RUN conda remove cryptography
 RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0'
 
 # Install azureml packages
-RUN pip install 'azureml-core==1.57.0.post1' \
+RUN pip install 'azureml-core==1.57.0.post2' \
                 'azureml-mlflow==1.57.0.post1' \
                 'azureml-rai-utils==0.0.6'
 
