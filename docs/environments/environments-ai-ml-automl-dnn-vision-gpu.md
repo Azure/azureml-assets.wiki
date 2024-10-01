@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/3](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/4](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:3
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:4
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu121-py310-torch222:biweekly.202409.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu121-py310-torch222:biweekly.202409.3
 
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/azureml-automl-dnn-vision-gpu

@@ -168,13 +168,13 @@ The model is licensed under the MIT license.
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft’s Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party’s policies.
 
 
-**Version**: 3
+**Version**: 2
 
 ### Tags 
 
 `Featured`  `Preview`  `huggingface_model_id`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `hiddenlayerscanned`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/3](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2)
 
 **License**: mit
 

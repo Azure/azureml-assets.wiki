@@ -101,4 +101,6 @@ RUN pip install \
                 # end pypi dependencies
 # end pip install
 
+ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
+
 ```
