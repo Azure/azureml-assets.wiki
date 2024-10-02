@@ -6,9 +6,9 @@
 
 Selects features to compute signal metrics on.
 
-**Version**: 0.3.21
+**Version**: 0.3.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_feature_selector/version/0.3.21](https://ml.azure.com/registries/azureml/components/model_monitor_feature_selector/version/0.3.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_feature_selector/version/0.3.22](https://ml.azure.com/registries/azureml/components/model_monitor_feature_selector/version/0.3.22)
 
 ## Inputs 
 

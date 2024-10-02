@@ -6,9 +6,9 @@
 
 Compute data quality metrics leveraged by the data quality monitor.
 
-**Version**: 0.3.25
+**Version**: 0.3.26
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.25](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.26](https://ml.azure.com/registries/azureml/components/data_quality_compute_metrics/version/0.3.26)
 
 ## Inputs 
 
