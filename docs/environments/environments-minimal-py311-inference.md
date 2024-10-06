@@ -4,15 +4,15 @@
 
 AzureML minimal/Ubuntu 22.04/Python 3.11 cpu environment.
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-py311-inference/version/13](https://ml.azure.com/registries/azureml/environments/minimal-py311-inference/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-py311-inference/version/14](https://ml.azure.com/registries/azureml/environments/minimal-py311-inference/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-py311-inference:13
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-py311-inference:14
 
 ## Docker build context
 
