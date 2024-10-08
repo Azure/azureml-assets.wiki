@@ -179,7 +179,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 ### Tags 
 
-`Preview`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `license : creativeml-openrail-m`  `task : text-to-image`  `huggingface_model_id : runwayml/stable-diffusion-v1-5`  `author : Runway`  `training_dataset : LAION-2B (en)`  `inference_supported_envs : ['ds-mii']`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
+`SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `license : creativeml-openrail-m`  `task : text-to-image`  `huggingface_model_id : runwayml/stable-diffusion-v1-5`  `author : Runway`  `training_dataset : LAION-2B (en)`  `inference_supported_envs : ['ds-mii']`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `finetune_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12)
 

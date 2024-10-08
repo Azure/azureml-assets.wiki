@@ -6,9 +6,9 @@
 
 Component to preprocess data for single label classification task. See [docs](https://aka.ms/azureml/components/text_classification_datapreprocess) to learn more.
 
-**Version**: 0.0.59
+**Version**: 0.0.60
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_datapreprocess/version/0.0.59](https://ml.azure.com/registries/azureml/components/text_classification_datapreprocess/version/0.0.59)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_datapreprocess/version/0.0.60](https://ml.azure.com/registries/azureml/components/text_classification_datapreprocess/version/0.0.60)
 
 ## Inputs 
 

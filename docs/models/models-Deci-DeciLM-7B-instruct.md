@@ -52,7 +52,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`Featured`  `Preview`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `SharedComputeCapacityEnabled`  `task : text-generation`  `hiddenlayerscanned`  `license : apache-2.0`  `author : Deci AI`  `huggingface_model_id : Deci/DeciLM-7B-instruct`  `datasets : Open-Orca/SlimOrca` 
+`Featured`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `evaluation_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `SharedComputeCapacityEnabled`  `task : text-generation`  `hiddenlayerscanned`  `license : apache-2.0`  `author : Deci AI`  `huggingface_model_id : Deci/DeciLM-7B-instruct`  `datasets : Open-Orca/SlimOrca` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/4](https://ml.azure.com/registries/azureml/models/Deci-DeciLM-7B-instruct/version/4)
 

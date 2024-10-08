@@ -196,7 +196,7 @@ If you found this work helpful or used any part of this work, please include the
 
 ### Tags 
 
-`displayName : ALLaM-2-7b-instruct`  `summary : ALLaM is a series of powerful language models designed to advance Arabic Language Technology.`  `disable-batch : true`  `maxOutputTokens : 4096`  `hiddenlayerscanned : true`  `languages : AR, EN`  `inputModalities : text`  `outputModalities : text`  `SharedComputeCapacityEnabled`  `Featured`  `Preview`  `license : apache-2.0`  `task : chat-completion`  `author : SDAIA`  `inference_supported_envs : ['vllm']`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
+`displayName : ALLaM-2-7b-instruct`  `summary : ALLaM is a series of powerful language models designed to advance Arabic Language Technology.`  `disable-batch : true`  `maxOutputTokens : 4096`  `hiddenlayerscanned : true`  `languages : AR, EN`  `inputModalities : text`  `outputModalities : text`  `SharedComputeCapacityEnabled`  `Featured`  `license : apache-2.0`  `task : chat-completion`  `author : SDAIA`  `inference_supported_envs : ['vllm']`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/1](https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/1)
 

@@ -158,7 +158,7 @@ The data collection process involved sourcing information from publicly availabl
 
 ## Trademarks
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft’s Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks). Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship. Any use of third-party trademarks or logos are subject to those third-party’s policies.
-`  `freePlayground : true`  `displayName : Phi-3.5 vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text,image`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
+`  `freePlayground : true`  `displayName : Phi-3.5-vision instruct (128k)`  `summary : Refresh of Phi-3-vision model.`  `textContextWindow : 131072`  `maxOutputTokens : 4096`  `languages : en`  `inputModalities : text,image`  `trainingDataDate : Aug 2024`  `keywords : Reasoning,Understanding,Low latency`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

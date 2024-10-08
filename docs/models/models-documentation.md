@@ -180,6 +180,13 @@ OSCAR or Open...
 
   > The "Count Cars" is a model designed for accurately quantifying the number of specific vehicles – particularly red cars – in given images. Utilizing the advanced capabilities of Azure OpenAI GPT-4 Turbo with Vision, this system meticulously analyzes each image, identifies and counts red cars, out...
 
+- [CxrReportGen](models-CxrReportGen)
+
+
+  > ## Overview
+
+The CxrReportGen model utilizes a multimodal architecture, integrating a BiomedCLIP image encoder with a Phi-3-Mini text encoder to accurately interpret complex medical imaging studies of chest X-rays. CxrReportGen follows the same framework as **[MAIRA-2](https://www.microsoft.com/e...
+
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
 
@@ -494,6 +501,19 @@ Meta has developed and publicly released the Llama 2 family of large language mo
 
   > This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for computer vision. Challenges in adapting Transformer from language to vision arise from differences between the two domains, such as large variations in the scale of visual ...
 
+- [MedImageInsight](models-MedImageInsight)
+
+
+  > ### Overview
+Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like Chest x-Rays. 
+This training approach is data and computationally inefficient, requiring ~6-12 months per finding, and often fails to generalize in real world enviro...
+
+- [MedImageParse](models-MedImageParse)
+
+
+  > ### Overview
+Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition for 82 obje...
+
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
 
@@ -536,6 +556,13 @@ Please check the [offi...
 
 
   > [DeBERTa](https://arxiv.org/abs/2006.03654) (Decoding-enhanced BERT with Disentangled Attention) improves the BERT and RoBERTa models using disentangled attention and enhanced mask decoder. With those two improvements, DeBERTa out perform RoBERTa on a majority of NLU tasks with 80GB training data...
+
+- [microsoft-llava-med-v1.5-mistral-7b](models-microsoft-llava-med-v1.5-mistral-7b)
+
+
+  > # LLaVA-Med v1.5, using [mistralai/Mistral-7B-Instruct-v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2) as LLM for a better commercial license
+
+Large Language and Vision Assistant for bioMedicine (i.e., “LLaVA-Med”) is a large language and vision model trained using a curriculum l...
 
 - [microsoft-Orca-2-13b](models-microsoft-Orca-2-13b)
 
