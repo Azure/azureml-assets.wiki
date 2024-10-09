@@ -6,9 +6,9 @@
 
 FTaaS component to finetune model for Chat Completion task
 
-**Version**: 0.0.22
+**Version**: 0.0.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.22](https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.23](https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.23)
 
 ## Inputs 
 
@@ -77,4 +77,4 @@ FTaaS component to finetune model for Chat Completion task
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/72
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/73

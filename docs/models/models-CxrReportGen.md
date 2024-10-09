@@ -127,13 +127,13 @@ CxrReportGen should not be used as a diagnostic tool or as a substitute for prof
 For detailed guidelines on ethical use, refer to Microsoft's [Responsible AI Principles](https://www.microsoft.com/en-us/ai/responsible-ai).
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `task : image-text-to-text`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/2](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/3](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/3)
 
 **License**: mit
 
