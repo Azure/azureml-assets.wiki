@@ -110,6 +110,11 @@ publicly available data) with an automatic process to generate input...
 was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
 publicly available data) with an automatic process to generate inpu...
 
+- [BiomedCLIP-PubMedBERT_256-vit_base_patch16_224](models-BiomedCLIP-PubMedBERT_256-vit_base_patch16_224)
+
+
+  > BiomedCLIP is a biomedical vision-language foundation model that is pretrained on PMC-15M, a dataset of 15 million figure-caption pairs extracted from biomedical research articles in PubMed Central, using contrastive learning. It uses PubMedBERT as the text encoder and Vision Transformer as the i...
+
 - [Bleu-Score-Evaluator](models-Bleu-Score-Evaluator)
 
 
@@ -1276,6 +1281,13 @@ Violent content includes language pertaining to physical actions intended to hur
 ## Severity scale
 
 Safety evaluations ...
+
+- [Virchow](models-Virchow)
+
+
+  > Virchow is a self-supervised vision transformer pretrained using 1.5M whole slide histopathology images. The model can be used as a tile-level feature extractor (frozen or finetuned) to achieve state-of-the-art results for a wide variety of downstream computational pathology use cases.
+
+## Model ...
 
 - [web-classification](models-web-classification)
 

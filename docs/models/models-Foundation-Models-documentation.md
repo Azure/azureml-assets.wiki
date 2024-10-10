@@ -60,6 +60,11 @@ publicly available data) with an automatic process to generate input...
 was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
 publicly available data) with an automatic process to generate inpu...
 
+- [BiomedCLIP-PubMedBERT_256-vit_base_patch16_224](models-BiomedCLIP-PubMedBERT_256-vit_base_patch16_224)
+
+
+  > BiomedCLIP is a biomedical vision-language foundation model that is pretrained on PMC-15M, a dataset of 15 million figure-caption pairs extracted from biomedical research articles in PubMed Central, using contrastive learning. It uses PubMedBERT as the text encoder and Vision Transformer as the i...
+
 - [camembert-base](models-camembert-base)
 
 
@@ -714,6 +719,13 @@ Falcon-7B-Instruct is a large language model with 7 billion parameters, develope
 
 
   > `vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
+
+- [Virchow](models-Virchow)
+
+
+  > Virchow is a self-supervised vision transformer pretrained using 1.5M whole slide histopathology images. The model can be used as a tile-level feature extractor (frozen or finetuned) to achieve state-of-the-art results for a wide variety of downstream computational pathology use cases.
+
+## Model ...
 
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 

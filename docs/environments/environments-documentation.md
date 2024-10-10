@@ -20,6 +20,8 @@
 
 - [Designer](environments-Designer-documentation)
 
+- [Evaluation](environments-Evaluation-documentation)
+
 - [Inference](environments-Inference-documentation)
 
 - [Labeling](environments-Labeling-documentation)
@@ -202,6 +204,11 @@
 
 
   > System environment with docker tools including Oras, Trivy.
+
+- [evaluations-built-in](environments-evaluations-built-in)
+
+
+  > Python environment for running promptflow-evals based evaluators.
 
 - [foundation-model-inference](environments-foundation-model-inference)
 
