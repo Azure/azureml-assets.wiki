@@ -1289,6 +1289,14 @@ Safety evaluations ...
 
 ## Model ...
 
+- [Virchow2](models-Virchow2)
+
+
+  > Virchow2 is a self-supervised vision transformer pretrained using 3.1M whole slide histopathology images. The model can be used as a tile-level feature extractor (frozen or finetuned) to achieve state-of-the-art results for a wide variety of downstream computational pathology use cases.
+
+
+## Mode...
+
 - [web-classification](models-web-classification)
 
 

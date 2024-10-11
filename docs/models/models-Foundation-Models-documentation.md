@@ -727,6 +727,14 @@ Falcon-7B-Instruct is a large language model with 7 billion parameters, develope
 
 ## Model ...
 
+- [Virchow2](models-Virchow2)
+
+
+  > Virchow2 is a self-supervised vision transformer pretrained using 3.1M whole slide histopathology images. The model can be used as a tile-level feature extractor (frozen or finetuned) to achieve state-of-the-art results for a wide variety of downstream computational pathology use cases.
+
+
+## Mode...
+
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 
 
