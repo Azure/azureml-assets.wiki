@@ -550,6 +550,11 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built upon datasets which include - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data both on text and vision. The model belongs to the Phi-3 model family, and t...
 
+- [Prism](models-Prism)
+
+
+  > PRISM is a multi-modal generative foundation model for slide-level analysis of H&E-stained histopathology images. Utilizing Virchow tile embeddings and clinical report texts for pre-training, PRISM combines these embeddings into a single slide embedding and generates a text-based diagnostic repor...
+
 - [roberta-base](models-roberta-base)
 
 

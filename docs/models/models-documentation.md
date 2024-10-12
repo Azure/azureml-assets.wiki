@@ -840,6 +840,11 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > This flow template is an advanced RAG flow modeled on the implementation of Azure AI Playground - on Your Data. The flow consists of tools that rewrites user query input into one or more queries based on chat history context using LLM, retrieves data for rewritten queries from the data index and ...
 
+- [Prism](models-Prism)
+
+
+  > PRISM is a multi-modal generative foundation model for slide-level analysis of H&E-stained histopathology images. Utilizing Virchow tile embeddings and clinical report texts for pre-training, PRISM combines these embeddings into a single slide embedding and generates a text-based diagnostic repor...
+
 - [projecte-aina-aguila-7b](models-projecte-aina-aguila-7b)
 
 
