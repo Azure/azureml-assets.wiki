@@ -45,9 +45,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 3
+**Version**: 4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/rai-eval-ui-dag-flow/version/3](https://ml.azure.com/registries/azureml/models/rai-eval-ui-dag-flow/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/rai-eval-ui-dag-flow/version/4](https://ml.azure.com/registries/azureml/models/rai-eval-ui-dag-flow/version/4)
 
 #### Properties
 
