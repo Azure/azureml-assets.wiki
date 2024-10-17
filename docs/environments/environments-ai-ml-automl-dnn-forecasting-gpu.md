@@ -41,7 +41,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
     pip=22.1.2 \
     numpy~=1.23.5 \
     scikit-learn=1.5.1 \
-    pandas~=1.3.5 \
+    pandas~=1.5.3 \
     scipy=1.10.1 \
     'psutil>=5.2.2,<6.0.0' \
     tqdm \
@@ -62,19 +62,19 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # GitPython>=3.1.41 is required for https://github.com/advisories/GHSA-2mqj-m65w-jghx and is not available in conda
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.57.0.post3 \
-                azureml-mlflow==1.57.0.post1 \
-                azureml-defaults==1.57.0.post1 \
-                azureml-telemetry==1.57.0 \
-                azureml-interpret==1.57.0 \
-                azureml-responsibleai==1.57.0 \
-                azureml-automl-core==1.57.0 \
-                azureml-automl-runtime==1.57.0 \
-                azureml-train-automl-client==1.57.0 \
-                azureml-train-automl-runtime==1.57.0 \
-                azureml-dataset-runtime==1.57.0 \
-                azureml-train-automl==1.57.0 \
-                azureml-contrib-automl-dnn-forecasting==1.57.0.post1 \
+                azureml-core==1.58.0 \
+                azureml-mlflow==1.58.0 \
+                azureml-defaults==1.58.0 \
+                azureml-telemetry==1.58.0 \
+                azureml-interpret==1.58.0 \
+                azureml-responsibleai==1.58.0 \
+                azureml-automl-core==1.58.0 \
+                azureml-automl-runtime==1.58.0 \
+                azureml-train-automl-client==1.58.0 \
+                azureml-train-automl-runtime==1.58.0 \
+                azureml-dataset-runtime==1.58.0 \
+                azureml-train-automl==1.58.0 \
+                azureml-contrib-automl-dnn-forecasting==1.58.0 \
                 'azure-identity>=1.16.1' \
                 'inference-schema' \
                 'xgboost==1.5.2' \

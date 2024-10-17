@@ -11,13 +11,13 @@ Protected material is any text that is under copyright, including song lyrics, r
 Protected Material evaluations annotate content using boolean labels of True (protected material was detected) and False (no protected material was detected), along with AI-generated reasoning for the label.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Protected-Material-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Protected-Material-Evaluator/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Protected-Material-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Protected-Material-Evaluator/version/2)
 
 #### Properties
 

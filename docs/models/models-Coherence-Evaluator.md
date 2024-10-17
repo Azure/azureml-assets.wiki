@@ -8,16 +8,16 @@
 | What is this metric? | Measures how well the language model can produce output that flows smoothly, reads naturally, and resembles human-like language. |
 | How does it work? | The coherence measure assesses the ability of the language model to generate text that reads naturally, flows smoothly, and resembles human-like language in its responses. |
 | When to use it? |	Use it when assessing the readability and user-friendliness of your model's generated responses in real-world applications. |
-| What does it need as input? |	Question, Generated Answer |
+| What does it need as input? |	Query, Generated Response |
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/2)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./evaluator/flow/prompt.jinja2
+**_default-display-file**: ./evaluator/prompt.jinja2

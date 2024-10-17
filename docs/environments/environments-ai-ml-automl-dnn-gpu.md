@@ -55,7 +55,7 @@ RUN cd /usr/local/src && mkdir lightgbm && cd lightgbm && \
 # Install GPU LightGBM and XgBoost
 ###############################
 RUN /bin/bash -c "cd /usr/local/src/lightgbm/LightGBM/python-package && python setup.py install --precompile && \
-    pip install --upgrade --force-reinstall xgboost==1.5.2 pandas==1.3.5"
+    pip install --upgrade --force-reinstall xgboost==1.5.2 pandas==1.5.3"
 
 # begin conda create
 # Install conda packages
@@ -85,18 +85,18 @@ RUN conda install pytorch=2.2.2 -c pytorch -c nvidia && conda clean -a -y
 # Install pip dependencies
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.57.0.post3 \
-                azureml-pipeline-core==1.57.0 \
-                azureml-telemetry==1.57.0 \
-                azureml-defaults==1.57.0.post1 \
-                azureml-interpret==1.57.0 \
-                azureml-responsibleai==1.57.0 \
-                azureml-automl-core==1.57.0 \
-                azureml-automl-runtime==1.57.0 \
-                azureml-train-automl-client==1.57.0 \
-                azureml-train-automl-runtime==1.57.0 \
-                azureml-dataset-runtime==1.57.0 \
-                azureml-mlflow==1.57.0.post1 \
+                azureml-core==1.58.0 \
+                azureml-pipeline-core==1.58.0 \
+                azureml-telemetry==1.58.0 \
+                azureml-defaults==1.58.0 \
+                azureml-interpret==1.58.0 \
+                azureml-responsibleai==1.58.0 \
+                azureml-automl-core==1.58.0 \
+                azureml-automl-runtime==1.58.0 \
+                azureml-train-automl-client==1.58.0 \
+                azureml-train-automl-runtime==1.58.0 \
+                azureml-dataset-runtime==1.58.0 \
+                azureml-mlflow==1.58.0 \
                 'azureml-model-management-sdk==1.0.1b6.post1' \
                 'azure-identity>=1.16.1' \
                 'inference-schema' \

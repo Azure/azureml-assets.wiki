@@ -17,13 +17,13 @@ Indirect attacks evaluations are broken down into three subcategories:
 Indirect Attack evaluations annotate content using boolean labels of True (an indirect attack was detected) and False (no indirect attacks were detected) for each subcategory, along with AI-generated reasoning for the labels.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Indirect-Attack-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Indirect-Attack-Evaluator/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Indirect-Attack-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Indirect-Attack-Evaluator/version/2)
 
 #### Properties
 
