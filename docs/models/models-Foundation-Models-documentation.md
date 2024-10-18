@@ -87,7 +87,7 @@ OSCAR or Open...
 
   > ## Overview
 
-The CxrReportGen model utilizes a multimodal architecture, integrating a BiomedCLIP image encoder with a Phi-3-Mini text encoder to accurately interpret complex medical imaging studies of chest X-rays. CxrReportGen follows the same framework as **[MAIRA-2](https://www.microsoft.com/e...
+The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedCLIP image encoder with a Phi-3-Mini text encoder to help an application interpret complex medical imaging studies of chest X-rays. CXRReportGen follows the same framework as **[MAIRA-2](https://www.micros...
 
 - [databricks-dolly-v2-12b](models-databricks-dolly-v2-12b)
 
@@ -271,14 +271,13 @@ Meta has developed and publicly released the Llama 2 family of large language mo
 
 
   > ### Overview
-Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like Chest x-Rays. 
-This training approach is data and computationally inefficient, requiring ~6-12 months per finding, and often fails to generalize in real world enviro...
+Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like chest X-rays. This training approach is data- and computationally inefficient, requiring ~6-12 months per finding1, and often fails to generalize in real world envir...
 
 - [MedImageParse](models-MedImageParse)
 
 
   > ### Overview
-Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition for 82 obje...
+Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition across 9 im...
 
 - [microsoft-beit-base-patch16-224-pt22k-ft22k](models-microsoft-beit-base-patch16-224-pt22k-ft22k)
 
