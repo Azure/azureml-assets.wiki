@@ -509,14 +509,12 @@ Meta has developed and publicly released the Llama 2 family of large language mo
 - [MedImageInsight](models-MedImageInsight)
 
 
-  > ### Overview
-Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like chest X-rays. This training approach is data- and computationally inefficient, requiring ~6-12 months per finding1, and often fails to generalize in real world envir...
+  > Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like chest X-rays. This training approach is data- and computationally inefficient, requiring ~6-12 months per finding1, and often fails to generalize in real world environments. By f...
 
 - [MedImageParse](models-MedImageParse)
 
 
-  > ### Overview
-Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition across 9 im...
+  > Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition across 9 imaging modalit...
 
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
