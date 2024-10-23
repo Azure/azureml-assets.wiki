@@ -10,13 +10,13 @@
 | When to use it? | Use the ROUGE score when you need a robust evaluation metric for text summarization, machine translation, and other natural language processing tasks, especially when focusing on recall and the ability to capture relevant information from the reference text. |
 | What does it need as input? | Rouge type, Ground Truth Response, Generated Response |
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Rouge-Score-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Rouge-Score-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Rouge-Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Rouge-Score-Evaluator/version/3)
 
 #### Properties
 
@@ -26,4 +26,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./evaluator/_rouge.py
+**_default-display-file**: ./RougeScoreEvaluator/_rouge.py

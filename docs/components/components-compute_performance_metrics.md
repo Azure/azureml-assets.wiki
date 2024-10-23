@@ -6,9 +6,9 @@
 
 Performs performance metric post processing using data from a model inference run.
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/compute_performance_metrics/version/0.0.8](https://ml.azure.com/registries/azureml/components/compute_performance_metrics/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/compute_performance_metrics/version/0.0.9](https://ml.azure.com/registries/azureml/components/compute_performance_metrics/version/0.0.9)
 
 ## Inputs 
 
@@ -33,4 +33,4 @@ Performs performance metric post processing using data from a model inference ru
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/34
+azureml://registries/azureml/environments/model-evaluation/labels/latest

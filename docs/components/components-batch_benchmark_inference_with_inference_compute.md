@@ -6,9 +6,9 @@
 
 Components for batch endpoint inference with inference compute support.
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_inference_with_inference_compute/version/0.0.6](https://ml.azure.com/registries/azureml/components/batch_benchmark_inference_with_inference_compute/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_benchmark_inference_with_inference_compute/version/0.0.7](https://ml.azure.com/registries/azureml/components/batch_benchmark_inference_with_inference_compute/version/0.0.7)
 
 ## Inputs 
 

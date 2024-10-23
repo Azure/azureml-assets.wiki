@@ -11,13 +11,13 @@
 | What does it need as input? | Query, Ground Truth Response, Generated Response |
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/3)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./evaluator/_f1_score.py
+**_default-display-file**: ./F1ScoreEvaluator/_f1_score.py

@@ -4,18 +4,18 @@
 
 Python environment for running promptflow-evals based evaluators.
 
-**Version**: 2
+**Version**: 3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/2](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/3](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:2
+**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:3
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:latest
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20241020.v1
 
 COPY requirements.txt /app/requirements.txt
 RUN pip install -r /app/requirements.txt

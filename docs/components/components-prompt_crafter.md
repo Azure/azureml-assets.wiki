@@ -6,9 +6,9 @@
 
 This component is used to create prompts from a given dataset. From a given jinja prompt template, it will generate prompts. It can also create few-shot prompts given a few-shot dataset and the number of shots.
 
-**Version**: 0.0.11
+**Version**: 0.0.12
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/prompt_crafter/version/0.0.11](https://ml.azure.com/registries/azureml/components/prompt_crafter/version/0.0.11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/prompt_crafter/version/0.0.12](https://ml.azure.com/registries/azureml/components/prompt_crafter/version/0.0.12)
 
 ## Inputs 
 
@@ -36,4 +36,4 @@ This component is used to create prompts from a given dataset. From a given jinj
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/versions/34
+azureml://registries/azureml/environments/model-evaluation/labels/latest

@@ -10,13 +10,13 @@
 | When to use it? | Use the METEOR score when you want a more linguistically informed evaluation metric that captures not only n-gram overlap but also accounts for synonyms, stemming, and word order. This is particularly useful for evaluating tasks like machine translation, text summarization, and text generation. |
 | What does it need as input? | Ground Truth Response, Generated Response |
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Meteor-Score-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Meteor-Score-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Meteor-Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Meteor-Score-Evaluator/version/3)
 
 #### Properties
 
@@ -26,4 +26,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./evaluator/_meteor.py
+**_default-display-file**: ./MeteorScoreEvaluator/_meteor.py

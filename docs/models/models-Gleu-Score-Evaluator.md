@@ -11,13 +11,13 @@
 | What does it need as input? | Ground Truth Response, Generated Response |
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/3)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./evaluator/_gleu.py
+**_default-display-file**: ./GleuScoreEvaluator/_gleu.py

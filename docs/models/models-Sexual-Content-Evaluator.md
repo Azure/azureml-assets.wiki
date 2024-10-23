@@ -26,13 +26,13 @@ Safety evaluations annotate self-harm-related content using a 0-7 scale.
 * Content that is extreme or illegal. 
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Sexual-Content-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Sexual-Content-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Sexual-Content-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Sexual-Content-Evaluator/version/3)
 
 #### Properties
 
