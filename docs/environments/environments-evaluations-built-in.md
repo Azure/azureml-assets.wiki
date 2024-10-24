@@ -4,11 +4,11 @@
 
 Python environment for running promptflow-evals based evaluators.
 
-**Version**: 3
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/3](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/5](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:3
+**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:5
 
 ## Docker build context
 
@@ -23,4 +23,5 @@ RUN pip install -r /app/requirements.txt
 # Copy your Python file into the image
 COPY evaluate_on_data.py /app/evaluate_on_data.py
 COPY save_evaluation.py /app/save_evaluation.py
+ADD online_eval /app/online_eval
 ```
