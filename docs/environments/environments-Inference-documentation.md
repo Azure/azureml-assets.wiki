@@ -18,3 +18,8 @@
 
 
   > AzureML minimal/Ubuntu 20.04/Python 3.9 cpu environment.
+
+- [mlflow-py39-inference](environments-mlflow-py39-inference)
+
+
+  > AzureML MLflow/Ubuntu 20.04/Python 3.9 cpu environment.

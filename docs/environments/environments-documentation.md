@@ -285,6 +285,11 @@
 
   > CPU based environment for pipelines (ML Designer) minimal version.
 
+- [mlflow-py39-inference](environments-mlflow-py39-inference)
+
+
+  > AzureML MLflow/Ubuntu 20.04/Python 3.9 cpu environment.
+
 - [model-evaluation](environments-model-evaluation)
 
 
