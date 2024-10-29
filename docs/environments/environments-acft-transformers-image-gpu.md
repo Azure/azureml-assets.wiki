@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 45
+**Version**: 46
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/45](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/45)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/46](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/46)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:45
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:46
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by HuggingFace Transformers Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202410.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202410.2
 
 USER root
 RUN apt-get -y update
@@ -33,5 +33,5 @@ RUN pip install -r requirements.txt --no-cache-dir
 RUN pip install gunicorn==22.0.0
 RUN pip install certifi==2024.07.04
 
-# dummy number to change when needing to force rebuild without changing the definition: 1
+# dummy number to change when needing to force rebuild without changing the definition: 2
 ```

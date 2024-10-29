@@ -6,9 +6,9 @@
 
 Component to validate inputs to the distillation pipeline
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_validate_pipeline/version/0.0.3](https://ml.azure.com/registries/azureml/components/oss_distillation_validate_pipeline/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_validate_pipeline/version/0.0.4](https://ml.azure.com/registries/azureml/components/oss_distillation_validate_pipeline/version/0.0.4)
 
 ## Inputs 
 
@@ -45,4 +45,4 @@ Inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/66
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/76

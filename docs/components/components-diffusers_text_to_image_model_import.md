@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.8](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.9](https://ml.azure.com/registries/azureml/components/diffusers_text_to_image_model_import/version/0.0.9)
 
 ## Inputs 
 
@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/44
+azureml://registries/azureml/environments/acft-transformers-image-gpu/versions/46

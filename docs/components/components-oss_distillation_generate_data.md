@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.7](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.8](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.8)
 
 ## Inputs 
 
@@ -49,4 +49,4 @@ Output of validation component.
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/66
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/76
