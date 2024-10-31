@@ -285,6 +285,11 @@
 
   > CPU based environment for pipelines (ML Designer) minimal version.
 
+- [mlflow-py312-inference](environments-mlflow-py312-inference)
+
+
+  > AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
+
 - [mlflow-py39-inference](environments-mlflow-py39-inference)
 
 
@@ -336,6 +341,11 @@
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
 - [tensorflow-2.16-cuda11](environments-tensorflow-2.16-cuda11)
+
+
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+
+- [tensorflow-2.16-cuda12](environments-tensorflow-2.16-cuda12)
 
 
   > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.

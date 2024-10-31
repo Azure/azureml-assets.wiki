@@ -8,3 +8,8 @@
 
 
   > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
+
+- [tensorflow-2.16-cuda12](environments-tensorflow-2.16-cuda12)
+
+
+  > An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.

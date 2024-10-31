@@ -19,6 +19,11 @@
 
   > AzureML minimal/Ubuntu 20.04/Python 3.9 cpu environment.
 
+- [mlflow-py312-inference](environments-mlflow-py312-inference)
+
+
+  > AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
+
 - [mlflow-py39-inference](environments-mlflow-py39-inference)
 
 
