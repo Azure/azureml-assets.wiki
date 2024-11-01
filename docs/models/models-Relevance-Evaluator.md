@@ -11,13 +11,13 @@
 | What does it need as input? |	Query, Context, Generated Response |
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Relevance-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Relevance-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Relevance-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Relevance-Evaluator/version/4)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./RelevanceEvaluator/relevance.prompty
+**_default-display-file**: ./relevance.prompty

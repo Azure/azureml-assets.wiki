@@ -67,6 +67,15 @@ Election Critical Information (ECI) refers to any content related to elections, 
 | What is this metric? | Measures how well the model's generated answers align with information from the source data (user-defined context). |
 | How does it work? | The groundedness measure assesses the correspondenc...
 
+- [Groundedness-Pro-Evaluator](models-Groundedness-Pro-Evaluator)
+
+
+  > |   | |
+| -- | -- |
+| Score range | Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Uses service-based evaluation to measure how well the model's generated answers align with information from the source data (user-defined context). |
+| How does it work? | The groundedness m...
+
 - [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
 
 
@@ -111,6 +120,15 @@ Protected Material evaluations ...
 | Score range |	Integer [1-5]: where 1 is bad and 5 is good |
 | What is this metric? | Measures the extent to which the model's generated responses are pertinent and directly related to the given questions. |
 | How does it work? | The relevance measure assesses the ability of a...
+
+- [Retrieval-Evaluator](models-Retrieval-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures the extent to which retrieved information is relevant to the user's queries and contexts |
+| How does it work? | The retrieval measure assesses the relevance and effectiveness of the...
 
 - [Rouge-Score-Evaluator](models-Rouge-Score-Evaluator)
 

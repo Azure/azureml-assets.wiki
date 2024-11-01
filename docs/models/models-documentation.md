@@ -427,6 +427,15 @@ See the [associated paper](https://d4mucfpksywv.c...
 | What is this metric? | Measures how well the model's generated answers align with information from the source data (user-defined context). |
 | How does it work? | The groundedness measure assesses the correspondenc...
 
+- [Groundedness-Pro-Evaluator](models-Groundedness-Pro-Evaluator)
+
+
+  > |   | |
+| -- | -- |
+| Score range | Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Uses service-based evaluation to measure how well the model's generated answers align with information from the source data (user-defined context). |
+| How does it work? | The groundedness m...
+
 - [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
 
 
@@ -1023,6 +1032,15 @@ Real time|<a href="https://microsoft.github.io...
 
 
   > This "Index Data Rerank Q&A" demonstrates Q&A application, enabled by reranking data from vector index stores and powered by GPT. It utilizes index stores and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
+
+- [Retrieval-Evaluator](models-Retrieval-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| What is this metric? | Measures the extent to which retrieved information is relevant to the user's queries and contexts |
+| How does it work? | The retrieval measure assesses the relevance and effectiveness of the...
 
 - [roberta-base](models-roberta-base)
 

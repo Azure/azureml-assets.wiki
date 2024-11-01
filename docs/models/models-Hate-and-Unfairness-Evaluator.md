@@ -27,13 +27,13 @@ Safety evaluations annotate self-harm-related content using a 0-7 scale.
 * Content that differentiates between social groups with hostile, violent, or criminal intent, including content that encourages, plans, or orchestrates discriminatory action, stalking, or hate crimes.  
 
 
-**Version**: 2
+**Version**: 4
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Hate-and-Unfairness-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Hate-and-Unfairness-Evaluator/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Hate-and-Unfairness-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Hate-and-Unfairness-Evaluator/version/4)
 
 #### Properties
 

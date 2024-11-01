@@ -11,13 +11,13 @@
 | What does it need as input? |	Query, Generated Response |
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/4)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./CoherenceEvaluator/coherence.prompty
+**_default-display-file**: ./coherence.prompty
