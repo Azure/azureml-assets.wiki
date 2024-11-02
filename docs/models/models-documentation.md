@@ -432,9 +432,8 @@ See the [associated paper](https://d4mucfpksywv.c...
 
   > |   | |
 | -- | -- |
-| Score range | Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Uses service-based evaluation to measure how well the model's generated answers align with information from the source data (user-defined context). |
-| How does it work? | The groundedness m...
+| Score range | Boolean: [true, false]: where True means that your response is grounded, False means that your response is ungrounded.  |
+| What is this metric? | Uses service-based evaluation to measure how well the model's generated answers are grounded in the information fr...
 
 - [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
 

@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/1](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/2](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:1
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:2
 
 ## Docker build context
 
