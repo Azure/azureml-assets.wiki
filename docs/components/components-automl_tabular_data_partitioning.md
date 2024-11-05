@@ -6,9 +6,9 @@
 
 Enables dataset partitioning for AutoML many models and hierarchical timeseries solution accelerators using spark.
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_tabular_data_partitioning/version/0.0.6](https://ml.azure.com/registries/azureml/components/automl_tabular_data_partitioning/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_tabular_data_partitioning/version/0.0.7](https://ml.azure.com/registries/azureml/components/automl_tabular_data_partitioning/version/0.0.7)
 
 ## Inputs 
 

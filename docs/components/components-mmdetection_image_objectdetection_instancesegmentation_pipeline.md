@@ -6,9 +6,9 @@
 
 Pipeline component for image object detection and instance segmentation using MMDetection models.
 
-**Version**: 0.0.22
+**Version**: 0.0.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.22](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.23](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.23)
 
 ## Inputs 
 
@@ -171,14 +171,14 @@ resume from the input model
 
 Model prediction Component component input: test mltable
 
-| Name                     | Description                                                                                                                                                  | Type     | Default   | Optional | Enum |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --------- | -------- | ---- |
-| test_data                | Path to the mltable of the test dataset.                                                                                                                     | mltable  |           | False    |      |
-| test_batch_size          | Test batch size.                                                                                                                                             | integer  | 4         | True     |      |
-| label_column_name        | Label column name in provided test dataset, for example "label".                                                                                             | string   | label     | True     |      |
-| input_column_names       | Input column names in provided test dataset, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image_url | True     |      |
-| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                 | uri_file |           | True     |      |
-| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                             | string   |           | True     |      |
+| Name                     | Description                                                                                                                                                          | Type     | Default                           | Optional | Enum |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | --------------------------------- | -------- | ---- |
+| test_data                | Path to the mltable of the test dataset.                                                                                                                             | mltable  |                                   | False    |      |
+| test_batch_size          | Test batch size.                                                                                                                                                     | integer  | 4                                 | True     |      |
+| label_column_name        | Label column name to be ignored by model for prediction purposes, for example "label".                                                                               | string   | label                             | True     |      |
+| input_column_names       | Input column names provided to model for prediction, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image,image_meta_info,text_prompt | True     |      |
+| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                         | uri_file |                                   | True     |      |
+| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                                     | string   |                                   | True     |      |
 
 ## Outputs 
 

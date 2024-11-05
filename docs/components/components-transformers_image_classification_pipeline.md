@@ -175,14 +175,14 @@ save mlflow model
 
 Model prediction Component component input: test mltable
 
-| Name                     | Description                                                                                                                                                  | Type     | Default   | Optional | Enum |
-| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | --------- | -------- | ---- |
-| test_data                | Path to the mltable of the test dataset.                                                                                                                     | mltable  |           | False    |      |
-| test_batch_size          | Test batch size.                                                                                                                                             | integer  | 4         | True     |      |
-| label_column_name        | Label column name in provided test dataset, for example "label".                                                                                             | string   | label     | True     |      |
-| input_column_names       | Input column names in provided test dataset, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image_url | True     |      |
-| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                 | uri_file |           | True     |      |
-| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                             | string   |           | True     |      |
+| Name                     | Description                                                                                                                                                          | Type     | Default   | Optional | Enum |
+| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | --------- | -------- | ---- |
+| test_data                | Path to the mltable of the test dataset.                                                                                                                             | mltable  |           | False    |      |
+| test_batch_size          | Test batch size.                                                                                                                                                     | integer  | 4         | True     |      |
+| label_column_name        | Label column name to be ignored by model for prediction purposes, for example "label".                                                                               | string   | label     | True     |      |
+| input_column_names       | Input column names provided to model for prediction, for example column1. Add comma delimited values in case of multiple input columns, for example column1,column2. | string   | image_url | True     |      |
+| evaluation_config        | Additional parameters for Computing Metrics.                                                                                                                         | uri_file |           | True     |      |
+| evaluation_config_params | Additional parameters as JSON serialized string.                                                                                                                     | string   |           | True     |      |
 
 ## Outputs 
 
