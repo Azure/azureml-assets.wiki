@@ -6,13 +6,13 @@
 
 Import a model into a workspace or a registry
 
-**Version**: 0.0.38
+**Version**: 0.0.39
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.38](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.38)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/import_model/version/0.0.39](https://ml.azure.com/registries/azureml/components/import_model/version/0.0.39)
 
 ## Inputs 
 
@@ -25,13 +25,14 @@ pipeline specific compute
 
 Inputs for download model
 
-| Name         | Description                                                                                                                                                                                                                                                                                                                                         | Type    | Default          | Optional | Enum                                |
-| ------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------- | -------- | ----------------------------------- |
-| model_source | Storage containers from where model will be sourced from                                                                                                                                                                                                                                                                                            | string  | Huggingface      |          | ['AzureBlob', 'GIT', 'Huggingface'] |
-| model_id     | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source`                                                                                                        | string  |                  |          |                                     |
-| model_flavor | Flavor of MLFlow to which model the model is converted to.                                                                                                                                                                                                                                                                                          | string  | HFTransformersV2 | False    | ['HFTransformersV2', 'OSS']         |
-| vllm_enabled | Enable vllm in the converted model                                                                                                                                                                                                                                                                                                                  | boolean | False            | False    |                                     |
-| token        | If set use it to access the private models or authenticate the user. For example, user can get the token for HF private model by creating account in Huggingface, accept the condition for models that needs to be downloaded and create access token from browser. For more details please visit - https://huggingface.co/docs/hub/security-tokens | string  |                  | True     |                                     |
+| Name            | Description                                                                                                                                                                                                                                                                                                                                         | Type    | Default          | Optional | Enum                                        |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------- | -------- | ------------------------------------------- |
+| model_source    | Storage containers from where model will be sourced from                                                                                                                                                                                                                                                                                            | string  | Huggingface      |          | ['AzureBlob', 'GIT', 'Huggingface']         |
+| model_id        | A valid model id for the model source selected. For example you can specify `bert-base-uncased` for importing HuggingFace bert base uncased model. Please specify the complete URL if **GIT** or **AzureBlob** is selected in `model_source`                                                                                                        | string  |                  |          |                                             |
+| model_flavor    | Flavor of MLFlow to which model the model is converted to.                                                                                                                                                                                                                                                                                          | string  | HFTransformersV2 | False    | ['HFTransformersV2', 'OSS']                 |
+| model_framework | Framework from which model is imported from.                                                                                                                                                                                                                                                                                                        | string  | Huggingface      | False    | ['Huggingface', 'MMLab', 'llava', 'AutoML'] |
+| vllm_enabled    | Enable vllm in the converted model                                                                                                                                                                                                                                                                                                                  | boolean | False            | False    |                                             |
+| token           | If set use it to access the private models or authenticate the user. For example, user can get the token for HF private model by creating account in Huggingface, accept the condition for models that needs to be downloaded and create access token from browser. For more details please visit - https://huggingface.co/docs/hub/security-tokens | string  |                  | True     |                                             |
 
 Inputs for the MlFLow conversion
 

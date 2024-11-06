@@ -15,7 +15,7 @@
 
 ### Tags 
 
-`Preview`  `hiddenlayerscanned` 
+`hiddenlayerscanned` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Similarity-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Similarity-Evaluator/version/3)
 

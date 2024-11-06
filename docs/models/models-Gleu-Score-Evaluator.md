@@ -13,10 +13,6 @@
 
 **Version**: 3
 
-### Tags 
-
-`Preview` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Gleu-Score-Evaluator/version/3)
 
 #### Properties

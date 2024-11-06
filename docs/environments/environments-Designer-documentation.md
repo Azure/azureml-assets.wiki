@@ -4,6 +4,11 @@
 
 ***
 
+- [component](environments-component)
+
+
+  > An environment for built-in component that can dynamically evaluate python expression for 1P request feature.
+
 - [designer](environments-designer)
 
 

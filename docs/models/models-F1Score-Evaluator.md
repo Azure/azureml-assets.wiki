@@ -15,7 +15,7 @@
 
 ### Tags 
 
-`Preview`  `hiddenlayerscanned` 
+`hiddenlayerscanned` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/F1Score-Evaluator/version/3)
 

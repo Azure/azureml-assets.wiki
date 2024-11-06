@@ -14,7 +14,7 @@
 
 ### Tags 
 
-`Preview`  `hiddenlayerscanned` 
+`hiddenlayerscanned` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/1)
 

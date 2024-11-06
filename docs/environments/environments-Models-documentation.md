@@ -4,6 +4,11 @@
 
 ***
 
+- [evaluation](environments-evaluation)
+
+
+  > Environment for evaluating models.
+
 - [foundation-model-inference](environments-foundation-model-inference)
 
 

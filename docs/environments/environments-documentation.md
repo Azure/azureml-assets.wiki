@@ -155,6 +155,11 @@
 
   > An environment for automl inferencing (part of demand forecasting).
 
+- [component](environments-component)
+
+
+  > An environment for built-in component that can dynamically evaluate python expression for 1P request feature.
+
 - [data-labeling](environments-data-labeling)
 
 
@@ -219,6 +224,11 @@
 
 
   > System environment with docker tools including Oras, Trivy.
+
+- [evaluation](environments-evaluation)
+
+
+  > Environment for evaluating models.
 
 - [evaluations-built-in](environments-evaluations-built-in)
 

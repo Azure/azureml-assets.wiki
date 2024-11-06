@@ -15,7 +15,7 @@
 
 ### Tags 
 
-`Preview`  `hiddenlayerscanned` 
+`hiddenlayerscanned` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/4)
 
