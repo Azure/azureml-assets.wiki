@@ -18,13 +18,13 @@ The collection/index will have the following fields populated:
 "metadata_json_string" contains all metadata for a document serialized as a JSON string.
 
 
-**Version**: 0.0.26
+**Version**: 0.0.27
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_cosmos_mongo_vcore_index/version/0.0.26](https://ml.azure.com/registries/azureml/components/llm_rag_update_cosmos_mongo_vcore_index/version/0.0.26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_update_cosmos_mongo_vcore_index/version/0.0.27](https://ml.azure.com/registries/azureml/components/llm_rag_update_cosmos_mongo_vcore_index/version/0.0.27)
 
 ## Inputs 
 
