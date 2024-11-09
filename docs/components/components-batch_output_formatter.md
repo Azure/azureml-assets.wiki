@@ -6,9 +6,9 @@
 
 Output Formatter for batch inference output
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.13](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.14](https://ml.azure.com/registries/azureml/components/batch_output_formatter/version/0.0.14)
 
 ## Inputs 
 
@@ -39,4 +39,4 @@ Output Formatter for batch inference output
 
 ### Environment
 
-azureml://registries/azureml/environments/model-evaluation/labels/latest
+azureml://registries/azureml/environments/evaluation/labels/latest
