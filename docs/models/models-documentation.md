@@ -946,6 +946,12 @@ Protected material is any text that is under copyright, including song lyrics, r
 
 Protected Material evaluations ...
 
+- [Prov-GigaPath](models-Prov-GigaPath)
+
+
+  > ### Description
+Digital pathology poses unique computational challenges, as a standard gigapixel slide may comprise tens of thousands of image tiles[^1],[^2],[^3]. Previous models often rely predominantly on tile-level predictions, which can overlook critical slide-level context and spatial depen...
+
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 
 

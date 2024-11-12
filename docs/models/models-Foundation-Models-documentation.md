@@ -552,6 +552,12 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > PRISM is a multi-modal generative foundation model for slide-level analysis of H&E-stained histopathology images. Utilizing Virchow tile embeddings and clinical report texts for pre-training, PRISM combines these embeddings into a single slide embedding and generates a text-based diagnostic repor...
 
+- [Prov-GigaPath](models-Prov-GigaPath)
+
+
+  > ### Description
+Digital pathology poses unique computational challenges, as a standard gigapixel slide may comprise tens of thousands of image tiles[^1],[^2],[^3]. Previous models often rely predominantly on tile-level predictions, which can overlook critical slide-level context and spatial depen...
+
 - [roberta-base](models-roberta-base)
 
 
