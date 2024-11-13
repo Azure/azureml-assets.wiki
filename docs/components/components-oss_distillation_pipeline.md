@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint and finetune student model on generated dataset
 
-**Version**: 0.0.9
+**Version**: 0.0.10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.9](https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.10](https://ml.azure.com/registries/azureml/components/oss_distillation_pipeline/version/0.0.10)
 
 ## Inputs 
 
@@ -47,6 +47,21 @@ Data Generator Component
 | max_len_summary                 | Maximum Length Summary for text summarization                                                                                                                                                                                                                                                                                                                     | integer  | 80      | True     |                                                            |
 | data_generation_task_type       | Data generation task type. Supported values are: 1. NLI: Generate Natural Language Inference data 2. CONVERSATION: Generate conversational data (multi/single turn) 3. NLU_QA: Generate Natural Language Understanding data for Question Answering data 4. MATH: Generate Math data for numerical responses 5. SUMMARIZATION: Generate Key Summary for an Article | string   |         |          | ['NLI', 'CONVERSATION', 'NLU_QA', 'MATH', 'SUMMARIZATION'] |
 
+Batch Score Component
+
+| Name                         | Description                                                                                                                                                                                                                               | Type    | Default                      | Optional | Enum                                                 |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------------------- | -------- | ---------------------------------------------------- |
+| authentication_type          | Authentication type for endpoint. Either `azureml_workspace_connection` or `managed_identity`.                                                                                                                                            | string  | azureml_workspace_connection | False    | ['azureml_workspace_connection', 'managed_identity'] |
+| additional_headers           | JSON serialized string expressing additional headers to be added to each request.                                                                                                                                                         | string  |                              | True     |                                                      |
+| debug_mode                   | Enable debug mode to print all the debug logs in the score step.                                                                                                                                                                          | boolean | False                        | False    |                                                      |
+| ensure_ascii                 | If set to true, the output is guaranteed to have all incoming non-ASCII characters escaped. If set to false, these characters will be output as-is. More detailed information can be found at https://docs.python.org/3/library/json.html | boolean | False                        | False    |                                                      |
+| max_retry_time_interval      | The maximum time (in seconds) spent retrying a payload. If unspecified, payloads are retried for unlimited time.                                                                                                                          | integer |                              | True     |                                                      |
+| initial_worker_count         | The initial number of workers to use for scoring.                                                                                                                                                                                         | integer | 5                            | False    |                                                      |
+| max_worker_count             | Overrides `initial_worker_count` if necessary.                                                                                                                                                                                            | integer | 200                          | False    |                                                      |
+| instance_count               | Number of nodes in a compute cluster we will run the batch score step on.                                                                                                                                                                 | integer | 1                            |          |                                                      |
+| max_concurrency_per_instance | Number of processes that will be run concurrently on any given node. This number should not be larger than 1/2 of the number of cores in an individual node in the specified cluster.                                                     | integer | 1                            |          |                                                      |
+| mini_batch_size              | The mini batch size for parallel run.                                                                                                                                                                                                     | string  | 100KB                        | True     |                                                      |
+
 Finetuning Component
 
 | Name                            | Description                                                                                                                       | Type    | Default | Optional | Enum |
@@ -82,9 +97,10 @@ Model parameters
 
 Model registration
 
-| Name                  | Description                  | Type   | Default | Optional | Enum |
-| --------------------- | ---------------------------- | ------ | ------- | -------- | ---- |
-| registered_model_name | Name of the registered model | string |         | True     |      |
+| Name                  | Description                  | Type     | Default | Optional | Enum |
+| --------------------- | ---------------------------- | -------- | ------- | -------- | ---- |
+| registered_model_name | Name of the registered model | string   |         | True     |      |
+| validation_info       | Validation status.           | uri_file |         | True     |      |
 
 ## Outputs 
 

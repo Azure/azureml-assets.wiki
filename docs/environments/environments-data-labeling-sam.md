@@ -19,7 +19,7 @@ GPU based environment for AML Data Labeling SAM Embedding Generation.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241020.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241111.v1
 
 WORKDIR /
 
