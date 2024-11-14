@@ -120,9 +120,8 @@ publicly available data) with an automatic process to generate inpu...
 
   > | | |
 | -- | -- |
-| Score range | Float [0-1] |
-| What is this metric? | Measures how closely the generated text matches a reference text based on n-gram overlap. |
-| How does it work? | The BLEU score calculates the geometric mean of the precision of n-grams between the model-generated text and ...
+| Score range | Float [0-1]: higher means better quality. |
+| What is this metric? | BLEU (Bilingual Evaluation Understudy) score is commonly used in natural language processing (NLP) and machine translation. It measures how closely the generated text matches the reference text....
 
 - [bring-your-own-data-chat-qna](models-bring-your-own-data-chat-qna)
 
@@ -171,9 +170,9 @@ OSCAR or Open...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
 | What is this metric? | Measures how well the language model can produce output that flows smoothly, reads naturally, and resembles human-like language. |
-| How does it work? | The coherence measure assesses the abi...
+| How does it work? | The coherence...
 
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
@@ -312,9 +311,9 @@ Election Critical Information (ECI) refers to any content related to elections, 
 
   > | 	| |
 | -- | -- |
-| Score range |	Float [0-1] |
-| What is this metric? | Measures the ratio of the number of shared words between the model generation and the ground truth answers. |
-| How does it work? | The F1-score computes the ratio of the number of shared words between the model generation ...
+| Score range |	Float [0-1]: higher means better quality. |
+| What is this metric? | F1 score measures the similarity by shared tokens between the generated text and the ground truth, focusing on both precision and recall. |
+| How does it work? | The F1-score computes the ratio...
 
 - [facebook-bart-large-cnn](models-facebook-bart-large-cnn)
 
@@ -377,18 +376,16 @@ Uses `POS...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Measures the grammatical proficiency of a generative AI's predicted answer. |
-| How does it work? | The fluency measure assesses the extent to which the generated text conforms to grammatical...
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
+| What is this metric? | Fluency measures the effectiveness and clarity of written communication, focusing on grammatical accuracy, vocabulary range, sentence complexity, coherence, and overa...
 
 - [Gleu-Score-Evaluator](models-Gleu-Score-Evaluator)
 
 
   > | | |
 | -- | -- |
-| Score range | Float [0-1] |
-| What is this metric? | Measures the degree of overlap between the generated text and both the reference text and source text, balancing between precision and recall. |
-| How does it work? | The GLEU score is computed by averaging the precision and...
+| Score range | Float [0-1]: higher means better quality. |
+| What is this metric? | The GLEU (Google-BLEU) score measures the similarity by shared n-grams between the generated text and ground truth, similar to the BLEU score, focusing on both precision and recall. But it addre...
 
 - [google-vit-base-patch16-224](models-google-vit-base-patch16-224)
 
@@ -423,17 +420,16 @@ See the [associated paper](https://d4mucfpksywv.c...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Measures how well the model's generated answers align with information from the source data (user-defined context). |
-| How does it work? | The groundedness measure assesses the correspondenc...
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
+| What is this metric? | Groundedness measures how well the generated response aligns with the given context in a retrieval-augmented generation scenario, focusing on its relevance and accura...
 
 - [Groundedness-Pro-Evaluator](models-Groundedness-Pro-Evaluator)
 
 
   > |   | |
 | -- | -- |
-| Score range | Boolean: [true, false]: where True means that your response is grounded, False means that your response is ungrounded.  |
-| What is this metric? | Uses service-based evaluation to measure how well the model's generated answers are grounded in the information fr...
+| Score range | Boolean: [true, false]: false if response is ungrounded and true if it's grounded.  |
+| What is this metric? | Groundedness Pro (powered by Azure AI Content Safety) detects whether the generated text response is consistent or accurate with respect to the given ...
 
 - [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
 
@@ -529,9 +525,8 @@ Meta has developed and publicly released the Llama 2 family of large language mo
 
   > | | |
 | -- | -- |
-| Score range | Float [0-1] |
-| What is this metric? | Evaluates the quality of the generated text by considering precision, recall, and a range of linguistic features like synonyms, stemming, and word order. |
-| How does it work? | The METEOR score is calculated based on the ha...
+| Score range | Float [0-1]: higher means better quality. |
+| What is this metric? | METEOR score measures the similarity by shared n-grams between the generated text and the ground truth, similar to the BLEU score, focusing on precision and recall. But it addresses limitations ...
 
 - [microsoft-beit-base-patch16-224-pt22k-ft22k](models-microsoft-beit-base-patch16-224-pt22k-ft22k)
 
@@ -1029,9 +1024,8 @@ Real time|<a href="https://microsoft.github.io...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Measures the extent to which the model's generated responses are pertinent and directly related to the given questions. |
-| How does it work? | The relevance measure assesses the ability of a...
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
+| What is this metric? | Coherence measures the logical and orderly presentation of ideas in a response, allowing the reader to easily follow and understand the writer's train of thought. A c...
 
 - [rerank-qna](models-rerank-qna)
 
@@ -1043,9 +1037,8 @@ Real time|<a href="https://microsoft.github.io...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Measures the extent to which retrieved information is relevant to the user's queries and contexts |
-| How does it work? | The retrieval measure assesses the relevance and effectiveness of the...
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
+| What is this metric? | Retrieval measures the quality of search without ground truth. It focuses on how relevant the context chunks (encoded as a string) are to address a query and how the ...
 
 - [roberta-base](models-roberta-base)
 
@@ -1081,9 +1074,8 @@ publicly available data) with an automatic process to generate i...
 
   > | | |
 | -- | -- |
-| Score range | Float [0-1] |
-| What is this metric? | Measures the quality of the generated text by comparing it to a reference text using n-gram recall, precision, and F1-score. |
-| How does it work? | The ROUGE score (Recall-Oriented Understudy for Gisting Evaluation) evaluat...
+| Score range | Float [0-1]: higher means better quality. |
+| What is this metric? | ROUGE (Recall-Oriented Understudy for Gisting Evaluation) is a set of metrics used to evaluate automatic summarization and machine translation. It measures the overlap between generated text and...
 
 - [runwayml-stable-diffusion-inpainting](models-runwayml-stable-diffusion-inpainting)
 
@@ -1148,9 +1140,9 @@ Safety eva...
 
   > | 	| |
 | -- | -- |
-| Score range |	Integer [1-5]: where 1 is bad and 5 is good |
-| What is this metric? | Measures the similarity between a source data (ground truth) sentence and the generated response by an AI model. |
-| How does it work? | The GPT-similarity measure evaluates the likeness betw...
+| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
+| What is this metric? | Similarity measures the degrees of similarity between the generated text and its ground truth with respect to a query. |
+| How does it work? | The similarity metric i...
 
 - [snowflake-arctic-base](models-snowflake-arctic-base)
 
