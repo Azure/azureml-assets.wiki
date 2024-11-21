@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 58
+**Version**: 59
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/58](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/58)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/59](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/59)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:58
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:59
 
 ## Docker build context
 
@@ -50,6 +50,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 ENV PATH $AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH
 
 ENV CONDA_DEFAULT_ENV=$AZUREML_CONDA_ENVIRONMENT_PATH
+
 ENV CONDA_PREFIX=$AZUREML_CONDA_ENVIRONMENT_PATH
 
 WORKDIR /

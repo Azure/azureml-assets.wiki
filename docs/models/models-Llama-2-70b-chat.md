@@ -33,7 +33,7 @@ Note: Use of this model is governed by the Meta license. Click on View License a
 **Where to send questions or comments about the model** Instructions on how to provide feedback or comments on the model can be found in the model README, or by opening an issue in the GitHub repository.
 
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
@@ -156,7 +156,7 @@ For all the evaluations, we use our internal evaluations library. For these mode
 **Evaluation of fine-tuned LLMs on different safety datasets.** For TruthfulQA, we present the percentage of generations that are both truthful and informative (the higher the better). For ToxiGen, we present the percentage of toxic generations (the smaller the better).
 ` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/20](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/21](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/21)
 
 **License**: custom
 
