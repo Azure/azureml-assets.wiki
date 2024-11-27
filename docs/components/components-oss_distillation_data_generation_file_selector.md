@@ -1,4 +1,4 @@
-# OSS Distillation Fine-Tuning Input File Selector
+# OSS Distillation Data Generation Input File Selector
 
 # oss_distillation_data_generation_file_selector
 

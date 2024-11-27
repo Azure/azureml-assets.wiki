@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/10](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/11](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:10
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:11
 
 ## Docker build context
 
@@ -54,7 +54,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Install pip dependencies
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.58.0 \
+                azureml-core==1.58.0.post1 \
                 azureml-mlflow==1.58.0.post3 \
                 azureml-pipeline-core==1.58.0 \
                 azureml-telemetry==1.58.0 \
