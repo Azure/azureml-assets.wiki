@@ -6,13 +6,13 @@
 
 Component converts models from supported frameworks to MLflow model packaging format
 
-**Version**: 0.0.33
+**Version**: 0.0.34
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.33](https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.34](https://ml.azure.com/registries/azureml/components/convert_model_to_mlflow/version/0.0.34)
 
 ## Inputs 
 
@@ -45,4 +45,4 @@ Component converts models from supported frameworks to MLflow model packaging fo
 
 ### Environment
 
-azureml://registries/azureml/environments/model-management/versions/34
+azureml://registries/azureml/environments/model-management/versions/36
