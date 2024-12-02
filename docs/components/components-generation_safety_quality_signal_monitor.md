@@ -6,9 +6,9 @@
 
 Computes the content generation safety metrics over LLM outputs.
 
-**Version**: 0.5.21
+**Version**: 0.5.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.21](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.22](https://ml.azure.com/registries/azureml/components/generation_safety_quality_signal_monitor/version/0.5.22)
 
 ## Inputs 
 

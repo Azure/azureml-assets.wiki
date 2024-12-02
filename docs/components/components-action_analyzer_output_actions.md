@@ -6,9 +6,9 @@
 
 Merge and output actions.
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.18](https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.19](https://ml.azure.com/registries/azureml/components/action_analyzer_output_actions/version/0.0.19)
 
 ## Inputs 
 

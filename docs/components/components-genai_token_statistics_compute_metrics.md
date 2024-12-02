@@ -6,9 +6,9 @@
 
 Compute token statistics metrics.
 
-**Version**: 0.0.15
+**Version**: 0.0.16
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_token_statistics_compute_metrics/version/0.0.15](https://ml.azure.com/registries/azureml/components/genai_token_statistics_compute_metrics/version/0.0.15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_token_statistics_compute_metrics/version/0.0.16](https://ml.azure.com/registries/azureml/components/genai_token_statistics_compute_metrics/version/0.0.16)
 
 ## Inputs 
 

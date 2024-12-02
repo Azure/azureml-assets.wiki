@@ -6,9 +6,9 @@
 
 Compute annotation metrics given a deployment's model data input.
 
-**Version**: 0.4.23
+**Version**: 0.4.24
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_metrics/version/0.4.23](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_metrics/version/0.4.23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_metrics/version/0.4.24](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_metrics/version/0.4.24)
 
 ## Inputs 
 
