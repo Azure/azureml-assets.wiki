@@ -4,22 +4,22 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/8](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/9](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:8
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:9
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241111.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241202.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/responsibleai-tabular
 
