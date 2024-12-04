@@ -6,9 +6,9 @@
 
 Component for benchmarking an embedding model via MTEB.
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/benchmark_embedding_model/version/0.0.2](https://ml.azure.com/registries/azureml/components/benchmark_embedding_model/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/benchmark_embedding_model/version/0.0.3](https://ml.azure.com/registries/azureml/components/benchmark_embedding_model/version/0.0.3)
 
 ## Inputs 
 
