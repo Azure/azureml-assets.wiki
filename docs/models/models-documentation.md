@@ -362,6 +362,13 @@ Images are presented to the model as a sequence of fixed-size patches, which are
 
   > The **Segment Anything Model (SAM)** produces high quality object masks from input prompts such as points or boxes, and it can be used to generate masks for all objects in an image. It has been trained on a [dataset](https://segment-anything.com/dataset/index.html) of 11 million images and 1.1 bi...
 
+- [financial-reports-analysis](models-financial-reports-analysis)
+
+
+  > **Description**
+
+The adapted AI model for financial reports analysis (preview) is a state\-of\-the\-art small language model (SLM) based on the Phi\-3\-small\-128k architecture, designed specifically for analyzing financial reports. It has been fine\-tuned on a few hundred million tokens derived ...
+
 - [finiteautomata-bertweet-base-sentiment-analysis](models-finiteautomata-bertweet-base-sentiment-analysis)
 
 
@@ -1178,6 +1185,15 @@ In a first step, the base model (available here: https://huggingface.co/stabilit
 
   > [SDXL](https://arxiv.org/abs/2307.01952) consists of an [ensemble of experts](https://arxiv.org/abs/2211.01324) pipeline for latent diffusion: 
 In a first step, the base model (available here: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0) is used to generate (noisy) latents, wh...
+
+- [supply-chain-trade-regulations](models-supply-chain-trade-regulations)
+
+
+  > **Description**
+
+The adapted AI model for supply chain trade regulations analysis (preview) is a 3\.8B parameter, lightweight, state\-of\-the\-art open model, trained using synthetic supply chain domain\-specific datasets, focused on trade regulations. 
+
+The model is fine\-tuned on the base model...
 
 - [t5-base](models-t5-base)
 

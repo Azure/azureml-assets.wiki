@@ -4,15 +4,15 @@
 
 AzureML Designer CV image
 
-**Version**: 83
+**Version**: 84
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu20.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv/version/83](https://ml.azure.com/registries/azureml/environments/designer-cv/version/83)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv/version/84](https://ml.azure.com/registries/azureml/environments/designer-cv/version/84)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv:83
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv:84
 
 ## Docker build context
 

@@ -4,15 +4,15 @@
 
 AzureML Designer IO image
 
-**Version**: 87
+**Version**: 88
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu20.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-io/version/87](https://ml.azure.com/registries/azureml/environments/designer-io/version/87)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-io/version/88](https://ml.azure.com/registries/azureml/environments/designer-io/version/88)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-io:87
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-io:88
 
 ## Docker build context
 
