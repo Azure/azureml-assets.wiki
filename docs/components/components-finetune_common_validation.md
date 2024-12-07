@@ -6,9 +6,9 @@
 
 Component to validate the finetune job against Validation Service
 
-**Version**: 0.0.6
+**Version**: 0.0.7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.6](https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.7](https://ml.azure.com/registries/azureml/components/finetune_common_validation/version/0.0.7)
 
 ## Inputs 
 
@@ -79,4 +79,4 @@ Task Speciffic params validation
 
 ### Environment
 
-azureml://registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/versions/18
+azureml://registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/versions/23
