@@ -20,7 +20,7 @@ Environment used by framework selector component for automl image workloads
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202412.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202412.2
 
 RUN apt-get -y update
 
