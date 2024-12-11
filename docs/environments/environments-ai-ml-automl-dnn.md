@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/11](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/12](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:11
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:12
 
 ## Docker build context
 
@@ -64,18 +64,18 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # GitPython>=3.1.41 is required for https://github.com/advisories/GHSA-2mqj-m65w-jghx and is not available in conda
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.58.0.post1 \
-                azureml-mlflow==1.58.0.post3 \
-                azureml-pipeline-core==1.58.0 \
-                azureml-telemetry==1.58.0 \
-                azureml-interpret==1.58.0 \
-                azureml-responsibleai==1.58.0 \
-                azureml-automl-core==1.58.0 \
-                azureml-automl-runtime==1.58.0 \
-                azureml-train-automl-client==1.58.0 \
-                azureml-train-automl-runtime==1.58.0 \
-                azureml-dataset-runtime==1.58.0 \
-                azureml-defaults==1.58.0 \
+                azureml-core==1.59.0 \
+                azureml-mlflow==1.59.0 \
+                azureml-pipeline-core==1.59.0 \
+                azureml-telemetry==1.59.0 \
+                azureml-interpret==1.59.0 \
+                azureml-responsibleai==1.59.0 \
+                azureml-automl-core==1.59.0 \
+                azureml-automl-runtime==1.59.0 \
+                azureml-train-automl-client==1.59.0 \
+                azureml-train-automl-runtime==1.59.0 \
+                azureml-dataset-runtime==1.59.0 \
+                azureml-defaults==1.59.0 \
                 'inference-schema' \
                 'prophet==1.1.4' \
                 'xgboost==1.5.2' \
