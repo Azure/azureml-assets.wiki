@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 60
+**Version**: 61
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/60](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/60)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/61](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/61)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:60
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:61
 
 ## Docker build context
 
@@ -74,7 +74,7 @@ RUN pip install llm-optimized-inference==0.2.16 --no-cache-dir
 RUN pip uninstall transformers -y
 RUN pip uninstall -y vllm
 RUN pip install vllm==0.6.1.post2
-RUN pip install transformers==4.44.2
+RUN pip install transformers==4.46.2
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip

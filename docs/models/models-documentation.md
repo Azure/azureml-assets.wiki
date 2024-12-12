@@ -582,6 +582,21 @@ Phi-1.5 is a Transformer-based language model with 1.3 billion parameters. It wa
 
 The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was trained using the same data sources as phi-1, augmented with a new data source that consists of various NLP synthetic texts and filtered websites (for safety and educational value). When assesse...
 
+- [microsoft-rad-dino](models-microsoft-rad-dino)
+
+
+  > ## Model Description
+
+# Model card for RAD-DINO
+
+<!-- Provide a quick summary of what the model is/does. -->
+
+## Model description
+
+<!-- Provide a longer summary of what this model is. -->
+
+RAD-DINO is a vision transformer model trained to encode chest X-rays using the self-supervised learning me...
+
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 
 
