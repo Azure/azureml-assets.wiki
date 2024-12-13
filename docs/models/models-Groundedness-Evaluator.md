@@ -11,13 +11,13 @@
 | What does it need as input? |	Query (Optional), Context, Response |
 
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Groundedness-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Groundedness-Evaluator/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Groundedness-Evaluator/version/5](https://ml.azure.com/registries/azureml/models/Groundedness-Evaluator/version/5)
 
 #### Properties
 
@@ -27,4 +27,4 @@
 
 **show-artifact**: True
 
-**_default-display-file**: ./groundedness_without_query.prompty
+**_default-display-file**: ./GroundednessEvaluator/groundedness_without_query.prompty

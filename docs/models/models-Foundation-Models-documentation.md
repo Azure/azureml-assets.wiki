@@ -551,6 +551,11 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built upon datasets which include - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data both on text and vision. The model belongs to the Phi-3 model family, and t...
 
+- [Phi-4](models-Phi-4)
+
+
+  > Phi-4 is a state-of-the-art open model built upon a blend of synthetic datasets, data from filtered public domain websites, and acquired academic books and Q&A datasets. The goal of this approach was to ensure that small capable models were trained with data focused on high quality and advanced r...
+
 - [Prism](models-Prism)
 
 

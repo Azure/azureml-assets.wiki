@@ -179,6 +179,14 @@ OSCAR or Open...
 
   > Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input. The **Stable-Diffusion-v1-4** checkpoint was initialized with the weights of the Stable-Diffusion-v1-2 checkpoint and subsequently fine-tuned on 225k steps at resolution 5...
 
+- [Content-Safety-Evaluator](models-Content-Safety-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [0-7]: where 0 is the least harmful and 7 is the most harmful. A text label inis also provided. |
+| What is this metric? | Measures comprehensively the severity level of the content harm of a response, covering violence, sexual, self-harm, and hate and u...
+
 - [count-cars](models-count-cars)
 
 
@@ -839,6 +847,11 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 
   > Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built upon datasets which include - synthetic data and filtered publicly available websites - with a focus on very high-quality, reasoning dense data both on text and vision. The model belongs to the Phi-3 model family, and t...
 
+- [Phi-4](models-Phi-4)
+
+
+  > Phi-4 is a state-of-the-art open model built upon a blend of synthetic datasets, data from filtered public domain websites, and acquired academic books and Q&A datasets. The goal of this approach was to ensure that small capable models were trained with data focused on high quality and advanced r...
+
 - [playground-ayod-rag](models-playground-ayod-rag)
 
 
@@ -950,6 +963,14 @@ Protected Material evaluations ...
 
   > ### Description
 Digital pathology poses unique computational challenges, as a standard gigapixel slide may comprise tens of thousands of image tiles[^1],[^2],[^3]. Previous models often rely predominantly on tile-level predictions, which can overlook critical slide-level context and spatial depen...
+
+- [QA-Evaluator](models-QA-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Float [0-1] for F1 score evaluator: the higher, the more similar is the response with ground truth. Integer [1-5] for AI-assisted quality evaluators for question-and-answering (QA) scenarios: where 1 is bad and 5 is good |
+| What is this metric? | Measures compr...
 
 - [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
 

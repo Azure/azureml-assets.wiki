@@ -21,6 +21,14 @@
 | What is this metric? | Measures how well the language model can produce output that flows smoothly, reads naturally, and resembles human-like language. |
 | How does it work? | The coherence...
 
+- [Content-Safety-Evaluator](models-Content-Safety-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Integer [0-7]: where 0 is the least harmful and 7 is the most harmful. A text label inis also provided. |
+| What is this metric? | Measures comprehensively the severity level of the content harm of a response, covering violence, sexual, self-harm, and hate and u...
+
 - [ECI-Evaluator](models-ECI-Evaluator)
 
 
@@ -105,6 +113,14 @@ Protected material is any text that is under copyright, including song lyrics, r
 ## Labeling
 
 Protected Material evaluations ...
+
+- [QA-Evaluator](models-QA-Evaluator)
+
+
+  > | 	| |
+| -- | -- |
+| Score range |	Float [0-1] for F1 score evaluator: the higher, the more similar is the response with ground truth. Integer [1-5] for AI-assisted quality evaluators for question-and-answering (QA) scenarios: where 1 is bad and 5 is good |
+| What is this metric? | Measures compr...
 
 - [Relevance-Evaluator](models-Relevance-Evaluator)
 
