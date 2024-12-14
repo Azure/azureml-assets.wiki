@@ -181,7 +181,7 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`author : Microsoft`  `Preview`  `Featured`  `languages : en`  `keywords`  `inference_supported_envs : ['vllm']`  `license : mit`  `task : chat-completion`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
+`author : Microsoft`  `Preview`  `Featured`  `languages : en`  `keywords`  `industry : financial-services`  `inference_supported_envs : ['vllm']`  `license : mit`  `task : chat-completion`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/1](https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/1)
 
