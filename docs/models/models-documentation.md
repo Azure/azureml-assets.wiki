@@ -597,13 +597,11 @@ The phi-2 is a language model with 2.7 billion parameters. The phi-2 model was t
 
 # Model card for RAD-DINO
 
-<!-- Provide a quick summary of what the model is/does. -->
-
 ## Model description
 
-<!-- Provide a longer summary of what this model is. -->
+RAD-DINO is a vision transformer model trained to encode chest X-rays using the self-supervised learning method [DINOv2](https://openreview.net/forum?id=a68SUt6zFt).
 
-RAD-DINO is a vision transformer model trained to encode chest X-rays using the self-supervised learning me...
+RAD-DINO is described in detail in [RAD-DINO: Exploring Sca...
 
 - [microsoft-swinv2-base-patch4-window12-192-22k](models-microsoft-swinv2-base-patch4-window12-192-22k)
 

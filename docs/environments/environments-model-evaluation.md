@@ -4,15 +4,15 @@
 
 Environment for evaluating mlflow models. 
 
-**Version**: 40
+**Version**: 41
 
 ### Tags 
 
-`OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.2.1` 
+`OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.16.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/40](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/40)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/41](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/41)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:40
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:41
 
 ## Docker build context
 
@@ -43,5 +43,8 @@ ENV PATH=$CONDA_PREFIX/bin:$PATH
 
 # This is needed for mpi to locate libpython
 ENV LD_LIBRARY_PATH $CONDA_PREFIX/lib:$LD_LIBRARY_PATH
+
+# Temp fix for env vuln
+RUN pip install mlflow==2.16.0  
 
 ```

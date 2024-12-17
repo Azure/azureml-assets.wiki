@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 42
+**Version**: 43
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/42](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/42)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/43](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/43)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:42
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:43
 
 ## Docker build context
 
@@ -23,7 +23,7 @@ Environment used by MMTracking Video Finetune components
 FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202412.2
 
 USER root
-RUN apt-get -y update
+RUN apt-get -y update && apt-get install -y expat=2.4.7-1ubuntu0.5
 
 # Install required packages from pypi
 COPY requirements.txt .
