@@ -6,9 +6,9 @@
 
 Resource Manager for batch inference.
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.7](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.8](https://ml.azure.com/registries/azureml/components/batch_resource_manager/version/0.0.8)
 
 ## Inputs 
 
