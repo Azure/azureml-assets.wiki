@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 80
+**Version**: 81
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/80](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/80)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/81](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/81)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:80
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:81
 
 ## Docker build context
 
@@ -33,9 +33,6 @@ COPY data_import_run.py /azureml/data_import/run.py
 COPY finetune_run.py /azureml/finetune/run.py
 
 RUN pip install -r requirements.txt --no-cache-dir
-
-# need to be removed when updating transformers>4.44.0
-COPY deepspeed /opt/conda/envs/ptca/lib/python3.10/site-packages/transformers/integrations/deepspeed.py
 
 RUN pip install mlflow==2.19.0
 RUN python -m nltk.downloader punkt
