@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
-**Version**: 0.0.65
+**Version**: 0.0.66
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.65](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.65)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.66](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.66)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/80
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/labels/latest

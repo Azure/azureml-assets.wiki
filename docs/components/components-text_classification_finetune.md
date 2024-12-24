@@ -6,9 +6,9 @@
 
 Component to finetune Hugging Face pretrained models for text classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/text_classification_finetune) to learn more.
 
-**Version**: 0.0.65
+**Version**: 0.0.66
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.65](https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.65)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.66](https://ml.azure.com/registries/azureml/components/text_classification_finetune/version/0.0.66)
 
 ## Inputs 
 
@@ -95,4 +95,4 @@ Data and Model inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/80
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/labels/latest

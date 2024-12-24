@@ -6,9 +6,9 @@
 
 Model output selector control flow component for image tasks
 
-**Version**: 0.0.18
+**Version**: 0.0.19
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_model_output_selector/version/0.0.18](https://ml.azure.com/registries/azureml/components/image_model_output_selector/version/0.0.18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_model_output_selector/version/0.0.19](https://ml.azure.com/registries/azureml/components/image_model_output_selector/version/0.0.19)
 
 ## Inputs 
 
@@ -29,4 +29,4 @@ Model output selector control flow component for image tasks
 
 ### Environment
 
-azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/versions/44
+azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/labels/latest

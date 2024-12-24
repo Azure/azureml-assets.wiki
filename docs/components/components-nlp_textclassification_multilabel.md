@@ -6,9 +6,9 @@
 
 Pipeline component for AutoML NLP Multilabel Text classification
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_textclassification_multilabel/version/0.0.2](https://ml.azure.com/registries/azureml/components/nlp_textclassification_multilabel/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_textclassification_multilabel/version/0.0.3](https://ml.azure.com/registries/azureml/components/nlp_textclassification_multilabel/version/0.0.3)
 
 ## Inputs 
 

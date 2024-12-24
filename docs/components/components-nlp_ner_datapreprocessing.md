@@ -6,9 +6,9 @@
 
 Component to preprocess data for automl nlp ner task
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_ner_datapreprocessing/version/0.0.1](https://ml.azure.com/registries/azureml/components/nlp_ner_datapreprocessing/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_ner_datapreprocessing/version/0.0.2](https://ml.azure.com/registries/azureml/components/nlp_ner_datapreprocessing/version/0.0.2)
 
 ## Inputs 
 
@@ -41,4 +41,4 @@ Dataset parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/16
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/labels/latest
