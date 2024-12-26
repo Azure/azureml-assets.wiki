@@ -8,7 +8,7 @@ CPU based environment for pipelines (ML Designer).
 
 ### Tags 
 
-`OS : Ubuntu20.04`  `Python : 3.9` 
+`OS : Ubuntu22.04`  `Python : 3.9` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner/version/32](https://ml.azure.com/registries/azureml/environments/mldesigner/version/32)
 
@@ -19,7 +19,7 @@ CPU based environment for pipelines (ML Designer).
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241215.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20241215.v1
 
 WORKDIR /
 
