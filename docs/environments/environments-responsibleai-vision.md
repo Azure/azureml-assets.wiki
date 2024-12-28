@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/11](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/12](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:11
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:12
 
 ## Docker build context
 
@@ -53,7 +53,7 @@ RUN pip install 'responsibleai~=0.36.0' \
 
 # Install azureml packages
 RUN pip install 'azureml-core==1.59.0' \
-                'azureml-mlflow==1.59.0' \
+                'azureml-mlflow==1.59.0.post1' \
                 'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-dataset-runtime==1.59.0' \

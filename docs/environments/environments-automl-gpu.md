@@ -4,11 +4,11 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 40
+**Version**: 41
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/40](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/40)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/41](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/41)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:40
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:41
 
 ## Docker build context
 
