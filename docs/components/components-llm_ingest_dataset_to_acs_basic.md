@@ -6,13 +6,13 @@
 
 Single job pipeline to chunk data from AzureML data asset, and create ACS embeddings index
 
-**Version**: 0.0.85
+**Version**: 0.0.86
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_acs_basic/version/0.0.85](https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_acs_basic/version/0.0.85)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_acs_basic/version/0.0.86](https://ml.azure.com/registries/azureml/components/llm_ingest_dataset_to_acs_basic/version/0.0.86)
 
 ## Inputs 
 
