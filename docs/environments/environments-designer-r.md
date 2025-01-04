@@ -8,7 +8,7 @@ AzureML Designer R image
 
 ### Tags 
 
-`Python : 3.8.10`  `OS : Ubuntu20.04` 
+`Python : 3.8.10`  `OS : Ubuntu22.04` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-r/version/97](https://ml.azure.com/registries/azureml/environments/designer-r/version/97)
 
@@ -19,7 +19,7 @@ AzureML Designer R image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241215.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20241215.v1
 
 WORKDIR /
 

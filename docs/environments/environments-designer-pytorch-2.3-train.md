@@ -8,7 +8,7 @@ AzureML Designer PyTorch Train image
 
 ### Tags 
 
-`Python : 3.8.10`  `OS : Ubuntu20.04` 
+`Python : 3.8.10`  `OS : Ubuntu22.04` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/3](https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/3)
 
@@ -19,7 +19,7 @@ AzureML Designer PyTorch Train image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu20.04:20241215.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20241215.v1
 
 WORKDIR /
 
