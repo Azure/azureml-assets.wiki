@@ -31,7 +31,7 @@ Multilingual data constitutes about 8% of our overall data. We are focusing on t
 
 ### Tags 
 
-`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `freePlayground : false`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Conversation`  `inference_supported_envs : ['vllm']`  `license : MSRLA`  `task : chat-completion`  `displayName : Phi-4`  `summary : Phi-4 14B, a highly capable model for low latency scenarios.`  `textContextWindow : 16384`  `maxOutputTokens : 16384`  `inputModalities : text`  `outputModalities : text`  `evaluation : We evaluated `phi-4` using [OpenAI’s SimpleEval](https://github.com/openai/simple-evals) and our own internal benchmarks to understand the model’s capabilities, more specifically: 
+`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `freePlayground : false`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Conversation`  `inference_supported_envs : ['vllm']`  `license : MIT`  `task : chat-completion`  `displayName : Phi-4`  `summary : Phi-4 14B, a highly capable model for low latency scenarios.`  `textContextWindow : 16384`  `maxOutputTokens : 16384`  `inputModalities : text`  `outputModalities : text`  `evaluation : We evaluated `phi-4` using [OpenAI’s SimpleEval](https://github.com/openai/simple-evals) and our own internal benchmarks to understand the model’s capabilities, more specifically: 
 
 * **MMLU:** Popular aggregated dataset for multitask language understanding.
 
@@ -119,7 +119,7 @@ Developers should apply responsible AI best practices and are responsible for en
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4/version/1](https://ml.azure.com/registries/azureml/models/Phi-4/version/1)
 
-**License**: MSRLA
+**License**: MIT
 
 #### Properties
 

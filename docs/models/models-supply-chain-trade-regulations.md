@@ -143,13 +143,13 @@ Note that by default, the Phi\-3 Mini\-4K\-Instruct model uses flash attention, 
 * NVIDIA A6000
 * NVIDIA H100
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `author : Microsoft`  `Preview`  `Featured`  `languages : en`  `keywords`  `inputModalities : text`  `outputModalities : text`  `industry : manufacturing`  `inference_supported_envs : ['vllm']`  `license : mit`  `task : chat-completion`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/1](https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/2](https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/2)
 
 **License**: mit
 
