@@ -6,9 +6,9 @@
 
 Component to preprocess data for automl nlp multilabel classification task
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.2](https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.3](https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.3)
 
 ## Inputs 
 
