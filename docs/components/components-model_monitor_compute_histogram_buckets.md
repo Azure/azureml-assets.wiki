@@ -6,9 +6,9 @@
 
 Compute histogram buckets given up to two datasets.
 
-**Version**: 0.3.22
+**Version**: 0.3.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.22](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.23](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram_buckets/version/0.3.23)
 
 ## Inputs 
 

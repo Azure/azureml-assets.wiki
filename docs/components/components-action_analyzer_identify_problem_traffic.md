@@ -6,9 +6,9 @@
 
 Separate bad queries into different groups.
 
-**Version**: 0.0.19
+**Version**: 0.0.20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_identify_problem_traffic/version/0.0.19](https://ml.azure.com/registries/azureml/components/action_analyzer_identify_problem_traffic/version/0.0.19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/action_analyzer_identify_problem_traffic/version/0.0.20](https://ml.azure.com/registries/azureml/components/action_analyzer_identify_problem_traffic/version/0.0.20)
 
 ## Inputs 
 

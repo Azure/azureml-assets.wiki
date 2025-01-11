@@ -115,7 +115,7 @@ Developers should apply responsible AI best practices and are responsible for en
 * **Generation of Harmful Content:** Developers should assess outputs for their context and use available safety classifiers or custom solutions appropriate for their use case.  
 
 * **Misuse:** Other forms of misuse such as fraud, spam, or malware production may be possible, and developers should ensure that their applications do not violate applicable laws and regulations.
-`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `benchmark : quality` 
+`  `hiddenlayerscanned`  `maas-inference : true`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `benchmark : quality` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4/version/1](https://ml.azure.com/registries/azureml/models/Phi-4/version/1)
 

@@ -6,9 +6,9 @@
 
 Generate and output actions
 
-**Version**: 0.0.12
+**Version**: 0.0.13
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_detector/version/0.0.12](https://ml.azure.com/registries/azureml/components/model_monitor_action_detector/version/0.0.12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_detector/version/0.0.13](https://ml.azure.com/registries/azureml/components/model_monitor_action_detector/version/0.0.13)
 
 ## Inputs 
 
