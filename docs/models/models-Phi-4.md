@@ -27,7 +27,7 @@ Our training data is an extension of the data used for Phi-3 and includes a wide
 Multilingual data constitutes about 8% of our overall data. We are focusing on the quality of data that could potentially improve the reasoning ability for the model, and we filter the publicly available documents to contain the correct level of knowledge.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
@@ -117,7 +117,7 @@ Developers should apply responsible AI best practices and are responsible for en
 * **Misuse:** Other forms of misuse such as fraud, spam, or malware production may be possible, and developers should ensure that their applications do not violate applicable laws and regulations.
 `  `hiddenlayerscanned`  `maas-inference : true`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4/version/1](https://ml.azure.com/registries/azureml/models/Phi-4/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4/version/2](https://ml.azure.com/registries/azureml/models/Phi-4/version/2)
 
 **License**: MIT
 

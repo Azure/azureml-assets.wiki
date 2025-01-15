@@ -11,6 +11,15 @@
 
 ALLaM is a series of powerful language models designed to advance Arabic Language Technology (ALT) developed by the National Center for Artificial Intelligence (NCAI) at the [Saudi Data and AI Authority (SDAIA)](https://sdaia.gov.sa/en/default.aspx). `ALLaM-2-7b-instruct` is traine...
 
+- [Aurora](models-Aurora)
+
+
+  > Aurora: A Foundation Model for the Earth System
+
+Aurora is a machine learning model that can predict atmospheric variables, such as temperature.
+It is a _foundation model_, which means that it was first generally trained on a lot of data,
+and then can be adapted to specialised atmospheric forecas...
+
 - [AutoML-Image-Classification](models-AutoML-Image-Classification)
 
 
@@ -270,6 +279,26 @@ See the [associated paper](https://d4mucfpksywv.c...
 
 
   > This paper presents a new vision Transformer, called Swin Transformer, that capably serves as a general-purpose backbone for computer vision. Challenges in adapting Transformer from language to vision arise from differences between the two domains, such as large variations in the scale of visual ...
+
+- [MatterSim](models-MatterSim)
+
+
+  > ---
+license: mit
+license_link: https://opensource.org/license/mit
+
+arxiv: 2405.04967
+language:
+- en
+tags:
+- materials-science
+- force-field
+- molecular-dynamics
+---
+
+# MatterSim
+
+MatterSim is a large-scale pretrained deep learning model for efficient materials emulations and property predictions....
 
 - [MedImageInsight](models-MedImageInsight)
 
@@ -711,6 +740,15 @@ The model is fine\-tuned on the base model...
   > The developers of the Text-To-Text Transfer Transformer (T5) [write](https://ai.googleblog.com/2020/02/exploring-transfer-learning-with-t5.html): 
 
 > With T5, we propose reframing all NLP tasks into a unified text-to-text-format where the input and output are always text strings, in contrast to B...
+
+- [TamGen](models-TamGen)
+
+
+  > # Responsible AI Transparency Notes of TamGen Model
+
+## Model description
+
+The TamGen is a 100 million-parameter model that can generate compounds based on the input protein information. TamGen is pre-trained on 10 million compounds from PubChem and fine-tuned on CrossDocked and PDB datasets. We ...
 
 - [tiiuae-falcon-40b](models-tiiuae-falcon-40b)
 
