@@ -133,13 +133,13 @@ ultrasound: breast: benign tumor, malignant tumor, tumor
 - Minimum: Single GPU instance with 8Gb Memory
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `task : image-segmentation`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse/version/3](https://ml.azure.com/registries/azureml/models/MedImageParse/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse/version/4](https://ml.azure.com/registries/azureml/models/MedImageParse/version/4)
 
 **License**: mit
 

@@ -31,7 +31,28 @@ Multilingual data constitutes about 8% of our overall data. We are focusing on t
 
 ### Tags 
 
-`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `freePlayground : false`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Conversation`  `inference_supported_envs : ['vllm']`  `license : MIT`  `task : chat-completion`  `displayName : Phi-4`  `summary : Phi-4 14B, a highly capable model for low latency scenarios.`  `textContextWindow : 16384`  `maxOutputTokens : 16384`  `inputModalities : text`  `outputModalities : text`  `evaluation : We evaluated `phi-4` using [OpenAI’s SimpleEval](https://github.com/openai/simple-evals) and our own internal benchmarks to understand the model’s capabilities, more specifically: 
+`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Reasoning,Understanding,Low latency`  `freePlayground : true`  `playgroundRateLimitTier : low`  `licenseDescription : Microsoft.
+Copyright (c) Microsoft Corporation.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.`  `inference_supported_envs : ['vllm']`  `license : MIT`  `task : chat-completion`  `displayName : Phi-4`  `summary : Phi-4 14B, a highly capable model for low latency scenarios.`  `textContextWindow : 16384`  `maxOutputTokens : 16384`  `inputModalities : text`  `outputModalities : text`  `evaluation : We evaluated `phi-4` using [OpenAI’s SimpleEval](https://github.com/openai/simple-evals) and our own internal benchmarks to understand the model’s capabilities, more specifically: 
 
 * **MMLU:** Popular aggregated dataset for multitask language understanding.
 

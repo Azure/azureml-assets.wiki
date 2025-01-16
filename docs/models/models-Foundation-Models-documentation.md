@@ -283,22 +283,9 @@ See the [associated paper](https://d4mucfpksywv.c...
 - [MatterSim](models-MatterSim)
 
 
-  > ---
-license: mit
-license_link: https://opensource.org/license/mit
+  > MatterSim is a large-scale pretrained deep learning model for efficient materials emulations and property predictions.
 
-arxiv: 2405.04967
-language:
-- en
-tags:
-- materials-science
-- force-field
-- molecular-dynamics
----
-
-# MatterSim
-
-MatterSim is a large-scale pretrained deep learning model for efficient materials emulations and property predictions....
+MatterSim is a deep learning model for general materials design tasks. It supports efficient atomistic simulations at first-principles level and accurate prediction of broad mat...
 
 - [MedImageInsight](models-MedImageInsight)
 
@@ -744,11 +731,7 @@ The model is fine\-tuned on the base model...
 - [TamGen](models-TamGen)
 
 
-  > # Responsible AI Transparency Notes of TamGen Model
-
-## Model description
-
-The TamGen is a 100 million-parameter model that can generate compounds based on the input protein information. TamGen is pre-trained on 10 million compounds from PubChem and fine-tuned on CrossDocked and PDB datasets. We ...
+  > The TamGen is a 100 million-parameter model that can generate compounds based on the input protein information. TamGen is pre-trained on 10 million compounds from PubChem and fine-tuned on CrossDocked and PDB datasets. We evaluate TamGen on existing benchmarks and achieve top performance. Further...
 
 - [tiiuae-falcon-40b](models-tiiuae-falcon-40b)
 

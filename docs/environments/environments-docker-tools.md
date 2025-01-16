@@ -4,18 +4,18 @@
 
 System environment with docker tools including Oras, Trivy.
 
-**Version**: 6
+**Version**: 7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/6](https://ml.azure.com/registries/azureml/environments/docker-tools/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/7](https://ml.azure.com/registries/azureml/environments/docker-tools/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:6
+**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:7
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20241215.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250114.v1
 
 RUN apt-get update
 RUN apt-get install docker.io -y
