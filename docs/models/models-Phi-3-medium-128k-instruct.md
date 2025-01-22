@@ -29,7 +29,7 @@ Our training data includes a wide variety of sources, totaling 4.8 trillion toke
 
 We are focusing on the quality of data that could potentially improve the reasoning ability for the model, and we filter the publicly available documents to contain the correct level of knowledge. As an example, the result of a game in premier league in a particular day might be good training data for frontier models, but we need to remove such information to leave more model capacity for reasoning for the small size models. More details about data can be found in the [Phi-3 Technical Report](https://aka.ms/phi3-tech-report).
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
@@ -148,7 +148,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `huggingface_model_id`  `maas-inference : True`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `maas-finetuning : True`  `maas-finetuning-offer : True`  `maas-finetuning-regions : eastus2`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096})`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/7](https://ml.azure.com/registries/azureml/models/Phi-3-medium-128k-instruct/version/7)
 
 **License**: mit
 

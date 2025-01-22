@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/token_classification_model_import) to learn more.
 
-**Version**: 0.0.66
+**Version**: 0.0.67
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.66](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.66)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.67](https://ml.azure.com/registries/azureml/components/token_classification_model_import/version/0.0.67)
 
 ## Inputs 
 
