@@ -64,11 +64,9 @@ ALLaM is a series of powerful language models designed to advance Arabic Languag
 - [Aurora](models-Aurora)
 
 
-  > Aurora: A Foundation Model for the Earth System
-
-Aurora is a machine learning model that can predict atmospheric variables, such as temperature.
+  > Aurora is a machine learning model that can predict general environmental variables, such as temperature and wind speed.
 It is a _foundation model_, which means that it was first generally trained on a lot of data,
-and then can be adapted to specialised atmospheric forecas...
+and then can be adapted to specialised environmental forecasting tasks with relati...
 
 - [AutoML-Image-Classification](models-AutoML-Image-Classification)
 
