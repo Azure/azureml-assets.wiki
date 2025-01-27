@@ -15,7 +15,7 @@ Please see the documentation of the Aurora Foundry Python API linked below for
 precisely which models are available.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
@@ -106,7 +106,7 @@ Use of Microsoft trademarks or logos in modified versions of this project must n
 Any use of third-party trademarks or logos are subject to those third-party's policies.
 `  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC24ads_A100_v4': 1, 'Default': 1})` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/1](https://ml.azure.com/registries/azureml/models/Aurora/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/2](https://ml.azure.com/registries/azureml/models/Aurora/version/2)
 
 **License**: cc-by-nc-sa-4.0
 
