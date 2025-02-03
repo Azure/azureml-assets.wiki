@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more.
 
-**Version**: 0.0.67
+**Version**: 0.0.68
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.67](https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.67)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.68](https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.68)
 
 ## Inputs 
 

@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/9](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/10](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:9
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:10
 
 ## Docker build context
 
@@ -35,7 +35,7 @@ RUN pip install -r requirements.txt --no-cache-dir
 # temp fix for vulnerabilties, remove after pypi release
 RUN pip install scikit-learn==1.5.1
 
-# The below file is required for baking the code into the environment
+# The below file is required for baking the code into the environment 
 COPY data_import_run.py /azureml/data_import/run.py
 
 ```

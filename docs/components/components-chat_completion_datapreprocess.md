@@ -6,9 +6,9 @@
 
 Component to preprocess data for chat completion task. See [docs](https://aka.ms/azureml/components/chat_completion_datapreprocess) to learn more.
 
-**Version**: 0.0.67
+**Version**: 0.0.68
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.67](https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.67)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.68](https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.68)
 
 ## Inputs 
 

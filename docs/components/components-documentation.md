@@ -787,41 +787,6 @@ Each record in the Index will have the following metadata populated:
 For default AOAI, it attempts to create the deployments if not valid or present.
 This validation is done only if customer is using Azure Open AI models or creatin...
 
-- [microsoft_azureml_rai_tabular_causal](components-microsoft_azureml_rai_tabular_causal)
-
-
-  > Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_counterfactual](components-microsoft_azureml_rai_tabular_counterfactual)
-
-
-  > Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_erroranalysis](components-microsoft_azureml_rai_tabular_erroranalysis)
-
-
-  > Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_explanation](components-microsoft_azureml_rai_tabular_explanation)
-
-
-  > Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_insight_constructor](components-microsoft_azureml_rai_tabular_insight_constructor)
-
-
-  > RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_insight_gather](components-microsoft_azureml_rai_tabular_insight_gather)
-
-
-  > Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
-
-- [microsoft_azureml_rai_tabular_score_card](components-microsoft_azureml_rai_tabular_score_card)
-
-
-  > Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
-
 - [mlflow_model_local_validation](components-mlflow_model_local_validation)
 
 
@@ -1111,6 +1076,41 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for extractive question answering task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/question_answering_pipeline) to learn more.
+
+- [rai_tabular_causal](components-rai_tabular_causal)
+
+
+  > Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_counterfactual](components-rai_tabular_counterfactual)
+
+
+  > Add Counterfactuals to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_erroranalysis](components-rai_tabular_erroranalysis)
+
+
+  > Add Error Analysis to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_explanation](components-rai_tabular_explanation)
+
+
+  > Add Explanation to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_insight_constructor](components-rai_tabular_insight_constructor)
+
+
+  > RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_insight_gather](components-rai_tabular_insight_gather)
+
+
+  > Gather RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
+
+- [rai_tabular_score_card](components-rai_tabular_score_card)
+
+
+  > Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 - [rai_text_insights](components-rai_text_insights)
 

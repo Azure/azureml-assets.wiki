@@ -1,14 +1,14 @@
 # RAI Insights Dashboard Constructor
 
-# microsoft_azureml_rai_tabular_insight_constructor
+# rai_tabular_insight_constructor
 
 ## Overview 
 
 RAI Insights Dashboard Constructor [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.17.0
+**Version**: 0.18.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.17.0](https://ml.azure.com/registries/azureml/components/microsoft_azureml_rai_tabular_insight_constructor/version/0.17.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_tabular_insight_constructor/version/0.18.0](https://ml.azure.com/registries/azureml/components/rai_tabular_insight_constructor/version/0.18.0)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Parquet, or MLTable
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/6
+azureml://registries/azureml/environments/responsibleai-tabular/versions/13

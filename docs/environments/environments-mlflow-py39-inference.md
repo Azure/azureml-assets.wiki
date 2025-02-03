@@ -4,22 +4,22 @@
 
 AzureML MLflow/Ubuntu 20.04/Python 3.9 cpu environment.
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py39-inference/version/5](https://ml.azure.com/registries/azureml/environments/mlflow-py39-inference/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py39-inference/version/6](https://ml.azure.com/registries/azureml/environments/mlflow-py39-inference/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py39-inference:5
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py39-inference:6
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2004:20250122.v1
+FROM mcr.microsoft.com/azureml/inference-base-2004:20250128.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/mlflow

@@ -4,15 +4,15 @@
 
 Environment used by framework selector component for automl image workloads
 
-**Version**: 48
+**Version**: 49
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/48](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/48)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/49](https://ml.azure.com/registries/azureml/environments/acpt-automl-image-framework-selector-gpu/version/49)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:48
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-automl-image-framework-selector-gpu:49
 
 ## Docker build context
 
@@ -35,5 +35,5 @@ ENV AZURE_ML_CLI_PRIVATE_FEATURES_ENABLED=True
 RUN pip install gunicorn==22.0.0
 RUN pip install certifi==2024.07.04
 RUN pip install onnx==1.17.0
-# dummy number to change when needing to force rebuild without changing the definition: 1
+# dummy number to change when needing to force rebuild without changing the definition: 2
 ```
