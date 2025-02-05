@@ -89,11 +89,11 @@ Validation parameters
 | ----------------- | ----------------------------------------------- | ------ | ------- | -------- | ---- |
 | system_properties | Validation parameters propagated from pipeline. | string |         | True     |      |
 
-Model parameters
+Student Model parameters
 
-| Name           | Description       | Type   | Default | Optional | Enum |
-| -------------- | ----------------- | ------ | ------- | -------- | ---- |
-| model_asset_id | Asset id of model | string |         | False    |      |
+| Name           | Description                   | Type   | Default | Optional | Enum |
+| -------------- | ----------------------------- | ------ | ------- | -------- | ---- |
+| model_asset_id | Asset id of the student model | string |         | False    |      |
 
 Model registration
 

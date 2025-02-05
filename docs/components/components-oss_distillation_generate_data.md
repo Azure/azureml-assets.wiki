@@ -6,9 +6,9 @@
 
 Component to generate data from teacher model enpoint
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.8](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.9](https://ml.azure.com/registries/azureml/components/oss_distillation_generate_data/version/0.0.9)
 
 ## Inputs 
 
@@ -36,9 +36,10 @@ Inputs
 
 Output of validation component.
 
-| Name              | Description        | Type     | Default | Optional | Enum |
-| ----------------- | ------------------ | -------- | ------- | -------- | ---- |
-| validation_output | Validation status. | uri_file |         |          |      |
+| Name              | Description          | Type     | Default | Optional | Enum |
+| ----------------- | -------------------- | -------- | ------- | -------- | ---- |
+| validation_output | Validation status.   | uri_file |         |          |      |
+| model_asset_id    | Student model to use | string   |         |          |      |
 
 ## Outputs 
 
