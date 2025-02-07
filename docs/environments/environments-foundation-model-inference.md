@@ -4,22 +4,22 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 63
+**Version**: 64
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/63](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/63)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/64](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/64)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:63
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:64
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM nvidia/cuda:12.1.1-devel-ubuntu20.04
+FROM nvidia/cuda:12.4.1-devel-ubuntu22.04
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
@@ -69,12 +69,10 @@ RUN pip install git+https://github.com/stanford-futuredata/megablocks.git@5897cd
 # RUN pip install -e ./ --no-cache-dir
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.16 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.17 --no-cache-dir
 
-RUN pip uninstall transformers -y
 RUN pip uninstall -y vllm
-RUN pip install vllm==0.6.1.post2
-RUN pip install transformers==4.46.2
+RUN pip install https://automlsamplenotebookdata.blob.core.windows.net/vllm/vllm-0.1.dev3855+ga5cd445.cu122-cp310-cp310-linux_x86_64.whl
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
