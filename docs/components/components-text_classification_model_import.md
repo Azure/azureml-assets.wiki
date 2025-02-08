@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/text_classification_model_import) to learn more.
 
-**Version**: 0.0.68
+**Version**: 0.0.69
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.68](https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.68)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.69](https://ml.azure.com/registries/azureml/components/text_classification_model_import/version/0.0.69)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/labels/latest
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/80
