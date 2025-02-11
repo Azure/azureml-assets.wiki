@@ -20,7 +20,7 @@ Environment for evaluating mlflow models.
 
 ```dockerfile
 # PTCA Image (enabling Singularity Support)
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202501.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2004-cu118-py310-torch222:biweekly.202502.1
 
 RUN apt-get update && apt-get -y upgrade
 

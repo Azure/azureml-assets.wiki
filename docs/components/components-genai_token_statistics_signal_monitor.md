@@ -6,9 +6,9 @@
 
 Computes the token and cost metrics over LLM outputs.
 
-**Version**: 0.0.17
+**Version**: 0.0.18
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_token_statistics_signal_monitor/version/0.0.17](https://ml.azure.com/registries/azureml/components/genai_token_statistics_signal_monitor/version/0.0.17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/genai_token_statistics_signal_monitor/version/0.0.18](https://ml.azure.com/registries/azureml/components/genai_token_statistics_signal_monitor/version/0.0.18)
 
 ## Inputs 
 

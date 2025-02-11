@@ -104,6 +104,12 @@ This project may contain trademarks or logos for projects, products, or services
 Authorized use of Microsoft trademarks or logos is subject to and must follow [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/en-us/legal/intellectualproperty/trademarks/usage/general).
 Use of Microsoft trademarks or logos in modified versions of this project must not cause confusion or imply Microsoft sponsorship.
 Any use of third-party trademarks or logos are subject to those third-party's policies.
+`  `evaluation : All versions of Aurora were extensively evaluated by evaluating predictions on data not seen during training.
+These evaluations not only compare measures of accuracy, such as the root mean square error and anomaly correlation coefficient,
+but also look at the behaviour in extreme situations, like extreme heat and cold, and rare events, like Storm Ciarán in 2023.
+These evaluations are the main topic of [the paper](https://arxiv.org/pdf/2405.13063).
+
+*Note: The documentation included here is for informational purposes only and is not intended to supersede the applicable license terms.*
 `  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC24ads_A100_v4': 1, 'Default': 1})` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/2](https://ml.azure.com/registries/azureml/models/Aurora/version/2)
