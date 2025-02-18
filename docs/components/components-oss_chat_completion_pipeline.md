@@ -6,9 +6,9 @@
 
 FTaaS Pipeline component for chat completion
 
-**Version**: 0.0.26
+**Version**: 0.0.27
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.26](https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.27](https://ml.azure.com/registries/azureml/components/oss_chat_completion_pipeline/version/0.0.27)
 
 ## Inputs 
 

@@ -20,7 +20,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 ```json
 {
    "input_data": {
-       "audio": ["https://www2.cs.uic.edu/~i101/SoundFiles/gettysburg.wav", "https://www2.cs.uic.edu/~i101/SoundFiles/preamble.wav"],
+       "audio": ["https://www.cs.uic.edu/~troy/spring09/cs101/SoundFiles/gettysburg.wav", "https://www.cs.uic.edu/~troy/spring09/cs101/SoundFiles/preamble.wav"],
        "language": ["en", "en"]
    }
 }
@@ -39,13 +39,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 ```
 
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `huggingface_model_id : openai/whisper-large`  `inference_compute_allow_list : ['Standard_DS5_v2', 'Standard_D16a_v4', 'Standard_D16as_v4', 'Standard_D32a_v4', 'Standard_D32as_v4', 'Standard_D48a_v4', 'Standard_D48as_v4', 'Standard_D64a_v4', 'Standard_D64as_v4', 'Standard_D96a_v4', 'Standard_D96as_v4', 'Standard_F32s_v2', 'Standard_F48s_v2', 'Standard_F64s_v2', 'Standard_F72s_v2', 'Standard_FX24mds', 'Standard_FX36mds', 'Standard_FX48mds', 'Standard_E16s_v3', 'Standard_E32s_v3', 'Standard_E48s_v3', 'Standard_E64s_v3', 'Standard_NC6s_v3', 'Standard_NC8as_T4_v3', 'Standard_NC12s_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']`  `license : mit`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `task : automatic-speech-recognition` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/17](https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/18](https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/18)
 
 **License**: mit
 

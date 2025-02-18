@@ -31,7 +31,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 ```json
 {
    "input_data": {
-       "audio": ["https://www2.cs.uic.edu/~i101/SoundFiles/gettysburg.wav", "https://www2.cs.uic.edu/~i101/SoundFiles/preamble.wav"],
+       "audio": ["https://www.cs.uic.edu/~troy/spring09/cs101/SoundFiles/gettysburg.wav", "https://www.cs.uic.edu/~troy/spring09/cs101/SoundFiles/preamble.wav"],
        "language": ["en", "en"]
    }
 }
@@ -40,23 +40,23 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 #### Sample output
 ```json
 [
-    {
-        "text":"four score and seven years ago our fathers brought forth on this continent a new nation conceived in liberty and dedicated to the proposition that all men are created equal now we are engaged in a great civil war testing whether that nation or any nation so conceived and so dedicated can long endure"
-    }
-    {
-        "text":" we the people of the united states in order to form a more perfect union establish justice insure domestic tranquillity provide for the common defense promote the general welfare and secure the blessings of liberty to ourselves and our posterity do ordain and establish this constitution for the united states of america"
-    }
+  {
+    "text": " four score and seven years ago our fathers brought forth on this continent a new nation conceived in liberty and dedicated to the proposition that all men are created equal now we are engaged in a great civil war testing whether that nation or any nation so conceived and so dedicated can long endure"
+  },
+  {
+    "text": " we the people of the united states in order to form a more perfect union establish justice insure domestic tranquillity provide for the common defense promote the general welfare and secure the blessings of liberty to ourselves and our posterity do ordain and establish this constitution for the united states of america"
+  }
 ]
 ```
 
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `huggingface_model_id : openai/whisper-large-v3`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_DS5_v2', 'Standard_D16a_v4', 'Standard_D16as_v4', 'Standard_D32a_v4', 'Standard_D32as_v4', 'Standard_D48a_v4', 'Standard_D48as_v4', 'Standard_D64a_v4', 'Standard_D64as_v4', 'Standard_D96a_v4', 'Standard_D96as_v4', 'Standard_F32s_v2', 'Standard_F48s_v2', 'Standard_F64s_v2', 'Standard_F72s_v2', 'Standard_FX24mds', 'Standard_FX36mds', 'Standard_FX48mds', 'Standard_E16s_v3', 'Standard_E32s_v3', 'Standard_E48s_v3', 'Standard_E64s_v3', 'Standard_NC6s_v3', 'Standard_NC8as_T4_v3', 'Standard_NC12s_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']`  `license : mit`  `SharedComputeCapacityEnabled`  `task : automatic-speech-recognition` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3/version/6](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3/version/7](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3/version/7)
 
 **License**: mit
 
