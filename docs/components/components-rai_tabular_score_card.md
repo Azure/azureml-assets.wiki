@@ -26,4 +26,4 @@ Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/13
+azureml://registries/azureml/environments/responsibleai-tabular/versions/14
