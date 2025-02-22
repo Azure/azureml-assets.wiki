@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/chat_completion_model_import) to learn more.
 
-**Version**: 0.0.69
+**Version**: 0.0.70
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.69](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.69)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.70](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.70)
 
 ## Inputs 
 
