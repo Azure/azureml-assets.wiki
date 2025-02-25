@@ -4,22 +4,22 @@
 
 AzureML minimal app quickstart environment.
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Python : 3.11`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/15](https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/16](https://ml.azure.com/registries/azureml/environments/minimal-app-quickstart/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-app-quickstart:15
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-app-quickstart:16
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2204:20250210.v1
+FROM mcr.microsoft.com/azureml/inference-base-2204:20250224.v1
 USER root
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal

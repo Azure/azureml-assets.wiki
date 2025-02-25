@@ -6,9 +6,9 @@
 
 
 
-**Version**: 0.0.7
+**Version**: 0.0.8
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_inference_collect_step/version/0.0.7](https://ml.azure.com/registries/azureml/components/automl_many_models_inference_collect_step/version/0.0.7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_inference_collect_step/version/0.0.8](https://ml.azure.com/registries/azureml/components/automl_many_models_inference_collect_step/version/0.0.8)
 
 ## Inputs 
 
@@ -29,4 +29,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-gpu/labels/latest
+azureml://registries/azureml/environments/automl-gpu/versions/42
