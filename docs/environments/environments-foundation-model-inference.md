@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 65
+**Version**: 66
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/65](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/65)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/66](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/66)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:65
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:66
 
 ## Docker build context
 
@@ -69,7 +69,7 @@ RUN pip install git+https://github.com/stanford-futuredata/megablocks.git@5897cd
 # RUN pip install -e ./ --no-cache-dir
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.17 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.19 --no-cache-dir
 
 RUN pip uninstall -y vllm
 RUN pip install https://automlsamplenotebookdata.blob.core.windows.net/vllm/vllm-0.6.3.post1+cu122-cp310-cp310-linux_x86_64.whl
@@ -85,4 +85,5 @@ ENV SVDIR=/var/runit
 ENV WORKER_TIMEOUT=3600
 EXPOSE 5001
 CMD [ "runsvdir", "/var/runit" ]
+
 ```

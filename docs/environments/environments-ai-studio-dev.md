@@ -4,15 +4,15 @@
 
 (Public Preview) Environment for Generative AI on Azure containing the Prompt flow SDK with the latest compatible versions of Debian Linux and Python. This environment is part of a preview feature, and subject to the supplemental terms of use for [Microsoft Azure Previews](https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/5](https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/6](https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-studio-dev:5
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-studio-dev:6
 
 ## Docker build context
 
@@ -29,11 +29,6 @@ RUN apt update && apt upgrade -y && apt install -y fuse
 # Install dependencies
 COPY requirements.txt .
 RUN pip install -r requirements.txt
-
-# inference server dependencies, it has to be installed after the requirements.txt
-RUN pip install azureml-inference-server-http
-# Temporary fix version for security patch
-RUN pip install -U setuptools>=70.0.0
 
 # Adding this install under root's path for the custom AI Studio container solution
 ENV PATH="/home/vscode/.dotnet/tools:${PATH}"
