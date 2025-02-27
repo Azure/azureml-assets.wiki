@@ -4,11 +4,6 @@
 
 ***
 
-- [minimal-app-quickstart](environments-minimal-app-quickstart)
-
-
-  > AzureML minimal app quickstart environment.
-
 - [minimal-py311-inference](environments-minimal-py311-inference)
 
 
