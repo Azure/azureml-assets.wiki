@@ -531,6 +531,16 @@ MatterSim is a deep learning model for general materials design tasks. It suppor
 
   > Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. MedImageParse is a biomedical foundation model for imaging parsing that can jointly conduct segmentation, detection, and recognition across 9 imaging modalit...
 
+- [MedImageParse3D](models-MedImageParse3D)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+### Overview
+Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. 3D medica...
+
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
 
