@@ -250,16 +250,6 @@
 
   > An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-- [llm-dbcopilot-embeddings](environments-llm-dbcopilot-embeddings)
-
-
-  > An environment for Large Language Model Retrieval Augmented Generation standard grounding database components.
-
-- [llm-dbcopilot-mir](environments-llm-dbcopilot-mir)
-
-
-  > An environment for Large Language Model MIR endpoint components.
-
 - [llm-rag](environments-llm-rag)
 
 

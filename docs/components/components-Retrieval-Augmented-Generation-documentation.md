@@ -4,26 +4,6 @@
 
 ***
 
-- [llm_dbcopilot_create_promptflow](components-llm_dbcopilot_create_promptflow)
-
-
-  > 
-
-- [llm_dbcopilot_deploy_endpoint](components-llm_dbcopilot_deploy_endpoint)
-
-
-  > 
-
-- [llm_dbcopilot_grounding](components-llm_dbcopilot_grounding)
-
-
-  > 
-
-- [llm_dbcopilot_grounding_ground_samples](components-llm_dbcopilot_grounding_ground_samples)
-
-
-  > 
-
 - [llm_ingest_dataset_to_acs_basic](components-llm_ingest_dataset_to_acs_basic)
 
 

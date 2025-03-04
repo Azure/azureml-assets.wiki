@@ -302,8 +302,7 @@ MatterSim is a deep learning model for general materials design tasks. It suppor
 
 <!-- `description.md` is required. -->
 
-### Overview
-Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. 3D medica...
+Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. 3D medical images such...
 
 - [microsoft-beit-base-patch16-224-pt22k-ft22k](models-microsoft-beit-base-patch16-224-pt22k-ft22k)
 
