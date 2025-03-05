@@ -6,9 +6,9 @@
 
 Computes the model performance
 
-**Version**: 0.0.25
+**Version**: 0.0.26
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.25](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.26](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.26)
 
 ## Inputs 
 

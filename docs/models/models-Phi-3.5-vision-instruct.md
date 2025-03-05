@@ -26,7 +26,7 @@ Phi-3.5-vision is a lightweight, state-of-the-art open multimodal model built up
 | **License** | MIT |
 
 
-**Version**: 3
+**Version**: 2
 
 ### Tags 
 
@@ -181,7 +181,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `huggingface_model_id`  `maas-inference : true`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 2, 'apply_lora': 'true', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 1, 'per_device_eval_batch_size': 1, 'gradient_accumulation_steps': 1, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1})`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3.5-vision-instruct/version/3](https://ml.azure.com/registries/azureml/models/Phi-3.5-vision-instruct/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3.5-vision-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3.5-vision-instruct/version/2)
 
 **License**: mit
 

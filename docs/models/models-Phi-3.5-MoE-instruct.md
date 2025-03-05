@@ -17,7 +17,7 @@ Phi-3.5-MoE has 16x3.8B parameters with 6.6B active parameters when using 2 expe
 This is a static model trained on an offline dataset with 4.9T tokens and a cutoff date October 2023 for publicly available data. Future versions of the tuned models may be released as we improve models.
 
 
-**Version**: 6
+**Version**: 5
 
 ### Tags 
 
@@ -177,7 +177,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `huggingface_model_id`  `maas-inference : true`  `maas-finetuning : True`  `maas-finetuning-offer : True`  `maas-finetuning-regions : eastus2`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `_aml_system_vanity_registry : azureml-phi`  `maas-finetuning-deploy-regions : ['eastus2', 'eastus', 'northcentralus', 'westus3', 'westus', 'southcentralus']`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : ordereddict({'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'true', 'apply_ort': 'false', 'precision': 16, 'max_seq_length': 16384, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 1, 'per_device_eval_batch_size': 1, 'gradient_accumulation_steps': 1, 'learning_rate': 2e-05, 'learning_rate_min': 2e-06, 'learning_rate_max': 0.0002, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1})`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3.5-MoE-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3.5-MoE-instruct/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3.5-MoE-instruct/version/5](https://ml.azure.com/registries/azureml/models/Phi-3.5-MoE-instruct/version/5)
 
 **License**: mit
 
