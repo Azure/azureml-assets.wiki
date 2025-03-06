@@ -14,6 +14,21 @@
 
   > Environment used by Hugging Face NLP Finetune components
 
+- [acft-medimageinsight-adapter-finetune](environments-acft-medimageinsight-adapter-finetune)
+
+
+  > AzureML ACFT MedImageInsight Adapter Image for Training
+
+- [acft-medimageinsight-embedding](environments-acft-medimageinsight-embedding)
+
+
+  > Environment used by MedImageInsight Embedding Finetune Component
+
+- [acft-medimageinsight-embedding-generator](environments-acft-medimageinsight-embedding-generator)
+
+
+  > Environment used by MedImageInsight Embedding Generation component
+
 - [acft-mmdetection-image-gpu](environments-acft-mmdetection-image-gpu)
 
 
