@@ -8,7 +8,7 @@ AzureML Responsible AI Text environment.
 
 ### Tags 
 
-`OS : Ubuntu20.04`  `Training`  `Preview` 
+`OS : Ubuntu22.04`  `Training`  `Preview` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/15](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/15)
 

@@ -8,7 +8,7 @@ AzureML Responsible AI environment.
 
 ### Tags 
 
-`OS : Ubuntu20.04`  `Training`  `Preview` 
+`OS : Ubuntu22.04`  `Training`  `Preview` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/16](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/16)
 
