@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/7](https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/8](https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py312-inference:7
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py312-inference:8
 
 ## Docker build context
 
@@ -37,6 +37,7 @@ USER root
 
 # We'll copy the HF scripts as well to enable better handling for v2 packaging. This will not require changes to the
 # packages installed in the image, as the expectation is that these will all be brought along with the model.
+COPY mlmonitoring /var/mlflow_resources/mlmonitoring
 COPY mlflow_score_script.py /var/mlflow_resources/mlflow_score_script.py
 COPY mlflow_hf_score_cpu.py /var/mlflow_resources/mlflow_hf_score_cpu.py
 COPY mlflow_hf_score_gpu.py /var/mlflow_resources/mlflow_hf_score_gpu.py
