@@ -6,9 +6,9 @@
 
 Compute a histogram given an input data and associated histogram buckets.
 
-**Version**: 0.3.25
+**Version**: 0.3.26
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram/version/0.3.25](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram/version/0.3.25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram/version/0.3.26](https://ml.azure.com/registries/azureml/components/model_monitor_compute_histogram/version/0.3.26)
 
 ## Inputs 
 

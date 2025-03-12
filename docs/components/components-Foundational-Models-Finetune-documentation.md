@@ -9,6 +9,16 @@
 
   > Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_finetune) to learn more.
 
+- [medimgage_adapter_finetune](components-medimgage_adapter_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
+- [medimgage_embedding_finetune](components-medimgage_embedding_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
 - [oss_text_generation_data_import](components-oss_text_generation_data_import)
 
 

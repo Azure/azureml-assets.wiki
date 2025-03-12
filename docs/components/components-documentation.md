@@ -28,6 +28,8 @@
 
 - [Distillation](components-Distillation-documentation)
 
+- [Embedding](components-Embedding-documentation)
+
 - [Feature Store](components-Feature-Store-documentation)
 
 - [Finetune](components-Finetune-documentation)
@@ -766,6 +768,26 @@ Each record in the Index will have the following metadata populated:
   > Validates that completion model, embedding model, and Azure Cognitive Search resource deployments is successful and connections works.
 For default AOAI, it attempts to create the deployments if not valid or present.
 This validation is done only if customer is using Azure Open AI models or creatin...
+
+- [medical_image_embedding_datapreprocessing](components-medical_image_embedding_datapreprocessing)
+
+
+  > To generate embeddings for medical images.
+
+- [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
+
+
+  > Integrate labels and generates classification model
+
+- [medimgage_adapter_finetune](components-medimgage_adapter_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
+- [medimgage_embedding_finetune](components-medimgage_embedding_finetune)
+
+
+  > Component to finetune the model using the medical image data
 
 - [mlflow_model_local_validation](components-mlflow_model_local_validation)
 

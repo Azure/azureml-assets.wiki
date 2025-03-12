@@ -6,9 +6,9 @@
 
 Output the computed model monitor metrics.
 
-**Version**: 0.3.33
+**Version**: 0.3.34
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.33](https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.34](https://ml.azure.com/registries/azureml/components/model_monitor_metric_outputter/version/0.3.34)
 
 ## Inputs 
 

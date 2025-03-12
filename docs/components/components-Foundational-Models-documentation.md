@@ -59,6 +59,16 @@
 
   > Model output selector control flow component for image tasks
 
+- [medical_image_embedding_datapreprocessing](components-medical_image_embedding_datapreprocessing)
+
+
+  > To generate embeddings for medical images.
+
+- [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
+
+
+  > Integrate labels and generates classification model
+
 - [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
 
 

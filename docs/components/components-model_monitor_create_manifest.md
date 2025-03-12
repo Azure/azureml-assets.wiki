@@ -6,9 +6,9 @@
 
 Creates the model monitor metric manifest.
 
-**Version**: 0.3.22
+**Version**: 0.3.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_create_manifest/version/0.3.22](https://ml.azure.com/registries/azureml/components/model_monitor_create_manifest/version/0.3.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_create_manifest/version/0.3.23](https://ml.azure.com/registries/azureml/components/model_monitor_create_manifest/version/0.3.23)
 
 ## Inputs 
 

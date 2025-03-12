@@ -4,15 +4,15 @@
 
 (Public Preview) Environment for Generative AI on Azure containing the Prompt flow SDK with the latest compatible versions of Debian Linux and Python. This environment is part of a preview feature, and subject to the supplemental terms of use for [Microsoft Azure Previews](https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/6](https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/7](https://ml.azure.com/registries/azureml/environments/ai-studio-dev/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-studio-dev:6
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-studio-dev:7
 
 ## Docker build context
 
