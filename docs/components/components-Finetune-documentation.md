@@ -64,6 +64,11 @@
 
   > Integrate labels and generates classification model
 
+- [medimage_insight_ft_pipeline](components-medimage_insight_ft_pipeline)
+
+
+  > Pipeline Component to finetune MedImageInsight Model.
+
 - [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
 
 

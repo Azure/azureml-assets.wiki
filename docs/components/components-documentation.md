@@ -779,6 +779,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Integrate labels and generates classification model
 
+- [medimage_insight_ft_pipeline](components-medimage_insight_ft_pipeline)
+
+
+  > Pipeline Component to finetune MedImageInsight Model.
+
 - [medimgage_adapter_finetune](components-medimgage_adapter_finetune)
 
 
