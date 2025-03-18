@@ -6,9 +6,9 @@
 
 Retrieval component to be used to retrieve offline features from feature store.
 
-**Version**: 1.1.0
+**Version**: 1.1.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_retrieval/version/1.1.0](https://ml.azure.com/registries/azureml/components/feature_retrieval/version/1.1.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/feature_retrieval/version/1.1.1](https://ml.azure.com/registries/azureml/components/feature_retrieval/version/1.1.1)
 
 ## Inputs 
 
