@@ -4,15 +4,15 @@
 
 AzureML Designer Recommender image
 
-**Version**: 96
+**Version**: 97
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-recommender/version/96](https://ml.azure.com/registries/azureml/environments/designer-recommender/version/96)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-recommender/version/97](https://ml.azure.com/registries/azureml/environments/designer-recommender/version/97)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-recommender:96
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-recommender:97
 
 ## Docker build context
 

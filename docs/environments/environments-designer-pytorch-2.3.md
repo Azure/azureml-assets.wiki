@@ -4,15 +4,15 @@
 
 AzureML Designer PyTorch image
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3/version/6](https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3/version/7](https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-pytorch-2.3:6
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-pytorch-2.3:7
 
 ## Docker build context
 

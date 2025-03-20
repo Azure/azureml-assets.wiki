@@ -6,9 +6,9 @@
 
 Component to finetune the model using the medical image data
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimgage_adapter_finetune/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimgage_adapter_finetune/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimgage_adapter_finetune/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimgage_adapter_finetune/version/0.0.2)
 
 ## Inputs 
 

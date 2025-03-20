@@ -4,15 +4,15 @@
 
 AzureML Designer CV Transform image
 
-**Version**: 88
+**Version**: 89
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv-transform/version/88](https://ml.azure.com/registries/azureml/environments/designer-cv-transform/version/88)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv-transform/version/89](https://ml.azure.com/registries/azureml/environments/designer-cv-transform/version/89)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv-transform:88
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv-transform:89
 
 ## Docker build context
 

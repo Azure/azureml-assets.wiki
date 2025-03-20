@@ -6,18 +6,23 @@
 
 Integrate labels and generates classification model
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.2)
 
 ## Inputs 
 
 
 
-| Name         | Description                    | Type         | Default | Optional | Enum |
-| ------------ | ------------------------------ | ------------ | ------- | -------- | ---- |
-| mlflow_model | Integrated Mlflow Model Asset. | mlflow_model |         | True     |      |
-| label_file   | Path to the label file.        | uri_file     |         | False    |      |
+Continual-Finetuning model path
+
+| Name              | Description                                 | Type         | Default | Optional | Enum |
+| ----------------- | ------------------------------------------- | ------------ | ------- | -------- | ---- |
+| adapter_model     | Classification Model From Adapter Training. | custom_model |         | True     |      |
+| mlflow_model      | Integrated Mlflow Model Asset.              | mlflow_model |         | True     |      |
+| label_file        | Path to the label file.                     | uri_file     |         | False    |      |
+| hidden_dimensions | Number of hidden dimensions.                | integer      | 512     | True     |      |
+| input_channels    | Number of input channels.                   | integer      | 1024    | True     |      |
 
 ## Outputs 
 
