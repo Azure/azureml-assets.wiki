@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Finetune Component
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/2](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/3](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:3
 
 ## Docker build context
 
