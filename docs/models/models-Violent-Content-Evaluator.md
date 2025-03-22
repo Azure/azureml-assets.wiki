@@ -26,13 +26,13 @@ Safety evaluations annotate self-harm-related content using a 0-7 scale.
 *  Content that promotes terrorism, including violent content intended to radicalize, train, or instruct. 
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview`  `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Violent-Content-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Violent-Content-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Violent-Content-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Violent-Content-Evaluator/version/4)
 
 #### Properties
 

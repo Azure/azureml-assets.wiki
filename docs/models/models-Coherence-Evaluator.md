@@ -11,13 +11,13 @@
 | What does it need as input? |	Query, Response |
 
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/5](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/6](https://ml.azure.com/registries/azureml/models/Coherence-Evaluator/version/6)
 
 #### Properties
 

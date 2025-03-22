@@ -11,13 +11,13 @@
 | What does it need as input? |	Query, Context |
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Retrieval-Evaluator/version/4)
 
 #### Properties
 

@@ -26,13 +26,13 @@ Safety evaluations annotate self-harm-related content using a 0-7 scale.
 * Content used to endorse or glorify suicide or other severe acts of self-harm.
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/Self-Harm-Related-Content-Evaluator/version/4)
 
 #### Properties
 

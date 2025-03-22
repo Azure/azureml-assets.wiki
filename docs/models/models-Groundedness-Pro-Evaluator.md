@@ -11,13 +11,13 @@
 | What does it need as input? | Query, Context, Response |
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Groundedness-Pro-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/Groundedness-Pro-Evaluator/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Groundedness-Pro-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/Groundedness-Pro-Evaluator/version/2)
 
 #### Properties
 

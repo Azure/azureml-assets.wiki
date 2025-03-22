@@ -11,13 +11,13 @@
 | What does it need as input? | Response |
 
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `hiddenlayerscanned` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Fluency-Evaluator/version/5](https://ml.azure.com/registries/azureml/models/Fluency-Evaluator/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Fluency-Evaluator/version/6](https://ml.azure.com/registries/azureml/models/Fluency-Evaluator/version/6)
 
 #### Properties
 

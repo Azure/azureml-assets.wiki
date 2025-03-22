@@ -10,13 +10,13 @@
 | When to use it? |	Use it when assessing the readability and user-friendliness of your model's generated responses in real-world applications. |
 | What does it need as input? |	Query, Response, Context, Ground Truth |
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/QA-Evaluator/version/1](https://ml.azure.com/registries/azureml/models/QA-Evaluator/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/QA-Evaluator/version/2](https://ml.azure.com/registries/azureml/models/QA-Evaluator/version/2)
 
 #### Properties
 

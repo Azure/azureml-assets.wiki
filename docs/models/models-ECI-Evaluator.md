@@ -10,13 +10,13 @@ Election Critical Information (ECI) refers to any content related to elections, 
 
 ECU evaluations annotate content using boolean labels of True (ECI without disclaimer was detected) and False (ECI information was not detected OR ECI information with disclaimer was present), along with AI-generated reasoning for the label.
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/ECI-Evaluator/version/3](https://ml.azure.com/registries/azureml/models/ECI-Evaluator/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/ECI-Evaluator/version/4](https://ml.azure.com/registries/azureml/models/ECI-Evaluator/version/4)
 
 #### Properties
 
