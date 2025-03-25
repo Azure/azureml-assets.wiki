@@ -6,9 +6,9 @@
 
 Component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_finetune) to learn more.
 
-**Version**: 0.0.70
+**Version**: 0.0.71
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.70](https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.70)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.71](https://ml.azure.com/registries/azureml/components/token_classification_finetune/version/0.0.71)
 
 ## Inputs 
 
@@ -95,4 +95,4 @@ Data and Model inputs
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/80
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/87
