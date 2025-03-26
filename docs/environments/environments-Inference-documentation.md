@@ -14,6 +14,11 @@
 
   > AzureML minimal/Python 3.12 cuda12.4 environment.
 
+- [mlflow-model-inference](environments-mlflow-model-inference)
+
+
+  > AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
+
 - [mlflow-py312-inference](environments-mlflow-py312-inference)
 
 
