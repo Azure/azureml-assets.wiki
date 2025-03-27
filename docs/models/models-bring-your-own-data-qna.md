@@ -32,9 +32,9 @@ Batch | N/A | N/A
 }
 ```
 
-**Version**: 8
+**Version**: 9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/8](https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/9](https://ml.azure.com/registries/azureml/models/bring-your-own-data-qna/version/9)
 
 #### Properties
 
