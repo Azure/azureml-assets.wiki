@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 88
+**Version**: 89
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/88](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/88)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/89](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/89)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:88
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:89
 
 ## Docker build context
 
@@ -41,7 +41,4 @@ RUN MAX_JOBS=4 pip install flash-attn==2.5.5 --no-build-isolation
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
-
-# dummy number to change when needing to force rebuild without changing the definition: 2
-
 ```

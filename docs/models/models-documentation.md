@@ -384,6 +384,15 @@ Images are presented to the model as a sequence of fixed-size patches, which are
 
 The adapted AI model for financial reports analysis (preview) is a state\-of\-the\-art small language model (SLM) based on the Phi\-3\-small\-128k architecture, designed specifically for analyzing financial reports. It has been fine\-tuned on a few hundred million tokens derived ...
 
+- [financial-reports-analysis-v2](models-financial-reports-analysis-v2)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+The **Adapted AI model for financial reports analysis** (Phi\-4, preview) is a state\-of\-the\-art small language model (SLM) based on the Phi\-4 architecture, de...
+
 - [finiteautomata-bertweet-base-sentiment-analysis](models-finiteautomata-bertweet-base-sentiment-analysis)
 
 
@@ -1251,6 +1260,15 @@ In a first step, the base model (available here: https://huggingface.co/stabilit
 The adapted AI model for supply chain trade regulations analysis (preview) is a 3\.8B parameter, lightweight, state\-of\-the\-art open model, trained using synthetic supply chain domain\-specific datasets, focused on trade regulations. 
 
 The model is fine\-tuned on the base model...
+
+- [supply-chain-trade-regulations-v2](models-supply-chain-trade-regulations-v2)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+The **adapted AI model for supply chain trade regulations analysis** (preview) is a 14B parameters, lightweight, state-of-the-art open model trained using synthet...
 
 - [t5-base](models-t5-base)
 

@@ -57,4 +57,4 @@ guided_gradcam doesn't work with transformer vision models and shap isn't suppor
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-vision/versions/18
+azureml://registries/azureml/environments/responsibleai-vision/versions/19

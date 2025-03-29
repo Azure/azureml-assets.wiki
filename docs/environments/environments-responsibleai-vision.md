@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/18](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/19](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:18
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:19
 
 ## Docker build context
 
@@ -24,8 +24,8 @@ FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250303.v1
 # Install OpenCV native dependencies
 RUN apt-get update
 RUN apt-get install -y python3-opencv
-RUN apt-get remove -y libavutil56 libswresample3 libavformat58
-RUN apt-get remove -y libavcodec58 libswscale5 libpmix2
+RUN apt-get remove -y libavutil58 libswresample4 libavformat60
+RUN apt-get remove -y libavcodec60 libswscale7 libpmix2 libcjson1
 
 WORKDIR /
 ENV CONDA_PREFIX=/azureml-envs/responsibleai-vision
