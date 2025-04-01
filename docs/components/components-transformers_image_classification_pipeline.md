@@ -6,9 +6,9 @@
 
 Pipeline component for image classification using HuggingFace transformers models.
 
-**Version**: 0.0.23
+**Version**: 0.0.24
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.23](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.24](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.24)
 
 ## Inputs 
 
