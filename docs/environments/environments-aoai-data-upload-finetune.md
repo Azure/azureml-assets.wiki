@@ -4,22 +4,22 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/25](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/26](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:25
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:26
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250303.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250331.v1
 
 RUN apt-get update && apt-get -y upgrade
 RUN pip install --upgrade pip

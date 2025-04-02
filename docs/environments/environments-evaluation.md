@@ -4,22 +4,22 @@
 
 Environment for evaluating models.
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Evaluation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluation/version/7](https://ml.azure.com/registries/azureml/environments/evaluation/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluation/version/8](https://ml.azure.com/registries/azureml/environments/evaluation/version/8)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/evaluation:7
+**Docker image**: mcr.microsoft.com/azureml/curated/evaluation:8
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250303.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250331.v1
 
 RUN apt-get update && apt-get -y upgrade
 
