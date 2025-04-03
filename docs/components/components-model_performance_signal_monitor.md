@@ -6,9 +6,9 @@
 
 Computes the model performance
 
-**Version**: 0.0.27
+**Version**: 0.0.28
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.27](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.28](https://ml.azure.com/registries/azureml/components/model_performance_signal_monitor/version/0.0.28)
 
 ## Inputs 
 
@@ -27,7 +27,7 @@ Computes the model performance
 | classification_recall_threshold    |             | number  |                        | True     |                                                  |
 | monitor_current_time               |             | string  |                        |          |                                                  |
 | notification_emails                |             | string  |                        | True     |                                                  |
-| instance_type                      |             | string  | standard_e4s_v3        | True     |                                                  |
+| instance_type                      |             | string  | standard_e8s_v3        | True     |                                                  |
 
 ## Outputs 
 
