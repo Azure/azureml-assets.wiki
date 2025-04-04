@@ -8,7 +8,7 @@ An environment for tasks such as regression, clustering, and classification with
 
 ### Tags 
 
-`LightGBM : 3.3`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.8` 
+`LightGBM : 4.6`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.10` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/58](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/58)
 
@@ -29,6 +29,12 @@ ENV PATH=$CONDA_PREFIX/bin:$PATH
 
 # This is needed for mpi to locate libpython
 ENV LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
+
+# Update package lists and reinstall system OpenSSL & OpenSSH
+RUN apt-get update && \
+    apt-get install --reinstall -y openssl libssl-dev openssh-server && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
 
 # Create conda environment
 COPY conda_dependencies.yaml .
