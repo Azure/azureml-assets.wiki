@@ -6,9 +6,9 @@
 
 Pipeline component for image classification using HuggingFace transformers models.
 
-**Version**: 0.0.24
+**Version**: 0.0.25
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.24](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.25](https://ml.azure.com/registries/azureml/components/transformers_image_classification_pipeline/version/0.0.25)
 
 ## Inputs 
 
@@ -192,9 +192,3 @@ Model prediction Component component input: test mltable
 | -------------------- | ------------------------------------------------------ | ------------ |
 | mlflow_model_folder  | Output dir to save the finetune model as mlflow model. | mlflow_model |
 | pytorch_model_folder | Output dir to save the finetune model as torch model.  | custom_model |
-
-Compute metrics Component
-
-| Name              | Description                  | Type       |
-| ----------------- | ---------------------------- | ---------- |
-| evaluation_result | Test Data Evaluation Results | uri_folder |

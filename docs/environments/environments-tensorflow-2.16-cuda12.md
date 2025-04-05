@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/8](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/9](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:8
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:9
 
 ## Docker build context
 
@@ -102,7 +102,7 @@ RUN apt-get update && \
 	pciutils \
 	libnuma-dev \
 	ibutils \
-	ibverbs-utils \ 
+	ibverbs-utils \
 	rdmacm-utils \
 	infiniband-diags \
 	perftest \
@@ -153,7 +153,19 @@ RUN apt-get update && \
     libncursesw5 \
     libctf-nobfd0 \
     perl \
-    fuse && \
+    fuse \
+    # Vulnerability fixes
+    krb5-admin-server=1.19.2-2ubuntu0.6 \
+    krb5-kdc=1.19.2-2ubuntu0.6 \
+    libgssapi-krb5-2=1.19.2-2ubuntu0.6 \
+    libgssrpc4=1.19.2-2ubuntu0.6 \
+    libkdb5-10=1.19.2-2ubuntu0.6 \
+    libpam-cap=1:2.44-1ubuntu0.22.04.2 \
+    libtasn1-6=4.18.0-4ubuntu0.1 \
+    libtasn1-bin=4.18.0-4ubuntu0.1 \
+    libk5crypto3 \
+    libkrad0 \
+    cmark-gfm && \
     apt-get clean -y && \
     rm -rf /var/lib/apt/lists/* 
                
