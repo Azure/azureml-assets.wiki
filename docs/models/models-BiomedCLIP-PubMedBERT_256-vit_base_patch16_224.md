@@ -74,13 +74,13 @@ Please refer to the corresponding paper, "Large-Scale Domain-Specific Pretrainin
 ]
 ```
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `task : zero-shot-image-classification`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/1](https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/2](https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/2)
 
 **License**: mit
 

@@ -4,15 +4,15 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 58
+**Version**: 59
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/58](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/58)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/59](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/59)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:58
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:59
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MMDetection Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202503.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202504.1
 
 USER root
 RUN apt-get -y update && apt-get install -y libglib2.0-0
