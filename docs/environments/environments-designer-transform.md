@@ -4,22 +4,22 @@
 
 AzureML Designer Transform image
 
-**Version**: 97
+**Version**: 98
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-transform/version/97](https://ml.azure.com/registries/azureml/environments/designer-transform/version/97)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-transform/version/98](https://ml.azure.com/registries/azureml/environments/designer-transform/version/98)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-transform:97
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-transform:98
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250331.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250407.v1
 
 WORKDIR /
 

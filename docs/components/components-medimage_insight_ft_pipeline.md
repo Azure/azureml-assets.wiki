@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune MedImageInsight Model.
 
-**Version**: 0.0.2
+**Version**: 0.0.3
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.3](https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.3)
 
 ## Inputs 
 
@@ -17,6 +17,8 @@ Pipeline Component to finetune MedImageInsight Model.
 | mlflow_embedding_model_path | Path to the MLflow model to be imported.                                                                                                                                                                                                                                             | uri_folder |                    | False    |      |
 | eval_image_tsv              | Path to the evaluation image TSV file.                                                                                                                                                                                                                                               | uri_file   |                    | False    |      |
 | eval_text_tsv               | Path to the evaluation text TSV file.                                                                                                                                                                                                                                                | uri_file   |                    | False    |      |
+| eval_train_image_tsv        | Optional path used for the evaluation task. If not specified, will use the training path.                                                                                                                                                                                            | uri_file   |                    | True     |      |
+| eval_train_text_tsv         | Optional path used for the evaluation task. If not specified, will use the training path.                                                                                                                                                                                            | uri_file   |                    | True     |      |
 | image_tsv                   | Path to the image TSV file.                                                                                                                                                                                                                                                          | uri_file   |                    | False    |      |
 | text_tsv                    | Path to the text TSV file.                                                                                                                                                                                                                                                           | uri_file   |                    | False    |      |
 | label_file                  | Path to the label file.                                                                                                                                                                                                                                                              | uri_file   |                    | False    |      |
