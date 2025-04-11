@@ -58,13 +58,13 @@ Further, this model was developed in part using the [PMC-15M](https://aka.ms/bio
 }
 ```
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `industry : health-and-life-sciences`  `author : Microsoft`  `Preview`  `SharedComputeCapacityEnabled`  `inference_supported_envs : ['hf']`  `license : apache-2.0`  `task : image-text-to-text`  `hiddenlayerscanned`  `huggingface_model_id : microsoft/llava-med-v1.5-mistral-7b`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/2](https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/3](https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/3)
 
 **License**: apache-2.0
 
