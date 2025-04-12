@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/18](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/19](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:18
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:19
 
 ## Docker build context
 
@@ -71,17 +71,17 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Install pip dependencies
 RUN pip install \
                  # begin pypi dependencies
-                azureml-mlflow==1.59.0.post1 \
-                azureml-dataset-runtime==1.59.0 \
-                azureml-telemetry==1.59.0 \
-                azureml-responsibleai==1.59.0 \
-                azureml-automl-core==1.59.0 \
-                azureml-automl-runtime==1.59.0 \
-                azureml-train-automl-client==1.59.0 \
-                azureml-defaults==1.59.0 \
-                azureml-interpret==1.59.0 \
-                azureml-train-automl-runtime==1.59.0 \
-                azureml-automl-dnn-vision==1.59.0 \
+                azureml-mlflow==1.60.0 \
+                azureml-dataset-runtime==1.60.0 \
+                azureml-telemetry==1.60.0 \
+                azureml-responsibleai==1.60.0 \
+                azureml-automl-core==1.60.0 \
+                azureml-automl-runtime==1.60.0 \
+                azureml-train-automl-client==1.60.0 \
+                azureml-defaults==1.60.0 \
+                azureml-interpret==1.60.0 \
+                azureml-train-automl-runtime==1.60.0 \
+                azureml-automl-dnn-vision==1.60.0 \
                 'azureml-dataprep>=2.24.4' \
                 'azure-identity>=1.16.1'
                 # end pypi dependencies

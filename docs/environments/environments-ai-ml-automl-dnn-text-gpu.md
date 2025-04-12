@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/21](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/22](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:21
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:22
 
 ## Docker build context
 
@@ -80,14 +80,14 @@ SHELL ["conda", "run", "-p", "$AZUREML_CONDA_ENVIRONMENT_PATH", "/bin/bash", "-c
 # and earlier versions of tokenizers cause log spam with transformers==4.16.0.
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.59.0.post2 \
-                azureml-mlflow==1.59.0.post1 \
-                azureml-automl-core==1.59.0 \
-                azureml-automl-dnn-nlp==1.59.0 \
-                azureml-automl-runtime==1.59.0 \
-                azureml-train-automl-client==1.59.0 \
-                azureml-train-automl-runtime==1.59.0 \
-                azureml-defaults==1.59.0 \
+                azureml-core==1.60.0 \
+                azureml-mlflow==1.60.0 \
+                azureml-automl-core==1.60.0 \
+                azureml-automl-dnn-nlp==1.60.0 \
+                azureml-automl-runtime==1.60.0 \
+                azureml-train-automl-client==1.60.0 \
+                azureml-train-automl-runtime==1.60.0 \
+                azureml-defaults==1.60.0 \
                 'azure-identity>=1.16.1' \
                 'sentencepiece==0.1.97' \
                 'cryptography>=42.0.5'\

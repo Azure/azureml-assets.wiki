@@ -4,15 +4,15 @@
 
 Environment for evaluating models.
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Evaluation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluation/version/8](https://ml.azure.com/registries/azureml/environments/evaluation/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluation/version/9](https://ml.azure.com/registries/azureml/environments/evaluation/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/evaluation:8
+**Docker image**: mcr.microsoft.com/azureml/curated/evaluation:9
 
 ## Docker build context
 

@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/20](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/21](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:20
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:21
 
 ## Docker build context
 
@@ -85,18 +85,18 @@ RUN conda install pytorch=2.2.2 -c pytorch -c nvidia && conda clean -a -y
 # Install pip dependencies
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.59.0.post2 \
-                azureml-pipeline-core==1.59.0 \
-                azureml-telemetry==1.59.0 \
-                azureml-defaults==1.59.0 \
-                azureml-interpret==1.59.0 \
-                azureml-responsibleai==1.59.0 \
-                azureml-automl-core==1.59.0 \
-                azureml-automl-runtime==1.59.0 \
-                azureml-train-automl-client==1.59.0 \
-                azureml-train-automl-runtime==1.59.0 \
-                azureml-dataset-runtime==1.59.0 \
-                azureml-mlflow==1.59.0.post1 \
+                azureml-core==1.60.0 \
+                azureml-pipeline-core==1.60.0 \
+                azureml-telemetry==1.60.0 \
+                azureml-defaults==1.60.0 \
+                azureml-interpret==1.60.0 \
+                azureml-responsibleai==1.60.0 \
+                azureml-automl-core==1.60.0 \
+                azureml-automl-runtime==1.60.0 \
+                azureml-train-automl-client==1.60.0 \
+                azureml-train-automl-runtime==1.60.0 \
+                azureml-dataset-runtime==1.60.0 \
+                azureml-mlflow==1.60.0 \
                 'azureml-model-management-sdk==1.0.1b6.post1' \
                 'azure-identity>=1.16.1' \
                 'inference-schema' \

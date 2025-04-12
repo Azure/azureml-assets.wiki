@@ -48,4 +48,4 @@ Float or JSON encoded list of floats
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/14
+azureml://registries/azureml/environments/responsibleai-tabular/versions/18

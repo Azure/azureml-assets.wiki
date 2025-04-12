@@ -46,4 +46,4 @@ Parquet, or MLTable
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/14
+azureml://registries/azureml/environments/responsibleai-tabular/versions/18

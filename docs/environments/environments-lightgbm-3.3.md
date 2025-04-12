@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 59
+**Version**: 60
 
 ### Tags 
 
 `LightGBM : 4.6`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/59](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/59)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/60](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/60)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:59
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:60
 
 ## Docker build context
 
