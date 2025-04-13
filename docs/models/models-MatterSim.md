@@ -26,7 +26,7 @@ Please refer to the [MatterSim](https://arxiv.org/abs/2405.04967) manuscript for
 | Model Parameters   | 880K                  | 4.5M                    |
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
@@ -163,7 +163,7 @@ We have evaluated the model on many examples, but there are many examples that a
 For any appications related simulations of surfaces, interfaces, and systems with long-range interactions, the results are often qualitatively correct. For quantitative results, the model needs to be fine-tuned.
 `  `hiddenlayerscanned : true`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/MatterSim/version/1](https://ml.azure.com/registries/azureml/models/MatterSim/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/MatterSim/version/2](https://ml.azure.com/registries/azureml/models/MatterSim/version/2)
 
 **License**: mit
 
