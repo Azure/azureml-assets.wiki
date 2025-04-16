@@ -19,7 +19,7 @@ An environment for built-in component that can dynamically evaluate python expre
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250407.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250414.v1
 
 WORKDIR /
 

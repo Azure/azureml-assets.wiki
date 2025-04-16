@@ -4,22 +4,22 @@
 
 An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 25
+**Version**: 26
 
 ### Tags 
 
 `Scikit-learn : 1.5`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/25](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/25)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/26](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/26)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:25
+**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:26
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250407.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250414.v1
 
 WORKDIR /
 

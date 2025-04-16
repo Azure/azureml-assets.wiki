@@ -4,22 +4,22 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/21](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/22](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:21
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:22
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250407.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250414.v1
 
 # Install OpenCV native dependencies
 RUN apt-get update
