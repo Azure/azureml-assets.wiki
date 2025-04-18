@@ -4,28 +4,26 @@
 
 Environment used by Model Management components
 
-**Version**: 46
+**Version**: 47
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/46](https://ml.azure.com/registries/azureml/environments/model-management/version/46)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/47](https://ml.azure.com/registries/azureml/environments/model-management/version/47)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:46
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:47
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202504.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202504.1.v1
 
 WORKDIR /
 
 RUN apt-get update && apt-get upgrade -y && apt-get install wget nscd python3-idna git git-lfs -y
-
-RUN conda install cryptography=44.0.2
 
 # azcopy install starts
 RUN echo "Downloading azcopy to file azcopy.tar ....";\
