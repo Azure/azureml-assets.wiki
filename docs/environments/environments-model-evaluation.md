@@ -4,15 +4,15 @@
 
 Environment for evaluating mlflow models. 
 
-**Version**: 48
+**Version**: 49
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Evaluation`  `MLFlow : 2.16.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/48](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/48)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-evaluation/version/49](https://ml.azure.com/registries/azureml/environments/model-evaluation/version/49)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:48
+**Docker image**: mcr.microsoft.com/azureml/curated/model-evaluation:49
 
 ## Docker build context
 

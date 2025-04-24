@@ -4,10 +4,6 @@
 
 - [AOAI](components-AOAI-documentation)
 
-- [AutoML](components-AutoML-documentation)
-
-- [AutoML Image training](components-AutoML-Image-training-documentation)
-
 - [Basic](components-Basic-documentation)
 
 - [Batch or Sequence Scoring Selector](components-Batch-or-Sequence-Scoring-Selector-documentation)
@@ -23,8 +19,6 @@
 - [Benchmarking](components-Benchmarking-documentation)
 
 - [Demand Forecasting](components-Demand-Forecasting-documentation)
-
-- [Deployment](components-Deployment-documentation)
 
 - [Distillation](components-Distillation-documentation)
 
@@ -44,8 +38,6 @@
 
 - [Medium](components-Medium-documentation)
 
-- [Model](components-Model-documentation)
-
 - [Model Evaluation](components-Model-Evaluation-documentation)
 
 - [Model Monitoring](components-Model-Monitoring-documentation)
@@ -55,10 +47,6 @@
 - [NLP Multiclass](components-NLP-Multiclass-documentation)
 
 - [NLP Multilabel](components-NLP-Multilabel-documentation)
-
-- [NLP NER](components-NLP-NER-documentation)
-
-- [OAI](components-OAI-documentation)
 
 - [Premium](components-Premium-documentation)
 
@@ -107,16 +95,6 @@
 
 
   > Upload data to Azure OpenAI resource, finetune model and delete data
-
-- [automl_classification](components-automl_classification)
-
-
-  > Component that kicks off an AutoML job to train a classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_forecasting](components-automl_forecasting)
-
-
-  > Component that kicks off an AutoML job to train a forecasting model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
 
 - [automl_forecasting_inference](components-automl_forecasting_inference)
 
@@ -168,26 +146,6 @@
 
   > 
 
-- [automl_image_classification](components-automl_image_classification)
-
-
-  > Component that kicks off an AutoML job to train an image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_image_classification_multilabel](components-automl_image_classification_multilabel)
-
-
-  > Component that kicks off an AutoML job to train an multilabel image classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_image_instance_segmentation](components-automl_image_instance_segmentation)
-
-
-  > Component that kicks off an AutoML job to train an image instance segmentation model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_image_object_detection](components-automl_image_object_detection)
-
-
-  > Component that kicks off an AutoML job to train an image object detection model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
 - [automl_many_models_inference](components-automl_many_models_inference)
 
 
@@ -228,80 +186,15 @@
 
   > 
 
-- [automl_regression](components-automl_regression)
-
-
-  > Component that kicks off an AutoML job to train a regression model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
 - [automl_tabular_data_partitioning](components-automl_tabular_data_partitioning)
 
 
   > Enables dataset partitioning for AutoML many models and hierarchical timeseries solution accelerators using spark.
 
-- [automl_text_classification](components-automl_text_classification)
-
-
-  > Component that kicks off an AutoML job to train a NLP text classification model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_text_classification_multilabel](components-automl_text_classification_multilabel)
-
-
-  > Component that kicks off an AutoML job to train a NLP text classification multilabel model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
-- [automl_text_ner](components-automl_text_ner)
-
-
-  > Component that kicks off an AutoML job to train a NLP NE (Named Entity Recognition) model within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/automl_components) (Preview).
-
 - [batch_benchmark_config_generator](components-batch_benchmark_config_generator)
 
 
   > Generates the config for the batch score component.
-
-- [batch_benchmark_inference](components-batch_benchmark_inference)
-
-
-  > Components for batch endpoint inference
-
-- [batch_benchmark_inference_claude](components-batch_benchmark_inference_claude)
-
-
-  > Components for batch endpoint inference
-
-- [batch_benchmark_inference_with_inference_compute](components-batch_benchmark_inference_with_inference_compute)
-
-
-  > Components for batch endpoint inference with inference compute support.
-
-- [batch_benchmark_score](components-batch_benchmark_score)
-
-
-  > 
-
-- [batch_deploy_model](components-batch_deploy_model)
-
-
-  > Batch deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
-
-- [batch_inference_preparer](components-batch_inference_preparer)
-
-
-  > Prepare the jsonl file and endpoint for batch inference component.
-
-- [batch_output_formatter](components-batch_output_formatter)
-
-
-  > Output Formatter for batch inference output
-
-- [batch_resource_manager](components-batch_resource_manager)
-
-
-  > Resource Manager for batch inference.
-
-- [batch_score_llm](components-batch_score_llm)
-
-
-  > 
 
 - [batch_score_oss](components-batch_score_oss)
 
@@ -312,11 +205,6 @@
 
 
   > Component for benchmarking an embedding model via MTEB.
-
-- [benchmark_result_aggregator](components-benchmark_result_aggregator)
-
-
-  > Aggregate quality metrics, performance metrics and all of the metadata from the pipeline. Also add them to the root run.
 
 - [chat_completion_datapreprocess](components-chat_completion_datapreprocess)
 
@@ -337,16 +225,6 @@
 
 
   > Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
-
-- [compute_metrics](components-compute_metrics)
-
-
-  > Calculate model performance metrics, given ground truth and prediction data.
-
-- [compute_performance_metrics](components-compute_performance_metrics)
-
-
-  > Performs performance metric post processing using data from a model inference run.
 
 - [convert_model_to_mlflow](components-convert_model_to_mlflow)
 
@@ -393,61 +271,6 @@
 
   > Component to upload user's data from AzureML workspace to Azure OpenAI resource
 
-- [dataset_downloader](components-dataset_downloader)
-
-
-  > Downloads the dataset onto blob store.
-
-- [dataset_preprocessor](components-dataset_preprocessor)
-
-
-  > Dataset Preprocessor
-
-- [dataset_sampler](components-dataset_sampler)
-
-
-  > Samples a dataset containing JSONL file(s).
-
-- [delete_endpoint](components-delete_endpoint)
-
-
-  > Deletes an endpoint resource.
-
-- [deploy_model](components-deploy_model)
-
-
-  > Deploy a model to a workspace. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
-
-- [diffusers_text_to_image_dreambooth_pipeline](components-diffusers_text_to_image_dreambooth_pipeline)
-
-
-  > Pipeline component for text to image dreambooth training using diffusers library and transformers models.
-
-- [diffusers_text_to_image_finetune](components-diffusers_text_to_image_finetune)
-
-
-  > Component to finetune stable diffusion models using diffusers for text to image.
-
-- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [download_model](components-download_model)
-
-
-  > Downloads a publicly available model
-
-- [evaluate_model](components-evaluate_model)
-
-
-  > Evaluate MLFlow models for supported task types.
-
-- [export_data_database](components-export_data_database)
-
-
-  > Component that export data from uri_file data asset to database within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
-
 - [feature_attribution_drift_compute_metrics](components-feature_attribution_drift_compute_metrics)
 
 
@@ -467,11 +290,6 @@
 
 
   > Retrieval component to be used to retrieve offline features from feature store.
-
-- [finetune_common_validation](components-finetune_common_validation)
-
-
-  > Component to validate the finetune job against Validation Service
 
 - [finetune_submit](components-finetune_submit)
 
@@ -523,60 +341,10 @@
 
   > Adapt data to fit into GSQ component.
 
-- [hello_command](components-hello_command)
-
-
-  > Command Component that takes in a string input message and prints it out.
-
-- [hello_pipeline](components-hello_pipeline)
-
-
-  > Pipeline Component that takes in a string input message and passes it to the Hello World Command Component to be printed out.
-
-- [image_classification_pipeline](components-image_classification_pipeline)
-
-
-  > Pipeline component for image classification.
-
-- [image_framework_selector](components-image_framework_selector)
-
-
-  > Framework selector control flow component for image tasks
-
-- [image_instance_segmentation_pipeline](components-image_instance_segmentation_pipeline)
-
-
-  > Pipeline component for image instance segmentation.
-
-- [image_model_output_selector](components-image_model_output_selector)
-
-
-  > Model output selector control flow component for image tasks
-
-- [image_object_detection_pipeline](components-image_object_detection_pipeline)
-
-
-  > Pipeline component for image object detection.
-
-- [import_data_database](components-import_data_database)
-
-
-  > Component that import data from database as mltable data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
-
-- [import_data_file_system](components-import_data_file_system)
-
-
-  > Component that import data from external file_system as uri_folder data asset within an Azure Machine Learning pipeline. For more details, you can look at the component documentation [here](https://aka.ms/ai-components) (Preview).
-
 - [import_model](components-import_model)
 
 
   > Import a model into a workspace or a registry
-
-- [inference_postprocessor](components-inference_postprocessor)
-
-
-  > Inference Postprocessor
 
 - [llm_ingest_dataset_to_acs_basic](components-llm_ingest_dataset_to_acs_basic)
 
@@ -597,26 +365,6 @@
 
 
   > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
-
-- [llm_ingest_db_to_acs](components-llm_ingest_db_to_acs)
-
-
-  > Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
-
-- [llm_ingest_db_to_faiss](components-llm_ingest_db_to_faiss)
-
-
-  > Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
-
-- [llm_ingest_dbcopilot_acs_e2e](components-llm_ingest_dbcopilot_acs_e2e)
-
-
-  > Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
-
-- [llm_ingest_dbcopilot_faiss_e2e](components-llm_ingest_dbcopilot_faiss_e2e)
-
-
-  > Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
 
 - [llm_rag_crack_and_chunk](components-llm_rag_crack_and_chunk)
 
@@ -794,50 +542,15 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to finetune the model using the medical image data
 
-- [mlflow_model_local_validation](components-mlflow_model_local_validation)
-
-
-  > Validates if a MLFLow model can be loaded on a compute and is usable for inferencing.
-
-- [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
-
-
-  > Component to finetune MMDetection models for image object detection and instance segmentation.
-
-- [mmdetection_image_objectdetection_instancesegmentation_model_import](components-mmdetection_image_objectdetection_instancesegmentation_model_import)
-
-
-  > Import PyTorch / MLflow model
-
 - [mmdetection_image_objectdetection_instancesegmentation_pipeline](components-mmdetection_image_objectdetection_instancesegmentation_pipeline)
 
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
 
-- [mmtracking_video_multi_object_tracking_finetune](components-mmtracking_video_multi_object_tracking_finetune)
-
-
-  > Component to finetune MMTracking models for video multi-object tracking task.
-
-- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [mmtracking_video_multi_object_tracking_pipeline](components-mmtracking_video_multi_object_tracking_pipeline)
-
-
-  > Pipeline component for multi-object tracking using MMTracking models.
-
 - [model_data_collector_preprocessor](components-model_data_collector_preprocessor)
 
 
   > Filters the data based on the window provided.
-
-- [model_evaluation_pipeline](components-model_evaluation_pipeline)
-
-
-  > Pipeline component for model evaluation for supported tasks. \ Generates predictions on a given model, followed by computing model performance metrics to score the model quality for supported tasks.
 
 - [model_monitor_action_analyzer](components-model_monitor_action_analyzer)
 
@@ -914,26 +627,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Optimized Distributed inference component for LLMs.
 
-- [multimodal_classification_datapreprocessing](components-multimodal_classification_datapreprocessing)
-
-
-  > Component to preprocess data for multimodal classification task
-
-- [multimodal_classification_finetune](components-multimodal_classification_finetune)
-
-
-  > Component to finetune multimodal models for classification using MMEFT
-
-- [multimodal_classification_model_import](components-multimodal_classification_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [multimodal_classification_pipeline](components-multimodal_classification_pipeline)
-
-
-  > Pipeline component for multimodal classification models.
-
 - [my_sample](components-my_sample)
 
 
@@ -949,11 +642,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to preprocess data for automl nlp multilabel classification task
 
-- [nlp_ner_datapreprocessing](components-nlp_ner_datapreprocessing)
-
-
-  > Component to preprocess data for automl nlp ner task
-
 - [nlp_textclassification_multiclass](components-nlp_textclassification_multiclass)
 
 
@@ -963,21 +651,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Pipeline component for AutoML NLP Multilabel Text classification
-
-- [nlp_textclassification_ner](components-nlp_textclassification_ner)
-
-
-  > Pipeline component for AutoML NLP NER
-
-- [openai_completions_finetune](components-openai_completions_finetune)
-
-
-  > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
-
-- [openai_completions_finetune_pipeline](components-openai_completions_finetune_pipeline)
-
-
-  > Finetune your own OAI model. Visit https://learn.microsoft.com/en-us/azure/cognitive-services/openai/ for more info.
 
 - [oss_chat_completion_finetune](components-oss_chat_completion_finetune)
 
@@ -1024,11 +697,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to prepare data to invoke teacher model enpoint in batch
 
-- [oss_distillation_pipeline](components-oss_distillation_pipeline)
-
-
-  > Component to generate data from teacher model enpoint and finetune student model on generated dataset
-
 - [oss_distillation_seq_scoring_pipeline](components-oss_distillation_seq_scoring_pipeline)
 
 
@@ -1058,11 +726,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Computes the prediction drift between a baseline and a target data assets.
-
-- [prompt_crafter](components-prompt_crafter)
-
-
-  > This component is used to create prompts from a given dataset. From a given jinja prompt template, it will generate prompts. It can also create few-shot prompts given a few-shot dataset and the number of shots.
 
 - [question_answering_datapreprocess](components-question_answering_datapreprocess)
 
@@ -1128,11 +791,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > 
-
-- [register_model](components-register_model)
-
-
-  > Register a model to a workspace or a registry. The component works on compute with [MSI](https://learn.microsoft.com/en-us/azure/machine-learning/how-to-create-manage-compute-instance?tabs=python) attached.
 
 - [summarization_datapreprocess](components-summarization_datapreprocess)
 
@@ -1264,31 +922,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Compute token statistics metrics.
 
-- [train_image_classification_model](components-train_image_classification_model)
-
-
-  > Component to finetune AutoML legacy models for image classification.
-
-- [train_instance_segmentation_model](components-train_instance_segmentation_model)
-
-
-  > Component to finetune AutoML legacy models for instance segmentation.
-
-- [train_object_detection_model](components-train_object_detection_model)
-
-
-  > Component to finetune AutoML legacy models for object detection.
-
-- [transformers_image_classification_finetune](components-transformers_image_classification_finetune)
-
-
-  > Component to finetune HuggingFace transformers models for image classification.
-
-- [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
-
-
-  > Import PyTorch / MLflow model
-
 - [transformers_image_classification_pipeline](components-transformers_image_classification_pipeline)
 
 
@@ -1318,8 +951,3 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Component for enabling validation of import pipeline.
-
-- [validation_trigger_model_evaluation](components-validation_trigger_model_evaluation)
-
-
-  > Component for enabling validation of model evaluation pipeline.

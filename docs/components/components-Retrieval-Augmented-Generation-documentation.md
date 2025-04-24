@@ -24,26 +24,6 @@
 
   > Single job pipeline to chunk data from AzureML data asset, and create FAISS embeddings index
 
-- [llm_ingest_db_to_acs](components-llm_ingest_db_to_acs)
-
-
-  > Single job pipeline to chunk data from AzureML sql data store, and create ACS embeddings index
-
-- [llm_ingest_db_to_faiss](components-llm_ingest_db_to_faiss)
-
-
-  > Single job pipeline to chunk data from AzureML sql data store, and create FAISS embeddings index
-
-- [llm_ingest_dbcopilot_acs_e2e](components-llm_ingest_dbcopilot_acs_e2e)
-
-
-  > Single job pipeline to chunk data from AzureML DB Datastore and create acs embeddings index
-
-- [llm_ingest_dbcopilot_faiss_e2e](components-llm_ingest_dbcopilot_faiss_e2e)
-
-
-  > Single job pipeline to chunk data from AzureML DB Datastore and create faiss embeddings index
-
 - [llm_rag_crack_and_chunk](components-llm_rag_crack_and_chunk)
 
 

@@ -19,26 +19,6 @@
 
   > Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
-- [diffusers_text_to_image_dreambooth_pipeline](components-diffusers_text_to_image_dreambooth_pipeline)
-
-
-  > Pipeline component for text to image dreambooth training using diffusers library and transformers models.
-
-- [diffusers_text_to_image_finetune](components-diffusers_text_to_image_finetune)
-
-
-  > Component to finetune stable diffusion models using diffusers for text to image.
-
-- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [finetune_common_validation](components-finetune_common_validation)
-
-
-  > Component to validate the finetune job against Validation Service
-
 - [ft_nlp_common_validation](components-ft_nlp_common_validation)
 
 
@@ -48,16 +28,6 @@
 
 
   > Component to convert the finetune job output to pytorch and mlflow model
-
-- [image_framework_selector](components-image_framework_selector)
-
-
-  > Framework selector control flow component for image tasks
-
-- [image_model_output_selector](components-image_model_output_selector)
-
-
-  > Model output selector control flow component for image tasks
 
 - [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
 
@@ -69,55 +39,10 @@
 
   > Pipeline Component to finetune MedImageInsight Model.
 
-- [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
-
-
-  > Component to finetune MMDetection models for image object detection and instance segmentation.
-
-- [mmdetection_image_objectdetection_instancesegmentation_model_import](components-mmdetection_image_objectdetection_instancesegmentation_model_import)
-
-
-  > Import PyTorch / MLflow model
-
 - [mmdetection_image_objectdetection_instancesegmentation_pipeline](components-mmdetection_image_objectdetection_instancesegmentation_pipeline)
 
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
-
-- [mmtracking_video_multi_object_tracking_finetune](components-mmtracking_video_multi_object_tracking_finetune)
-
-
-  > Component to finetune MMTracking models for video multi-object tracking task.
-
-- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [mmtracking_video_multi_object_tracking_pipeline](components-mmtracking_video_multi_object_tracking_pipeline)
-
-
-  > Pipeline component for multi-object tracking using MMTracking models.
-
-- [multimodal_classification_datapreprocessing](components-multimodal_classification_datapreprocessing)
-
-
-  > Component to preprocess data for multimodal classification task
-
-- [multimodal_classification_finetune](components-multimodal_classification_finetune)
-
-
-  > Component to finetune multimodal models for classification using MMEFT
-
-- [multimodal_classification_model_import](components-multimodal_classification_model_import)
-
-
-  > Import PyTorch / MLflow model
-
-- [multimodal_classification_pipeline](components-multimodal_classification_pipeline)
-
-
-  > Pipeline component for multimodal classification models.
 
 - [nlp_multiclass_datapreprocessing](components-nlp_multiclass_datapreprocessing)
 
@@ -129,11 +54,6 @@
 
   > Component to preprocess data for automl nlp multilabel classification task
 
-- [nlp_ner_datapreprocessing](components-nlp_ner_datapreprocessing)
-
-
-  > Component to preprocess data for automl nlp ner task
-
 - [nlp_textclassification_multiclass](components-nlp_textclassification_multiclass)
 
 
@@ -143,11 +63,6 @@
 
 
   > Pipeline component for AutoML NLP Multilabel Text classification
-
-- [nlp_textclassification_ner](components-nlp_textclassification_ner)
-
-
-  > Pipeline component for AutoML NLP NER
 
 - [oss_chat_completion_finetune](components-oss_chat_completion_finetune)
 
@@ -193,11 +108,6 @@
 
 
   > Component to prepare data to invoke teacher model enpoint in batch
-
-- [oss_distillation_pipeline](components-oss_distillation_pipeline)
-
-
-  > Component to generate data from teacher model enpoint and finetune student model on generated dataset
 
 - [oss_distillation_seq_scoring_pipeline](components-oss_distillation_seq_scoring_pipeline)
 
@@ -358,16 +268,6 @@
 
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
-
-- [transformers_image_classification_finetune](components-transformers_image_classification_finetune)
-
-
-  > Component to finetune HuggingFace transformers models for image classification.
-
-- [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
-
-
-  > Import PyTorch / MLflow model
 
 - [transformers_image_classification_pipeline](components-transformers_image_classification_pipeline)
 

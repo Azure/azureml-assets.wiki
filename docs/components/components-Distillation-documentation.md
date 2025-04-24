@@ -39,11 +39,6 @@
 
   > Component to prepare data to invoke teacher model enpoint in batch
 
-- [oss_distillation_pipeline](components-oss_distillation_pipeline)
-
-
-  > Component to generate data from teacher model enpoint and finetune student model on generated dataset
-
 - [oss_distillation_seq_scoring_pipeline](components-oss_distillation_seq_scoring_pipeline)
 
 
