@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 22
+**Version**: 23
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/22](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/23](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/23)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:22
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:23
 
 ## Docker build context
 
@@ -91,7 +91,7 @@ RUN pip install \
                 azureml-train-automl-client==1.60.0 \
                 azureml-train-automl-runtime==1.60.0 \
                 azureml-dataset-runtime==1.60.0 \
-                azureml-mlflow==1.60.0 \
+                azureml-mlflow==1.60.0.post1 \
                 'azureml-model-management-sdk==1.0.1b6.post1' \
                 'azure-identity>=1.16.1' \
                 'inference-schema' \

@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/19](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/20](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:19
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:20
 
 ## Docker build context
 
@@ -44,7 +44,7 @@ RUN pip install 'responsibleai~=0.36.0' \
                 'responsibleai-text[qa]==0.2.7'
 
 # Install main azureml packages
-RUN pip install 'azureml-mlflow==1.60.0' \
+RUN pip install 'azureml-mlflow==1.60.0.post1' \
                 'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-dataset-runtime==1.60.0' \
