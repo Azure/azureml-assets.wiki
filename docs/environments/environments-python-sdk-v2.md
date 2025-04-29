@@ -4,22 +4,22 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 30
+**Version**: 31
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/30](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/31](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/31)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:30
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:31
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250414.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250427.v1
 
 RUN apt-get update -y && apt-get install wget nscd git cpio less libglib2.0-0 libglib2.0-data util-linux binutils libnghttp2-14 libssh-4 libsqlite3-0 libpam-modules linux-libc-dev libldap-common libc-bin libc-dev-bin libc6 libc6-dev libcurl3-gnutls libgnutls30 tar openssh-server openssh-client openssl curl -y
 
