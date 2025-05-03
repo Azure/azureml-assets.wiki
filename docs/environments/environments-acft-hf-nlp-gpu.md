@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 92
+**Version**: 93
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/92](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/92)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/93](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/93)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:92
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:93
 
 ## Docker build context
 
@@ -38,7 +38,7 @@ RUN pip install mlflow==2.20.3
 RUN python -m nltk.downloader punkt
 RUN python -m nltk.downloader punkt_tab
 RUN MAX_JOBS=4 pip install flash-attn==2.7.4.post1 --no-build-isolation
-
+RUN pip install nltk==3.9.1 # Pinning to fix the unsafe deserialization vulnerability
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
