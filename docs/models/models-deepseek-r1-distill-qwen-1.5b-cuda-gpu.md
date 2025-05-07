@@ -19,7 +19,7 @@ See Hugging Face model [DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/de
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-1.5b` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-cuda-gpu/version/1)
 
