@@ -6,9 +6,9 @@
 
 FTaaS component to finetune model for Chat Completion task
 
-**Version**: 0.0.28
+**Version**: 0.0.29
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.28](https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.28)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.29](https://ml.azure.com/registries/azureml/components/oss_chat_completion_finetune/version/0.0.29)
 
 ## Inputs 
 
@@ -33,7 +33,7 @@ FTaaS component to finetune model for Chat Completion task
 | per_device_train_batch_size     | Train batch size                                                                                                                                                                                                                                                                   | integer      | 1                   | True     |                                                                                                |
 | per_device_eval_batch_size      | Validation batch size                                                                                                                                                                                                                                                              | integer      | 1                   | True     |                                                                                                |
 | auto_find_batch_size            | Flag to enable auto finding of batch size. If the provided 'per_device_train_batch_size' goes into Out Of Memory (OOM) enabling auto_find_batch_size will find the correct batch size by iteratively reducing 'per_device_train_batch_size' by a factor of 2 till the OOM is fixed | string       | false               | True     | ['true', 'false']                                                                              |
-| optim                           | Optimizer to be used while training                                                                                                                                                                                                                                                | string       | adamw_hf            | True     | ['adamw_hf', 'adamw_torch', 'adafactor']                                                       |
+| optim                           | Optimizer to be used while training                                                                                                                                                                                                                                                | string       | adamw_torch         | True     | ['adamw_torch', 'adafactor']                                                                   |
 | learning_rate                   | Start learning rate. Defaults to linear scheduler.                                                                                                                                                                                                                                 | number       | 2e-05               | True     |                                                                                                |
 | warmup_steps                    | Number of steps used for a linear warmup from 0 to learning_rate                                                                                                                                                                                                                   | integer      | 0                   | True     |                                                                                                |
 | weight_decay                    | The weight decay to apply (if not zero) to all layers except all bias and LayerNorm weights in AdamW optimizer                                                                                                                                                                     | number       | 0.0                 | True     |                                                                                                |
@@ -78,4 +78,4 @@ FTaaS component to finetune model for Chat Completion task
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/88
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/94

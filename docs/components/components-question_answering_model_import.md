@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/question_answering_model_import) to learn more.
 
-**Version**: 0.0.73
+**Version**: 0.0.74
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.73](https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.73)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.74](https://ml.azure.com/registries/azureml/components/question_answering_model_import/version/0.0.74)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/87
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/94

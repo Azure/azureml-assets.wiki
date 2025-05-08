@@ -18,7 +18,7 @@ See Hugging Face model [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-0.5b` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-0.5b`  `directoryPath : cuda-int4-rtn-block-32` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-cuda-gpu/version/1)
 
