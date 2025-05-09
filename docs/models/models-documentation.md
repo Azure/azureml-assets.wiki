@@ -309,6 +309,17 @@ The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedC
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Di...
 
+- [deepseek-r1-distill-qwen-1.5b-qnn-npu](models-deepseek-r1-distill-qwen-1.5b-qnn-npu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-1.5B to enable local inference on QNN NPUs. This model uses QuaRot and GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of th...
+
 - [deepseek-r1-distill-qwen-14b](models-deepseek-r1-distill-qwen-14b)
 
 
@@ -347,6 +358,17 @@ The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedC
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Dis...
 
+- [deepseek-r1-distill-qwen-14b-qnn-npu](models-deepseek-r1-distill-qwen-14b-qnn-npu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-14B to enable local inference on QNN NPUs. This model uses QuaRot and GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the...
+
 - [deepseek-r1-distill-qwen-7b](models-deepseek-r1-distill-qwen-7b)
 
 
@@ -384,6 +406,17 @@ The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedC
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Dist...
+
+- [deepseek-r1-distill-qwen-7b-qnn-npu](models-deepseek-r1-distill-qwen-7b-qnn-npu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable local inference on QNN NPUs. This model uses QuaRot and GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the ...
 
 - [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
 
@@ -1048,6 +1081,17 @@ After initi...
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-128K-Ins...
 
+- [Phi-3-mini-128k-instruct-generic-gpu](models-Phi-3-mini-128k-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Phi-3-Mini-128K-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-128K-Ins...
+
 - [Phi-3-mini-4k-instruct](models-Phi-3-mini-4k-instruct)
 
 
@@ -1069,6 +1113,17 @@ The model belongs to the Phi-3...
 
 
   > This model is an optimized version of Phi-3-Mini-4K-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruc...
+
+- [Phi-3-mini-4k-instruct-generic-gpu](models-Phi-3-mini-4k-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Phi-3-Mini-4K-Instruct to enable local inference on GPUs. This model uses RTN quantization.
 
 # Model Description
 - **Developed by:** Microsoft
@@ -1202,6 +1257,83 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-instruct for ...
+
+- [Phi-4-mini-instruct-generic-gpu](models-Phi-4-mini-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Phi-4-mini-instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-instruct for ...
+
+- [Phi-4-mini-reasoning-cuda-gpu](models-Phi-4-mini-reasoning-cuda-gpu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoni...
+
+- [Phi-4-mini-reasoning-generic-cpu](models-Phi-4-mini-reasoning-generic-cpu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning fo...
+
+- [Phi-4-mini-reasoning-generic-gpu](models-Phi-4-mini-reasoning-generic-gpu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning fo...
+
+- [Phi-4-reasoning-cuda-gpu](models-Phi-4-reasoning-cuda-gpu)
+
+
+  > This model is an optimized version of Phi-4-reasoning to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-reasoning for loc...
+
+- [Phi-4-reasoning-generic-cpu](models-Phi-4-reasoning-generic-cpu)
+
+
+  > This model is an optimized version of Phi-4-reasoning to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-reasoning for local in...
+
+- [Phi-4-reasoning-generic-gpu](models-Phi-4-reasoning-generic-gpu)
+
+
+  > This model is an optimized version of Phi-4-reasoning to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-reasoning for local in...
 
 - [playground-ayod-rag](models-playground-ayod-rag)
 
@@ -1574,6 +1706,196 @@ Real time|<a href="https://microsoft.github.io...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-7B-Instru...
+
+- [qwen2.5-coder-0.5b-instruct](models-qwen2.5-coder-0.5b-instruct)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of t...
+
+- [qwen2.5-coder-0.5b-instruct-cuda-gpu](models-qwen2.5-coder-0.5b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen...
+
+- [qwen2.5-coder-0.5b-instruct-generic-cpu](models-qwen2.5-coder-0.5b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-0.5b-instruct-generic-gpu](models-qwen2.5-coder-0.5b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-1.5b-generic-gpu](models-qwen2.5-coder-1.5b-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-1.5b-instruct](models-qwen2.5-coder-1.5b-instruct)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of t...
+
+- [qwen2.5-coder-1.5b-instruct-cuda-gpu](models-qwen2.5-coder-1.5b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen...
+
+- [qwen2.5-coder-1.5b-instruct-generic-cpu](models-qwen2.5-coder-1.5b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-14b-instruct](models-qwen2.5-coder-14b-instruct)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of th...
+
+- [qwen2.5-coder-14b-instruct-cuda-gpu](models-qwen2.5-coder-14b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2...
+
+- [qwen2.5-coder-14b-instruct-generic-cpu](models-qwen2.5-coder-14b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Co...
+
+- [qwen2.5-coder-14b-instruct-generic-gpu](models-qwen2.5-coder-14b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Co...
+
+- [qwen2.5-coder-3b-instruct](models-qwen2.5-coder-3b-instruct)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-3B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of the...
+
+- [qwen2.5-coder-3b-instruct-cuda-gpu](models-qwen2.5-coder-3b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-3B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2....
+
+- [qwen2.5-coder-3b-instruct-generic-cpu](models-qwen2.5-coder-3b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-3B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-3b-instruct-generic-gpu](models-qwen2.5-coder-3b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-3B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-7b-instruct](models-qwen2.5-coder-7b-instruct)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of the...
+
+- [qwen2.5-coder-7b-instruct-cuda-gpu](models-qwen2.5-coder-7b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2....
+
+- [qwen2.5-coder-7b-instruct-generic-cpu](models-qwen2.5-coder-7b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-7b-instruct-generic-gpu](models-qwen2.5-coder-7b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Cod...
 
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 
