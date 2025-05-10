@@ -15,12 +15,12 @@ This model is an optimized version of DeepSeek-R1-Distill-Qwen-14B to enable loc
 See Hugging Face model [DeepSeek-R1-Distill-Qwen-14B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : cpu-int4-rtn-block-32-acc-level-4`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : v2`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-generic-cpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-generic-cpu/version/2)
 
 **License**: MIT

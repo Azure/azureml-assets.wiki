@@ -14,12 +14,12 @@ This model is an optimized version of Phi-4-mini-instruct to enable local infere
 # Base Model Information
 See Hugging Face model [Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : cpu-int4-int8`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>", "tool_spec": "<|tool|>\n{Content}<|end|>", "tool": "<|tool_response|>\n{Content}<|end|>", "tool_prompt": "<|tool_response|>\n{Content}<|end|>\n<|assistant|>"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>", "tool_spec": "<|tool|>\n{Content}<|end|>", "tool": "<|tool_response|>\n{Content}<|end|>", "tool_prompt": "<|tool_response|>\n{Content}<|end|>\n<|assistant|>"}` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-generic-cpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-generic-cpu/version/2)
 
 **License**: MIT

@@ -137,19 +137,14 @@ While testing the model with images and/or text, ensure the the data is PHI free
 
 For detailed guidelines on ethical use, refer to Microsoft’s [Responsible AI Principles](https://www.microsoft.com/en-us/ai/responsible-ai)
 
-## Hardware Requirement for Compute Instances
-- Supports CPU and GPU
-- Default: Single A100 GPU or Intel CPU
-- Minimum: Single GPU instance with 24Gb Memory (Fastest) or CPU
 
-
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `task : image-text-to-text`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/7](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/8](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/8)
 
 **License**: mit
 

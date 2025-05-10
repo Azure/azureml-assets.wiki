@@ -1745,17 +1745,6 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-C...
 
-- [qwen2.5-coder-1.5b-generic-gpu](models-qwen2.5-coder-1.5b-generic-gpu)
-
-
-  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
-
-# Model Description
-- **Developed by:** Microsoft
-- **Model type:** ONNX
-- **License:** apache-2.0
-- **Model Description:** This is a conversion of the Qwen2.5-C...
-
 - [qwen2.5-coder-1.5b-instruct](models-qwen2.5-coder-1.5b-instruct)
 
 
@@ -1776,6 +1765,17 @@ Real time|<a href="https://microsoft.github.io...
 
 
   > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-1.5b-instruct-generic-gpu](models-qwen2.5-coder-1.5b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on GPUs. This model uses RTN quantization.
 
 # Model Description
 - **Developed by:** Microsoft
