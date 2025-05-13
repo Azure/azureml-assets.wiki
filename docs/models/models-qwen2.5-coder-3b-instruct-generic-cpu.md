@@ -18,7 +18,7 @@ See Hugging Face model [Qwen2.5-Coder-3B-Instruct](https://huggingface.co/Qwen/Q
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-coder-3b`  `directoryPath : cpu-int4-rtn-block-32-acc-level-4` 
+`foundryLocal : hide`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-coder-3b`  `directoryPath : cpu-int4-rtn-block-32-acc-level-4` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/1)
 

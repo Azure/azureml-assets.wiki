@@ -18,7 +18,7 @@ See Hugging Face model [Phi-4](https://huggingface.co/microsoft/Phi-4) for detai
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-4/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4`  `directoryPath : directml-int4-rtn-block-32-acc-level-4` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-4/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4`  `directoryPath : directml-int4-rtn-block-32-acc-level-4`  `promptTemplate : {"system": "<|im_start|>system<|im_sep|>{Content}<|im_end|>", "user": "<|im_start|>user<|im_sep|>{Content}<|im_end|>", "assistant": "<|im_start|>assistant<|im_sep|>{Content}<|im_end|>", "prompt": "<|im_start|>user<|im_sep|>{Content}<|im_end|><|im_start|>assistant<|im_sep|>"}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-generic-gpu/version/1)
 

@@ -18,7 +18,7 @@ See Hugging Face model [Qwen2.5-Coder-14B-Instruct](https://huggingface.co/Qwen/
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-coder-14b`  `directoryPath : webgpu-int4-rtn-block-32-acc-level-4` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-coder-14b`  `directoryPath : webgpu-int4-rtn-block-32-acc-level-4`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-14b-instruct-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-14b-instruct-generic-gpu/version/1)
 

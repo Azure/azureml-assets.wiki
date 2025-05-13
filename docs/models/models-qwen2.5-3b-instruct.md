@@ -23,6 +23,6 @@ See Hugging Face model [Qwen2.5-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5
 
 ### Tags 
 
-`foundryLocal` 
+`foundryLocal : hide` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-3b-instruct/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-3b-instruct/version/1)
