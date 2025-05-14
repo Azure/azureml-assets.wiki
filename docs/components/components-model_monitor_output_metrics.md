@@ -6,9 +6,9 @@
 
 Output the computed model monitor metrics to the default datastore.
 
-**Version**: 0.3.32
+**Version**: 0.3.33
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_output_metrics/version/0.3.32](https://ml.azure.com/registries/azureml/components/model_monitor_output_metrics/version/0.3.32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_output_metrics/version/0.3.33](https://ml.azure.com/registries/azureml/components/model_monitor_output_metrics/version/0.3.33)
 
 ## Inputs 
 

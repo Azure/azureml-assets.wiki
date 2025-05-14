@@ -1302,6 +1302,17 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-reasoning fo...
 
+- [Phi-4-mini-reasoning-qnn-npu](models-Phi-4-mini-reasoning-qnn-npu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on QNN NPUs. This model uses QuaRot and GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-m...
+
 - [Phi-4-reasoning-cuda-gpu](models-Phi-4-reasoning-cuda-gpu)
 
 

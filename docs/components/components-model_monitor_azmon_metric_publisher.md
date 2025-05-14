@@ -6,9 +6,9 @@
 
 Azure Monitor Publisher for the computed model monitor metrics.
 
-**Version**: 0.3.31
+**Version**: 0.3.32
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_azmon_metric_publisher/version/0.3.31](https://ml.azure.com/registries/azureml/components/model_monitor_azmon_metric_publisher/version/0.3.31)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_azmon_metric_publisher/version/0.3.32](https://ml.azure.com/registries/azureml/components/model_monitor_azmon_metric_publisher/version/0.3.32)
 
 ## Inputs 
 

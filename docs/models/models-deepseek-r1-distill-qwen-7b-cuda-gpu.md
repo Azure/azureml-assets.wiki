@@ -15,12 +15,12 @@ This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable loca
 See Hugging Face model [DeepSeek-R1-Distill-Qwen-7B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B) for details.
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-7b`  `directoryPath : v2`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-7b`  `directoryPath : v3`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-7b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-7b-cuda-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-7b-cuda-gpu/version/3](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-7b-cuda-gpu/version/3)
 
 **License**: MIT

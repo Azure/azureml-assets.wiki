@@ -6,9 +6,9 @@
 
 Compute annotation histogram given a deployment's model data input.
 
-**Version**: 0.4.36
+**Version**: 0.4.37
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.4.36](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.4.36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.4.37](https://ml.azure.com/registries/azureml/components/gsq_annotation_compute_histogram/version/0.4.37)
 
 ## Inputs 
 
