@@ -23,6 +23,6 @@ See Hugging Face model [DeepSeek-R1-Distill-Llama-8B](https://huggingface.co/dee
 
 ### Tags 
 
-`foundryLocal` 
+`foundryLocal : hide` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-llama-8b/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-llama-8b/version/1)
