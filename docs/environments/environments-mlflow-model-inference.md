@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 2
+**Version**: 4
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/2](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/4](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:2
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:4
 
 ## Docker build context
 

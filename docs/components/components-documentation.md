@@ -4,6 +4,8 @@
 
 - [AOAI](components-AOAI-documentation)
 
+- [AutoML Image training](components-AutoML-Image-training-documentation)
+
 - [Basic](components-Basic-documentation)
 
 - [Batch or Sequence Scoring Selector](components-Batch-or-Sequence-Scoring-Selector-documentation)
@@ -271,6 +273,11 @@
 
   > Component to upload user's data from AzureML workspace to Azure OpenAI resource
 
+- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
+
+
+  > Import PyTorch / MLflow model
+
 - [feature_attribution_drift_compute_metrics](components-feature_attribution_drift_compute_metrics)
 
 
@@ -290,6 +297,11 @@
 
 
   > Retrieval component to be used to retrieve offline features from feature store.
+
+- [finetune_common_validation](components-finetune_common_validation)
+
+
+  > Component to validate the finetune job against Validation Service
 
 - [finetune_submit](components-finetune_submit)
 
@@ -340,6 +352,21 @@
 
 
   > Adapt data to fit into GSQ component.
+
+- [image_framework_selector](components-image_framework_selector)
+
+
+  > Framework selector control flow component for image tasks
+
+- [image_instance_segmentation_pipeline](components-image_instance_segmentation_pipeline)
+
+
+  > Pipeline component for image instance segmentation.
+
+- [image_model_output_selector](components-image_model_output_selector)
+
+
+  > Model output selector control flow component for image tasks
 
 - [import_model](components-import_model)
 
@@ -542,10 +569,25 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Component to finetune the model using the medical image data
 
+- [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
+
+
+  > Component to finetune MMDetection models for image object detection and instance segmentation.
+
+- [mmdetection_image_objectdetection_instancesegmentation_model_import](components-mmdetection_image_objectdetection_instancesegmentation_model_import)
+
+
+  > Import PyTorch / MLflow model
+
 - [mmdetection_image_objectdetection_instancesegmentation_pipeline](components-mmdetection_image_objectdetection_instancesegmentation_pipeline)
 
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
+
+- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
+
+
+  > Import PyTorch / MLflow model
 
 - [model_data_collector_preprocessor](components-model_data_collector_preprocessor)
 
@@ -921,6 +963,16 @@ This validation is done only if customer is using Azure Open AI models or creati
 
 
   > Compute token statistics metrics.
+
+- [train_instance_segmentation_model](components-train_instance_segmentation_model)
+
+
+  > Component to finetune AutoML legacy models for instance segmentation.
+
+- [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
+
+
+  > Import PyTorch / MLflow model
 
 - [transformers_image_classification_pipeline](components-transformers_image_classification_pipeline)
 

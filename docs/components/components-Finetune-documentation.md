@@ -19,6 +19,16 @@
 
   > Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
+- [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
+
+
+  > Import PyTorch / MLflow model
+
+- [finetune_common_validation](components-finetune_common_validation)
+
+
+  > Component to validate the finetune job against Validation Service
+
 - [ft_nlp_common_validation](components-ft_nlp_common_validation)
 
 
@@ -28,6 +38,16 @@
 
 
   > Component to convert the finetune job output to pytorch and mlflow model
+
+- [image_framework_selector](components-image_framework_selector)
+
+
+  > Framework selector control flow component for image tasks
+
+- [image_model_output_selector](components-image_model_output_selector)
+
+
+  > Model output selector control flow component for image tasks
 
 - [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
 
@@ -39,10 +59,25 @@
 
   > Pipeline Component to finetune MedImageInsight Model.
 
+- [mmdetection_image_objectdetection_instancesegmentation_finetune](components-mmdetection_image_objectdetection_instancesegmentation_finetune)
+
+
+  > Component to finetune MMDetection models for image object detection and instance segmentation.
+
+- [mmdetection_image_objectdetection_instancesegmentation_model_import](components-mmdetection_image_objectdetection_instancesegmentation_model_import)
+
+
+  > Import PyTorch / MLflow model
+
 - [mmdetection_image_objectdetection_instancesegmentation_pipeline](components-mmdetection_image_objectdetection_instancesegmentation_pipeline)
 
 
   > Pipeline component for image object detection and instance segmentation using MMDetection models.
+
+- [mmtracking_video_multi_object_tracking_model_import](components-mmtracking_video_multi_object_tracking_model_import)
+
+
+  > Import PyTorch / MLflow model
 
 - [nlp_multiclass_datapreprocessing](components-nlp_multiclass_datapreprocessing)
 
@@ -268,6 +303,11 @@
 
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
+
+- [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
+
+
+  > Import PyTorch / MLflow model
 
 - [transformers_image_classification_pipeline](components-transformers_image_classification_pipeline)
 
