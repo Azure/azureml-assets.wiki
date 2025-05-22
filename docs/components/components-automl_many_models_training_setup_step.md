@@ -6,9 +6,9 @@
 
 
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_training_setup_step/version/0.0.8](https://ml.azure.com/registries/azureml/components/automl_many_models_training_setup_step/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_many_models_training_setup_step/version/0.0.9](https://ml.azure.com/registries/azureml/components/automl_many_models_training_setup_step/version/0.0.9)
 
 ## Inputs 
 
@@ -32,4 +32,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-gpu/versions/42
+azureml://registries/azureml/environments/automl-gpu/versions/48

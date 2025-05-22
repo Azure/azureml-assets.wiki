@@ -4,15 +4,15 @@
 
 An environment for standard Large Language Model Retrieval Augmented Generation embedding components.
 
-**Version**: 84
+**Version**: 85
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/84](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/84)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/85](https://ml.azure.com/registries/azureml/environments/llm-rag-embeddings/version/85)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:84
+**Docker image**: mcr.microsoft.com/azureml/curated/llm-rag-embeddings:85
 
 ## Docker build context
 
@@ -35,7 +35,7 @@ RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.ya
     conda clean -a -y
 
 # Sentence Transformers CPU only install
-RUN pip install --no-cache-dir torch==2.3.1+cpu -f https://download.pytorch.org/whl/torch_stable.html && \
+RUN pip install --no-cache-dir torch==2.7.0+cpu -f https://download.pytorch.org/whl/torch && \
     pip install --no-cache-dir transformers && \
     pip install --no-cache-dir tqdm numpy scikit-learn scipy nltk sentencepiece pillow && \
     pip install --no-cache-dir sentence-transformers --no-deps

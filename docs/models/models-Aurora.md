@@ -10,16 +10,42 @@ one for medium-resolution weather prediction,
 one for high-resolution weather prediction,
 one for air pollution prediction,
 and one for ocean wave prediction.
-Currently, this implementation only includes the version for medium-term weather prediction.
-Please see the documentation of the Aurora Foundry Python API linked below for
-precisely which models are available.
+Please see the documentation of the
+[Aurora Foundry Python API](https://microsoft.github.io/aurora/foundry/intro.html).
+
+Please email [AIWeatherClimate@microsoft.com](mailto:AIWeatherClimate@microsoft.com)
+if you are interested in using Aurora for commercial applications.
+For research-related questions or technical support with the open-source version of the model,
+please [open an issue in the GitHub repository](https://github.com/microsoft/aurora/issues/new/choose)
+or reach out to the authors of the paper.
 
 
 **Version**: 3
 
 ### Tags 
 
-`task : environmental-forecasting`  `Preview`  `Featured`  `author : Microsoft`  `license : cc-by-nc-sa-4.0`  `hiddenlayerscanned : true`  `notes : ## Resources
+`task : environmental-forecasting`  `Preview`  `Featured`  `author : Microsoft`  `license : MIT`  `licenseDescription : Microsoft.
+Copyright (c) Microsoft Corporation.
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED *AS IS*, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.`  `hiddenlayerscanned : true`  `notes : ## Resources
 
 * [Documentation of the Aurora Foundry Python API](https://microsoft.github.io/aurora/foundry/intro.html)
 * [A full-fledged example that runs the model on Foundry](https://microsoft.github.io/aurora/foundry/demo_hres_t0.html).
@@ -65,8 +91,7 @@ for pred in submit(
 
 ## License
 
-This model and the associated model weights are released under the license [CC-BY-NC-SA-4.0](https://spdx.org/licenses/CC-BY-NC-SA-4.0).
-This means that you are free to share and adapt the material for non-commercial purposes, as long as you provide appropriate credit, indicate if changes were made, and distribute your contributions under the same license.
+This model and the associated model weights are released under the [MIT licence](https://spdx.org/licenses/MIT).
 
 ## Security
 
@@ -96,7 +121,7 @@ A series of additional verification tests are needed before it can become operat
 
 The models included in the code have been trained on a variety of publicly available data.
 A description of all data, including download links, can be found in [Supplementary C of the paper](https://arxiv.org/pdf/2405.13063).
-The checkpoints include data from ERA5, CMCC, IFS-HR, HRES T0, GFS T0 analysis, and GFS forecasts.
+The checkpoints include data from ERA5, CMCC, IFS-HR, HRES T0, GFS T0, and GFS forecasts.
 
 ## Trademarks
 
@@ -110,11 +135,11 @@ but also look at the behaviour in extreme situations, like extreme heat and cold
 These evaluations are the main topic of [the paper](https://arxiv.org/pdf/2405.13063).
 
 *Note: The documentation included here is for informational purposes only and is not intended to supersede the applicable license terms.*
-`  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC24ads_A100_v4': 1, 'Default': 1})`  `displayName : Aurora`  `summary : Aurora is a machine learning model that can predict general environmental variables.`  `inputModalities : data`  `outputModalities : data`  `licenseDescription : This model and the associated model weights are released under the license CC-BY-NC-SA-4.0 <https://spdx.org/licenses/CC-BY-NC-SA-4.0>. This means that you are free to share and adapt the material for non-commercial purposes, as long as you provide appropriate credit, indicate if changes were made, and distribute your contributions under the same license.`  `freePlayground : false` 
+`  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC24ads_A100_v4': 1, 'Default': 1})`  `displayName : Aurora`  `summary : Aurora is a machine learning model that can predict general environmental variables.`  `inputModalities : data`  `outputModalities : data`  `freePlayground : false` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/3](https://ml.azure.com/registries/azureml/models/Aurora/version/3)
 
-**License**: cc-by-nc-sa-4.0
+**License**: MIT
 
 #### Properties
 
