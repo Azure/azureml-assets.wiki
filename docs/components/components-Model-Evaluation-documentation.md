@@ -4,6 +4,11 @@
 
 ***
 
+- [compute_metrics](components-compute_metrics)
+
+
+  > Calculate model performance metrics, given ground truth and prediction data.
+
 - [model_prediction](components-model_prediction)
 
 
