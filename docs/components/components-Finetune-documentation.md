@@ -304,6 +304,11 @@
 
   > Pipeline component to finetune Hugging Face pretrained models for token classification task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/token_classification_pipeline) to learn more.
 
+- [transformers_image_classification_finetune](components-transformers_image_classification_finetune)
+
+
+  > Component to finetune HuggingFace transformers models for image classification.
+
 - [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
 
 

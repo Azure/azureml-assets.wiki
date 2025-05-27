@@ -358,6 +358,11 @@
 
   > Adapt data to fit into GSQ component.
 
+- [image_classification_pipeline](components-image_classification_pipeline)
+
+
+  > Pipeline component for image classification.
+
 - [image_framework_selector](components-image_framework_selector)
 
 
@@ -372,6 +377,11 @@
 
 
   > Model output selector control flow component for image tasks
+
+- [image_object_detection_pipeline](components-image_object_detection_pipeline)
+
+
+  > Pipeline component for image object detection.
 
 - [import_model](components-import_model)
 
@@ -969,10 +979,25 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Compute token statistics metrics.
 
+- [train_image_classification_model](components-train_image_classification_model)
+
+
+  > Component to finetune AutoML legacy models for image classification.
+
 - [train_instance_segmentation_model](components-train_instance_segmentation_model)
 
 
   > Component to finetune AutoML legacy models for instance segmentation.
+
+- [train_object_detection_model](components-train_object_detection_model)
+
+
+  > Component to finetune AutoML legacy models for object detection.
+
+- [transformers_image_classification_finetune](components-transformers_image_classification_finetune)
+
+
+  > Component to finetune HuggingFace transformers models for image classification.
 
 - [transformers_image_classification_model_import](components-transformers_image_classification_model_import)
 
