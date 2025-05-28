@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/24](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/25](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:24
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:25
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202505.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch222:biweekly.202505.2.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/azureml-automl-dnn-text-gpu
 # Prepend path to AzureML conda environment
@@ -80,7 +80,7 @@ SHELL ["conda", "run", "-p", "$AZUREML_CONDA_ENVIRONMENT_PATH", "/bin/bash", "-c
 # and earlier versions of tokenizers cause log spam with transformers==4.16.0.
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.60.0 \
+                azureml-core==1.60.0.post1 \
                 azureml-mlflow==1.60.0.post1 \
                 azureml-automl-core==1.60.0 \
                 azureml-automl-dnn-nlp==1.60.0 \
