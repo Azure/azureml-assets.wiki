@@ -330,6 +330,11 @@
 
   > Component to upload user's data from AzureML workspace to Azure OpenAI resource
 
+- [delete_endpoint](components-delete_endpoint)
+
+
+  > Deletes an endpoint resource.
+
 - [diffusers_text_to_image_model_import](components-diffusers_text_to_image_model_import)
 
 

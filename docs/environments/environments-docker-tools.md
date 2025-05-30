@@ -4,18 +4,18 @@
 
 System environment with docker tools including Oras, Trivy.
 
-**Version**: 13
+**Version**: 14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/13](https://ml.azure.com/registries/azureml/environments/docker-tools/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/14](https://ml.azure.com/registries/azureml/environments/docker-tools/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:13
+**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:14
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250505.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20250527.v1
 
 # Add Docker's official GPG key:
 RUN apt-get update && \

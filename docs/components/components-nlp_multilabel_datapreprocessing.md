@@ -6,9 +6,9 @@
 
 Component to preprocess data for automl nlp multilabel classification task
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.3](https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.4](https://ml.azure.com/registries/azureml/components/nlp_multilabel_datapreprocessing/version/0.0.4)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ AutoML NLP parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/labels/latest
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/95

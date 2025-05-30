@@ -9,6 +9,11 @@
 
   > Component converts models from supported frameworks to MLflow model packaging format
 
+- [delete_endpoint](components-delete_endpoint)
+
+
+  > Deletes an endpoint resource.
+
 - [import_model](components-import_model)
 
 
