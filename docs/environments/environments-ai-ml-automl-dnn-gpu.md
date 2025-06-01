@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/24](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/25](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:24
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:25
 
 ## Docker build context
 
@@ -103,7 +103,8 @@ RUN pip install \
                 'psutil>5.0.0,<6.0.0' \
                 'requests>=2.31.0' \
                 'certifi>=2023.07.22' \
-                'cryptography>=42.0.5'
+                'cryptography>=42.0.5' \
+                'jinja2>=3.1.6'
                 # end pypi dependencies
 
 RUN HOROVOD_WITH_PYTORCH=1 pip install --no-cache-dir git+https://github.com/horovod/horovod@3a31d933a13c7c885b8a673f4172b17914ad334d
