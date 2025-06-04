@@ -6,13 +6,13 @@
 
 Deletes an endpoint resource.
 
-**Version**: 0.0.8
+**Version**: 0.0.9
 
 ### Tags 
 
 `Preview`  `Internal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.8](https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.9](https://ml.azure.com/registries/azureml/components/delete_endpoint/version/0.0.9)
 
 ## Inputs 
 

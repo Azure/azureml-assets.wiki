@@ -14,12 +14,12 @@ This model is an optimized version of Phi-4-mini-reasoning to enable local infer
 # Base Model Information
 See Hugging Face model [Phi-4-mini-reasoning](https://huggingface.co/microsoft/Phi-4-mini-reasoning) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini-reasoning`  `directoryPath : v1`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini-reasoning`  `directoryPath : v1`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling`  `toolCallStart : <|tool_call|>`  `toolCallEnd : <|/tool_call|>`  `toolRegisterStart : <|tool|>`  `toolRegisterEnd : <|/tool|>` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-generic-cpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-generic-cpu/version/2)
 
 **License**: MIT
