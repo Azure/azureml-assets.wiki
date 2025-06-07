@@ -8,13 +8,13 @@ Creates a FAISS index from embeddings. The index will be saved to the output fol
 The index will be registered as a Data Asset named `asset_name` if `register_output` is set to `True`.
 
 
-**Version**: 0.0.79
+**Version**: 0.0.80
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_create_faiss_index/version/0.0.79](https://ml.azure.com/registries/azureml/components/llm_rag_create_faiss_index/version/0.0.79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_create_faiss_index/version/0.0.80](https://ml.azure.com/registries/azureml/components/llm_rag_create_faiss_index/version/0.0.80)
 
 ## Inputs 
 
