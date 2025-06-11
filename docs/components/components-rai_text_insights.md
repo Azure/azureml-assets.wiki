@@ -42,4 +42,4 @@
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-text/versions/18
+azureml://registries/azureml/environments/responsibleai-text/versions/19

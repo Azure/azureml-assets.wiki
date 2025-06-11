@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/21](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/22](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:21
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:22
 
 ## Docker build context
 
@@ -65,6 +65,7 @@ RUN pip install git+https://github.com/huggingface/evaluate.git
 # To resolve vulnerability issue
 RUN pip install 'Werkzeug>=3.0.3'
 RUN pip install 'tqdm>=4.66.3'
+RUN pip install 'setuptools>=78.1.1'
 
 # clean conda and pip caches
 RUN conda run -p $CONDA_PREFIX pip cache purge && \

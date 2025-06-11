@@ -29,7 +29,7 @@ We are focusing on the quality of data that could potentially improve the reason
 
 ### Tags 
 
-`notes : ## License
+`InferenceLegacyDate : 2025-06-09`  `InferenceDeprecationDate : 2025-06-30`  `InferenceRetirementDate : 2025-08-30`  `FinetuneDeprecationDate : 2025-06-30`  `FinetuneRetirementDate : 2025-08-30`  `notes : ## License
 
 The model is licensed under the MIT license.
 
