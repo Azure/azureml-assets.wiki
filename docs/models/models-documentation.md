@@ -63,6 +63,15 @@ ALLaM is a series of powerful language models designed to advance Arabic Languag
 
   > The "Ask Wikipedia" is a Q&A model that employs GPT3.5 to answer questions using information sourced from Wikipedia, ensuring more grounded responses. This process involves identifying the relevant Wikipedia link and extracting its contents. These contents are then used as an augmented prompt, en...
 
+- [Atomica](models-Atomica)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+ATOMICA is a hierarchical geometric deep learning model trained on over 2.1 million molecular interaction interfaces. It represents interaction complexes using an...
+
 - [Aurora](models-Aurora)
 
 
@@ -735,6 +744,15 @@ MatterSim is a deep learning model for general materials design tasks. It suppor
 <!-- `description.md` is required. -->
 
 Biomedical image analysis is fundamental for biomedical discovery in cell biology, pathology, radiology, and many other biomedical domains. 3D medical images such...
+
+- [MedSAM2](models-MedSAM2)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+MedSAM2 is a breakthrough medical image segmentation foundation model that addresses the critical need for efficient and accurate segmentation in precision medici...
 
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
