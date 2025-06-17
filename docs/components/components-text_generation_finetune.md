@@ -6,9 +6,9 @@
 
 Component to finetune model for Text Generation task
 
-**Version**: 0.0.75
+**Version**: 0.0.76
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.75](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.75)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.76](https://ml.azure.com/registries/azureml/components/text_generation_finetune/version/0.0.76)
 
 ## Inputs 
 
@@ -99,4 +99,4 @@ Validation parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/94
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/99

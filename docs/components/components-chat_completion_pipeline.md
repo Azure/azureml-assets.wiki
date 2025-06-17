@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
-**Version**: 0.0.76
+**Version**: 0.0.77
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.76](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.76)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.77](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.77)
 
 ## Inputs 
 
@@ -100,16 +100,12 @@ Model Evaluation parameters
 
 Compute parameters
 
-| Name                 | Description                                                                                                                                                                                                                                                                              | Type   | Default    | Optional | Enum |
-| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------- | -------- | ---- |
-| compute_model_import | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | serverless | True     |      |
-| compute_preprocess   | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used   | string | serverless | True     |      |
-| compute_finetune     | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used     | string | serverless | True     |      |
-
-compute_model_evaluation: type: string optional: true default: serverless description: compute to be used for model_eavaluation eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used
-
-| Name | Description | Type | Default | Optional | Enum |
-| ---- | ----------- | ---- | ------- | -------- | ---- |
+| Name                     | Description                                                                                                                                                                                                                                                                                   | Type   | Default    | Optional | Enum |
+| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------ | ---------- | -------- | ---- |
+| compute_model_import     | compute to be used for model_import eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used      | string | serverless | True     |      |
+| compute_preprocess       | compute to be used for preprocess eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used        | string | serverless | True     |      |
+| compute_finetune         | compute to be used for finetune eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used          | string | serverless | True     |      |
+| compute_model_evaluation | compute to be used for model_eavaluation eg. provide 'FT-Cluster' if your compute is named 'FT-Cluster'. Special characters like \ and ' are invalid in the parameter value. If compute cluster name is provided, instance_type field will be ignored and the respective cluster will be used | string | serverless | True     |      |
 
 ## Outputs 
 
@@ -117,8 +113,4 @@ compute_model_evaluation: type: string optional: true default: serverless descri
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | pytorch_model_folder | output folder containing _best_ model as defined by _metric_for_best_model_. Along with the best model, output folder contains checkpoints saved after every evaluation which is defined by the _evaluation_strategy_. Each checkpoint contains the model weight(s), config, tokenizer, optimzer, scheduler and random number states. | uri_folder   |
 | mlflow_model_folder  | output folder containing _best_ finetuned model in mlflow format.                                                                                                                                                                                                                                                                     | mlflow_model |
-
-evaluation_result: type: uri_folder description: Test Data Evaluation Results
-
-| Name | Description | Type |
-| ---- | ----------- | ---- |
+| evaluation_result    | Test Data Evaluation Results                                                                                                                                                                                                                                                                                                          | uri_folder   |
