@@ -4,22 +4,22 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 22
+**Version**: 23
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/22](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/23](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/23)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:22
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:23
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250601.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250619.v1
 
 # Install wkhtmltopdf for pdf rendering from html
 RUN apt-get -y update && apt-get -y install wkhtmltopdf
@@ -38,7 +38,7 @@ ENV PATH=$CONDA_PREFIX/bin:$PATH
 
 RUN conda list
 
-RUN pip install --pre 'azure-ai-ml' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
+RUN pip install --pre 'azure-ai-ml>=1.26.3' 'azure-storage-blob<=12.13.0' 'numpy<1.24.0'
 
 # no-deps install for domonic due to unresolvable dependencies requirment on urllib3 and requests.
 # score card rendering is using domonic only for the html elements composer which does not involve requests or urllib3
@@ -70,6 +70,8 @@ RUN pip install 'rai-core-flask==0.7.6'
 RUN pip install 'gunicorn>=22.0.0'
 RUN pip install 'Werkzeug>=3.0.3'
 RUN pip install 'tqdm>=4.66.3'
+# vulnerability of requests GHSA-9hjg-9r4m-mvj7
+RUN pip install 'requests>=2.32.4'
 
 # clean conda and pip caches
 RUN conda run -p $CONDA_PREFIX pip cache purge && \
