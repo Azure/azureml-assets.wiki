@@ -4,22 +4,22 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/23](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/24](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/24)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:23
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:24
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250619.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250624.v1
 
 WORKDIR /
 ENV CONDA_PREFIX=/azureml-envs/responsibleai-text
