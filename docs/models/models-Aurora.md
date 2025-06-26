@@ -20,7 +20,7 @@ please [open an issue in the GitHub repository](https://github.com/microsoft/aur
 or reach out to the authors of the paper.
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
@@ -137,7 +137,7 @@ These evaluations are the main topic of [the paper](https://arxiv.org/pdf/2405.1
 *Note: The documentation included here is for informational purposes only and is not intended to supersede the applicable license terms.*
 `  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : ordereddict({'Standard_NC24ads_A100_v4': 1, 'Default': 1})`  `displayName : Aurora`  `summary : Aurora is a machine learning model that can predict general environmental variables.`  `inputModalities : data`  `outputModalities : data`  `freePlayground : false` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/3](https://ml.azure.com/registries/azureml/models/Aurora/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/4](https://ml.azure.com/registries/azureml/models/Aurora/version/4)
 
 **License**: MIT
 
