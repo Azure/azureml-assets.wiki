@@ -6,9 +6,9 @@
 
 Component to finetune the model using the medical image data
 
-**Version**: 0.0.3
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.3](https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.4](https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.4)
 
 ## Inputs 
 
@@ -33,4 +33,4 @@ Component to finetune the model using the medical image data
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageinsight-embedding/versions/1
+azureml://registries/azureml/environments/acft-medimageinsight-embedding/versions/8
