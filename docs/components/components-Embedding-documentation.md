@@ -4,7 +4,7 @@
 
 ***
 
-- [medical_image_embedding_datapreprocessing](components-medical_image_embedding_datapreprocessing)
+- [medimageinsight_embedding_generation](components-medimageinsight_embedding_generation)
 
 
   > To generate embeddings for medical images.

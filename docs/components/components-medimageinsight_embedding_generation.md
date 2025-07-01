@@ -1,6 +1,6 @@
-# Embedding Generation for Medical Images
+# MedImageInsight Embedding Generation
 
-# medical_image_embedding_datapreprocessing
+# medimageinsight_embedding_generation
 
 ## Overview 
 
@@ -8,7 +8,7 @@ To generate embeddings for medical images.
 
 **Version**: 0.0.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medical_image_embedding_datapreprocessing/version/0.0.1](https://ml.azure.com/registries/azureml/components/medical_image_embedding_datapreprocessing/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.1)
 
 ## Inputs 
 
@@ -27,4 +27,4 @@ To generate embeddings for medical images.
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/1
+azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/9

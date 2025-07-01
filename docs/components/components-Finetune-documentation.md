@@ -49,12 +49,12 @@
 
   > Model output selector control flow component for image tasks
 
-- [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
+- [medimageinsight_classification_model](components-medimageinsight_classification_model)
 
 
   > Integrate labels and generates classification model
 
-- [medimage_insight_ft_pipeline](components-medimage_insight_ft_pipeline)
+- [medimageinsight_ft_pipeline](components-medimageinsight_ft_pipeline)
 
 
   > Pipeline Component to finetune MedImageInsight Model.

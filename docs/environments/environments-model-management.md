@@ -4,22 +4,22 @@
 
 Environment used by Model Management components
 
-**Version**: 52
+**Version**: 53
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/52](https://ml.azure.com/registries/azureml/environments/model-management/version/52)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/53](https://ml.azure.com/registries/azureml/environments/model-management/version/53)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:52
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:53
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch260:biweekly.202506.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch260:biweekly.202506.3
 
 WORKDIR /
 

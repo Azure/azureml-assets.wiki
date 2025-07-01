@@ -1,14 +1,14 @@
-# Package Classification Model
+# MedImageInsight Classification Model
 
-# medimage_embedding_adapter_merge
+# medimageinsight_classification_model
 
 ## Overview 
 
 Integrate labels and generates classification model
 
-**Version**: 0.0.3
+**Version**: 0.0.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.3](https://ml.azure.com/registries/azureml/components/medimage_embedding_adapter_merge/version/0.0.3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.1)
 
 ## Inputs 
 

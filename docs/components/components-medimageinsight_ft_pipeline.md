@@ -1,14 +1,14 @@
-# Medimage Insight Finetune Pipeline
+# MedImageInsight Finetune Pipeline
 
-# medimage_insight_ft_pipeline
+# medimageinsight_ft_pipeline
 
 ## Overview 
 
 Pipeline Component to finetune MedImageInsight Model.
 
-**Version**: 0.0.4
+**Version**: 0.0.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.4](https://ml.azure.com/registries/azureml/components/medimage_insight_ft_pipeline/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_ft_pipeline/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_ft_pipeline/version/0.0.1)
 
 ## Inputs 
 

@@ -1,14 +1,14 @@
-# Medical Image Insight Embedding Finetune
+# MedImageInsight Embedding Finetune
 
-# medimgage_embedding_finetune
+# medimageinsight_embedding_finetune
 
 ## Overview 
 
 Component to finetune the model using the medical image data
 
-**Version**: 0.0.4
+**Version**: 0.0.1
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.4](https://ml.azure.com/registries/azureml/components/medimgage_embedding_finetune/version/0.0.4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_finetune/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_finetune/version/0.0.1)
 
 ## Inputs 
 

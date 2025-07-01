@@ -628,30 +628,30 @@ Each record in the Index will have the following metadata populated:
 For default AOAI, it attempts to create the deployments if not valid or present.
 This validation is done only if customer is using Azure Open AI models or creatin...
 
-- [medical_image_embedding_datapreprocessing](components-medical_image_embedding_datapreprocessing)
+- [medimageinsight_adapter_finetune](components-medimageinsight_adapter_finetune)
 
 
-  > To generate embeddings for medical images.
+  > Component to finetune the model using the medical image data
 
-- [medimage_embedding_adapter_merge](components-medimage_embedding_adapter_merge)
+- [medimageinsight_classification_model](components-medimageinsight_classification_model)
 
 
   > Integrate labels and generates classification model
 
-- [medimage_insight_ft_pipeline](components-medimage_insight_ft_pipeline)
+- [medimageinsight_embedding_finetune](components-medimageinsight_embedding_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
+- [medimageinsight_embedding_generation](components-medimageinsight_embedding_generation)
+
+
+  > To generate embeddings for medical images.
+
+- [medimageinsight_ft_pipeline](components-medimageinsight_ft_pipeline)
 
 
   > Pipeline Component to finetune MedImageInsight Model.
-
-- [medimgage_adapter_finetune](components-medimgage_adapter_finetune)
-
-
-  > Component to finetune the model using the medical image data
-
-- [medimgage_embedding_finetune](components-medimgage_embedding_finetune)
-
-
-  > Component to finetune the model using the medical image data
 
 - [mlflow_model_local_validation](components-mlflow_model_local_validation)
 
