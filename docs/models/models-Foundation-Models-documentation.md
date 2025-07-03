@@ -286,6 +286,15 @@ See the [associated paper](https://d4mucfpksywv.cloudfront.net/bet...
 
 See the [associated paper](https://d4mucfpksywv.c...
 
+- [hibou-b](models-hibou-b)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+Hibou-B is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
+
 - [Llama-2-7b-chat](models-Llama-2-7b-chat)
 
 

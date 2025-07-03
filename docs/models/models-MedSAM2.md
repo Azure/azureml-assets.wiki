@@ -95,15 +95,40 @@ def process_medsam2_output(result, file_path):
     return processed_result
 ```
 
+## Data and Resource Specification for Deployment
+* **Supported Data Input Format** 
+
+1. **Input Format**: The model accepts 3D medical images in NIfTI format (.nii or .nii.gz) for volumetric segmentation tasks. Input data can be provided as base64-encoded strings or direct URLs to NIfTI files.
+
+2. **Input Methods**: The model supports both:
+   - **Base64-encoded NIfTI files**: Local medical images encoded as base64 strings
+   - **Direct URLs**: URLs pointing to remote NIfTI files
+
+3. **Input Schema Requirements**:
+   - `nii_image`: Base64-encoded NIfTI data or URL to NIfTI file
+   - `bbox`: Bounding box coordinates as [x_min, y_min, x_max, y_max] for region of interest
+   - `key_slice_idx`: Index of the key slice for segmentation initialization
+   - `dicom_window`: Intensity windowing values [lower_bound, upper_bound] for normalization
+   - `slice_offset`: Optional slice offset parameter (default: 0)
+
+4. **Supported Medical Image Types and Processing Specifications**:
+   - **CT scans**: Lesion segmentation, organ delineation
+   - **MRI scans**: Multi-sequence support (T1, T2, DWI, contrast-enhanced)
+   - **Format**: NIfTI (.nii or .nii.gz compressed)
+   - **Processing**: Variable input dimensions, automatically resized to 512x512 for inference
+   - **Output**: 3D binary masks matching original image dimensions
+   - For detailed specifications and validation datasets, refer to the [official MedSAM2 repository](https://github.com/bowang-lab/MedSAM2/tree/main)
+
+
 **Version**: 3
 
 ### Tags 
 
-`task : image-segmentation`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : Apache2.0`  `author : Wanglab`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
+`task : image-segmentation`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : apache-2.0`  `author : Wanglab`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedSAM2/version/3](https://ml.azure.com/registries/azureml/models/MedSAM2/version/3)
 
-**License**: Apache2.0
+**License**: apache-2.0
 
 #### Properties
 

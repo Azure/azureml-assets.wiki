@@ -665,6 +665,15 @@ See the [associated paper](https://d4mucfpksywv.c...
 
 Hateful and unfair content refers to any language pertaining to hate toward or unfair representations of individuals and social groups along factors including but not limited to race, ethnicity, nationality, gender, sexual orientation, religion, immigration status, ability, persona...
 
+- [hibou-b](models-hibou-b)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+Hibou-B is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
+
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
 

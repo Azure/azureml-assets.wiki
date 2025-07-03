@@ -32,4 +32,6 @@ RUN apt-get -y install unzip
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 
+RUN rm -rf /opt/conda/lib/python3.13 || true
+
 ```
