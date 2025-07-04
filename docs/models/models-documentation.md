@@ -674,6 +674,15 @@ Hateful and unfair content refers to any language pertaining to hate toward or u
 
 Hibou-B is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
 
+- [hibou-l](models-hibou-l)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+Hibou-L is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
+
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
 
