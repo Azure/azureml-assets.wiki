@@ -60,6 +60,11 @@
 
   > Environment used by Hugging Face NLP Finetune components
 
+- [acft-hf-nlp-grpo](environments-acft-hf-nlp-grpo)
+
+
+  > Environment used by Group Relative Policy Optimization component
+
 - [acft-medimageinsight-adapter-finetune](environments-acft-medimageinsight-adapter-finetune)
 
 

@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageInsight Adapter Image for Training
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/10](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/11](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:10
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:11
 
 ## Docker build context
 

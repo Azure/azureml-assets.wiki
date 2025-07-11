@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Finetune Component
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/10](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/11](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:10
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:11
 
 ## Docker build context
 
@@ -31,7 +31,8 @@ RUN apt-get -y install unzip
 # Install required packages from pypi
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
-
+RUN pip install azureml-mlflow==1.60.0.post1
+RUN pip install mlflow==3.1.0
 # Upgrade requests in the system Python (3.13) for fixing vulnerability
 RUN /opt/conda/bin/python3.13 -m pip install --upgrade requests || true
 
