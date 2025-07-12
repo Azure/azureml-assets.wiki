@@ -39,6 +39,11 @@
 
   > Component to convert the finetune job output to pytorch and mlflow model
 
+- [grpo_chat_completion_pipeline](components-grpo_chat_completion_pipeline)
+
+
+  > Pipeline component for fine-tuning Hugging Face chat completion models with Group Relative Policy Optimization(GRPO)
+
 - [image_framework_selector](components-image_framework_selector)
 
 

@@ -412,6 +412,16 @@
 
   > Computes the content generation safety metrics over LLM outputs.
 
+- [group_relative_policy_optimization](components-group_relative_policy_optimization)
+
+
+  > Component to optimize group-relative policy using reinforcement learning. Supports PyTorch distributed training with DeepSpeed optimizations.
+
+- [grpo_chat_completion_pipeline](components-grpo_chat_completion_pipeline)
+
+
+  > Pipeline component for fine-tuning Hugging Face chat completion models with Group Relative Policy Optimization(GRPO)
+
 - [gsq_annotation_compute_histogram](components-gsq_annotation_compute_histogram)
 
 

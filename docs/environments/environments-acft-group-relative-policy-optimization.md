@@ -1,4 +1,4 @@
-# acft-hf-nlp-grpo
+# acft-group-relative-policy-optimization
 
 ## Overview 
 
@@ -10,9 +10,9 @@ Environment used by Group Relative Policy Optimization component
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-grpo/version/1](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-grpo/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/1](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/1)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-grpo:1
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:1
 
 ## Docker build context
 

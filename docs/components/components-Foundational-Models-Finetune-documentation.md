@@ -9,6 +9,11 @@
 
   > Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_finetune) to learn more.
 
+- [group_relative_policy_optimization](components-group_relative_policy_optimization)
+
+
+  > Component to optimize group-relative policy using reinforcement learning. Supports PyTorch distributed training with DeepSpeed optimizations.
+
 - [medimageinsight_adapter_finetune](components-medimageinsight_adapter_finetune)
 
 
