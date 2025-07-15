@@ -4,15 +4,15 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/1](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/2](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/2)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:1
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:2
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Group Relative Policy Optimization component
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch271:biweekly.202506.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch271:biweekly.202507.1
 
 USER root
 
