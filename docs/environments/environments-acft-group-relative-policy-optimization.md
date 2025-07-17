@@ -4,15 +4,15 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/2](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/3](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:3
 
 ## Docker build context
 
@@ -29,9 +29,9 @@ RUN pip install --upgrade pip
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 
-RUN pip install azureml-acft-common-components==0.0.76
+RUN pip install azureml-acft-common-components==0.0.77
 RUN pip install numpy==2.2.5
-RUN pip install azureml-evaluate-mlflow==0.0.76
+RUN pip install azureml-evaluate-mlflow==0.0.77
 RUN pip install mlflow==3.1.0
 RUN pip install transformers==4.52.1
 

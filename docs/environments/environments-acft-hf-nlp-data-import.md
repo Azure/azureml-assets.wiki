@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 16
+**Version**: 17
 
 ### Tags 
 
 `Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/16](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/17](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/17)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:16
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:17
 
 ## Docker build context
 

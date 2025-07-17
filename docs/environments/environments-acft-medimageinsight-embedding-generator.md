@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Generation component
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/13](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/14](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:13
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:14
 
 ## Docker build context
 
