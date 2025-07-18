@@ -63,4 +63,4 @@ final_model_save_pat
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-group-relative-policy-optimization/versions/1
+azureml://registries/azureml/environments/acft-group-relative-policy-optimization/versions/3

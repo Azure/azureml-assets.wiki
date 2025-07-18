@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Vision environment.
 
-**Version**: 28
+**Version**: 29
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/28](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/28)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/29](https://ml.azure.com/registries/azureml/environments/responsibleai-vision/version/29)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:28
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-vision:29
 
 ## Docker build context
 
@@ -87,7 +87,7 @@ RUN pip install 'lightgbm>=4.6.0'
 # To resolve GHSA-53q9-r3pm-6pq6 vulnerability issue for torch < 2.6.0
 # and  urllib3 (GHSA-pq67-6m6q-mj2v) for urllib3 < 2.5.0
 # from azureml-automl-dnn-vision package
-RUN pip install 'torch>=2.6.0'
+RUN pip install 'torch>=2.7.1-rc1'
 RUN pip install 'urllib3>=2.5.0'
 # to resolve vulnerability mlflow (GHSA-wxj7-3fx5-pp9m) for mlflow < 3.1.0
 # from azureml-mlflow package

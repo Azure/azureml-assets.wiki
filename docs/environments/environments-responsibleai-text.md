@@ -4,15 +4,15 @@
 
 AzureML Responsible AI Text environment.
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/24](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/25](https://ml.azure.com/registries/azureml/environments/responsibleai-text/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:24
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-text:25
 
 ## Docker build context
 
@@ -44,11 +44,9 @@ RUN pip install 'responsibleai~=0.36.0' \
                 'responsibleai-text[qa]==0.2.7'
 
 # Install main azureml packages
-RUN pip install 'azureml-mlflow==1.60.0.post1' \
-                'azureml-rai-utils==0.0.6'
+RUN pip install 'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-dataset-runtime==1.60.0' \
-                'azureml-telemetry==1.60.0' \
                 'gunicorn>=22.0.0'
 
 # azureml-dataset-runtime[fuse] upper bound for pyarrow is 11.0.0
