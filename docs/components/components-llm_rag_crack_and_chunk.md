@@ -12,13 +12,13 @@ Chunking allows splitting source data of various formats into small but coherent
 Supported formats: md, txt, html/htm, pdf, ppt(x), doc(x), xls(x), py
 
 
-**Version**: 0.0.83
+**Version**: 0.0.84
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.83](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.83)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.84](https://ml.azure.com/registries/azureml/components/llm_rag_crack_and_chunk/version/0.0.84)
 
 ## Inputs 
 
