@@ -772,6 +772,15 @@ Biomedical image analysis is fundamental for biomedical discovery in cell biolog
 
 MedSAM2 is a breakthrough medical image segmentation foundation model that addresses the critical need for efficient and accurate segmentation in precision medici...
 
+- [MedVAE-8-4-2d](models-MedVAE-8-4-2d)
+
+
+  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+
+<!-- `description.md` is required. -->
+
+MedVAE is a family of large-scale, generalizable 2D and 3D variational autoencoders (VAEs) designed to address critical efficiency and storage challenges in medic...
+
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
 
