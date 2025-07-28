@@ -4,15 +4,15 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/4](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/5](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:4
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:5
 
 ## Docker build context
 
