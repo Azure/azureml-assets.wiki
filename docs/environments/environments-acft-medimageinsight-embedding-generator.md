@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Generation component
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/14](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/15](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:14
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:15
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MedImageInsight Embedding Generation component
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202507.1.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202507.2
 
 USER root
 RUN apt-get -y update

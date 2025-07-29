@@ -136,7 +136,7 @@ def _display_embeddings(pred):
 
 ### Tags 
 
-`task : embedding`  `industry : health-and-life-sciences`  `Preview`  `licenseDescription : MIT License
+`task : embeddings`  `industry : health-and-life-sciences`  `Preview`  `licenseDescription : MIT License
 
 Copyright (c) 2024 Artificial Intelligence for Medicine and Science @ Harvard
 
