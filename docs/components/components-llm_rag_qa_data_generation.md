@@ -10,13 +10,13 @@ A chunk of text is read from each input document and sent to the specified LLM w
 Short-answer, long-answer, summary, and boolean-based QAs are generated.
 
 
-**Version**: 0.0.82
+**Version**: 0.0.83
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.82](https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.82)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.83](https://ml.azure.com/registries/azureml/components/llm_rag_qa_data_generation/version/0.0.83)
 
 ## Inputs 
 
@@ -40,4 +40,4 @@ Short-answer, long-answer, summary, and boolean-based QAs are generated.
 
 ### Environment
 
-azureml:llm-rag-embeddings@latest
+azureml:llm-rag-embeddings:76

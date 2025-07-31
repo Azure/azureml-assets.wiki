@@ -7,13 +7,13 @@
 Clones a git repository to output_data path
 
 
-**Version**: 0.0.81
+**Version**: 0.0.82
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.81](https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.81)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.82](https://ml.azure.com/registries/azureml/components/llm_rag_git_clone/version/0.0.82)
 
 ## Inputs 
 
@@ -32,4 +32,4 @@ Clones a git repository to output_data path
 
 ### Environment
 
-azureml:llm-rag-embeddings@latest
+azureml:llm-rag-embeddings:76
