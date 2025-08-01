@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/15](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/16](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:15
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:16
 
 ## Docker build context
 
@@ -78,6 +78,32 @@ RUN apt-get update && \
     libperl5.34 && \
     apt-get clean -y && \
     rm -rf /var/lib/apt/lists/* 
+
+RUN apt-get update && \
+    apt-get install -y --only-upgrade \
+        libsqlite3-0 \
+        libc6 \
+        libc6-dev \
+        libc-dev-bin \
+        systemd \
+        systemd-sysv \
+        systemd-timesyncd \
+        libsystemd0 \
+        libnss-systemd \
+        libudev1 \
+        udev \
+        libpam-systemd \
+        libpam0g \
+        libpam-modules-bin \
+        libpam-modules \
+        libpam-runtime \
+        libpython3.10-stdlib \
+        python3.10 \
+        libpython3.10-minimal \
+        python3.10-minimal \
+        libarchive13 && \
+    apt-get clean && rm -rf /var/lib/apt/lists/*
+
                
 # Update to latest redis       
 RUN apt-get update && apt-get install -y lsb-release && \
@@ -134,8 +160,7 @@ RUN mkdir /tmp/ucx && \
 
 # Open-MPI installation
 ENV OPENMPI_VERSION 4.1.0
-RUN mkdir /tmp/openmpi && \
-    cd /tmp/openmpi && \
+RUN mkdir /tmp/openmpi && cd /tmp/openmpi && \
     wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-${OPENMPI_VERSION}.tar.gz && \
     tar zxf openmpi-${OPENMPI_VERSION}.tar.gz && \
     cd openmpi-${OPENMPI_VERSION} && \
@@ -199,6 +224,16 @@ RUN HOROVOD_WITH_TENSORFLOW=1 pip install horovod[tensorflow]
 
 # Reinstall OpenSSL inside Conda
 RUN conda run -p $CONDA_PREFIX conda install -c conda-forge openssl=3.0.2
+
+RUN pip install --upgrade \
+        requests==2.32.4 \
+        urllib3==2.5.0 && \
+    $CONDA_PREFIX/bin/pip install --upgrade \
+        requests==2.32.4 \
+        urllib3==2.5.0 \
+        protobuf==4.25.8 \
+        pillow==11.3.0 \
+        flask-cors==6.0.0
 
 # This is needed for mpi to locate libpython
 ENV LD_LIBRARY_PATH=$CONDA_PREFIX/lib:$LD_LIBRARY_PATH
