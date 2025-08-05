@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/27](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/28](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:27
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:28
 
 ## Docker build context
 
@@ -114,7 +114,7 @@ RUN pip install \
 # Update cryptography and pyarow for fixing vulnerability. Doing it  separately from pip install to avoid conflict with other packages
 RUN pip install cryptography>=42.0.5 \
                 pyarrow==14.0.2 \
-                aiohttp>=3.9.4
+                aiohttp>=3.12.14
 
 # Patch for pillow vulnerability
 RUN /azureml-envs/azureml-automl-dnn-text-gpu/bin/pip install --upgrade 'pillow==11.3.0' || true

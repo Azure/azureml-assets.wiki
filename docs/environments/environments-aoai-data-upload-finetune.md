@@ -4,15 +4,15 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 33
+**Version**: 34
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/33](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/34](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/34)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:33
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:34
 
 ## Docker build context
 
@@ -27,4 +27,6 @@ RUN pip install --upgrade pip
 COPY requirements.txt .
 
 RUN pip install -r requirements.txt --no-cache-dir
+
+RUN pip install mlflow==3.1.0
 ```
