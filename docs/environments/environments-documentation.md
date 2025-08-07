@@ -330,16 +330,6 @@
 
   > AzureML Responsible AI environment.
 
-- [responsibleai-text](environments-responsibleai-text)
-
-
-  > AzureML Responsible AI Text environment.
-
-- [responsibleai-vision](environments-responsibleai-vision)
-
-
-  > AzureML Responsible AI Vision environment.
-
 - [sklearn-1.0](environments-sklearn-1.0)
 
 

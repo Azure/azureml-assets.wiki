@@ -923,16 +923,6 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
-- [rai_text_insights](components-rai_text_insights)
-
-
-  > 
-
-- [rai_vision_insights](components-rai_vision_insights)
-
-
-  > 
-
 - [register_model](components-register_model)
 
 

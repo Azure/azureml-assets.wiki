@@ -66,11 +66,7 @@ ALLaM is a series of powerful language models designed to advance Arabic Languag
 - [Atomica](models-Atomica)
 
 
-  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
-
-<!-- `description.md` is required. -->
-
-ATOMICA is a hierarchical geometric deep learning model trained on over 2.1 million molecular interaction interfaces. It represents interaction complexes using an...
+  > ATOMICA is a hierarchical geometric deep learning model trained on over 2.1 million molecular interaction interfaces. It represents interaction complexes using an all-atom graph structure, where nodes correspond to atoms or grouped chemical blocks, and edges reflect both intra- and intermolecular...
 
 - [Aurora](models-Aurora)
 
@@ -167,6 +163,11 @@ It is now available on Hugging Face in 6 different versions with varying number 
 
 ## Training Data
 OSCAR or Open...
+
+- [Cell2Sentence-Embedding](models-Cell2Sentence-Embedding)
+
+
+  > Cell2Sentence (C2S) is a framework designed to apply Large Language Models (LLMs) to single-cell transcriptomics. It transforms single-cell RNA sequencing (scRNA-seq) data into a format that LLMs can natively understand. The core idea is to convert the gene expression vector of each cell into a "...
 
 - [chat-quality-safety-eval](models-chat-quality-safety-eval)
 
@@ -668,20 +669,16 @@ Hateful and unfair content refers to any language pertaining to hate toward or u
 - [hibou-b](models-hibou-b)
 
 
-  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+  > Hibou-B is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patches. These representations can be leveraged for a range of downstream tasks, including classification, segmentation, and detection.
 
-<!-- `description.md` is required. -->
-
-Hibou-B is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
+Bui...
 
 - [hibou-l](models-hibou-l)
 
 
-  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+  > Hibou-L is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patches. These representations can be leveraged for a range of downstream tasks, including classification, segmentation, and detection.
 
-<!-- `description.md` is required. -->
-
-Hibou-L is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patch...
+Bui...
 
 - [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
 
@@ -766,20 +763,12 @@ Biomedical image analysis is fundamental for biomedical discovery in cell biolog
 - [MedSAM2](models-MedSAM2)
 
 
-  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
-
-<!-- `description.md` is required. -->
-
-MedSAM2 is a breakthrough medical image segmentation foundation model that addresses the critical need for efficient and accurate segmentation in precision medici...
+  > MedSAM2 is a breakthrough medical image segmentation foundation model that addresses the critical need for efficient and accurate segmentation in precision medicine. Built upon the Segment Anything Model (SAM) 2.1 architecture, it uniquely bridges the gap between 2D and 3D medical image segmentat...
 
 - [MedVAE-8-4-2d](models-MedVAE-8-4-2d)
 
 
-  > <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
-
-<!-- `description.md` is required. -->
-
-MedVAE is a family of large-scale, generalizable 2D and 3D variational autoencoders (VAEs) designed to address critical efficiency and storage challenges in medic...
+  > MedVAE is a family of large-scale, generalizable 2D and 3D variational autoencoders (VAEs) designed to address critical efficiency and storage challenges in medical imaging. Trained on over one million images across multiple modalities and anatomical regions, MedVAE excels at encoding high-resolu...
 
 - [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
 
