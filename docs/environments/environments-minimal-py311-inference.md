@@ -19,7 +19,7 @@ AzureML minimal/Ubuntu 22.04/Python 3.11 cpu environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2204:20250716.v1
+FROM mcr.microsoft.com/azureml/inference-base-2204:20250807.v3
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
