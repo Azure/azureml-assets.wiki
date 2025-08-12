@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageInsight Adapter Image for Training
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/13](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/14](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/14)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:13
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:14
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ AzureML ACFT MedImageInsight Adapter Image for Training
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202507.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202508.1
 
 USER root
 RUN apt-get -y update

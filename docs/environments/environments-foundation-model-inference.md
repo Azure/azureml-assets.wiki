@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 79
+**Version**: 80
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/79](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/80](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/80)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:79
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:80
 
 ## Docker build context
 
@@ -57,7 +57,7 @@ ENV CONDA_PREFIX=$AZUREML_CONDA_ENVIRONMENT_PATH
 WORKDIR /
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.37 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.38 --no-cache-dir
 
 # torch installation
 RUN pip install --no-cache-dir torch==2.7.1
