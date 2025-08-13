@@ -128,7 +128,7 @@ def _display_embeddings(pred):
 
 4. **Data Sources and Technical Details**: For comprehensive information about training datasets, model architecture, and validation results, refer to the [official ATOMICA repository](https://github.com/mims-harvard/ATOMICA/tree/main)
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
@@ -142,7 +142,7 @@ The above copyright notice and this permission notice shall be included in all c
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Mims Harvard`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Atomica/version/2](https://ml.azure.com/registries/azureml/models/Atomica/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Atomica/version/3](https://ml.azure.com/registries/azureml/models/Atomica/version/3)
 
 **License**: mit
 
