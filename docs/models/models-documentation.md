@@ -1638,6 +1638,39 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-1.5B-In...
 
+- [qwen2.5-1.5b-instruct-test-openvino-npu](models-qwen2.5-1.5b-instruct-test-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5B-Instruct to enable local inference on Intel NPUs. This model uses post-training quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the...
+
+- [qwen2.5-1.5b-instruct-test-qnn-npu](models-qwen2.5-1.5b-instruct-test-qnn-npu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5B-Instruct to enable local inference on Qualcomm NPUs. This model uses post-training quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of ...
+
+- [qwen2.5-1.5b-instruct-test-vitis-npu](models-qwen2.5-1.5b-instruct-test-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5B-Instruct to enable local inference on AMD NPUs. This model uses post-training quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Q...
+
 - [qwen2.5-14b-instruct](models-qwen2.5-14b-instruct)
 
 

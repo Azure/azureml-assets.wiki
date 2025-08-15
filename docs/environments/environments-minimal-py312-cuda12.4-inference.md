@@ -19,7 +19,7 @@ AzureML minimal/Python 3.12 cuda12.4 environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-cuda12.4-ubuntu22.04:20250807.v3
+FROM mcr.microsoft.com/azureml/inference-base-cuda12.4-ubuntu22.04:20250814.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
