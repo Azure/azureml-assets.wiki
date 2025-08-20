@@ -746,6 +746,11 @@ MatterSim is a deep learning model for general materials design tasks. It suppor
 
   > Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like chest X-rays. This training approach is data- and computationally inefficient, requiring ~6-12 months per finding1, and often fails to generalize in real world environments. By f...
 
+- [MedImageInsight-onnx](models-MedImageInsight-onnx)
+
+
+  > Most medical imaging AI today is narrowly built to detect a small set of individual findings on a single modality like chest X-rays. This training approach is data- and computationally inefficient, requiring ~6-12 months per finding[1], and often fails to generalize in real world environments. By...
+
 - [MedImageParse](models-MedImageParse)
 
 

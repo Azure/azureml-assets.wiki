@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 67
+**Version**: 68
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/67](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/67)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/68](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/68)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:67
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:68
 
 ## Docker build context
 
