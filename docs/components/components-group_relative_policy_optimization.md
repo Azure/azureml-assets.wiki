@@ -6,9 +6,9 @@
 
 Component to optimize group-relative policy using reinforcement learning. Supports PyTorch distributed training with DeepSpeed optimizations.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/group_relative_policy_optimization/version/0.0.1](https://ml.azure.com/registries/azureml/components/group_relative_policy_optimization/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/group_relative_policy_optimization/version/0.0.2](https://ml.azure.com/registries/azureml/components/group_relative_policy_optimization/version/0.0.2)
 
 ## Inputs 
 

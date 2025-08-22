@@ -6,9 +6,9 @@
 
 Component to preprocess data for token classification task. See [docs](https://aka.ms/azureml/components/token_classification_datapreprocess) to learn more.
 
-**Version**: 0.0.77
+**Version**: 0.0.78
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_datapreprocess/version/0.0.77](https://ml.azure.com/registries/azureml/components/token_classification_datapreprocess/version/0.0.77)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/token_classification_datapreprocess/version/0.0.78](https://ml.azure.com/registries/azureml/components/token_classification_datapreprocess/version/0.0.78)
 
 ## Inputs 
 

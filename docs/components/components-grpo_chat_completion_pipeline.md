@@ -6,9 +6,9 @@
 
 Pipeline component for fine-tuning Hugging Face chat completion models with Group Relative Policy Optimization(GRPO)
 
-**Version**: 0.0.2
+**Version**: 0.0.4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/grpo_chat_completion_pipeline/version/0.0.2](https://ml.azure.com/registries/azureml/components/grpo_chat_completion_pipeline/version/0.0.2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/grpo_chat_completion_pipeline/version/0.0.4](https://ml.azure.com/registries/azureml/components/grpo_chat_completion_pipeline/version/0.0.4)
 
 ## Inputs 
 

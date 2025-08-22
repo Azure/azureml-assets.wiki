@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for summarization task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/summarization_pipeline) to learn more.
 
-**Version**: 0.0.78
+**Version**: 0.0.79
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.78](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.78)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.79](https://ml.azure.com/registries/azureml/components/summarization_pipeline/version/0.0.79)
 
 ## Inputs 
 
@@ -116,4 +116,8 @@ Compute parameters
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | pytorch_model_folder | output folder containing _best_ model as defined by _metric_for_best_model_. Along with the best model, output folder contains checkpoints saved after every evaluation which is defined by the _evaluation_strategy_. Each checkpoint contains the model weight(s), config, tokenizer, optimzer, scheduler and random number states. | uri_folder   |
 | mlflow_model_folder  | output folder containing _best_ finetuned model in mlflow format.                                                                                                                                                                                                                                                                     | mlflow_model |
-| evaluation_result    | Test Data Evaluation Results                                                                                                                                                                                                                                                                                                          | uri_folder   |
+
+evaluation_result: type: uri_folder description: Test Data Evaluation Results
+
+| Name | Description | Type |
+| ---- | ----------- | ---- |

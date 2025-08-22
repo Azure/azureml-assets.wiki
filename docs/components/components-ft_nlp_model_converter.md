@@ -6,9 +6,9 @@
 
 Component to convert the finetune job output to pytorch and mlflow model
 
-**Version**: 0.0.77
+**Version**: 0.0.78
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_model_converter/version/0.0.77](https://ml.azure.com/registries/azureml/components/ft_nlp_model_converter/version/0.0.77)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/ft_nlp_model_converter/version/0.0.78](https://ml.azure.com/registries/azureml/components/ft_nlp_model_converter/version/0.0.78)
 
 ## Inputs 
 

@@ -4,11 +4,6 @@
 
 ***
 
-- [llm-rag](environments-llm-rag)
-
-
-  > An environment for standard Large Language Model Retrieval Augmented Generation components.
-
 - [llm-rag-embeddings](environments-llm-rag-embeddings)
 
 
