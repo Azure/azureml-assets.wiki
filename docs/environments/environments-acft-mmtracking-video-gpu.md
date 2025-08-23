@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 62
+**Version**: 63
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/62](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/62)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/63](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/63)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:62
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:63
 
 ## Docker build context
 
