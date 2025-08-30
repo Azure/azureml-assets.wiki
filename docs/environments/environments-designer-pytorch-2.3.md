@@ -19,7 +19,7 @@ AzureML Designer PyTorch image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250810.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250828.v1
 
 WORKDIR /
 
