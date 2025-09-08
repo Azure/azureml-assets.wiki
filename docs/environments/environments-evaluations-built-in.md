@@ -4,11 +4,11 @@
 
 Python environment for running promptflow-evals based evaluators.
 
-**Version**: 33
+**Version**: 34
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/33](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/34](https://ml.azure.com/registries/azureml/environments/evaluations-built-in/version/34)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:33
+**Docker image**: mcr.microsoft.com/azureml/curated/evaluations-built-in:34
 
 ## Docker build context
 
