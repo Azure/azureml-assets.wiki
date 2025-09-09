@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Finetune Component
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/17](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/18](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:17
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding:18
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MedImageInsight Embedding Finetune Component
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202508.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202509.1
 
 USER root
 RUN apt-get -y update
