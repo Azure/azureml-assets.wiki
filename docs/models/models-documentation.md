@@ -1078,6 +1078,11 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
 Whisper large-v3 is similar to the previous larg...
 
+- [openai-whisper-tiny-generic-cpu](models-openai-whisper-tiny-generic-cpu)
+
+
+  > Whisper is an OpenAI pre-trained speech recognition model with potential applications for ASR solutions for developers. However, due to weak supervision and large-scale noisy data, it should be used with caution in high-risk domains. The model has been trained on 680k hours of audio data represen...
+
 - [Phi-3-medium-128k-instruct](models-Phi-3-medium-128k-instruct)
 
 
