@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/29](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/30](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:29
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:30
 
 ## Docker build context
 
@@ -112,6 +112,9 @@ RUN pip install \
 
 # Fix vulnerabilities
 RUN pip install --upgrade urllib3
+RUN $AZUREML_CONDA_ENVIRONMENT_PATH/bin/pip install --upgrade 'h2>=4.3.0'
+RUN rm -rf /opt/miniconda/pkgs/
+
 ENV LD_LIBRARY_PATH $AZUREML_CONDA_ENVIRONMENT_PATH/lib:$LD_LIBRARY_PATH
 
 
