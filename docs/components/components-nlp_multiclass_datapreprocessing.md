@@ -6,9 +6,9 @@
 
 Component to preprocess data for automl nlp multiclass classification task
 
-**Version**: 0.0.78
+**Version**: 0.0.79
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.78](https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.78)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.79](https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.79)
 
 ## Inputs 
 

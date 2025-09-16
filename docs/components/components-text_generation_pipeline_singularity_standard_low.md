@@ -6,9 +6,9 @@
 
 Pipeline component for text generation
 
-**Version**: 0.0.79
+**Version**: 0.0.80
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline_singularity_standard_low/version/0.0.79](https://ml.azure.com/registries/azureml/components/text_generation_pipeline_singularity_standard_low/version/0.0.79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/text_generation_pipeline_singularity_standard_low/version/0.0.80](https://ml.azure.com/registries/azureml/components/text_generation_pipeline_singularity_standard_low/version/0.0.80)
 
 ## Inputs 
 
