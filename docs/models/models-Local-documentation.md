@@ -509,6 +509,28 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-0.5B-In...
 
+- [qwen2.5-0.5b-instruct-openvino-npu](models-qwen2.5-0.5b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-0.5B-Instruct to enable local inference on Intel NPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-0...
+
+- [qwen2.5-0.5b-instruct-vitis-npu](models-qwen2.5-0.5b-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-0.5B-Instruct to enable local inference on AMD NPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-0.5...
+
 - [qwen2.5-1.5b-instruct](models-qwen2.5-1.5b-instruct)
 
 
