@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 80
+**Version**: 81
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/80](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/80)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/81](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/81)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:80
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:81
 
 ## Docker build context
 
@@ -57,13 +57,13 @@ ENV CONDA_PREFIX=$AZUREML_CONDA_ENVIRONMENT_PATH
 WORKDIR /
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.38 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.40 --no-cache-dir
 
 # torch installation
 RUN pip install --no-cache-dir torch==2.7.1
 
 # Direct pip install from URL; avoids temporary file
-RUN pip install --no-cache-dir https://automlsamplenotebookdata.blob.core.windows.net/flash-attn/flash_attn-2.7.4.post1-cp310-cp310-linux_x86_64.whl
+# RUN pip install --no-cache-dir https://automlsamplenotebookdata.blob.core.windows.net/flash-attn/flash_attn-2.7.4.post1-cp310-cp310-linux_x86_64.whl
 
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
