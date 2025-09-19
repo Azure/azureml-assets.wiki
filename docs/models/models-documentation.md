@@ -428,6 +428,17 @@ The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedC
 - **License:** MIT
 - **Model Description:** This is a conversion of the ...
 
+- [DeepSeek-R1-Distill-Qwen-7B-vitis-npu](models-DeepSeek-R1-Distill-Qwen-7B-vitis-npu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable local inference on AMD NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-7B for local inferenc...
+
 - [deepset-minilm-uncased-squad2](models-deepset-minilm-uncased-squad2)
 
 
@@ -866,6 +877,17 @@ RAD-DINO is described in detail in [RAD-DINO: Exploring Sca...
 
   > The Swin Transformer V2 model is a type of Vision Transformer, pre-trained on ImageNet-21k with a resolution of 192x192, is introduced in the <a href="https://arxiv.org/abs/2111.09883" target="_blank">research-paper</a> titled "Swin Transformer V2: Scaling Up Capacity and Resolution" authored by ...
 
+- [Mistral-7B-Instruct-v0-2-vitis-npu](models-Mistral-7B-Instruct-v0-2-vitis-npu)
+
+
+  > This model is an optimized version of Mistral-7B-Instruct-v0.2 to enable local inference on AMD NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for local inferen...
+
 - [mistral-community-Mixtral-8x22B-v0-1](models-mistral-community-Mixtral-8x22B-v0-1)
 
 
@@ -1136,6 +1158,17 @@ After initi...
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-128K-Ins...
 
+- [phi-3-mini-128k-instruct-vitis-npu](models-phi-3-mini-128k-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Phi-3-mini-128k-instruct to enable local inference on AMD NPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-mini-128k...
+
 - [Phi-3-mini-4k-instruct](models-Phi-3-mini-4k-instruct)
 
 
@@ -1174,6 +1207,17 @@ The model belongs to the Phi-3...
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruc...
+
+- [Phi-3-mini-4k-instruct-vitis-npu](models-Phi-3-mini-4k-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Phi-3-Mini-4K-Instruct to enable local inference on AMD NPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-4K-Ins...
 
 - [Phi-3-small-128k-instruct](models-Phi-3-small-128k-instruct)
 
@@ -1313,6 +1357,17 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-instruct for ...
 
+- [phi-4-mini-instruct-vitis-npu](models-phi-4-mini-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Phi-4-mini-instruct to enable local inference on AMD NPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-instruct ...
+
 - [Phi-4-mini-reasoning-cuda-gpu](models-Phi-4-mini-reasoning-cuda-gpu)
 
 
@@ -1356,6 +1411,17 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-m...
+
+- [Phi-4-mini-reasoning-vitis-npu](models-Phi-4-mini-reasoning-vitis-npu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on AMD NPUs.
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning for local inference on AMD NPUs.
+...
 
 - [Phi-4-reasoning-cuda-gpu](models-Phi-4-reasoning-cuda-gpu)
 
@@ -1670,6 +1736,17 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-1.5B-In...
 
+- [qwen2.5-1.5b-instruct-openvino-npu](models-qwen2.5-1.5b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5B-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-1.5B-Instruct for local inference o...
+
 - [qwen2.5-1.5b-instruct-test-openvino-npu](models-qwen2.5-1.5b-instruct-test-openvino-npu)
 
 
@@ -1817,6 +1894,17 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-7B-Instru...
 
+- [qwen2.5-7b-instruct-vitis-npu](models-qwen2.5-7b-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-7B-Instruct to enable local inference on AMD NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-7B-Instruct for local inference on AMD ...
+
 - [qwen2.5-coder-0.5b-instruct](models-qwen2.5-coder-0.5b-instruct)
 
 
@@ -1855,6 +1943,27 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-C...
 
+- [qwen2.5-coder-0.5b-instruct-openvino-npu](models-qwen2.5-coder-0.5b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
+
+- [qwen2.5-coder-0.5b-instruct-vitis-npu](models-qwen2.5-coder-0.5b-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on AMD NPUs.
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local in...
+
 - [qwen2.5-coder-1.5b-instruct](models-qwen2.5-coder-1.5b-instruct)
 
 
@@ -1892,6 +2001,28 @@ Real time|<a href="https://microsoft.github.io...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-1.5b-instruct-openvino-npu](models-qwen2.5-coder-1.5b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
+
+- [qwen2.5-coder-1.5b-instruct-vitis-npu](models-qwen2.5-coder-1.5b-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on AMD NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-1.5B-Instruct for local i...
 
 - [qwen2.5-coder-14b-instruct](models-qwen2.5-coder-14b-instruct)
 
@@ -2006,6 +2137,17 @@ Real time|<a href="https://microsoft.github.io...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-7b-instruct-vitis-npu](models-qwen2.5-coder-7b-instruct-vitis-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on AMD NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for local infer...
 
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 

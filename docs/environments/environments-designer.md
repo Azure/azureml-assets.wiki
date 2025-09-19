@@ -4,22 +4,22 @@
 
 Environment configuration for AzureML-Designer.
 
-**Version**: 108
+**Version**: 109
 
 ### Tags 
 
 `Python : 3.8.10`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer/version/108](https://ml.azure.com/registries/azureml/environments/designer/version/108)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer/version/109](https://ml.azure.com/registries/azureml/environments/designer/version/109)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer:108
+**Docker image**: mcr.microsoft.com/azureml/curated/designer:109
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250828.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20250917.v1
 WORKDIR /
 
 ENV CONDA_PREFIX=/azureml-envs/designer
