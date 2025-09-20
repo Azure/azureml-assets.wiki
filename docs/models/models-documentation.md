@@ -417,6 +417,17 @@ The CXRReportGen model utilizes a multimodal architecture, integrating a BiomedC
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Dist...
 
+- [DeepSeek-R1-Distill-Qwen-7B-openvino-npu](models-DeepSeek-R1-Distill-Qwen-7B-openvino-npu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-7B for local infere...
+
 - [deepseek-r1-distill-qwen-7b-qnn-npu](models-deepseek-r1-distill-qwen-7b-qnn-npu)
 
 
@@ -877,6 +888,17 @@ RAD-DINO is described in detail in [RAD-DINO: Exploring Sca...
 
   > The Swin Transformer V2 model is a type of Vision Transformer, pre-trained on ImageNet-21k with a resolution of 192x192, is introduced in the <a href="https://arxiv.org/abs/2111.09883" target="_blank">research-paper</a> titled "Swin Transformer V2: Scaling Up Capacity and Resolution" authored by ...
 
+- [Mistral-7B-Instruct-v0-2-openvino-npu](models-Mistral-7B-Instruct-v0-2-openvino-npu)
+
+
+  > This model is an optimized version of Mistral-7B-Instruct-v0.2 to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for local infer...
+
 - [Mistral-7B-Instruct-v0-2-vitis-npu](models-Mistral-7B-Instruct-v0-2-vitis-npu)
 
 
@@ -1208,6 +1230,17 @@ The model belongs to the Phi-3...
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruc...
 
+- [Phi-3-mini-4k-instruct-openvino-npu](models-Phi-3-mini-4k-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Phi-3-Mini-4K-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruct for local inference on Int...
+
 - [Phi-3-mini-4k-instruct-vitis-npu](models-Phi-3-mini-4k-instruct-vitis-npu)
 
 
@@ -1357,6 +1390,17 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-instruct for ...
 
+- [phi-4-mini-instruct-openvino-npu](models-phi-4-mini-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Phi-4-mini-instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-instruct for local inference on Intel NPU...
+
 - [phi-4-mini-instruct-vitis-npu](models-phi-4-mini-instruct-vitis-npu)
 
 
@@ -1400,6 +1444,16 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-reasoning fo...
+
+- [Phi-4-mini-reasoning-openvino-npu](models-Phi-4-mini-reasoning-openvino-npu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on Intel NPUs.
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning for local inference on Intel NP...
 
 - [Phi-4-mini-reasoning-qnn-npu](models-Phi-4-mini-reasoning-qnn-npu)
 
@@ -1894,6 +1948,17 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-7B-Instru...
 
+- [qwen2.5-7b-instruct-openvino-npu](models-qwen2.5-7b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-7B-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-7B-Instruct for local inference on In...
+
 - [qwen2.5-7b-instruct-vitis-npu](models-qwen2.5-7b-instruct-vitis-npu)
 
 
@@ -2137,6 +2202,17 @@ Real time|<a href="https://microsoft.github.io...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-7b-instruct-openvino-npu](models-qwen2.5-coder-7b-instruct-openvino-npu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on Intel NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for local inf...
 
 - [qwen2.5-coder-7b-instruct-vitis-npu](models-qwen2.5-coder-7b-instruct-vitis-npu)
 

@@ -1,0 +1,24 @@
+# Phi-4-mini-reasoning-openvino-npu
+
+## Overview 
+
+This model is an optimized version of Phi-4-mini-reasoning to enable local inference on Intel NPUs.
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning for local inference on Intel NPUs.
+- **Disclaimer:** Model is only an optimization of the base model, any risk associated with the model is the responsibility of the user of the model. Please verify and test for your scenarios. There may be a slight difference in output from the base model with the optimizations applied. Note that optimizations applied are distinct from fine tuning and thus do not alter the intended uses or capabilities of the model.
+
+# Base Model Information
+See Hugging Face model [Phi-4-mini-reasoning](https://huggingface.co/microsoft/Phi-4-mini-reasoning) for details.
+
+**Version**: 1
+
+### Tags 
+
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-reasoning/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini-reasoning`  `directoryPath : model`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}` 
+
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-openvino-npu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-openvino-npu/version/1)
+
+**License**: MIT
