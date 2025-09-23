@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/10](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/11](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:10
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:11
 
 ## Docker build context
 
@@ -143,14 +143,17 @@ COPY mlflow_hf_score_cpu.py /var/mlflow_resources/mlflow_hf_score_cpu.py
 COPY mlflow_hf_score_gpu.py /var/mlflow_resources/mlflow_hf_score_gpu.py
 
 COPY conda_dependencies.yaml .
-RUN conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.yaml -q && \
+RUN conda clean -afy && \
+    pip uninstall -y h2 || true && \
+    conda env create -p $AZUREML_CONDA_ENVIRONMENT_PATH -f conda_dependencies.yaml -q && \
     rm conda_dependencies.yaml && \
     conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip cache purge && \
     conda clean -a -y   
+    
+RUN pip install pipdeptree
+
 USER dockeruser
 
 CMD [ "runsvdir", "/var/runit" ]
-
-
 
 ```
