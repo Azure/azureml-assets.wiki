@@ -24,6 +24,11 @@
 
   > Component to finetune the model using the medical image data
 
+- [medimageparse_finetune](components-medimageparse_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
 - [oss_text_generation_data_import](components-oss_text_generation_data_import)
 
 

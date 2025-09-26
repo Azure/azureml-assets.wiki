@@ -663,6 +663,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline Component to finetune MedImageInsight Model.
 
+- [medimageparse_finetune](components-medimageparse_finetune)
+
+
+  > Component to finetune the model using the medical image data
+
 - [mlflow_model_local_validation](components-mlflow_model_local_validation)
 
 
