@@ -304,6 +304,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-128K-Ins...
 
+- [phi-3-mini-128k-instruct-qnn-npu](models-phi-3-mini-128k-instruct-qnn-npu)
+
+
+  > This model is an optimized version of phi-3-mini-128k-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3-mini-128k-instruct for local inference on Q...
+
 - [phi-3-mini-128k-instruct-vitis-npu](models-phi-3-mini-128k-instruct-vitis-npu)
 
 
@@ -359,6 +370,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruct for local inference on Int...
 
+- [phi-3-mini-4k-instruct-qnn-npu](models-phi-3-mini-4k-instruct-qnn-npu)
+
+
+  > This model is an optimized version of phi-3-mini-4k-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3-mini-4k-instruct for local inference on QNN N...
+
 - [Phi-3-mini-4k-instruct-vitis-npu](models-Phi-3-mini-4k-instruct-vitis-npu)
 
 
@@ -369,6 +391,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Ins...
+
+- [phi-3.5-mini-128k-instruct-qnn-npu](models-phi-3.5-mini-128k-instruct-qnn-npu)
+
+
+  > This model is an optimized version of phi-3.5-mini-128k-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3.5-mini-128k-instruct for local inference ...
 
 - [Phi-3.5-mini-instruct-cuda-gpu](models-Phi-3.5-mini-instruct-cuda-gpu)
 
@@ -700,6 +733,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-1.5B-Instruct for local inference o...
 
+- [qwen2.5-1.5b-instruct-qnn-npu](models-qwen2.5-1.5b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-1.5b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-1.5b-instruct for local inference on QNN NPU...
+
 - [qwen2.5-1.5b-instruct-test-openvino-npu](models-qwen2.5-1.5b-instruct-test-openvino-npu)
 
 
@@ -857,6 +901,18 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-7B-Instruct for local inference on In...
+
+- [qwen2.5-7b-instruct-qnn-npu](models-qwen2.5-7b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-7b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-7b-instruct for local inference on QNN NPUs.
+-...
 
 - [qwen2.5-7b-instruct-vitis-npu](models-qwen2.5-7b-instruct-vitis-npu)
 
