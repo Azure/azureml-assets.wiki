@@ -27,4 +27,4 @@ Component to finetune the model using the medical image data
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageparse-finetune/versions/1
+azureml://registries/azureml/environments/acft-medimageparse-finetune/versions/2

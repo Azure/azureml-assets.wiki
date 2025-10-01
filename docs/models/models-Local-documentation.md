@@ -266,6 +266,23 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Mistral-7B-I...
 
+- [openai-whisper-large-v3-turbo](models-openai-whisper-large-v3-turbo)
+
+
+  > This model is an optimized version of Whisper Large V3 Turbo for local inference. Optimized models are published here in ONNX format to run on CPU, GPU, and NPU across devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the...
+
+- [openai-whisper-large-v3-turbo-cuda-gpu](models-openai-whisper-large-v3-turbo-cuda-gpu)
+
+
+  > Whisper Large V3 Turbo is an advanced speech recognition model, optimized for high-performance GPU inference. It is suitable for automatic speech recognition (ASR) tasks in various domains, leveraging large-scale training data for robust multilingual transcription. This model is an optimized vers...
+
+- [openai-whisper-large-v3-turbo-generic-cpu](models-openai-whisper-large-v3-turbo-generic-cpu)
+
+
+  > Whisper Large V3 Turbo is an advanced speech recognition model, optimized for high-performance CPU inference. It is suitable for automatic speech recognition (ASR) tasks in various domains, leveraging large-scale training data for robust multilingual transcription. This model is designed for scen...
+
 - [openai-whisper-tiny-generic-cpu](models-openai-whisper-tiny-generic-cpu)
 
 
