@@ -91,6 +91,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of th...
 
+- [DeepSeek-R1-Distill-Qwen-1.5B-trtrtx-gpu](models-DeepSeek-R1-Distill-Qwen-1.5B-trtrtx-gpu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-1.5B to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-1.5B for l...
+
 - [deepseek-r1-distill-qwen-14b](models-deepseek-r1-distill-qwen-14b)
 
 
@@ -139,6 +150,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the...
+
+- [deepseek-r1-distill-qwen-14b-trtrtx-gpu](models-deepseek-r1-distill-qwen-14b-trtrtx-gpu)
+
+
+  > This model is an optimized version of deepseek-r1-distill-qwen-14b to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the deepseek-r1-distill-qwen-14b for loc...
 
 - [deepseek-r1-distill-qwen-7b](models-deepseek-r1-distill-qwen-7b)
 
@@ -199,6 +221,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the ...
+
+- [DeepSeek-R1-Distill-Qwen-7B-trtrtx-gpu](models-DeepSeek-R1-Distill-Qwen-7B-trtrtx-gpu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-7B for local...
 
 - [DeepSeek-R1-Distill-Qwen-7B-vitis-npu](models-DeepSeek-R1-Distill-Qwen-7B-vitis-npu)
 
@@ -332,6 +365,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the phi-3-mini-128k-instruct for local inference on Q...
 
+- [phi-3-mini-128k-instruct-trtrtx-gpu](models-phi-3-mini-128k-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of phi-3-mini-128k-instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3-mini-128k-instruct for local infer...
+
 - [phi-3-mini-128k-instruct-vitis-npu](models-phi-3-mini-128k-instruct-vitis-npu)
 
 
@@ -398,6 +442,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the phi-3-mini-4k-instruct for local inference on QNN N...
 
+- [phi-3-mini-4k-instruct-trtrtx-gpu](models-phi-3-mini-4k-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of phi-3-mini-4k-instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3-mini-4k-instruct for local inference...
+
 - [Phi-3-mini-4k-instruct-vitis-npu](models-Phi-3-mini-4k-instruct-vitis-npu)
 
 
@@ -419,6 +474,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the phi-3.5-mini-128k-instruct for local inference ...
+
+- [phi-3.5-mini-128k-instruct-trtrtx-gpu](models-phi-3.5-mini-128k-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Phi-3.5-mini-instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3.5-mini-instruct for local inference o...
 
 - [Phi-3.5-mini-instruct-cuda-gpu](models-Phi-3.5-mini-instruct-cuda-gpu)
 
@@ -641,6 +707,18 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-reasoning for local in...
 
+- [Phi-4-trtrtx-gpu](models-Phi-4-trtrtx-gpu)
+
+
+  > This model is an optimized version of Phi-4 to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4 for local inference on TensorRT-RTX GPUs.
+- **Disclai...
+
 - [qwen2.5-0.5b-instruct](models-qwen2.5-0.5b-instruct)
 
 
@@ -689,6 +767,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-0...
+
+- [qwen2.5-0.5b-instruct-trtrtx-gpu](models-qwen2.5-0.5b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-0.5B-Instruct to enable local inference on TensorRT-RTX GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qw...
 
 - [qwen2.5-0.5b-instruct-vitis-npu](models-qwen2.5-0.5b-instruct-vitis-npu)
 
@@ -794,6 +883,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Q...
 
+- [qwen2.5-1.5b-instruct-trtrtx-gpu](models-qwen2.5-1.5b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5b-instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Qwen2.5-1.5b-instruct for local inference o...
+
 - [qwen2.5-14b-instruct](models-qwen2.5-14b-instruct)
 
 
@@ -831,6 +931,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-14B-Inst...
+
+- [qwen2.5-14b-instruct-trtrtx-gpu](models-qwen2.5-14b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-14B-Instruct to enable local inference on TensorRT-RTX GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwe...
 
 - [qwen2.5-3b-instruct](models-qwen2.5-3b-instruct)
 
@@ -991,6 +1102,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
 
+- [qwen2.5-coder-0.5b-instruct-trtrtx-gpu](models-qwen2.5-coder-0.5b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on TensorRT-RTX GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of ...
+
 - [qwen2.5-coder-0.5b-instruct-vitis-npu](models-qwen2.5-coder-0.5b-instruct-vitis-npu)
 
 
@@ -1050,6 +1172,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
 
+- [qwen2.5-coder-1.5b-instruct-trtrtx-gpu](models-qwen2.5-coder-1.5b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-1.5B-Instruct to enable local inference on TensorRT-RTX GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of ...
+
 - [qwen2.5-coder-1.5b-instruct-vitis-npu](models-qwen2.5-coder-1.5b-instruct-vitis-npu)
 
 
@@ -1098,6 +1231,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Co...
+
+- [qwen2.5-coder-14b-instruct-trtrtx-gpu](models-qwen2.5-coder-14b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-14B-Instruct for ...
 
 - [qwen2.5-coder-3b-instruct](models-qwen2.5-coder-3b-instruct)
 
@@ -1185,6 +1329,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for local inf...
+
+- [qwen2.5-coder-7b-instruct-trtrtx-gpu](models-qwen2.5-coder-7b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for lo...
 
 - [qwen2.5-coder-7b-instruct-vitis-npu](models-qwen2.5-coder-7b-instruct-vitis-npu)
 
