@@ -4,22 +4,22 @@
 
 AzureML minimal/Python 3.12 cuda12.4 environment.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-py312-cuda12.4-inference/version/4](https://ml.azure.com/registries/azureml/environments/minimal-py312-cuda12.4-inference/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/minimal-py312-cuda12.4-inference/version/5](https://ml.azure.com/registries/azureml/environments/minimal-py312-cuda12.4-inference/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/minimal-py312-cuda12.4-inference:4
+**Docker image**: mcr.microsoft.com/azureml/curated/minimal-py312-cuda12.4-inference:5
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-cuda12.4-ubuntu22.04:20250915.v1
+FROM mcr.microsoft.com/azureml/inference-base-cuda12.4-ubuntu22.04@sha256:b6df6d2fb7358c57c7005834a313028aa3bff38a4b8f885e390be7c40af24c20
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
