@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/18](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/19](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:18
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:19
 
 ## Docker build context
 
@@ -101,7 +101,26 @@ RUN apt-get update && \
         python3.10 \
         libpython3.10-minimal \
         python3.10-minimal \
-        libarchive13 && \
+        libarchive13 \
+        # Vulnerabiltiy fixes
+        cpp-11 \
+        libtsan0 \
+        libstdc++-11-dev \
+        gcc-11 \
+        libgcc-11-dev \
+        g++-11 \
+        libasan6 \
+        gcc-11-base \
+        libquadmath0 \
+        libstdc++6 \
+        libatomic1 \
+        liblsan0 \
+        libubsan1 \
+        libcc1-0 \
+        libgcc-s1 \
+        libgomp1 \
+        gcc-12-base \
+        libitm1 && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
                
