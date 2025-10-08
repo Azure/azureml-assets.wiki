@@ -4,22 +4,22 @@
 
 (Private Preview) An environment used by Azure Amelie Agent for inferencing the models. This environment is part of a preview feature, and subject to the supplemental terms of use for Microsoft Azure Previews (https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview`  `Python : 3.11`  `Training` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/amelie-inference/version/2](https://ml.azure.com/registries/azureml/environments/amelie-inference/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/amelie-inference/version/3](https://ml.azure.com/registries/azureml/environments/amelie-inference/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/amelie-inference:2
+**Docker image**: mcr.microsoft.com/azureml/curated/amelie-inference:3
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2204:20251005.v1
+FROM mcr.microsoft.com/azureml/inference-base-2204:20251006.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/minimal
