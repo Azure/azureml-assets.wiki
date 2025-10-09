@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 81
+**Version**: 82
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/81](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/81)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/82](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/82)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:81
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:82
 
 ## Docker build context
 
@@ -57,10 +57,10 @@ ENV CONDA_PREFIX=$AZUREML_CONDA_ENVIRONMENT_PATH
 WORKDIR /
 
 # When copied to assets repo, change to install from public pypi
-RUN pip install llm-optimized-inference==0.2.40 --no-cache-dir
+RUN pip install llm-optimized-inference==0.2.41 --no-cache-dir
 
 # torch installation
-RUN pip install --no-cache-dir torch==2.7.1
+RUN pip install --no-cache-dir torch==2.8.0
 
 # Direct pip install from URL; avoids temporary file
 # RUN pip install --no-cache-dir https://automlsamplenotebookdata.blob.core.windows.net/flash-attn/flash_attn-2.7.4.post1-cp310-cp310-linux_x86_64.whl
