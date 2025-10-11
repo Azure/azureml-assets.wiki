@@ -2143,6 +2143,17 @@ Real time|<a href="https://microsoft.github.io...
 - **Model Description:** This is a conversion of the qwen2.5-7b-instruct for local inference on QNN NPUs.
 -...
 
+- [qwen2.5-7b-instruct-trtrtx-gpu](models-qwen2.5-7b-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-7B-Instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-7B-Instruct for local inferenc...
+
 - [qwen2.5-7b-instruct-vitis-npu](models-qwen2.5-7b-instruct-vitis-npu)
 
 

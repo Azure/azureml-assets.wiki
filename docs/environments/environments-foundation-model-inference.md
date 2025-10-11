@@ -4,15 +4,15 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 82
+**Version**: 83
 
 ### Tags 
 
-`Preview`  `DS-MII`  `VLLM` 
+`Preview`  `DS-MII`  `VLLM : 0.10.2` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/82](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/82)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/83](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/83)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:82
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:83
 
 ## Docker build context
 

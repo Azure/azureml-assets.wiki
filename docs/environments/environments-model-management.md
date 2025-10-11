@@ -4,15 +4,15 @@
 
 Environment used by Model Management components
 
-**Version**: 58
+**Version**: 59
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/58](https://ml.azure.com/registries/azureml/environments/model-management/version/58)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/59](https://ml.azure.com/registries/azureml/environments/model-management/version/59)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:58
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:59
 
 ## Docker build context
 
@@ -36,7 +36,7 @@ COPY requirements.txt .
 # This line is added because azureml-automl-dnn-vision depends on python 3.9.
 # Added ignore python requires to get this installed.
 # RUN pip install --ignore-requires-python azureml-automl-dnn-vision
-RUN pip install azureml-automl-dnn-vision
+RUN pip install --no-deps azureml-automl-dnn-vision
 
 RUN pip install -r requirements.txt --no-cache-dir
 
