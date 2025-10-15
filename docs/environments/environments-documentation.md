@@ -22,6 +22,8 @@
 
 - [Designer](environments-Designer-documentation)
 
+- [Environments](environments-Environments-documentation)
+
 - [Evaluation](environments-Evaluation-documentation)
 
 - [Inference](environments-Inference-documentation)
@@ -276,6 +278,11 @@
 
 
   > Environment used for deploying model to use DS-MII or vLLM for inference
+
+- [foundation-model-serve](environments-foundation-model-serve)
+
+
+  > Environment used for deploying model using inference server
 
 - [general-langchain-app-deployment](environments-general-langchain-app-deployment)
 
