@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 62
+**Version**: 63
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/62](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/62)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/63](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/63)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:62
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:63
 
 ## Docker build context
 
@@ -40,8 +40,8 @@ RUN pip install gunicorn==23.0.0
 RUN pip install onnxruntime==1.17.3
 RUN pip install onnx==1.17.0
 RUN pip install scikit-learn==1.5.0
-RUN pip install azureml-acft-common-components==0.0.81
-RUN pip install azureml-acft-accelerator==0.0.81
+RUN pip install azureml-acft-common-components==0.0.82
+RUN pip install azureml-acft-accelerator==0.0.82
 # Upgrade requests in the system Python (3.13) for fixing vulnerability
 RUN /opt/conda/bin/python3.13 -m pip install --upgrade requests urllib3 || true
 
