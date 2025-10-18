@@ -4,15 +4,15 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 38
+**Version**: 39
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/38](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/38)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/39](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/39)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:38
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:39
 
 ## Docker build context
 
@@ -41,5 +41,6 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q --solver=cla
         
 ## Vulnerability fix
 RUN pip install tqdm requests==2.32.4
+
 
 ```

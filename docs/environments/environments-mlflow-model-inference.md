@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/11](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/12](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:11
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:12
 
 ## Docker build context
 
@@ -153,6 +153,7 @@ RUN conda clean -afy && \
 RUN pip install pipdeptree
 
 USER dockeruser
+
 
 CMD [ "runsvdir", "/var/runit" ]
 
