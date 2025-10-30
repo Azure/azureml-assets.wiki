@@ -299,6 +299,27 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Mistral-7B-I...
 
+- [openai-whisper-base](models-openai-whisper-base)
+
+
+  > This model is an optimized version of Whisper Base for local inference. Optimized models are published here in ONNX format to run on CPU, GPU, and NPU across devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original...
+
+- [openai-whisper-base-cuda-gpu](models-openai-whisper-base-cuda-gpu)
+
+
+  > This model is an optimized version of Whisper Base for local inference. Optimized models are published here in ONNX format to run on CUDA devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https:/...
+
+- [openai-whisper-base-generic-cpu](models-openai-whisper-base-generic-cpu)
+
+
+  > This model is an optimized version of Whisper Base for local inference. Optimized models are published here in ONNX format to run on CPU devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https://...
+
 - [openai-whisper-large-v3-turbo](models-openai-whisper-large-v3-turbo)
 
 
@@ -316,10 +337,68 @@
 
   > Whisper Large V3 Turbo is an advanced speech recognition model, optimized for high-performance CPU inference. It is suitable for automatic speech recognition (ASR) tasks in various domains, leveraging large-scale training data for robust multilingual transcription. This model is designed for scen...
 
+- [openai-whisper-medium](models-openai-whisper-medium)
+
+
+  > This model is an optimized version of Whisper Medium for local inference. Optimized models are published here in ONNX format to run on CPU, GPU, and NPU across devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [origin...
+
+- [openai-whisper-medium-cuda-gpu](models-openai-whisper-medium-cuda-gpu)
+
+
+  > This model is an optimized version of Whisper Medium for local inference. Optimized models are published here in ONNX format to run on CUDA devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https...
+
+- [openai-whisper-medium-generic-cpu](models-openai-whisper-medium-generic-cpu)
+
+
+  > This model is an optimized version of Whisper Medium for local inference. Optimized models are published here in ONNX format to run on CPU devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https:...
+
+- [openai-whisper-small](models-openai-whisper-small)
+
+
+  > This model is an optimized version of Whisper Small for local inference. Optimized models are published here in ONNX format to run on CPU, GPU, and NPU across devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [origina...
+
+- [openai-whisper-small-cuda-gpu](models-openai-whisper-small-cuda-gpu)
+
+
+  > This model is an optimized version of Whisper Small for local inference. Optimized models are published here in ONNX format to run on CUDA devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https:...
+
+- [openai-whisper-small-generic-cpu](models-openai-whisper-small-generic-cpu)
+
+
+  > This model is an optimized version of Whisper Small for local inference. Optimized models are published here in ONNX format to run on CPU devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https:/...
+
+- [openai-whisper-tiny](models-openai-whisper-tiny)
+
+
+  > This model is an optimized version of Whisper Tiny for local inference. Optimized models are published here in ONNX format to run on CPU, GPU, and NPU across devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original...
+
+- [openai-whisper-tiny-cuda-gpu](models-openai-whisper-tiny-cuda-gpu)
+
+
+  > This model is an optimized version of Whisper Tiny for local inference. Optimized models are published here in ONNX format to run on CUDA devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https:/...
+
 - [openai-whisper-tiny-generic-cpu](models-openai-whisper-tiny-generic-cpu)
 
 
-  > Whisper is an OpenAI pre-trained speech recognition model with potential applications for ASR solutions for developers. However, due to weak supervision and large-scale noisy data, it should be used with caution in high-risk domains. The model has been trained on 680k hours of audio data represen...
+  > This model is an optimized version of Whisper Tiny for local inference. Optimized models are published here in ONNX format to run on CPU devices, including server platforms, desktops, and mobile, with the precision best suited to each of these targets.
+
+> Review the [original model card](https://...
 
 - [Phi-3-mini-128k-instruct-cuda-gpu](models-Phi-3-mini-128k-instruct-cuda-gpu)
 
