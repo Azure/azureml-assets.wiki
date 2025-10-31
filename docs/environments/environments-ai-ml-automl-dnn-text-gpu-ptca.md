@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 35
+**Version**: 36
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/35](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/36](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/36)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:35
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:36
 
 ## Docker build context
 
@@ -33,6 +33,9 @@ RUN apt-get update && \
         libpam0g \
         libpam-modules-bin \
         libpam-modules \
+        libc-bin \
+        dpkg-dev \
+        libssl-dev \
         libpam-runtime && \
     apt-get install -y sudo=1.9.9-1ubuntu2.5 && \
     apt-mark hold sudo && \
@@ -42,9 +45,9 @@ RUN pip install 'azureml-automl-dnn-nlp==1.60.0'
 RUN pip install 'azureml-defaults==1.60.0'
 
 RUN pip uninstall -y onnxruntime
-RUN pip install torch==2.7.1 torchvision==0.22.1
+RUN pip install torch==2.8.0 torchvision==0.23.0
 # Install/upgrade torch in ptca env if it exists (fixes vulnerability)
-RUN /opt/conda/envs/ptca/bin/pip install --force-reinstall torch==2.7.1 torchvision==0.22.1 || true
+RUN /opt/conda/envs/ptca/bin/pip install --force-reinstall torch==2.8.0 torchvision==0.23.0 || true
 
 RUN pip install onnx==1.17.0
 RUN pip uninstall -y onnxruntime-training

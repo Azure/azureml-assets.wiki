@@ -80,6 +80,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Di...
 
+- [DeepSeek-R1-Distill-Qwen-1.5B-openvino-gpu](models-DeepSeek-R1-Distill-Qwen-1.5B-openvino-gpu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-1.5B to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-1.5B for local in...
+
 - [deepseek-r1-distill-qwen-1.5b-qnn-npu](models-deepseek-r1-distill-qwen-1.5b-qnn-npu)
 
 
@@ -139,6 +150,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Dis...
+
+- [DeepSeek-R1-Distill-Qwen-14B-openvino-gpu](models-DeepSeek-R1-Distill-Qwen-14B-openvino-gpu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-14B to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-14B for local infe...
 
 - [deepseek-r1-distill-qwen-14b-qnn-npu](models-deepseek-r1-distill-qwen-14b-qnn-npu)
 
@@ -200,6 +222,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Dist...
 
+- [DeepSeek-R1-Distill-Qwen-7B-openvino-gpu](models-DeepSeek-R1-Distill-Qwen-7B-openvino-gpu)
+
+
+  > This model is an optimized version of DeepSeek-R1-Distill-Qwen-7B to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-7B for local infere...
+
 - [DeepSeek-R1-Distill-Qwen-7B-openvino-npu](models-DeepSeek-R1-Distill-Qwen-7B-openvino-npu)
 
 
@@ -243,6 +276,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the DeepSeek-R1-Distill-Qwen-7B for local inferenc...
+
+- [Mistral-7B-Instruct-v0-2-openvino-gpu](models-Mistral-7B-Instruct-v0-2-openvino-gpu)
+
+
+  > This model is an optimized version of Mistral-7B-Instruct-v0.2 to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for local infer...
 
 - [Mistral-7B-Instruct-v0-2-openvino-npu](models-Mistral-7B-Instruct-v0-2-openvino-npu)
 
@@ -433,6 +477,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-128K-Ins...
 
+- [Phi-3-mini-128k-instruct-openvino-gpu](models-Phi-3-mini-128k-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-3-Mini-128K-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-128K-Instruct for local inference on...
+
 - [phi-3-mini-128k-instruct-qnn-npu](models-phi-3-mini-128k-instruct-qnn-npu)
 
 
@@ -498,6 +553,17 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruc...
+
+- [Phi-3-mini-4k-instruct-openvino-gpu](models-Phi-3-mini-4k-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-3-Mini-4K-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3-Mini-4K-Instruct for local inference on Int...
 
 - [Phi-3-mini-4k-instruct-openvino-npu](models-Phi-3-mini-4k-instruct-openvino-npu)
 
@@ -598,6 +664,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3.5-mini-instruct ...
 
+- [Phi-3.5-mini-instruct-openvino-gpu](models-Phi-3.5-mini-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-3.5-Mini-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3.5-Mini-Instruct for local inference on Intel...
+
 - [Phi-4-cuda-gpu](models-Phi-4-cuda-gpu)
 
 
@@ -666,6 +743,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-instruct for ...
 
+- [phi-4-mini-instruct-openvino-gpu](models-phi-4-mini-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-4-mini-instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-instruct for local inference on Intel GPU...
+
 - [phi-4-mini-instruct-openvino-npu](models-phi-4-mini-instruct-openvino-npu)
 
 
@@ -721,6 +809,16 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-reasoning fo...
 
+- [Phi-4-mini-reasoning-openvino-gpu](models-Phi-4-mini-reasoning-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-4-mini-reasoning to enable local inference on Intel GPUs.
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4-mini-reasoning for local inference on Intel GP...
+
 - [Phi-4-mini-reasoning-openvino-npu](models-Phi-4-mini-reasoning-openvino-npu)
 
 
@@ -752,6 +850,17 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-4-mini-reasoning for local inference on AMD NPUs.
 ...
+
+- [phi-4-openvino-gpu](models-phi-4-openvino-gpu)
+
+
+  > This model is an optimized version of Phi-4 to enable local inference on Intel GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-4 for local inference on Int...
 
 - [Phi-4-reasoning-cuda-gpu](models-Phi-4-reasoning-cuda-gpu)
 
@@ -836,6 +945,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-0.5B-In...
 
+- [qwen2.5-0.5b-instruct-openvino-gpu](models-qwen2.5-0.5b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-0.5B-Instruct to enable local inference on Intel GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-0...
+
 - [qwen2.5-0.5b-instruct-openvino-npu](models-qwen2.5-0.5b-instruct-openvino-npu)
 
 
@@ -906,6 +1026,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-1.5B-In...
+
+- [qwen2.5-1.5b-instruct-openvino-gpu](models-qwen2.5-1.5b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-1.5B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-1.5B-Instruct for local inference o...
 
 - [qwen2.5-1.5b-instruct-openvino-npu](models-qwen2.5-1.5b-instruct-openvino-npu)
 
@@ -1011,6 +1142,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-14B-Inst...
 
+- [qwen2.5-14b-instruct-openvino-gpu](models-qwen2.5-14b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-14B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-14B-Instruct for local inference on ...
+
 - [qwen2.5-14b-instruct-trtrtx-gpu](models-qwen2.5-14b-instruct-trtrtx-gpu)
 
 
@@ -1098,6 +1240,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-7B-Instru...
 
+- [qwen2.5-7b-instruct-openvino-gpu](models-qwen2.5-7b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-7B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-7B-Instruct for local inference on In...
+
 - [qwen2.5-7b-instruct-openvino-npu](models-qwen2.5-7b-instruct-openvino-npu)
 
 
@@ -1181,6 +1334,17 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-C...
 
+- [qwen2.5-coder-0.5b-instruct-openvino-gpu](models-qwen2.5-coder-0.5b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
+
 - [qwen2.5-coder-0.5b-instruct-openvino-npu](models-qwen2.5-coder-0.5b-instruct-openvino-npu)
 
 
@@ -1250,6 +1414,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-C...
+
+- [qwen2.5-coder-1.5b-instruct-openvino-gpu](models-qwen2.5-coder-1.5b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-0.5B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
 
 - [qwen2.5-coder-1.5b-instruct-openvino-npu](models-qwen2.5-coder-1.5b-instruct-openvino-npu)
 
@@ -1321,6 +1496,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Co...
+
+- [qwen2.5-coder-14b-instruct-openvino-gpu](models-qwen2.5-coder-14b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-14B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-14B-Instruct for local i...
 
 - [qwen2.5-coder-14b-instruct-trtrtx-gpu](models-qwen2.5-coder-14b-instruct-trtrtx-gpu)
 
@@ -1408,6 +1594,17 @@
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Cod...
+
+- [qwen2.5-coder-7b-instruct-openvino-gpu](models-qwen2.5-coder-7b-instruct-openvino-gpu)
+
+
+  > This model is an optimized version of Qwen2.5-Coder-7B-Instruct to enable local inference on Intel GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for local inf...
 
 - [qwen2.5-coder-7b-instruct-openvino-npu](models-qwen2.5-coder-7b-instruct-openvino-npu)
 

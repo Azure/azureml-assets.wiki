@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/19](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/20](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:19
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:20
 
 ## Docker build context
 
@@ -71,6 +71,8 @@ RUN apt-get update && \
     binutils-multiarch \
     libk5crypto3 \
     libcap2  \
+    gpgconf \
+    dpkg-dev \
     # Perl vulnerability fixes
     perl-modules-5.34 \
     perl \

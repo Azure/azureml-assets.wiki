@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 43
+**Version**: 44
 
 ### Tags 
 
 `PyTorch : 2.2`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0`  `Checkpointing:Nebula : 0.16.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/43](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/44](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/44)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:43
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:44
 
 ## Docker build context
 
@@ -70,6 +70,9 @@ RUN apt-get update && \
         libpam-modules-bin \
         libpam-modules \
         libpam-runtime \
+        libc-bin \
+        libssl-dev \
+        dpkg-dev \
         sudo && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 

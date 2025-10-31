@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 34
+**Version**: 35
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/34](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/34)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/35](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/35)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:34
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:35
 
 ## Docker build context
 
@@ -136,8 +136,8 @@ RUN pip install \
 RUN HOROVOD_WITH_PYTORCH=1 pip install --no-cache-dir git+https://github.com/horovod/horovod@3a31d933a13c7c885b8a673f4172b17914ad334d
 
 # Fix vulnerabilities
-RUN pip install --force-reinstall torch==2.7.1 --no-cache-dir
-RUN pip install --force-reinstall torchvision==0.22.1 --no-cache-dir
+RUN pip install --force-reinstall torch==2.8.0 --no-cache-dir
+RUN pip install --force-reinstall torchvision==0.23.0 --no-cache-dir
 RUN pip install --upgrade 'requests==2.32.4'
 RUN pip install --upgrade 'urllib3==2.5.0'
 RUN pip install --upgrade 'pillow==11.3.0'
