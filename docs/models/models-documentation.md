@@ -1042,6 +1042,18 @@ For full details...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Mistral-7B-I...
 
+- [mistralai-Mistral-7B-Instruct-v0-2-trtrtx-gpu](models-mistralai-Mistral-7B-Instruct-v0-2-trtrtx-gpu)
+
+
+  > This model is an optimized version of Mistral-7B-Instruct-v0.2 to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for loc...
+
 - [mistralai-Mistral-7B-Instruct-v0-3](models-mistralai-Mistral-7B-Instruct-v0-3)
 
 
