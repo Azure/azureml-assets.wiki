@@ -22,7 +22,8 @@ Environment used by framework selector component for automl image workloads
 # PTCA image
 FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu118-py310-torch271:biweekly.202509.2
 
-RUN apt-get -y update && apt-get install -y expat
+RUN apt-get -y update && apt-get install -y expat libxml2 libc-bin libc-bin libc-dev locales libc6 dpkg-dev dpkg libdpkg-perl libssl-dev libssl3 openssl
+
 
 # Install required packages
 COPY requirements.txt .
