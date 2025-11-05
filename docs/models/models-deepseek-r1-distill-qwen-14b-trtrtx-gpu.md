@@ -18,7 +18,7 @@ See Hugging Face model [DeepSeek-R1-Distill-Qwen-14B](https://huggingface.co/dee
 
 ### Tags 
 
-`foundryLocal : test`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : deepseek-ai-DeepSeek-R1-Distill-Qwen-14B`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : deepseek-ai-DeepSeek-R1-Distill-Qwen-14B`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/1)
 

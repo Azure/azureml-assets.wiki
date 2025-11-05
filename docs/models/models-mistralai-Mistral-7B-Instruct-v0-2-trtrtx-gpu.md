@@ -20,7 +20,7 @@ See Hugging Face model [Mistral-7B-Instruct-v0.2](https://huggingface.co/mistral
 
 ### Tags 
 
-`foundryLocal : test`  `license : Apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://www.apache.org/licenses/LICENSE-2.0.html>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : mistralai-mistral-7b-instruct-v0.2`  `directoryPath : mistralai-Mistral-7B-Instruct-v0.2`  `promptTemplate : {"system": "<s>", "user": "[INST]\n{Content}\n[/INST]", "assistant": "{Content}</s>", "prompt": "[INST]\n{Content}\n[/INST]"}` 
+`foundryLocal`  `license : Apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://www.apache.org/licenses/LICENSE-2.0.html>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : mistralai-mistral-7b-instruct-v0.2`  `directoryPath : mistralai-Mistral-7B-Instruct-v0.2`  `promptTemplate : {"system": "<s>", "user": "[INST]\n{Content}\n[/INST]", "assistant": "{Content}</s>", "prompt": "[INST]\n{Content}\n[/INST]"}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2-trtrtx-gpu/version/1](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2-trtrtx-gpu/version/1)
 
