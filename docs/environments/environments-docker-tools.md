@@ -4,18 +4,18 @@
 
 System environment with docker tools including Oras, Trivy.
 
-**Version**: 20
+**Version**: 21
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/20](https://ml.azure.com/registries/azureml/environments/docker-tools/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/21](https://ml.azure.com/registries/azureml/environments/docker-tools/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:20
+**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:21
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20251002.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20251104.v1
 
 # Add Docker's official GPG key:
 RUN apt-get update && \
@@ -33,8 +33,8 @@ RUN echo \
 RUN apt-get update && \
     apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 
-ENV TRIVY_VERSION=0.58.1
-ENV ORAS_VERSION=1.2.2
+ENV TRIVY_VERSION=0.67.2
+ENV ORAS_VERSION=1.3.0
 
 RUN wget https://github.com/aquasecurity/trivy/releases/download/v${TRIVY_VERSION}/trivy_${TRIVY_VERSION}_Linux-64bit.deb && \
     dpkg -i trivy_${TRIVY_VERSION}_Linux-64bit.deb && \

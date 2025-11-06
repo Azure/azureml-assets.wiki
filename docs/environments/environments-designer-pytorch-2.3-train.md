@@ -4,22 +4,22 @@
 
 AzureML Designer PyTorch Train image
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `Python : 3.12.8`  `OS : Ubuntu22.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/15](https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/16](https://ml.azure.com/registries/azureml/environments/designer-pytorch-2.3-train/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-pytorch-2.3-train:15
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-pytorch-2.3-train:16
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20251002.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20251104.v1
 
 WORKDIR /
 

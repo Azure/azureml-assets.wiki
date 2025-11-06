@@ -4,15 +4,15 @@
 
 Environment used by Model Management components
 
-**Version**: 59
+**Version**: 60
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/59](https://ml.azure.com/registries/azureml/environments/model-management/version/59)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/60](https://ml.azure.com/registries/azureml/environments/model-management/version/60)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:59
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:60
 
 ## Docker build context
 
@@ -32,6 +32,8 @@ RUN wget https://go.dev/dl/go1.24.4.linux-amd64.tar.gz && \
 ENV PATH="/usr/local/go/bin:$PATH"
 
 COPY requirements.txt .
+
+RUN python3 -m pip install --upgrade pip==25.3 setuptools wheel
 
 # This line is added because azureml-automl-dnn-vision depends on python 3.9.
 # Added ignore python requires to get this installed.
