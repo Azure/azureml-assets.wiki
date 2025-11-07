@@ -20,7 +20,7 @@ See Hugging Face model [Whisper Tiny](https://huggingface.co/openai/whisper-tiny
 
 ### Tags 
 
-`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-tiny`  `directoryPath : cpu-fp32`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-tiny`  `directoryPath : cpu-fp32`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-generic-cpu/version/2)
 

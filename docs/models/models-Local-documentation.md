@@ -621,28 +621,6 @@
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3-Mini-4K-Ins...
 
-- [phi-3.5-mini-128k-instruct-qnn-npu](models-phi-3.5-mini-128k-instruct-qnn-npu)
-
-
-  > This model is an optimized version of phi-3.5-mini-128k-instruct to enable local inference on QNN NPUs.
-
-# Model Description
-- **Developed by:** Microsoft
-- **Model type:** ONNX
-- **License:** MIT
-- **Model Description:** This is a conversion of the phi-3.5-mini-128k-instruct for local inference ...
-
-- [phi-3.5-mini-128k-instruct-trtrtx-gpu](models-phi-3.5-mini-128k-instruct-trtrtx-gpu)
-
-
-  > This model is an optimized version of Phi-3.5-mini-instruct to enable local inference on TensorRT-RTX GPUs.
-
-# Model Description
-- **Developed by:** Microsoft
-- **Model type:** ONNX
-- **License:** MIT
-- **Model Description:** This is a conversion of the Phi-3.5-mini-instruct for local inference o...
-
 - [Phi-3.5-mini-instruct-cuda-gpu](models-Phi-3.5-mini-instruct-cuda-gpu)
 
 
@@ -686,6 +664,28 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is a conversion of the Phi-3.5-Mini-Instruct for local inference on Intel...
+
+- [phi-3.5-mini-instruct-qnn-npu](models-phi-3.5-mini-instruct-qnn-npu)
+
+
+  > This model is an optimized version of phi-3.5-mini-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the phi-3.5-mini-instruct for local inference on QNN NPU...
+
+- [phi-3.5-mini-instruct-trtrtx-gpu](models-phi-3.5-mini-instruct-trtrtx-gpu)
+
+
+  > This model is an optimized version of Phi-3.5-mini-instruct to enable local inference on TensorRT-RTX GPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the Phi-3.5-mini-instruct for local inference o...
 
 - [Phi-4-cuda-gpu](models-Phi-4-cuda-gpu)
 
