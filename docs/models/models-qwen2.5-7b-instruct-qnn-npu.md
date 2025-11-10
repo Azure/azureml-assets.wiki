@@ -15,12 +15,12 @@ This model is an optimized version of qwen2.5-7b-instruct to enable local infere
 See Hugging Face model [qwen2.5-7b-instruct](https://huggingface.co/Qwen/qwen2.5-7b-instruct) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/qwen2.5-7b-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-7b`  `directoryPath : qwen2.5-7b`  `promptTemplate : {"system": "<|system|>You are Qwen, an AI assistant developed by Alibaba. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/qwen2.5-7b-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-7b`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>You are Qwen, an AI assistant developed by Alibaba. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/2)
 
 **License**: MIT

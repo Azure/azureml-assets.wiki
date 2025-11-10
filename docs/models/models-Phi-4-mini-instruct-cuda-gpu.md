@@ -14,12 +14,12 @@ This model is an optimized version of Phi-4-mini-instruct to enable local infere
 # Base Model Information
 See Hugging Face model [Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) for details.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : v3`  `promptTemplate : {"system": "<|system|>{Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <|tool_call|>`  `toolCallEnd : <|/tool_call|>`  `toolRegisterStart : <|tool|>`  `toolRegisterEnd : <|/tool|>`  `toolResponseStart : <|tool_response|>`  `toolResponseEnd : <|tool_response|>` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : v5`  `promptTemplate : {"system": "<|system|>{Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <|tool_call|>`  `toolCallEnd : <|/tool_call|>`  `toolRegisterStart : <|tool|>`  `toolRegisterEnd : <|/tool|>`  `toolResponseStart : <|tool_response|>`  `toolResponseEnd : <|tool_response|>` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/4](https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/5](https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/5)
 
 **License**: MIT

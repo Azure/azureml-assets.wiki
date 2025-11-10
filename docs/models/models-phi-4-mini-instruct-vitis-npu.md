@@ -14,12 +14,12 @@ This model is an optimized version of Phi-4-mini-instruct to enable local infere
 # Base Model Information
 See Hugging Face model [Phi-4-mini-instruct](https://huggingface.co/microsoft/Phi-4-mini-instruct) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : Phi-4-mini-instruct-vai`  `promptTemplate : {"system": "<|system|>{Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <|tool_call|>`  `toolCallEnd : <|/tool_call|>`  `toolRegisterStart : <|tool|>`  `toolRegisterEnd : <|/tool|>`  `toolResponseStart : <|tool_response|>`  `toolResponseEnd : <|tool_response|>` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-mini-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-mini`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>{Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `supportsToolCalling : true`  `toolCallStart : <|tool_call|>`  `toolCallEnd : <|/tool_call|>`  `toolRegisterStart : <|tool|>`  `toolRegisterEnd : <|/tool|>`  `toolResponseStart : <|tool_response|>`  `toolResponseEnd : <|tool_response|>` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-vitis-npu/version/1](https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-vitis-npu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-vitis-npu/version/2](https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-vitis-npu/version/2)
 
 **License**: MIT
