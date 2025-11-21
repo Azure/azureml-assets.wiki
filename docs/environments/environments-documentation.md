@@ -54,6 +54,11 @@
 
 ***
 
+- [acft-draft-model-training](environments-acft-draft-model-training)
+
+
+  > Environment used by Draft Model Training Pipeline
+
 - [acft-group-relative-policy-optimization](environments-acft-group-relative-policy-optimization)
 
 
@@ -103,6 +108,11 @@
 
 
   > Environment used by Multimodal classification Finetune components
+
+- [acft-rft-training](environments-acft-rft-training)
+
+
+  > Environment used by Multi-Strategy Reinforcement Finetuning Trainer
 
 - [acft-transformers-image-gpu](environments-acft-transformers-image-gpu)
 
