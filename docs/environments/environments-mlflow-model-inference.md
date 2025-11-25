@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/14](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/15](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:14
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:15
 
 ## Docker build context
 
@@ -117,7 +117,7 @@ RUN chown -R dockeruser:dockeruser /opt/miniconda
 USER dockeruser
 
 ENV PATH=/opt/miniconda/bin:$PATH
-RUN wget -qO /tmp/miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-py39_24.5.0-0-Linux-x86_64.sh && \
+RUN wget -qO /tmp/miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-py312_24.5.0-0-Linux-x86_64.sh && \
     bash /tmp/miniconda.sh -bf -p /opt/miniconda && \
     conda update --all -c conda-forge -y && \
     conda clean -ay && \
@@ -156,5 +156,4 @@ USER dockeruser
 
 
 CMD [ "runsvdir", "/var/runit" ]
-
 ```
