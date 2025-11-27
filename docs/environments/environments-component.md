@@ -4,15 +4,15 @@
 
 An environment for built-in component that can dynamically evaluate python expression for 1P request feature.
 
-**Version**: 68
+**Version**: 69
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/component/version/68](https://ml.azure.com/registries/azureml/environments/component/version/68)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/component/version/69](https://ml.azure.com/registries/azureml/environments/component/version/69)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/component:68
+**Docker image**: mcr.microsoft.com/azureml/curated/component:69
 
 ## Docker build context
 

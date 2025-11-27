@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 35
+**Version**: 36
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/35](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/36](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/36)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:35
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:36
 
 ## Docker build context
 
@@ -65,19 +65,19 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Install pip dependencies
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.60.0.post1 \
-                azureml-mlflow==1.60.0.post1 \
-                azureml-pipeline-core==1.60.0 \
-                azureml-telemetry==1.60.0 \
-                azureml-interpret==1.60.0 \
-                azureml-responsibleai==1.60.0 \
-                azureml-automl-core==1.60.0 \
-                azureml-automl-runtime==1.60.0 \
-                azureml-train-automl-client==1.60.0 \
-                azureml-train-automl-runtime==1.60.0 \
-                azureml-train-automl==1.60.0 \
-                azureml-dataset-runtime==1.60.0 \
-                azureml-defaults==1.60.0 \
+                azureml-core==1.61.0 \
+                azureml-mlflow==1.61.0 \
+                azureml-pipeline-core==1.61.0 \
+                azureml-telemetry==1.61.0 \
+                azureml-interpret==1.61.0 \
+                azureml-responsibleai==1.61.0 \
+                azureml-automl-core==1.61.0 \
+                azureml-automl-runtime==1.61.0 \
+                azureml-train-automl-client==1.61.0 \
+                azureml-train-automl-runtime==1.61.0 \
+                azureml-train-automl==1.61.0 \
+                azureml-dataset-runtime==1.61.0 \
+                azureml-defaults==1.61.0 \
                 # TODO: replace the hard coded above by a referenceto azureml-train-automl[tabular]
                 'mlflow-skinny==2.15.1' \
                 'xgboost==1.5.2' \
