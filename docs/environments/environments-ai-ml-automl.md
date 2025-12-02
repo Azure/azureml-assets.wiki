@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 36
+**Version**: 37
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/36](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/37)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:36
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:37
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20251110.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20251130.v1
 
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/azureml-automl
