@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 36
+**Version**: 37
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/36](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/37)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:36
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:37
 
 ## Docker build context
 
@@ -144,6 +144,7 @@ RUN pip install \
 RUN pip list && \
     pip install --upgrade 'starlette>=0.49.1' && \
     pip install pyarrow==14.0.2 \
+                accelerate==1.12.0 \
                 'transformers[sentencepiece,torch]==4.53.0' \
                 aiohttp==3.12.14
 
