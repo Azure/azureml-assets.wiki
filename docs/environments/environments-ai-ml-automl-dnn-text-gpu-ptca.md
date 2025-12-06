@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 37
+**Version**: 38
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/37)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/38](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/38)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:37
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:38
 
 ## Docker build context
 
@@ -69,9 +69,7 @@ RUN pip install \
 
 RUN pip uninstall -y onnxruntime
 RUN pip uninstall -y torch torchvision torchaudio
-RUN pip install torch==2.8.0  torchaudio==2.8.0 torchvision==0.23.0
-# Install/upgrade torch in ptca env if it exists (fixes vulnerability)
-RUN /opt/conda/envs/ptca/bin/pip install --force-reinstall torch==2.8.0 torchvision==0.23.0 || true
+RUN pip install --upgrade torch==2.8.0  torchaudio==2.8.0 torchvision==0.23.0
 
 # onnx and onnxruntime-training installation
 RUN pip install onnx==1.17.0
@@ -79,8 +77,8 @@ RUN pip uninstall -y onnxruntime-training
 RUN pip install -i https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/onnxruntime-cuda-12/pypi/simple/ onnxruntime-training==1.18.0
 
 # Install numpy
-RUN pip install "numpy==1.23.5" --force-reinstall
-RUN /opt/conda/bin/pip install "numpy==1.23.5" --force-reinstall || true
+RUN pip install --upgrade "numpy==1.23.5"
+RUN /opt/conda/bin/pip install --upgrade "numpy==1.23.5" || true
 
 # torch-ort installation
 RUN TORCH_CUDA_ARCH_LIST="5.2;6.0;7.0;8.0;8.6;9.0" python -m onnxruntime.training.ortmodule.torch_cpp_extensions.install
@@ -100,7 +98,8 @@ RUN pip install \
     'aiohttp==3.12.14' \
     'idna==3.7' \
     'requests==2.32.5' \
-    'urllib3==2.5.0'
+    'urllib3==2.5.0' \
+    'mlflow-skinny==2.15.1'
 
 # Patch for Pillow vulnerability
 RUN pip install --upgrade 'pillow==12.0.0'

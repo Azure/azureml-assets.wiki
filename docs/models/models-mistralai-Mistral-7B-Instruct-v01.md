@@ -62,13 +62,13 @@ make the model finely respect guardrails, allowing for deployment in environment
 ```
 
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `Featured`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm', 'ds_mii']`  `license : apache-2.0`  `task : chat-completion`  `author : Mistral AI`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/11](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/12](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/12)
 
 **License**: apache-2.0
 
