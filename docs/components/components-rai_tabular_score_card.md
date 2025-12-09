@@ -6,9 +6,9 @@
 
 Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.21.0
+**Version**: 0.22.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_tabular_score_card/version/0.21.0](https://ml.azure.com/registries/azureml/components/rai_tabular_score_card/version/0.21.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_tabular_score_card/version/0.22.0](https://ml.azure.com/registries/azureml/components/rai_tabular_score_card/version/0.22.0)
 
 ## Inputs 
 
@@ -26,4 +26,4 @@ Generate rai insight score card [Learn More](https://aka.ms/RAIComponents)
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/26
+azureml://registries/azureml/environments/responsibleai-tabular/versions/28

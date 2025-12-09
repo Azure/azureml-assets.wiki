@@ -6,9 +6,9 @@
 
 Add Causal to RAI Insights Dashboard [Learn More](https://aka.ms/RAIComponents)
 
-**Version**: 0.21.0
+**Version**: 0.22.0
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_tabular_causal/version/0.21.0](https://ml.azure.com/registries/azureml/components/rai_tabular_causal/version/0.21.0)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/rai_tabular_causal/version/0.22.0](https://ml.azure.com/registries/azureml/components/rai_tabular_causal/version/0.22.0)
 
 ## Inputs 
 
@@ -48,4 +48,4 @@ Float or JSON encoded list of floats
 
 ### Environment
 
-azureml://registries/azureml/environments/responsibleai-tabular/versions/26
+azureml://registries/azureml/environments/responsibleai-tabular/versions/28

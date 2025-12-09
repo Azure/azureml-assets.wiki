@@ -4,22 +4,22 @@
 
 (Private Preview) An environment used by Azure Amelie Agent for training models. This environment is part of a preview feature, and subject to the supplemental terms of use for Microsoft Azure Previews (https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview`  `Python : 3.11`  `Training` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/amelie-training/version/4](https://ml.azure.com/registries/azureml/environments/amelie-training/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/amelie-training/version/5](https://ml.azure.com/registries/azureml/environments/amelie-training/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/amelie-training:4
+**Docker image**: mcr.microsoft.com/azureml/curated/amelie-training:5
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch27x:biweekly.202509.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch27x:biweekly.202512.1
 
 WORKDIR /workspace
 
