@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 36
+**Version**: 37
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/36](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/36)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/37)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:36
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:37
 
 ## Docker build context
 
@@ -85,15 +85,15 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # GitPython>=3.1.41 is required for https://github.com/advisories/GHSA-2mqj-m65w-jghx and is not available in conda
 RUN pip install \
                 # begin pypi dependencies
-                azureml-core==1.61.0 \
-                azureml-mlflow==1.61.0 \
+                azureml-core==1.61.0.post1 \
+                azureml-mlflow==1.61.0.post1 \
                 azureml-pipeline-core==1.61.0 \
                 azureml-telemetry==1.61.0 \
                 azureml-interpret==1.61.0 \
                 azureml-responsibleai==1.61.0 \
-                azureml-automl-core==1.61.0 \
+                azureml-automl-core==1.61.0.post1 \
                 azureml-automl-runtime==1.61.0 \
-                azureml-train-automl-client==1.61.0 \
+                azureml-train-automl-client==1.61.0.post1 \
                 azureml-train-automl-runtime==1.61.0 \
                 azureml-dataset-runtime==1.61.0 \
                 azureml-defaults==1.61.0 \

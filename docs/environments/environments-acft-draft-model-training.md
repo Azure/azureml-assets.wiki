@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 2
+**Version**: 1
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/2](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/1](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/1)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:2
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:1
 
 ## Docker build context
 

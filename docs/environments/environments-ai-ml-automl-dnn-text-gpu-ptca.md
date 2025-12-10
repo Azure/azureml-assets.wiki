@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 38
+**Version**: 37
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/38](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/38)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/37)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:38
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:37
 
 ## Docker build context
 
@@ -64,7 +64,7 @@ RUN conda install pip -n base -y || true
 RUN conda install pip -n ptca -y || true
 
 RUN pip install \ 
-    'azureml-automl-dnn-nlp==1.61.0' \
+    'azureml-automl-dnn-nlp==1.61.0.post1' \
     'azureml-defaults==1.61.0'
 
 RUN pip uninstall -y onnxruntime

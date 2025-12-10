@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 37
+**Version**: 38
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/37](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/37)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/38](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/38)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:37
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:38
 
 ## Docker build context
 
@@ -124,17 +124,17 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Install pip dependencies
 RUN pip install \
                  # begin pypi dependencies
-                azureml-mlflow==1.61.0 \
+                azureml-mlflow==1.61.0.post1 \
                 azureml-dataset-runtime==1.61.0 \
                 azureml-telemetry==1.61.0 \
                 azureml-responsibleai==1.61.0 \
-                azureml-automl-core==1.61.0 \
+                azureml-automl-core==1.61.0.post1 \
                 azureml-automl-runtime==1.61.0 \
-                azureml-train-automl-client==1.61.0 \
+                azureml-train-automl-client==1.61.0.post1 \
                 azureml-defaults==1.61.0 \
                 azureml-interpret==1.61.0 \
                 azureml-train-automl-runtime==1.61.0 \
-                azureml-automl-dnn-vision==1.61.0 \
+                azureml-automl-dnn-vision==1.61.0.post1 \
                 'azureml-dataprep>=2.24.4' \
                 'requests>=2.32.5' \
                 'azure-identity>=1.25.1'

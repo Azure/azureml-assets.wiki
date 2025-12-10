@@ -4,15 +4,15 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 28
+**Version**: 29
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/28](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/28)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/29](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/29)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:28
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:29
 
 ## Docker build context
 
@@ -51,7 +51,7 @@ RUN pip install --no-deps 'charset-normalizer==2.0.12' \
 
 # Install azureml packages
 RUN pip install 'azureml-dataset-runtime==1.61.0' \
-                'azureml-mlflow==1.61.0' \
+                'azureml-mlflow==1.61.0.post1' \
                 'azureml-rai-utils==0.0.6'
 
 RUN pip install 'azureml-telemetry==1.60.0' --no-deps \
