@@ -19,7 +19,7 @@ AzureML Designer IO image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20251204.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20251214.v1
 
 WORKDIR /
 
