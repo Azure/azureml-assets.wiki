@@ -14,6 +14,8 @@ You bear sole responsibility and liability for any use of MedImageInsight-onnx, 
 
 Please see https://aka.ms/medimageinsightpaper for more details.
 
+For example code, usage demonstrations, and fine-tuning capabilities, visit the [Healthcare AI Examples repository](https://aka.ms/HealthcareAIExamples).
+
 [1]: [2022.12.07.22283216v3.full.pdf (medrxiv.org)](https://www.medrxiv.org/content/10.1101/2022.12.07.22283216v3.full.pdf)
 
 ### Sample inputs and outputs (for real time inference)
@@ -56,7 +58,14 @@ data =  {
 ]
 ```
 
-**Version**: 1
+
+## Version History
+
+| Version | Date | Description |
+|---------|------|-------------|
+| 2 | 2025-12-10 | - Initial version tracking <br>- Remove V100 support|
+
+**Version**: 2
 
 ### Tags 
 
@@ -100,9 +109,9 @@ The model is not designed for the following use cases:
 
 * **Use outside of health scenarios** - Any scenario that uses non-medical related image and/or serving purposes outside of the healthcare domain.
 
-Please see Microsoft's Responsible AI Principles and approach available at [https://www.microsoft.com/en-us/ai/principles-and-approach/](https://www.microsoft.com/en-us/ai/principles-and-approach/)`  `inputModalities : image, text`  `outputModalities : embeddings`  `keywords : Multimodal,Low latency`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
+Please see Microsoft's Responsible AI Principles and approach available at [https://www.microsoft.com/en-us/ai/principles-and-approach/](https://www.microsoft.com/en-us/ai/principles-and-approach/)`  `inputModalities : image, text`  `outputModalities : embeddings`  `keywords : Multimodal,Low latency`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/1](https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2](https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2)
 
 **License**: mit
 
@@ -110,6 +119,6 @@ Please see Microsoft's Responsible AI Principles and approach available at [http
 
 **inference-min-sku-spec**: 4|1|28|64
 
-**inference-recommended-sku**: Standard_NC4as_T4_v3, Standard_NC8as_T4_v3, Standard_NC16as_T4_v3, Standard_NC64as_T4_v3, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2, Standard_NC40ads_H100_v5, Standard_NC80adis_H100_v5, Standard_ND96isr_H100_v5
+**inference-recommended-sku**: Standard_NC4as_T4_v3, Standard_NC8as_T4_v3, Standard_NC16as_T4_v3, Standard_NC64as_T4_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2, Standard_NC40ads_H100_v5, Standard_NC80adis_H100_v5, Standard_ND96isr_H100_v5
 
 **SharedComputeCapacityEnabled**: True

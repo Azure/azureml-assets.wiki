@@ -6,9 +6,9 @@
 
 Generate and output actions to the default datastore.
 
-**Version**: 0.0.26
+**Version**: 0.0.27
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.26](https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.26)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.27](https://ml.azure.com/registries/azureml/components/model_monitor_action_analyzer/version/0.0.27)
 
 ## Inputs 
 

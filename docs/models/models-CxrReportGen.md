@@ -13,6 +13,10 @@ You bear sole responsibility and liability for any use of CXRReportGen, includin
 
 For documentation and example Jupyter Notebooks, visit: https://aka.ms/CXRReportGenDocs.
 
+For example code and usage demonstrations, visit the [Healthcare AI Examples repository](https://aka.ms/HealthcareAIExamples).
+
+CXRReportGen fine-tuning is available through our private preview program. If you would like to try fine-tuning CXRReportGen, please contact us by submitting your information into this form and we will reach out with further instructions: https://aka.ms/cxrrg-fine-tuning-request.
+
 ### Training information
 
 | **Training Dataset**   | **Details**        | 
@@ -137,14 +141,20 @@ While testing the model with images and/or text, ensure the the data is PHI free
 
 For detailed guidelines on ethical use, refer to Microsoft’s [Responsible AI Principles](https://www.microsoft.com/en-us/ai/responsible-ai)
 
+## Version History
 
-**Version**: 9
+| Version | Date | Description |
+|---------|------|-------------|
+| 10 | 2025-12-10 | - Initial version tracking |
+
+
+**Version**: 10
 
 ### Tags 
 
 `task : image-text-to-text`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/9](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/10](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/10)
 
 **License**: mit
 

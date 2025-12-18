@@ -6,9 +6,9 @@
 
 Compute data drift metrics given a baseline and a deployment's model data input.
 
-**Version**: 0.3.34
+**Version**: 0.3.35
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_drift_compute_metrics/version/0.3.34](https://ml.azure.com/registries/azureml/components/data_drift_compute_metrics/version/0.3.34)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/data_drift_compute_metrics/version/0.3.35](https://ml.azure.com/registries/azureml/components/data_drift_compute_metrics/version/0.3.35)
 
 ## Inputs 
 
