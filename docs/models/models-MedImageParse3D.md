@@ -131,7 +131,7 @@ plt.show()
 |---------|------|-------------|
 | 4 | 2025-12-10 | - Initial version tracking |
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
@@ -259,7 +259,7 @@ For questions or comments, please contact: hlsfrontierteam@microsoft.com
 Zhao, T., Gu, Y., Yang, J. et al. A foundation model for joint segmentation, detection and recognition of biomedical objects across nine modalities. Nat Methods (2024). https://doi.org/10.1038/s41592-024-02499-w
 `  `inputModalities : image`  `outputModalities : text,image`  `keywords : Multimodal`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['hf']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/4](https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/5](https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/5)
 
 **License**: mit
 
