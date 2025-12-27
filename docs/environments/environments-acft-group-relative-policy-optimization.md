@@ -34,7 +34,7 @@ RUN pip install transformers==4.56.0
 # clean conda and pip caches
 RUN rm -rf ~/.cache/pip
 
-# vulnerabilities
-RUN pip install --upgrade --no-cache-dir 'urllib3>=2.6.0'
+# vulnerability in base conda env
+RUN conda run -n base python -m pip install --upgrade urllib3>=2.6.0
 
 ```
