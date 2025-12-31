@@ -6,9 +6,9 @@
 
 
 
-**Version**: 0.0.10
+**Version**: 0.0.11
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_prs_inference_step/version/0.0.10](https://ml.azure.com/registries/azureml/components/automl_hts_prs_inference_step/version/0.0.10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_hts_prs_inference_step/version/0.0.11](https://ml.azure.com/registries/azureml/components/automl_hts_prs_inference_step/version/0.0.11)
 
 ## Inputs 
 

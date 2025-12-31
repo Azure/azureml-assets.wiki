@@ -6,9 +6,9 @@
 
 Inference component for AutoML Forecasting.
 
-**Version**: 0.0.13
+**Version**: 0.0.14
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.13](https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.14](https://ml.azure.com/registries/azureml/components/automl_forecasting_inference/version/0.0.14)
 
 ## Inputs 
 
@@ -30,4 +30,4 @@ Inference component for AutoML Forecasting.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-gpu/versions/54
+azureml://registries/azureml/environments/automl-gpu/versions/63

@@ -6,9 +6,9 @@
 
 Framework selector control flow component for image tasks
 
-**Version**: 0.0.21
+**Version**: 0.0.22
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.21](https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.22](https://ml.azure.com/registries/azureml/components/image_framework_selector/version/0.0.22)
 
 ## Inputs 
 
@@ -26,4 +26,4 @@ Framework selector control flow component for image tasks
 
 ### Environment
 
-azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/versions/55
+azureml://registries/azureml/environments/acpt-automl-image-framework-selector-gpu/versions/67

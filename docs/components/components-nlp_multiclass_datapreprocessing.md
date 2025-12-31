@@ -6,9 +6,9 @@
 
 Component to preprocess data for automl nlp multiclass classification task
 
-**Version**: 0.0.79
+**Version**: 0.0.80
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.79](https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.80](https://ml.azure.com/registries/azureml/components/nlp_multiclass_datapreprocessing/version/0.0.80)
 
 ## Inputs 
 
@@ -46,4 +46,4 @@ AutoML NLP parameters
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/105
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/109

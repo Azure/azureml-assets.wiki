@@ -6,9 +6,9 @@
 
 Pipeline component for image object detection and instance segmentation using MMDetection models.
 
-**Version**: 0.0.27
+**Version**: 0.0.28
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.27](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.28](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_pipeline/version/0.0.28)
 
 ## Inputs 
 

@@ -6,9 +6,9 @@
 
 Component to finetune AutoML legacy models for instance segmentation.
 
-**Version**: 0.0.14
+**Version**: 0.0.15
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.14](https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.15](https://ml.azure.com/registries/azureml/components/train_instance_segmentation_model/version/0.0.15)
 
 ## Inputs 
 
@@ -63,4 +63,4 @@ Component to finetune AutoML legacy models for instance segmentation.
 
 ### Environment
 
-azureml://registries/azureml/environments/automl-dnn-vision-gpu/labels/latest
+azureml://registries/azureml/environments/automl-dnn-vision-gpu/versions/74
