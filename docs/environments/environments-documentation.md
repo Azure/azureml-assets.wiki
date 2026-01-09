@@ -4,8 +4,6 @@
 
 - [AI Studio](environments-AI-Studio-documentation)
 
-- [Amelie](environments-Amelie-documentation)
-
 - [AOAI](environments-AOAI-documentation)
 
 - [AssetManagement](environments-AssetManagement-documentation)
@@ -183,16 +181,6 @@
 
 
   > (Public Preview) Environment for Generative AI on Azure containing the Prompt flow SDK with the latest compatible versions of Debian Linux and Python. This environment is part of a preview feature, and subject to the supplemental terms of use for [Microsoft Azure Previews](https://azure.microsoft...
-
-- [amelie-inference](environments-amelie-inference)
-
-
-  > (Private Preview) An environment used by Azure Amelie Agent for inferencing the models. This environment is part of a preview feature, and subject to the supplemental terms of use for Microsoft Azure Previews (https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
-
-- [amelie-training](environments-amelie-training)
-
-
-  > (Private Preview) An environment used by Azure Amelie Agent for training models. This environment is part of a preview feature, and subject to the supplemental terms of use for Microsoft Azure Previews (https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/).
 
 - [aoai-data-upload-finetune](environments-aoai-data-upload-finetune)
 
