@@ -4,22 +4,22 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `PyTorch : 2.8`  `GPU : Cuda12`  `OS : Ubuntu22.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0`  `Checkpointing:Nebula : 0.16.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/3](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/4](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/4)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:3
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:4
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202512.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.1
 
 # Install pip dependencies
 COPY requirements.txt .

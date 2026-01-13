@@ -19,7 +19,7 @@ Environment for evaluating models.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20251214.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260111.v1
 
 RUN apt-get update && apt-get -y upgrade
 
