@@ -19,7 +19,7 @@ AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2204:20251215.v1
+FROM mcr.microsoft.com/azureml/inference-base-2204:20260113.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/mlflow
