@@ -8,7 +8,7 @@ Environment configuration for AzureML-Designer.
 
 ### Tags 
 
-`Python : 3.12.8`  `OS : Ubuntu22.04` 
+`Python : 3.12.8`  `OS : Ubuntu24.04` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer/version/111](https://ml.azure.com/registries/azureml/environments/designer/version/111)
 
@@ -19,7 +19,7 @@ Environment configuration for AzureML-Designer.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260111.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260111.v1
 WORKDIR /
 
 ENV CONDA_PREFIX=/azureml-envs/designer

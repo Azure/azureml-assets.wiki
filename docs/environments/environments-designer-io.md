@@ -8,7 +8,7 @@ AzureML Designer IO image
 
 ### Tags 
 
-`Python : 3.12.8`  `OS : Ubuntu22.04` 
+`Python : 3.12.8`  `OS : Ubuntu24.04` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-io/version/103](https://ml.azure.com/registries/azureml/environments/designer-io/version/103)
 
@@ -19,7 +19,7 @@ AzureML Designer IO image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260111.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260111.v1
 
 WORKDIR /
 

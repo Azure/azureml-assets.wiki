@@ -8,7 +8,7 @@ An environment for built-in component that can dynamically evaluate python expre
 
 ### Tags 
 
-`OS : Ubuntu22.04`  `Python : 3.9` 
+`OS : Ubuntu24.04`  `Python : 3.9` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/component/version/70](https://ml.azure.com/registries/azureml/environments/component/version/70)
 
@@ -19,7 +19,7 @@ An environment for built-in component that can dynamically evaluate python expre
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260111.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260111.v1
 
 WORKDIR /
 
