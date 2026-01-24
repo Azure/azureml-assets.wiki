@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/4](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/5](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:4
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:5
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Draft Model Training Pipeline
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.1.v1
 USER root
 RUN apt-get update && apt-get -y upgrade && \
     apt-get install -y --only-upgrade linux-headers-5.15.0-163-generic=5.15.0-163.173 linux-headers-5.15.0-163=5.15.0-163.173 linux-libc-dev=5.15.0-163.173 || \

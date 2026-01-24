@@ -19,7 +19,7 @@ AzureML Designer CV image
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260115.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260121.v1
 
 WORKDIR /
 

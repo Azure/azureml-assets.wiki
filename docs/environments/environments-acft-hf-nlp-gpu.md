@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 111
+**Version**: 112
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/111](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/111)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/112](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-gpu/version/112)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:111
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-gpu:112
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.1.v1
 
 USER root
 
@@ -33,7 +33,7 @@ COPY finetune_run.py /azureml/finetune/run.py
 
 RUN pip install -r requirements.txt --no-cache-dir
 
-RUN pip install mlflow==3.1.0
+RUN pip install mlflow==3.5.0
 RUN python -m nltk.downloader punkt
 RUN python -m nltk.downloader punkt_tab
 RUN MAX_JOBS=$(nproc) pip install --no-cache-dir --upgrade flash-attn==2.8.3 --no-build-isolation

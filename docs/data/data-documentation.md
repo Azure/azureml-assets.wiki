@@ -70,6 +70,11 @@
 
   > German Credit Card UCI dataset
 
+- [gpqa_diamond](data-gpqa_diamond)
+
+
+  > GPQA Diamond
+
 - [imdb_movie_titles](data-imdb_movie_titles)
 
 
