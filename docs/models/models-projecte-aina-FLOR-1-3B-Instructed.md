@@ -143,13 +143,13 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 ```
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `huggingface_model_id : projecte-aina/FLOR-1.3B-Instructed`  `inference_compute_allow_list : ['Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `disable-batch : true`  `task : text-generation` 
+`SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `huggingface_model_id : projecte-aina/FLOR-1.3B-Instructed`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `disable-batch : true`  `task : text-generation` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-1-3B-Instructed/version/1](https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-1-3B-Instructed/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-1-3B-Instructed/version/2](https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-1-3B-Instructed/version/2)
 
 **License**: apache-2.0
 
@@ -161,8 +161,8 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 
 **datasets**:
 
-**inference-min-sku-spec**: 6|1|112|64
+**inference-min-sku-spec**: 24|1|220|64
 
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
+**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
 
 **languages**: en, es, ca
