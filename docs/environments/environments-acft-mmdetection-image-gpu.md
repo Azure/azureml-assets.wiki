@@ -4,15 +4,15 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 78
+**Version**: 79
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/78](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/78)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/79](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/79)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:78
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:79
 
 ## Docker build context
 
