@@ -1637,10 +1637,10 @@
 - [qwen3-0.6b-pp-finetuned-generic-cpu](models-qwen3-0.6b-pp-finetuned-generic-cpu)
 
 
-  > This model is an optimized version of Qwen3-0.6B to enable local inference on CPUs. This model uses RTN quantization.
+  > This model is an optimized version of Qwen3-0.6B to enable local inference on CPUs. This model uses DiscQuant mixed-precision quantization.
 
 # Model Description
 - **Developed by:** Microsoft
 - **Model type:** ONNX
 - **License:** apache-2.0
-- **Model Description:** This is a conversion of the Qwen3-0.6B for local infer...
+- **Model Description:** This is a conversion of the Qwen...
