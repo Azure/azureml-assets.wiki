@@ -4,15 +4,15 @@
 
 Environment used for deploying model using inference server
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM : 0.10.2` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/2](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/3](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/3)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:2
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:3
 
 ## Docker build context
 
@@ -25,6 +25,9 @@ ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
     TZ=Etc/UTC \
     DEBIAN_FRONTEND=noninteractive
+
+# Remove vulnerable NVIDIA Nsight Compute components
+RUN rm -rf /opt/nvidia/nsight-compute || true
 
 RUN apt update && apt upgrade -y && apt install software-properties-common -y && add-apt-repository ppa:deadsnakes/ppa -y
 RUN apt install git -y
