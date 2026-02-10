@@ -4,22 +4,22 @@
 
 Environment used by Model Management components
 
-**Version**: 63
+**Version**: 64
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/63](https://ml.azure.com/registries/azureml/environments/model-management/version/63)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/model-management/version/64](https://ml.azure.com/registries/azureml/environments/model-management/version/64)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/model-management:63
+**Docker image**: mcr.microsoft.com/azureml/curated/model-management:64
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202601.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202602.1
 WORKDIR /
 
 RUN apt-get update && apt-get upgrade -y && \
