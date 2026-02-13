@@ -4,22 +4,22 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 30
+**Version**: 31
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/30](https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/31](https://ml.azure.com/registries/azureml/environments/mlflow-py312-inference/version/31)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py312-inference:30
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-py312-inference:31
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/inference-base-2204:20260129.v3
+FROM mcr.microsoft.com/azureml/inference-base-2204:20260212.v1
 
 WORKDIR /
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/mlflow
@@ -35,11 +35,7 @@ ENV AZUREML_ENTRY_SCRIPT="mlflow_score_script.py"
 
 USER root
 
-# We'll copy the HF scripts as well to enable better handling for v2 packaging. This will not require changes to the
-# packages installed in the image, as the expectation is that these will all be brought along with the model.
 COPY mlflow_score_script.py /var/mlflow_resources/mlflow_score_script.py
-COPY mlflow_hf_score_cpu.py /var/mlflow_resources/mlflow_hf_score_cpu.py
-COPY mlflow_hf_score_gpu.py /var/mlflow_resources/mlflow_hf_score_gpu.py
 
 # Create conda environment
 COPY conda_dependencies.yaml .
