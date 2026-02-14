@@ -100,6 +100,11 @@
 
   > Contains ratings given by customers to restaurants on scale from 0 to 2.
 
+- [truthful_qa](data-truthful_qa)
+
+
+  > TruthfulQA
+
 - [weather](data-weather)
 
 
