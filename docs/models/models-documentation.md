@@ -2746,6 +2746,17 @@ Real time|<a href="https://microsoft.github.io...
 
   > This model is an optimized version of Qwen3-0.6B-Finetuned for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
 
+- [qwen3-0.6b-generic-cpu](models-qwen3-0.6b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-0.6B to enable local inference on CPUs. This model uses KLD Gradient quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-0.6B for lo...
+
 - [qwen3-0.6b-generic-cpu-dq44](models-qwen3-0.6b-generic-cpu-dq44)
 
 

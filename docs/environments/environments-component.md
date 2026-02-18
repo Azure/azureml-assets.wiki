@@ -8,7 +8,7 @@ An environment for built-in component that can dynamically evaluate python expre
 
 ### Tags 
 
-`OS : Ubuntu24.04`  `Python : 3.9` 
+`OS : Ubuntu24.04`  `Python : 3.1` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/environments/component/version/71](https://ml.azure.com/registries/azureml/environments/component/version/71)
 
