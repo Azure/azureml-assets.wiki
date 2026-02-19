@@ -19,7 +19,7 @@ An environment used by Azure ML AutoML for training models.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260208.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260217.v1
 
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/azureml-automl
@@ -57,7 +57,6 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
     pytorch=2.8.0 \
     # end conda dependencies
     -c conda-forge -c pytorch -c anaconda -c nvidia && \
-    conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH && \
     conda clean -a -y
 # end conda create
 
