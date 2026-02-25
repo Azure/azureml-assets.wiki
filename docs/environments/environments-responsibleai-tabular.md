@@ -19,7 +19,7 @@ AzureML Responsible AI environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260217.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260223.v1
 
 # Install wkhtmltopdf for pdf rendering from html
 RUN apt-get -y update && apt-get -y install wkhtmltopdf

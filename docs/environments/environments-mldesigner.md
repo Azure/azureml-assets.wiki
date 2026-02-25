@@ -4,22 +4,22 @@
 
 CPU based environment for pipelines (ML Designer).
 
-**Version**: 53
+**Version**: 54
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Python : 3.1` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner/version/53](https://ml.azure.com/registries/azureml/environments/mldesigner/version/53)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mldesigner/version/54](https://ml.azure.com/registries/azureml/environments/mldesigner/version/54)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mldesigner:53
+**Docker image**: mcr.microsoft.com/azureml/curated/mldesigner:54
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260217.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260223.v1
 
 WORKDIR /
 

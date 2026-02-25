@@ -4,22 +4,22 @@
 
 Environment containing Azure SDK for Python v2
 
-**Version**: 42
+**Version**: 43
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/42](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/42)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/43](https://ml.azure.com/registries/azureml/environments/python-sdk-v2/version/43)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:42
+**Docker image**: mcr.microsoft.com/azureml/curated/python-sdk-v2:43
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260217.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260223.v1
 
 WORKDIR /
 

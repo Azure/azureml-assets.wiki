@@ -4,22 +4,22 @@
 
 AzureML Designer VowpalWabbit image
 
-**Version**: 91
+**Version**: 92
 
 ### Tags 
 
 `Python : 3.12.8`  `OS : Ubuntu24.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-vowpalwabbit/version/91](https://ml.azure.com/registries/azureml/environments/designer-vowpalwabbit/version/91)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-vowpalwabbit/version/92](https://ml.azure.com/registries/azureml/environments/designer-vowpalwabbit/version/92)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-vowpalwabbit:91
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-vowpalwabbit:92
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260217.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260223.v1
 
 WORKDIR /
 
