@@ -85,6 +85,11 @@
 
   > Movie Ratings
 
+- [musr](data-musr)
+
+
+  > MuSR (Multistep Soft Reasoning) benchmark dataset
+
 - [restaurant_customer](data-restaurant_customer)
 
 

@@ -2779,6 +2779,24 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen...
 
+- [qwen3-4b](models-qwen3-4b)
+
+
+  > This model is an optimized version of Qwen3-4B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ON...
+
+- [qwen3-4b-generic-cpu](models-qwen3-4b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-4B to enable local inference on CPUs. This model uses KLD Gradient quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-4B for local ...
+
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 
 
