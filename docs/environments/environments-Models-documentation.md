@@ -4,11 +4,6 @@
 
 ***
 
-- [evaluation](environments-evaluation)
-
-
-  > Environment for evaluating models.
-
 - [foundation-model-inference](environments-foundation-model-inference)
 
 
@@ -18,11 +13,6 @@
 
 
   > Environment used for deploying model using inference server
-
-- [model-evaluation](environments-model-evaluation)
-
-
-  > Environment for evaluating mlflow models. 
 
 - [model-management](environments-model-management)
 

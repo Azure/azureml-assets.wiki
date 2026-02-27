@@ -2,8 +2,6 @@
 
 ## Categories
 
-- [AI Studio](environments-AI-Studio-documentation)
-
 - [AOAI](environments-AOAI-documentation)
 
 - [AssetManagement](environments-AssetManagement-documentation)
@@ -177,11 +175,6 @@
 
   > An environment used by Azure ML AutoML for training models.
 
-- [ai-studio-dev](environments-ai-studio-dev)
-
-
-  > (Public Preview) Environment for Generative AI on Azure containing the Prompt flow SDK with the latest compatible versions of Debian Linux and Python. This environment is part of a preview feature, and subject to the supplemental terms of use for [Microsoft Azure Previews](https://azure.microsoft...
-
 - [aoai-data-upload-finetune](environments-aoai-data-upload-finetune)
 
 
@@ -267,11 +260,6 @@
 
   > System environment with docker tools including Oras, Trivy.
 
-- [evaluation](environments-evaluation)
-
-
-  > Environment for evaluating models.
-
 - [evaluations-built-in](environments-evaluations-built-in)
 
 
@@ -331,11 +319,6 @@
 
 
   > AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
-
-- [model-evaluation](environments-model-evaluation)
-
-
-  > Environment for evaluating mlflow models. 
 
 - [model-management](environments-model-management)
 
