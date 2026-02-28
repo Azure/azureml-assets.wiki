@@ -44,6 +44,11 @@
 
   > Flight Delays Data
 
+- [frontierscience](data-frontierscience)
+
+
+  > FrontierScience benchmark dataset
+
 - [german_credit_card_uci](data-german_credit_card_uci)
 
 
