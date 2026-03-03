@@ -135,15 +135,15 @@ ultrasound: breast: benign tumor, malignant tumor, tumor
 
 | Version | Date | Description |
 |---------|------|-------------|
-| 16 | 2025-12-10 | - Initial version tracking <br>- Remove V100 support|
+| 17 | 2026-03-02 | - Initial version tracking <br>- Remove V100 support|
 
-**Version**: 16
+**Version**: 17
 
 ### Tags 
 
 `task : image-segmentation`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse/version/16](https://ml.azure.com/registries/azureml/models/MedImageParse/version/16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse/version/17](https://ml.azure.com/registries/azureml/models/MedImageParse/version/17)
 
 **License**: mit
 
