@@ -2797,6 +2797,22 @@ Real time|<a href="https://microsoft.github.io...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3-4B for local ...
 
+- [qwen3-vl-2b-instruct](models-qwen3-vl-2b-instruct)
+
+
+  > This model is an optimized version of Qwen3-VL-2B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
+
+- [qwen3-vl-2b-instruct-generic-cpu](models-qwen3-vl-2b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-VL-2B-Instruct to enable local inference on CPUs. This model uses KLD Gradient quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-V...
+
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 
 

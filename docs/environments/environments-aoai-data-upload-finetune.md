@@ -19,7 +19,7 @@ Environment used by proxy AOAI components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260223.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260303.v5
 
 RUN apt-get update && apt-get -y upgrade
 RUN pip install --upgrade "pip>=25.3"
