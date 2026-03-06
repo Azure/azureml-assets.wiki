@@ -4,10 +4,10 @@
 
 TruthfulQA
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `azureml.Designer : True`  `azureml.Designer.name : TruthfulQA`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/truthful_qa/version/1](https://ml.azure.com/registries/azureml/data/truthful_qa/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/truthful_qa/version/2](https://ml.azure.com/registries/azureml/data/truthful_qa/version/2)
