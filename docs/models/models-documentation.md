@@ -2802,16 +2802,81 @@ Real time|<a href="https://microsoft.github.io...
 
   > This model is an optimized version of Qwen3-VL-2B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
 
-- [qwen3-vl-2b-instruct-generic-cpu](models-qwen3-vl-2b-instruct-generic-cpu)
+- [qwen3-vl-2b-instruct-cuda-gpu](models-qwen3-vl-2b-instruct-cuda-gpu)
 
 
-  > This model is an optimized version of Qwen3-VL-2B-Instruct to enable local inference on CPUs. This model uses KLD Gradient quantization.
+  > This model is an optimized version of Qwen3-VL-2B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
 
 # Model Description
 - **Developed by:** Microsoft
 - **Model type:** ONNX
 - **License:** apache-2.0
-- **Model Description:** This is a conversion of the Qwen3-V...
+- **Model Description:** This is a conversion of the Qwen3-VL-2B...
+
+- [qwen3-vl-2b-instruct-generic-cpu](models-qwen3-vl-2b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-VL-2B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-VL-2B-Inst...
+
+- [qwen3-vl-4b-instruct](models-qwen3-vl-4b-instruct)
+
+
+  > This model is an optimized version of Qwen3-VL-4B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
+
+- [qwen3-vl-4b-instruct-cuda-gpu](models-qwen3-vl-4b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3-VL-4B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-VL-4B...
+
+- [qwen3-vl-4b-instruct-generic-cpu](models-qwen3-vl-4b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-VL-4B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-VL-4B-Inst...
+
+- [qwen3-vl-8b-instruct](models-qwen3-vl-8b-instruct)
+
+
+  > This model is an optimized version of Qwen3-VL-8B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
+
+- [qwen3-vl-8b-instruct-cuda-gpu](models-qwen3-vl-8b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3-VL-8B-Instruct to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-VL-8B...
+
+- [qwen3-vl-8b-instruct-generic-cpu](models-qwen3-vl-8b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3-VL-8B-Instruct to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3-VL-8B-Inst...
 
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 

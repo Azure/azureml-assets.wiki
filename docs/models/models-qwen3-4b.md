@@ -19,10 +19,10 @@ Here are some of the optimized configurations we have added:
 # Base Model Information
 See Hugging Face model [Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `foundryLocal` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-4b/version/1](https://ml.azure.com/registries/azureml/models/qwen3-4b/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-4b/version/2](https://ml.azure.com/registries/azureml/models/qwen3-4b/version/2)
