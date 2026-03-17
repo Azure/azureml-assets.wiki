@@ -69,13 +69,13 @@ Real time|<a href="https://aka.ms/azureml-infer-online-sdk-text-generation-dolly
 ```
 
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
-`Featured`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `disable-batch : true`  `inference_compute_allow_list : ['Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : chat-completion`  `author : Mistral AI`  `benchmark : quality` 
+`Featured`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `disable-batch : true`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `task : chat-completion`  `author : Mistral AI`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/7](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/8](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/8)
 
 **License**: apache-2.0
 
@@ -85,8 +85,8 @@ Real time|<a href="https://aka.ms/azureml-infer-online-sdk-text-generation-dolly
 
 **SHA**: 41b61a33a2483885c981aa79e0df6b32407ed873
 
-**inference-min-sku-spec**: 12|1|220|64
+**inference-min-sku-spec**: 24|1|220|64
 
-**inference-recommended-sku**: Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+**inference-recommended-sku**: Standard_ND40rs_v2, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
 **languages**: EN

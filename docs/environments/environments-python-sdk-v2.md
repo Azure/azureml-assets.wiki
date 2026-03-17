@@ -19,7 +19,7 @@ Environment containing Azure SDK for Python v2
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260303.v5
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260315.v1
 
 WORKDIR /
 

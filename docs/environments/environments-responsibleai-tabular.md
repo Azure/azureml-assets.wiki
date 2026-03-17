@@ -4,22 +4,22 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 31
+**Version**: 32
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/31](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/31)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/32](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/32)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:31
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:32
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260303.v5
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260315.v1
 
 # Install wkhtmltopdf for pdf rendering from html
 RUN apt-get -y update && apt-get -y install wkhtmltopdf
