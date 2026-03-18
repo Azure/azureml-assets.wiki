@@ -719,6 +719,17 @@ Uses `POS...
 - **License:** Apache-2.0
 - **License Description:** Use of this model is subject to the terms of the Ap...
 
+- [gpt-oss-20b-generic-gpu](models-gpt-oss-20b-generic-gpu)
+
+
+  > This model is an optimized version of gpt-oss-20b to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** Apache-2.0
+- **License Description:** Use of this model is subject to the terms of the Ap...
+
 - [gpt2](models-gpt2)
 
 
