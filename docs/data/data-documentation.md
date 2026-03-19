@@ -30,6 +30,16 @@
 
   > Clean missing data module required. Prices of various automobiles against make, model and technical specifications
 
+- [bbeh](data-bbeh)
+
+
+  > BIG-Bench Extra Hard (BBEH) benchmark dataset - 4520 samples across 23 reasoning tasks
+
+- [bigbenchhard](data-bigbenchhard)
+
+
+  > BIG-Bench Hard (BBH) benchmark dataset
+
 - [chat-with-wikipedia](data-chat-with-wikipedia)
 
 
@@ -79,6 +89,11 @@
 
 
   > GPQA Diamond
+
+- [ifeval](data-ifeval)
+
+
+  > Instruction-Following Eval (IFEval) benchmark dataset - 541 samples testing instruction-following capabilities
 
 - [imdb_movie_titles](data-imdb_movie_titles)
 
