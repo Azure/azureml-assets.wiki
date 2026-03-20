@@ -18,7 +18,7 @@ See Hugging Face model [Phi-3-Mini-4K-Instruct](https://huggingface.co/microsoft
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-4k`  `directoryPath : cpu-int4-rtn-block-32-acc-level-4`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-4k`  `directoryPath : cpu-int4-rtn-block-32-acc-level-4`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `contextLength : 4096`  `capabilities`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-generic-cpu/version/2)
 

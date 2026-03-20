@@ -19,7 +19,7 @@ See Hugging Face model [phi-3-mini-128k-instruct](https://huggingface.co/microso
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-3-mini-128k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-128k`  `directoryPath : phi-3-mini-128k`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-3-mini-128k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-128k`  `directoryPath : phi-3-mini-128k`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `contextLength : 131072`  `capabilities`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-qnn-npu/version/2](https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-qnn-npu/version/2)
 

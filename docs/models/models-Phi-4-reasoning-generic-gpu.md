@@ -18,7 +18,7 @@ See Hugging Face model [Phi-4-reasoning](https://huggingface.co/microsoft/Phi-4-
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-reasoning/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-reasoning`  `directoryPath : v1` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-4-reasoning/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-reasoning`  `directoryPath : v1`  `capabilities : reasoning`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-reasoning-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-reasoning-generic-gpu/version/1)
 
