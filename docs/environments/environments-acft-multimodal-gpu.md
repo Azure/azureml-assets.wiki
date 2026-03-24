@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 69
+**Version**: 70
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/69](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/69)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/70](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/70)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:69
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:70
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Multimodal classification Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202603.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202603.2
 
 USER root
 RUN apt-get -y update && apt-get -y upgrade
