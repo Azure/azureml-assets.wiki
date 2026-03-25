@@ -4,15 +4,15 @@
 
 Environment used for deploying model using inference server
 
-**Version**: 5
+**Version**: 6
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM : 0.10.2` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/5](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/5)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/6](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/6)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:5
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:6
 
 ## Docker build context
 
@@ -63,7 +63,6 @@ WORKDIR /
 
 COPY . .
 RUN pip install -e ./ --no-cache-dir
-
 
 RUN pip install --no-cache-dir torch==2.8.0
 
