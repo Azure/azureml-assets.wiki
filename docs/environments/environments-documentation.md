@@ -10,8 +10,6 @@
 
 - [AutoML Image training](environments-AutoML-Image-training-documentation)
 
-- [Common](environments-Common-documentation)
-
 - [Data Import](environments-Data-Import-documentation)
 
 - [Demand Forecasting](environments-Demand-Forecasting-documentation)
@@ -319,16 +317,6 @@
 
 
   > AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
-
-- [model-management](environments-model-management)
-
-
-  > Environment used by Model Management components
-
-- [python-sdk-v2](environments-python-sdk-v2)
-
-
-  > Environment containing Azure SDK for Python v2
 
 - [responsibleai-tabular](environments-responsibleai-tabular)
 

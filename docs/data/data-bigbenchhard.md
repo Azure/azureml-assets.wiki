@@ -4,10 +4,10 @@
 
 BIG-Bench Hard (BBH) benchmark dataset
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`azureml.Designer : True`  `azureml.Designer.name : BIG-Bench Hard`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+`azureml.Designer : False` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/bigbenchhard/version/1](https://ml.azure.com/registries/azureml/data/bigbenchhard/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/bigbenchhard/version/2](https://ml.azure.com/registries/azureml/data/bigbenchhard/version/2)

@@ -4,10 +4,10 @@
 
 MuSR (Multistep Soft Reasoning) benchmark dataset
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`azureml.Designer : True`  `azureml.Designer.name : MuSR`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+`azureml.Designer : False` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/musr/version/1](https://ml.azure.com/registries/azureml/data/musr/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/musr/version/2](https://ml.azure.com/registries/azureml/data/musr/version/2)

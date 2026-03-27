@@ -13,8 +13,3 @@
 
 
   > Environment used for deploying model using inference server
-
-- [model-management](environments-model-management)
-
-
-  > Environment used by Model Management components

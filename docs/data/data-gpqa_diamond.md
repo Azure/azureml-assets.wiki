@@ -4,10 +4,10 @@
 
 GPQA Diamond
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`azureml.Designer : True`  `azureml.Designer.name : GPQA Diamond`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+`azureml.Designer : False` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/gpqa_diamond/version/1](https://ml.azure.com/registries/azureml/data/gpqa_diamond/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/gpqa_diamond/version/2](https://ml.azure.com/registries/azureml/data/gpqa_diamond/version/2)

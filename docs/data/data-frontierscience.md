@@ -4,10 +4,10 @@
 
 FrontierScience benchmark dataset
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`azureml.Designer : True`  `azureml.Designer.name : FrontierScience`  `azureml.Designer.dataTypeId : DataFrameDirectory` 
+`azureml.Designer : False` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/data/frontierscience/version/1](https://ml.azure.com/registries/azureml/data/frontierscience/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/data/frontierscience/version/2](https://ml.azure.com/registries/azureml/data/frontierscience/version/2)
