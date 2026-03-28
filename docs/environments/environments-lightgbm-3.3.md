@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 76
+**Version**: 77
 
 ### Tags 
 
 `LightGBM : 4.6`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/76](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/76)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/77](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/77)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:76
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:77
 
 ## Docker build context
 
@@ -52,7 +52,7 @@ RUN conda create -p $CONDA_PREFIX -q -y python=3.10 pip=26.0 'pandas~=1.5.3' 'sc
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir \
     azureml-core==1.61.0.post3 \
     azureml-defaults==1.62.0 \
-    azureml-mlflow==1.62.0.post1 \
+    azureml-mlflow==1.62.0.post2 \
     azureml-telemetry==1.62.0 \
     'scikit-learn~=1.5.1' \
     'xgboost~=1.7.6' \
