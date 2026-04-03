@@ -15,6 +15,11 @@
 
   > Census Income dataset
 
+- [aime2025](data-aime2025)
+
+
+  > AIME 2025 - American Invitational Mathematics Examination 2025 competition problems
+
 - [animal_images](data-animal_images)
 
 
