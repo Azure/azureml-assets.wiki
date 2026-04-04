@@ -14,12 +14,12 @@ This model is an optimized version of Phi-4 to enable local inference on CUDA GP
 # Base Model Information
 See Hugging Face model [Phi-4](https://huggingface.co/microsoft/Phi-4) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-4/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4`  `directoryPath : cuda-int4-rtn-block-32`  `promptTemplate : {"system": "<|system|>\n{Content}<|im_end|>", "user": "<|user|>\n{Content}<|im_end|>", "assistant": "<|assistant|>\n{Content}<|im_end|>", "prompt": "<|user|>\n{Content}<|im_end|>\n<|assistant|>"}`  `contextLength : 16384`  `capabilities`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-4/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>\n{Content}<|im_end|>", "user": "<|user|>\n{Content}<|im_end|>", "assistant": "<|assistant|>\n{Content}<|im_end|>", "prompt": "<|user|>\n{Content}<|im_end|>\n<|assistant|>"}`  `contextLength : 16384`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-4-cuda-gpu/version/2)
 
 **License**: MIT

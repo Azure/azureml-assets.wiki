@@ -16,12 +16,12 @@ This model is an optimized version of Whisper Tiny for local inference. Optimize
 # Base Model Information
 See Hugging Face model [Whisper Tiny](https://huggingface.co/openai/whisper-tiny) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-tiny`  `directoryPath : cuda-fp16`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-tiny`  `directoryPath : v2`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/openai-whisper-tiny-cuda-gpu/version/2)
 
 **License**: apache-2.0

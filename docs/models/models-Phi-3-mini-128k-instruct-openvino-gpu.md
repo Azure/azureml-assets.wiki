@@ -14,12 +14,12 @@ This model is an optimized version of Phi-3-Mini-128K-Instruct to enable local i
 # Base Model Information
 See Hugging Face model [Phi-3-Mini-128K-Instruct](https://huggingface.co/microsoft/Phi-3-mini-128k-instruct) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-3-mini-128k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-128k`  `directoryPath : model`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `contextLength : 131072`  `capabilities`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-3-mini-128k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-128k`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-mini-128k-instruct-openvino-gpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-3-mini-128k-instruct-openvino-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-mini-128k-instruct-openvino-gpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-mini-128k-instruct-openvino-gpu/version/2)
 
 **License**: MIT

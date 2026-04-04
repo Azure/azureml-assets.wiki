@@ -14,12 +14,12 @@ This model is an optimized version of Qwen3-0.6B to enable local inference on CP
 # Base Model Information
 See Hugging Face model [Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal : outlook_test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen3-0.6b-generic-cpu-dq44`  `directoryPath : v1`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `contextLength : 40960`  `capabilities : reasoning`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal : outlook_test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen3-0.6B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen3-0.6b-generic-cpu-dq44`  `directoryPath : v2`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `contextLength : 40960`  `capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-0.6b-generic-cpu-dq44/version/1](https://ml.azure.com/registries/azureml/models/qwen3-0.6b-generic-cpu-dq44/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-0.6b-generic-cpu-dq44/version/2](https://ml.azure.com/registries/azureml/models/qwen3-0.6b-generic-cpu-dq44/version/2)
 
 **License**: apache-2.0

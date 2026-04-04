@@ -14,12 +14,12 @@ This model is an optimized version of deepseek-r1-distill-qwen-14b to enable loc
 # Base Model Information
 See Hugging Face model [DeepSeek-R1-Distill-Qwen-14B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : deepseek-ai-DeepSeek-R1-Distill-Qwen-14B`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `capabilities : reasoning`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/2](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b-trtrtx-gpu/version/2)
 
 **License**: MIT

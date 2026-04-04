@@ -15,12 +15,12 @@ This model is an optimized version of DeepSeek-R1-Distill-Qwen-14B to enable loc
 See Hugging Face model [DeepSeek-R1-Distill-Qwen-14B](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : model`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}`  `capabilities : reasoning`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-14B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-14b`  `directoryPath : v2`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}`  `capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/DeepSeek-R1-Distill-Qwen-14B-openvino-gpu/version/1](https://ml.azure.com/registries/azureml/models/DeepSeek-R1-Distill-Qwen-14B-openvino-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/DeepSeek-R1-Distill-Qwen-14B-openvino-gpu/version/2](https://ml.azure.com/registries/azureml/models/DeepSeek-R1-Distill-Qwen-14B-openvino-gpu/version/2)
 
 **License**: MIT

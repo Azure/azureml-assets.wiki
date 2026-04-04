@@ -50,6 +50,11 @@
 
   > Data asset to evaluate Chat With Wikipedia sample.
 
+- [chembench](data-chembench)
+
+
+  > ChemBench - Graduate-level chemistry reasoning benchmark
+
 - [crm_appetency_labels_shared](data-crm_appetency_labels_shared)
 
 

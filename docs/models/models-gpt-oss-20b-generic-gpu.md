@@ -20,7 +20,7 @@ See Azure AI Foundry model [gpt-oss-20b](https://ai.azure.com/catalog/models/gpt
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : gpt-oss-20b`  `directoryPath : v1`  `contextLength : 131072`  `capabilities : reasoning`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/openai/gpt-oss-20b/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : gpt-oss-20b`  `directoryPath : v1`  `contextLength : 131072`  `capabilities : reasoning`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/gpt-oss-20b-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/gpt-oss-20b-generic-gpu/version/1)
 
