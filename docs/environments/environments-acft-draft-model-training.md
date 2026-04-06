@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/6](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/7](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:6
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:7
 
 ## Docker build context
 
@@ -35,9 +35,9 @@ RUN conda run -n base python -m pip install --upgrade pip==26.0 wheel==0.46.2 se
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 
-RUN pip install azureml-acft-common-components==0.0.87
+RUN pip install azureml-acft-common-components==0.0.88
 RUN pip install numpy==2.2.5
-RUN pip install azureml-evaluate-mlflow==0.0.87
+RUN pip install azureml-evaluate-mlflow==0.0.88
 
 # following are for vulnerability overrides at later\
 # release of following packages consider moving then to requirements.txt
