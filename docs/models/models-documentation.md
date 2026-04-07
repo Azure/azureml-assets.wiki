@@ -1196,6 +1196,25 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > This "Multi-Source Rerank Q&A" demonstrates Q&A application, enabled by reranking data from multiple sources and powered by GPT. It utilizes indexed files and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
 
+- [nemotron-speech-streaming-en-0.6b](models-nemotron-speech-streaming-en-0.6b)
+
+
+  > This model is an optimized version of nemotron-speech-streaming-en-0.6b for local inference. Optimized models are published here in ONNX format to run on CPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs.
+
+# Model Description
+- **Developed by:** Micr...
+
+- [nemotron-speech-streaming-en-0.6b-generic-cpu](models-nemotron-speech-streaming-en-0.6b-generic-cpu)
+
+
+  > This model is an optimized version of nemotron-speech-streaming-en-0.6b to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the nem...
+
 - [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
 
 
@@ -3052,6 +3071,166 @@ Real time|<a href="https://microsoft.github.io...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3-VL-8B-Inst...
+
+- [qwen3.5-0.8b](models-qwen3.5-0.8b)
+
+
+  > This model is an optimized version of Qwen3.5-0.8B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+...
+
+- [qwen3.5-0.8b-cuda-gpu](models-qwen3.5-0.8b-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-0.8B to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-0.8B for lo...
+
+- [qwen3.5-0.8b-generic-cpu](models-qwen3.5-0.8b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3.5-0.8B to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-0.8B for local i...
+
+- [qwen3.5-0.8b-generic-gpu](models-qwen3.5-0.8b-generic-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-0.8B to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-0.8B for local i...
+
+- [qwen3.5-2b](models-qwen3.5-2b)
+
+
+  > This model is an optimized version of Qwen3.5-2B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ...
+
+- [qwen3.5-2b-cuda-gpu](models-qwen3.5-2b-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-2B to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-2B for local ...
+
+- [qwen3.5-2b-generic-cpu](models-qwen3.5-2b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3.5-2B to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-2B for local infer...
+
+- [qwen3.5-2b-generic-gpu](models-qwen3.5-2b-generic-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-2B to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-2B for local infer...
+
+- [qwen3.5-4b](models-qwen3.5-4b)
+
+
+  > This model is an optimized version of Qwen3.5-4B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ...
+
+- [qwen3.5-4b-cuda-gpu](models-qwen3.5-4b-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-4B to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-4B for local ...
+
+- [qwen3.5-4b-generic-cpu](models-qwen3.5-4b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3.5-4B to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-4B for local infer...
+
+- [qwen3.5-4b-generic-gpu](models-qwen3.5-4b-generic-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-4B to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-4B for local infer...
+
+- [qwen3.5-9b](models-qwen3.5-9b)
+
+
+  > This model is an optimized version of Qwen3.5-9B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ...
+
+- [qwen3.5-9b-cuda-gpu](models-qwen3.5-9b-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-9B to enable local inference on CUDA GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-9B for local ...
+
+- [qwen3.5-9b-generic-cpu](models-qwen3.5-9b-generic-cpu)
+
+
+  > This model is an optimized version of Qwen3.5-9B to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-9B for local infer...
+
+- [qwen3.5-9b-generic-gpu](models-qwen3.5-9b-generic-gpu)
+
+
+  > This model is an optimized version of Qwen3.5-9B to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-9B for local infer...
 
 - [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
 
