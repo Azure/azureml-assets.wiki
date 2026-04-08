@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/17](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/18](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:17
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:18
 
 ## Docker build context
 
@@ -57,6 +57,7 @@ RUN apt-get update && \
         libcurl4 \
         libunwind8 \
         systemd \
+        libudev1 \
         libssl3 && \
     apt-get autoremove -y && \
     apt-get clean -y && \
@@ -120,6 +121,7 @@ ENV PATH=/opt/miniconda/bin:$PATH
 RUN wget -qO /tmp/miniconda.sh https://repo.anaconda.com/miniconda/Miniconda3-py312_24.5.0-0-Linux-x86_64.sh && \
     bash /tmp/miniconda.sh -bf -p /opt/miniconda && \
     conda update --all -c conda-forge -y && \
+    pip install "cryptography>=46.0.6" && \
     conda clean -ay && \
     rm -rf /opt/miniconda/pkgs && \
     rm -f /tmp/miniconda.sh && \
