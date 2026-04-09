@@ -15,12 +15,12 @@ This model is an optimized version of Qwen3.5-0.8B to enable local inference on 
 See Hugging Face model [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
-`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text,image`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen3.5-0.8b`  `directoryPath : v1`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>`  `capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text,image`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen3.5-0.8b`  `directoryPath : v2`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>`  `capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 262144`  `minFLVersion : 0.0.0`  `disable-maap : True` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-cuda-gpu/version/2)
 
 **License**: apache-2.0
