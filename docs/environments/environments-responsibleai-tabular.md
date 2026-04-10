@@ -4,22 +4,22 @@
 
 AzureML Responsible AI environment.
 
-**Version**: 32
+**Version**: 33
 
 ### Tags 
 
 `OS : Ubuntu24.04`  `Training`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/32](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/32)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/33](https://ml.azure.com/registries/azureml/environments/responsibleai-tabular/version/33)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:32
+**Docker image**: mcr.microsoft.com/azureml/curated/responsibleai-tabular:33
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260329.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260409.v4
 
 # Install wkhtmltopdf with statically linked Qt to avoid system Qt5 vulnerabilities (USN-8076-1)
 RUN apt-get -y update && apt-get -y install --no-install-recommends xfonts-75dpi xfonts-base fontconfig libxrender1 libxext6 && \
