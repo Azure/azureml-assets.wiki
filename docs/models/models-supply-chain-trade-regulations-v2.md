@@ -17,7 +17,7 @@ The adapted AI model for supply chain trade regulations analysis is a dense deco
 
 ### Tags 
 
-`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `Preview`  `Featured`  `languages : en`  `keywords`  `freePlayground : false`  `licenseDescription : Microsoft.
+`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `Preview`  `Featured`  `languages : en`  `freePlayground : false`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

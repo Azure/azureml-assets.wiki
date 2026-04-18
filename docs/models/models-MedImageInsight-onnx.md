@@ -69,7 +69,7 @@ data =  {
 
 ### Tags 
 
-`task : embeddings`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `displayName : MedImageInsight ONNX`  `languages : en`  `evaluation : The model is optimized for inference speed using ONNX Runtime.
+`task : embeddings`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : MIT`  `author : Microsoft`  `displayName : MedImageInsight ONNX`  `languages : en`  `evaluation : The model is optimized for inference speed using ONNX Runtime.
 
 ## Datasets
 - **LTCXR**: LongtailCXR Test - 20k test samples,
@@ -113,7 +113,7 @@ Please see Microsoft's Responsible AI Principles and approach available at [http
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2](https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 

@@ -31,7 +31,7 @@ Multilingual data constitutes about 8% of our overall data. We are focusing on t
 
 ### Tags 
 
-`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : True`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Reasoning,Understanding,Low latency`  `freePlayground : true`  `playgroundRateLimitTier : low`  `licenseDescription : Microsoft.
+`author : Microsoft`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `Preview`  `Featured`  `languages : en,ar,bn,cs,da,de,el,es,fa,fi,fr,gu,ha,he,hi,hu,id,it,ja,jv,kn,ko,ml,mr,nl,no,or,pa,pl,ps,pt,ro,ru,sv,sw,ta,te,th,tl,tr,uk,ur,vi,yo,zh`  `keywords : Reasoning,Understanding,Low latency`  `freePlayground : true`  `playgroundRateLimitTier : low`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License

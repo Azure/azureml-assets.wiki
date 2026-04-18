@@ -19,7 +19,7 @@ See Hugging Face model [nemotron-speech-streaming-en-0.6b](https://huggingface.c
 
 ### Tags 
 
-`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : nemotron-speech-streaming-en-0.6b`  `directoryPath : v1`  `promptTemplate`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 0.0.0`  `disable-maap : True` 
+`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : nemotron-speech-streaming-en-0.6b`  `directoryPath : v1`  `promptTemplate`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-generic-cpu/version/1)
 

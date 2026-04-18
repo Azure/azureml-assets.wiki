@@ -135,7 +135,7 @@ plt.show()
 
 ### Tags 
 
-`Preview`  `Featured`  `task : image-segmentation`  `industry : health-and-life-sciences`  `displayName : MedImageParse 3D`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `license : mit`  `languages : en`  `evaluation : <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
+`Preview`  `Featured`  `task : image-segmentation`  `industry : health-and-life-sciences`  `displayName : MedImageParse 3D`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `license : MIT`  `languages : en`  `evaluation : <!-- DO NOT CHANGE MARKDOWN HEADERS. IF CHANGED, MODEL CARD MAY BE REJECTED BY A REVIEWER -->
 
 <!-- `evaluation.md` is highly recommended, but not required. It captures information about the performance of the model. We highly recommend including this section as this information is often used to decide what model to use. -->
 
@@ -261,7 +261,7 @@ Zhao, T., Gu, Y., Yang, J. et al. A foundation model for joint segmentation, det
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/6](https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/6)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 

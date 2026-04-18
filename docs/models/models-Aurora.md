@@ -45,7 +45,7 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.`  `hiddenlayerscanned : true`  `notes : ## Resources
+SOFTWARE.`  `hiddenlayerscanned`  `notes : ## Resources
 
 * [Documentation of the Aurora Foundry Python API](https://microsoft.github.io/aurora/foundry/intro.html)
 * [A full-fledged example that runs the model on Foundry](https://microsoft.github.io/aurora/foundry/demo_hres_t0.html).
@@ -135,7 +135,7 @@ but also look at the behaviour in extreme situations, like extreme heat and cold
 These evaluations are the main topic of [the paper](https://arxiv.org/pdf/2405.13063).
 
 *Note: The documentation included here is for informational purposes only and is not intended to supersede the applicable license terms.*
-`  `disable-batch : True`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : {'Standard_NC24ads_A100_v4': 1, 'Default': 1}`  `displayName : Aurora`  `summary : Aurora is a machine learning model that can predict general environmental variables.`  `inputModalities : data`  `outputModalities : data`  `freePlayground : false` 
+`  `disable-batch : true`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4']`  `sku_to_num_replicas_map : {'Standard_NC24ads_A100_v4': 1, 'Default': 1}`  `displayName : Aurora`  `summary : Aurora is a machine learning model that can predict general environmental variables.`  `inputModalities : data`  `outputModalities : data`  `freePlayground : false` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/4](https://ml.azure.com/registries/azureml/models/Aurora/version/4)
 

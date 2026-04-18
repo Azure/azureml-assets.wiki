@@ -125,7 +125,7 @@ We take a closer look at different categories across 80 public benchmark dataset
 |Math|52.8|45.3|52.5|59.7|52.8|50.9|67.1|
 |Factual knowledge|48.3|60.3|60.6|52.4|63.4|54.6|45.9|
 |Multilingual|62.9|67.8|69.8|62.0|67.0|73.4|78.2|
-|Robustness|66.5|57.9|65.5|78.7|69.3|69.7|84.6|`  `freePlayground : true`  `displayName : Phi-3-medium instruct (4k)`  `summary : A 14B parameters model, proves better quality than Phi-3-mini, with a focus on high-quality, reasoning-dense data.`  `keywords : Reasoning,Understanding`  `inputModalities : text`  `outputModalities : text`  `languages : en`  `textContextWindow : 4096`  `maxOutputTokens : 4096`  `trainingDataDate : Oct 2023`  `licenseDescription : Microsoft.
+|Robustness|66.5|57.9|65.5|78.7|69.3|69.7|84.6|`  `freePlayground : true`  `displayName : Phi-3-medium instruct (4k)`  `summary : A 14B parameters model, proves better quality than Phi-3-mini, with a focus on high-quality, reasoning-dense data.`  `keywords : Reasoning,Understanding`  `inputModalities : text`  `outputModalities : text`  `languages : en`  `textContextWindow : 4096`  `maxOutputTokens : 4096`  `trainingDataDate : October 2023`  `licenseDescription : Microsoft.
 Copyright (c) Microsoft Corporation.
 
 MIT License
@@ -146,11 +146,11 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `huggingface_model_id`  `SharedComputeCapacityEnabled`  `maas-inference : True`  `deploymentOptions : UnifiedEndpointMaaS, MaaP, ServerlessMaaS`  `hiddenlayerscanned`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'learning_rate_min': 5e-07, 'learning_rate_max': 5e-05, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}`  `benchmark : quality` 
+SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `SharedComputeCapacityEnabled`  `maas-inference : true`  `deploymentOptions : UnifiedEndpointMaaS, MaaP, ServerlessMaaS`  `hiddenlayerscanned`  `license : MIT`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `_aml_system_vanity_registry : azureml-phi`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'learning_rate_min': 5e-07, 'learning_rate_max': 5e-05, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}`  `benchmark : quality` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3-medium-4k-instruct/version/6)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 

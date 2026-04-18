@@ -71,11 +71,11 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`huggingface_model_id : Snowflake/snowflake-arctic-instruct`  `license : apache2.0`  `disable-batch : true`  `task : chat-completion`  `SharedComputeCapacityEnabled`  `author : Snowflake`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
+`huggingface_model_id : Snowflake/snowflake-arctic-instruct`  `license : apache-2.0`  `disable-batch : true`  `task : chat-completion`  `SharedComputeCapacityEnabled`  `author : Snowflake`  `InferenceLegacyDate : 2026-03-16`  `InferenceDeprecationDate : 2026-04-16`  `InferenceRetirementDate : 2026-07-31`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3](https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3)
 
-**License**: apache2.0
+**License**: apache-2.0
 
 #### Properties
 

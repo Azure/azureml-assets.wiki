@@ -152,11 +152,11 @@ For detailed guidelines on ethical use, refer to Microsoft’s [Responsible AI P
 
 ### Tags 
 
-`task : image-text-to-text`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : mit`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
+`task : image-text-to-text`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : MIT`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 

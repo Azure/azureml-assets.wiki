@@ -145,11 +145,11 @@ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
 AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `maas-inference : True`  `deploymentOptions : UnifiedEndpointMaaS, MaaP, ServerlessMaaS`  `huggingface_model_id`  `license : mit`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}`  `benchmark : quality` 
+SOFTWARE.`  `playgroundRateLimitTier : low`  `Featured`  `maas-inference : true`  `deploymentOptions : UnifiedEndpointMaaS, MaaP, ServerlessMaaS`  `license : MIT`  `disable-batch : true`  `task : chat-completion`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `finetune_compute_allow_list : ['Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}`  `benchmark : quality` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-small-8k-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3-small-8k-instruct/version/6)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 

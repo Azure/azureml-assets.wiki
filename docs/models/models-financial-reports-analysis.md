@@ -181,11 +181,11 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`author : Microsoft`  `Preview`  `Featured`  `languages : en`  `keywords`  `inputModalities : text`  `outputModalities : text`  `industry : financial-services`  `inference_supported_envs : ['vllm']`  `license : mit`  `task : chat-completion`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `InferenceLegacyDate : 2026-03-16`  `InferenceDeprecationDate : 2026-04-16`  `InferenceRetirementDate : 2026-07-31`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
+`author : Microsoft`  `Preview`  `Featured`  `languages : en`  `inputModalities : text`  `outputModalities : text`  `industry : financial-services`  `inference_supported_envs : ['vllm']`  `license : MIT`  `task : chat-completion`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `InferenceLegacyDate : 2026-03-16`  `InferenceDeprecationDate : 2026-04-16`  `InferenceRetirementDate : 2026-07-31`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2](https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2)
 
-**License**: mit
+**License**: MIT
 
 #### Properties
 
