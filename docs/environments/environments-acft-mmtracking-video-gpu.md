@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 72
+**Version**: 73
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/72](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/72)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/73](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/73)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:72
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:73
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MMTracking Video Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202604.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202604.2
 
 USER root
 RUN apt-get -y update && apt-get -y upgrade && apt-get install -y expat
