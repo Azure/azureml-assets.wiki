@@ -1901,6 +1901,107 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3-8B for local ...
 
+- [qwen3-embedding-0.6b](models-qwen3-embedding-0.6b)
+
+
+  > # Qwen3 Embedding 0.6B
+
+This is the parent model entry for qwen3-embedding-0.6b in the Foundry Local catalog.
+
+## Model Details
+- **Model Type**: Text Embedding
+- **Architecture**: Transformer (Qwen3)
+- **Parameters**: 0.6 billion
+- **Context Length**: 32K tokens
+- **Embedding Dimension**: Up to ...
+
+- [qwen3-embedding-0.6b-cuda-gpu](models-qwen3-embedding-0.6b-cuda-gpu)
+
+
+  > # Qwen3 Embedding 0.6B Cuda Gpu
+
+This is the GPU (NVIDIA CUDA)-optimized variant of qwen3-embedding-0.6b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 0.6 billion
+- *...
+
+- [qwen3-embedding-0.6b-generic-cpu](models-qwen3-embedding-0.6b-generic-cpu)
+
+
+  > # Qwen3 Embedding 0.6B Generic Cpu
+
+This is the CPU-optimized variant of qwen3-embedding-0.6b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 0.6 billion
+- **Context Le...
+
+- [qwen3-embedding-0.6b-webgpu-gpu](models-qwen3-embedding-0.6b-webgpu-gpu)
+
+
+  > # Qwen3 Embedding 0.6B Webgpu Gpu
+
+This is the GPU (WebGPU)-optimized variant of qwen3-embedding-0.6b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 0.6 billion
+- **Co...
+
+- [qwen3-embedding-8b](models-qwen3-embedding-8b)
+
+
+  > # Qwen3 Embedding 8B
+
+This is the parent model entry for qwen3-embedding-8b in the Foundry Local catalog.
+
+## Model Details
+- **Model Type**: Text Embedding
+- **Architecture**: Transformer (Qwen3)
+- **Parameters**: 8 billion
+- **Context Length**: 32K tokens
+- **Embedding Dimension**: Up to 4096
+-...
+
+- [qwen3-embedding-8b-cuda-gpu](models-qwen3-embedding-8b-cuda-gpu)
+
+
+  > # Qwen3 Embedding 8B Cuda Gpu
+
+This is the GPU (NVIDIA CUDA)-optimized variant of qwen3-embedding-8b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 8 billion
+- **Conte...
+
+- [qwen3-embedding-8b-generic-cpu](models-qwen3-embedding-8b-generic-cpu)
+
+
+  > # Qwen3 Embedding 8B Generic Cpu
+
+This is the CPU-optimized variant of qwen3-embedding-8b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 8 billion
+- **Context Length**...
+
+- [qwen3-embedding-8b-webgpu-gpu](models-qwen3-embedding-8b-webgpu-gpu)
+
+
+  > # Qwen3 Embedding 8B Webgpu Gpu
+
+This is the GPU (WebGPU)-optimized variant of qwen3-embedding-8b, a text embedding model from the Qwen3 family developed by Alibaba Cloud and optimized by Microsoft.
+
+## Model Details
+- **Model Type**: Text Embedding (ONNX)
+- **Parameters**: 8 billion
+- **Context ...
+
 - [qwen3-vl-2b-instruct](models-qwen3-vl-2b-instruct)
 
 
