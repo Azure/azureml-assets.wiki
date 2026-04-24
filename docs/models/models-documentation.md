@@ -1210,10 +1210,11 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
   > This model is an optimized version of nemotron-speech-streaming-en-0.6b to enable local inference on CPUs. This model uses RTN quantization.
 
 # Model Description
+
 - **Developed by:** Microsoft
 - **Model type:** ONNX
-- **License:** apache-2.0
-- **Model Description:** This is a conversion of the nem...
+- **License:** MIT
+- **Model Description:** This is an optimized version of the n...
 
 - [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
 

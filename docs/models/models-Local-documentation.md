@@ -391,10 +391,11 @@
   > This model is an optimized version of nemotron-speech-streaming-en-0.6b to enable local inference on CPUs. This model uses RTN quantization.
 
 # Model Description
+
 - **Developed by:** Microsoft
 - **Model type:** ONNX
-- **License:** apache-2.0
-- **Model Description:** This is a conversion of the nem...
+- **License:** MIT
+- **Model Description:** This is an optimized version of the n...
 
 - [openai-whisper-base](models-openai-whisper-base)
 
