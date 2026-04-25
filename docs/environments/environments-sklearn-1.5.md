@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 43
+**Version**: 45
 
 ### Tags 
 
 `Scikit-learn : 1.5`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/43](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/43)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/45](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/45)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:43
+**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:45
 
 ## Docker build context
 
@@ -50,7 +50,7 @@ RUN conda create -p $CONDA_PREFIX -q -y python=3.10 pip=26.0 'pandas~=1.5.3' 'sc
 
 # Step 2: Install pip packages separately (pip resolver uses less memory than conda's SAT solver)
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir \
-    scikit-learn-intelex==2025.11.0 \
+    scikit-learn-intelex==2026.0.0 \
     azureml-core==1.61.0.post3 \
     azureml-defaults==1.62.0 \
     azureml-inference-server-http==1.5.1 \
@@ -73,8 +73,8 @@ RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir \
 # Security vulnerability fixes
 # cryptography, pip, setuptools, urllib3, wheel already fixed in openmpi base (20260315.v1)
 # cryptography: azureml-mlflow==1.62.0 (latest) caps cryptography<46.0.0, so conda env installs 44.x;
-#   override after conda env create to restore 46.0.5
+#   override after conda env create to restore 46.0.7
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir --upgrade \
-    aiohttp==3.13.3 cryptography==46.0.5 'distributed>=2026.1.0'
+    aiohttp==3.13.4 cryptography==46.0.7 'distributed>=2026.1.0'
 
 ```

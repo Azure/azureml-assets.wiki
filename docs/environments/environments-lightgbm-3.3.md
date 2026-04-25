@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 77
+**Version**: 78
 
 ### Tags 
 
 `LightGBM : 4.6`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/77](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/77)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/78](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/78)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:77
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:78
 
 ## Docker build context
 
@@ -75,6 +75,6 @@ RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir \
 # cryptography, pip, setuptools, urllib3, wheel already fixed in openmpi base (20260315.v1)
 # Only override packages still vulnerable after conda env create
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir --upgrade \
-    aiohttp==3.13.3 'protobuf>=6.33.5' 'distributed>=2026.1.0'
+    'aiohttp>=3.13.5' 'protobuf>=6.33.5' 'distributed>=2026.1.0'
 
 ```

@@ -1,4 +1,4 @@
-# qwen3-embedding-0.6b-webgpu-gpu
+# qwen3-embedding-0.6b-generic-gpu
 
 ## Overview 
 
@@ -39,6 +39,6 @@ This model is licensed under Apache 2.0. See [license details](https://huggingfa
 
 `foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/main/LICENSE`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : embeddings`  `maxOutputTokens : 1`  `alias : qwen3-embedding-0.6b`  `directoryPath : v1`  `promptTemplate`  `supportsToolCalling : false`  `capabilities : embedding`  `supportsReasoning : false`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-webgpu-gpu/version/1](https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-webgpu-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-generic-gpu/version/1)
 
 **License**: apache-2.0

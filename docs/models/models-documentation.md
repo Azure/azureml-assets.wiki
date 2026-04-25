@@ -3041,7 +3041,7 @@ This is the CPU-optimized variant of qwen3-embedding-0.6b, a text embedding mode
 - **Parameters**: 0.6 billion
 - **Context Le...
 
-- [qwen3-embedding-0.6b-webgpu-gpu](models-qwen3-embedding-0.6b-webgpu-gpu)
+- [qwen3-embedding-0.6b-generic-gpu](models-qwen3-embedding-0.6b-generic-gpu)
 
 
   > # Qwen3 Embedding 0.6B Webgpu Gpu
@@ -3092,7 +3092,7 @@ This is the CPU-optimized variant of qwen3-embedding-8b, a text embedding model 
 - **Parameters**: 8 billion
 - **Context Length**...
 
-- [qwen3-embedding-8b-webgpu-gpu](models-qwen3-embedding-8b-webgpu-gpu)
+- [qwen3-embedding-8b-generic-gpu](models-qwen3-embedding-8b-generic-gpu)
 
 
   > # Qwen3 Embedding 8B Webgpu Gpu
