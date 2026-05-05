@@ -4,15 +4,15 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 16
+**Version**: 17
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/16](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/16)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/17](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/17)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:16
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:17
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Group Relative Policy Optimization component
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202604.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202605.1
 
 USER root
 # Security: upgrade all OS packages to patch USN vulnerabilities (libssh, curl, openssl, etc.)
