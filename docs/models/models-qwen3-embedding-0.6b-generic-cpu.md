@@ -37,7 +37,7 @@ This model is licensed under Apache 2.0. See [license details](https://huggingfa
 
 ### Tags 
 
-`foundryLocal : test`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/main/LICENSE`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : embeddings`  `maxOutputTokens : 1`  `alias : qwen3-embedding-0.6b`  `directoryPath : v1`  `promptTemplate`  `supportsToolCalling : false`  `capabilities : embedding`  `supportsReasoning : false`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/main/LICENSE`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : embeddings`  `maxOutputTokens : 1`  `alias : qwen3-embedding-0.6b`  `directoryPath : v1`  `promptTemplate`  `supportsToolCalling : false`  `capabilities : embedding`  `supportsReasoning : false`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 1.1.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/qwen3-embedding-0.6b-generic-cpu/version/1)
 

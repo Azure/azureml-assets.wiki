@@ -1019,6 +1019,44 @@ Mixtral-8x22B-v0.1 is a pretrained base model and therefore does not have any mo
 # Evaluation Results 
 [Open LLM Leaderboard Evaluation Results](https://huggingface.co/spaces/H...
 
+- [mistral-nemo-12b-instruct](models-mistral-nemo-12b-instruct)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of th...
+
+- [mistral-nemo-12b-instruct-cuda-gpu](models-mistral-nemo-12b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mist...
+
+- [mistral-nemo-12b-instruct-generic-cpu](models-mistral-nemo-12b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-N...
+
+- [mistral-nemo-12b-instruct-generic-gpu](models-mistral-nemo-12b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-N...
+
 - [mistralai-Mistral-7B-Instruct-v0-2](models-mistralai-Mistral-7B-Instruct-v0-2)
 
 
@@ -1220,6 +1258,44 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
 
   > `ocsort_yolox_x_crowdhuman_mot17-private-half` model is from <a href="https://github.com/open-mmlab/mmtracking/tree/v0.14.0" target="_blank">OpenMMLab's MMTracking library</a>. Multi-Object Tracking (MOT) has rapidly progressed with the development of object detection and re-identification. Howev...
+
+- [olmo-3-7b-instruct](models-olmo-3-7b-instruct)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targ...
+
+- [olmo-3-7b-instruct-cuda-gpu](models-olmo-3-7b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-In...
+
+- [olmo-3-7b-instruct-generic-cpu](models-olmo-3-7b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-Instruc...
+
+- [olmo-3-7b-instruct-generic-gpu](models-olmo-3-7b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-Instruc...
 
 - [OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32](models-OpenAI-CLIP-Image-Text-Embeddings-vit-base-patch32)
 
@@ -3479,6 +3555,46 @@ Safety eva...
 | Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
 | What is this metric? | Similarity measures the degrees of similarity between the generated text and its ground truth with respect to a query. |
 | How does it work? | The similarity metric i...
+
+- [smollm3-3b](models-smollm3-3b)
+
+
+  > This model is an optimized version of SmolLM3-3B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ...
+
+- [smollm3-3b-cuda-gpu](models-smollm3-3b-cuda-gpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local...
+
+- [smollm3-3b-generic-cpu](models-smollm3-3b-generic-cpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local infe...
+
+- [smollm3-3b-generic-gpu](models-smollm3-3b-generic-gpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local infe...
 
 - [snowflake-arctic-base](models-snowflake-arctic-base)
 

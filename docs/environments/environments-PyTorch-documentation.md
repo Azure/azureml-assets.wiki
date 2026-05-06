@@ -88,3 +88,8 @@
 
 
   > AzureML Designer PyTorch Train image
+
+- [slime-pytorch-2.9-cuda12.8](environments-slime-pytorch-2.9-cuda12.8)
+
+
+  > Environment for LLM post-training and reinforcement learning workloads using the slime framework with Megatron and SGLang.

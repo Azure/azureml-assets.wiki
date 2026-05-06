@@ -332,6 +332,44 @@
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for local inferen...
 
+- [mistral-nemo-12b-instruct](models-mistral-nemo-12b-instruct)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of th...
+
+- [mistral-nemo-12b-instruct-cuda-gpu](models-mistral-nemo-12b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mist...
+
+- [mistral-nemo-12b-instruct-generic-cpu](models-mistral-nemo-12b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-N...
+
+- [mistral-nemo-12b-instruct-generic-gpu](models-mistral-nemo-12b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Mistral-Nemo-Instruct-2407 to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Mistral-N...
+
 - [mistralai-Mistral-7B-Instruct-v0-2-cuda-gpu](models-mistralai-Mistral-7B-Instruct-v0-2-cuda-gpu)
 
 
@@ -396,6 +434,44 @@
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is an optimized version of the n...
+
+- [olmo-3-7b-instruct](models-olmo-3-7b-instruct)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targ...
+
+- [olmo-3-7b-instruct-cuda-gpu](models-olmo-3-7b-instruct-cuda-gpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-In...
+
+- [olmo-3-7b-instruct-generic-cpu](models-olmo-3-7b-instruct-generic-cpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-Instruc...
+
+- [olmo-3-7b-instruct-generic-gpu](models-olmo-3-7b-instruct-generic-gpu)
+
+
+  > This model is an optimized version of Olmo-3-7B-Instruct to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Olmo-3-7B-Instruc...
 
 - [openai-whisper-base](models-openai-whisper-base)
 
@@ -2243,3 +2319,43 @@ This is the GPU (WebGPU)-optimized variant of qwen3-embedding-8b, a text embeddi
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3.5-9B for local infer...
+
+- [smollm3-3b](models-smollm3-3b)
+
+
+  > This model is an optimized version of SmolLM3-3B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these targets.
+
+# ...
+
+- [smollm3-3b-cuda-gpu](models-smollm3-3b-cuda-gpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on CUDA GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local...
+
+- [smollm3-3b-generic-cpu](models-smollm3-3b-generic-cpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on CPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local infe...
+
+- [smollm3-3b-generic-gpu](models-smollm3-3b-generic-gpu)
+
+
+  > This model is an optimized version of SmolLM3-3B to enable local inference on GPUs. This model uses GPTQ quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the SmolLM3-3B for local infe...

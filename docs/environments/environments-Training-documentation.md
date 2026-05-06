@@ -149,6 +149,11 @@
 
   > An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
+- [slime-pytorch-2.9-cuda12.8](environments-slime-pytorch-2.9-cuda12.8)
+
+
+  > Environment for LLM post-training and reinforcement learning workloads using the slime framework with Megatron and SGLang.
+
 - [tensorflow-2.16-cuda11](environments-tensorflow-2.16-cuda11)
 
 
