@@ -1254,6 +1254,18 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 - **License:** MIT
 - **Model Description:** This is an optimized version of the n...
 
+- [nemotron-speech-streaming-es-0.6b-ft-generic-cpu](models-nemotron-speech-streaming-es-0.6b-ft-generic-cpu)
+
+
+  > This model is a fine-tuned and optimized derivative of nemotron-speech-streaming-en-0.6b, adapted for Spanish speech recognition. The model is optimized for local inference.
+ 
+# Model Description
+ 
+- **Developed by:** Microsoft 
+- **Model type:** ONNX 
+- **License:** MIT 
+- **Model Description:**...
+
 - [ocsort_yolox_x_crowdhuman_mot17-private-half](models-ocsort_yolox_x_crowdhuman_mot17-private-half)
 
 

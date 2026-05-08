@@ -435,6 +435,18 @@
 - **License:** MIT
 - **Model Description:** This is an optimized version of the n...
 
+- [nemotron-speech-streaming-es-0.6b-ft-generic-cpu](models-nemotron-speech-streaming-es-0.6b-ft-generic-cpu)
+
+
+  > This model is a fine-tuned and optimized derivative of nemotron-speech-streaming-en-0.6b, adapted for Spanish speech recognition. The model is optimized for local inference.
+ 
+# Model Description
+ 
+- **Developed by:** Microsoft 
+- **Model type:** ONNX 
+- **License:** MIT 
+- **Model Description:**...
+
 - [olmo-3-7b-instruct](models-olmo-3-7b-instruct)
 
 

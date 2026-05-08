@@ -4,15 +4,15 @@
 
 Environment used by Multi-Strategy Reinforcement Finetuning Trainer
 
-**Version**: 11
+**Version**: 10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/11](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/10](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:11
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:10
 
 ## Docker build context
 
