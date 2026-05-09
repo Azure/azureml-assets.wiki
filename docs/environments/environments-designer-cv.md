@@ -4,22 +4,22 @@
 
 AzureML Designer CV image
 
-**Version**: 101
+**Version**: 102
 
 ### Tags 
 
 `Python : 3.12.8`  `OS : Ubuntu24.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv/version/101](https://ml.azure.com/registries/azureml/environments/designer-cv/version/101)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-cv/version/102](https://ml.azure.com/registries/azureml/environments/designer-cv/version/102)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv:101
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-cv:102
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260409.v4
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260507.v1
 
 WORKDIR /
 

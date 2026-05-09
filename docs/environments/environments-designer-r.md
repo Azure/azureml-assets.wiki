@@ -4,22 +4,22 @@
 
 AzureML Designer R image
 
-**Version**: 114
+**Version**: 115
 
 ### Tags 
 
 `Python : 3.12.8`  `OS : Ubuntu24.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-r/version/114](https://ml.azure.com/registries/azureml/environments/designer-r/version/114)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-r/version/115](https://ml.azure.com/registries/azureml/environments/designer-r/version/115)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-r:114
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-r:115
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260409.v4
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260507.v1
 
 WORKDIR /
 

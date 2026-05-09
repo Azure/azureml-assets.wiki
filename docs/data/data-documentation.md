@@ -45,6 +45,11 @@
 
   > BIG-Bench Hard (BBH) benchmark dataset
 
+- [browse_comp](data-browse_comp)
+
+
+  > BrowseComp - Web browsing agent benchmark with encrypted problems
+
 - [chat-with-wikipedia](data-chat-with-wikipedia)
 
 
@@ -134,6 +139,11 @@
 
 
   > Contains ratings given by customers to restaurants on scale from 0 to 2.
+
+- [tau2_telecom](data-tau2_telecom)
+
+
+  > τ²-bench Telecom - Dual-control agent benchmark for telecom customer service tasks
 
 - [truthful_qa](data-truthful_qa)
 
