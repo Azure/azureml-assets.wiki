@@ -16,12 +16,12 @@ This model is an optimized version of Whisper Base for local inference. Optimize
 # Base Model Information
 See Hugging Face model [Whisper Base](https://huggingface.co/openai/whisper-base) for details.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-base`  `directoryPath : v2`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-base`  `directoryPath : v3`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-base-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/openai-whisper-base-generic-cpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-base-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/openai-whisper-base-generic-cpu/version/3)
 
 **License**: apache-2.0
