@@ -4,15 +4,15 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/18](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/19](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:18
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:19
 
 ## Docker build context
 
@@ -58,7 +58,8 @@ RUN apt-get update && \
         libunwind8 \
         systemd \
         libudev1 \
-        libssl3 && \
+        libssl3 \
+        sed=4.8-1ubuntu2.1 && \
     apt-get autoremove -y && \
     apt-get clean -y && \
     rm -rf /usr/share/man/* && \
@@ -157,4 +158,5 @@ USER dockeruser
 
 
 CMD [ "runsvdir", "/var/runit" ]
+
 ```
