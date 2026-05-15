@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 44
+**Version**: 45
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/44](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/44)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/45](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-forecasting-gpu/version/45)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:44
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-forecasting-gpu:45
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20260507.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20260514.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/azureml-automl-dnn-forecasting-gpu
 # Prepend path to AzureML conda environment
@@ -85,7 +85,7 @@ RUN pip install --no-cache-dir \
                 azureml-telemetry==1.62.0 \
                 azureml-interpret==1.62.0 \
                 azureml-responsibleai==1.62.0 \
-                azureml-automl-core==1.62.0 \
+                azureml-automl-core==1.62.0.post3 \
                 azureml-automl-runtime==1.62.0 \
                 azureml-dataset-runtime==1.62.0 \
                 'azure-identity>=1.25.1' \

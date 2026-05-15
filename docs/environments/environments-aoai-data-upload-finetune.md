@@ -4,22 +4,22 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 45
+**Version**: 46
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/45](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/45)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/46](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/46)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:45
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:46
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260507.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260514.v1
 
 # Security: upgrade all OS packages to patch USN vulnerabilities (incl. USN-8222-1 openssh 1:9.6p1-3ubuntu13.16)
 # Reinstall openssh-* explicitly so the upgrade is forced even if the base image pins a held version.
