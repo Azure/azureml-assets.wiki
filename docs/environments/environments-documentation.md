@@ -83,6 +83,11 @@
 
   > Environment used by MedImageInsight Embedding Generation component
 
+- [acft-medimageparse-3d-finetune](environments-acft-medimageparse-3d-finetune)
+
+
+  > AzureML ACFT MedImageParse 3d Image for Training
+
 - [acft-medimageparse-finetune](environments-acft-medimageparse-finetune)
 
 
