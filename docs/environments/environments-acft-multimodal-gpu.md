@@ -4,15 +4,15 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 74
+**Version**: 75
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/74](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/74)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/75](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/75)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:74
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:75
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Multimodal classification Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202605.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202605.2
 
 USER root
 # linux-headers-* and linux-libc-dev ship multiple HIGH CVEs (CVE-2024-35870,

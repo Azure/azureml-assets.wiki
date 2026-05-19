@@ -2252,6 +2252,44 @@ This is the GPU (WebGPU)-optimized variant of qwen3-embedding-8b, a text embeddi
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3.5-2B for local infer...
 
+- [qwen3.5-2b-text](models-qwen3.5-2b-text)
+
+
+  > This model is an optimized text-only version of Qwen3.5-2B for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of these ta...
+
+- [qwen3.5-2b-text-cuda-gpu](models-qwen3.5-2b-text-cuda-gpu)
+
+
+  > This model is an optimized text-only version of Qwen3.5-2B to enable local inference on GPUs with CUDA. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3....
+
+- [qwen3.5-2b-text-generic-cpu](models-qwen3.5-2b-text-generic-cpu)
+
+
+  > This model is an optimized text-only version of Qwen3.5-2B to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen3.5-2B text ...
+
+- [qwen3.5-2b-text-generic-gpu](models-qwen3.5-2b-text-generic-gpu)
+
+
+  > This model is an optimized text-only version of Qwen3.5-2B to enable local inference on GPUs with WebGPU. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** This is a conversion of the Qwen...
+
 - [qwen3.5-4b](models-qwen3.5-4b)
 
 
