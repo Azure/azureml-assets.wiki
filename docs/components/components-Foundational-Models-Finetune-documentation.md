@@ -24,6 +24,11 @@
 
   > Component to finetune the model using the medical image data
 
+- [medimageparse_3d_finetune](components-medimageparse_3d_finetune)
+
+
+  > Component to finetune the MedImageParse 3D (MIP-3D) model using volumetric medical image data (multi-view MIP slices).
+
 - [medimageparse_finetune](components-medimageparse_finetune)
 
 

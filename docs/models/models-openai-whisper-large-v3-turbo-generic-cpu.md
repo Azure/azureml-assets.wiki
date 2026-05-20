@@ -17,12 +17,12 @@ Whisper Large V3 Turbo is an advanced speech recognition model, optimized for hi
 See Hugging Face model [Whisper Large V3 Turbo](https://huggingface.co/openai/whisper-large-v3) for details.
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-large-v3-turbo`  `directoryPath : v3`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at https://www.apache.org/licenses/LICENSE-2.0.html.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : whisper-large-v3-turbo`  `directoryPath : v4`  `promptTemplate : {"prompt": "<|startoftranscript|> <|en|> <|transcribe|> <|notimestamps|>"}`  `contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/4](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/4)
 
 **License**: apache-2.0

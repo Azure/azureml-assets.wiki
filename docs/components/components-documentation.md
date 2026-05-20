@@ -663,6 +663,11 @@ This validation is done only if customer is using Azure Open AI models or creati
 
   > Pipeline Component to finetune MedImageInsight Model.
 
+- [medimageparse_3d_finetune](components-medimageparse_3d_finetune)
+
+
+  > Component to finetune the MedImageParse 3D (MIP-3D) model using volumetric medical image data (multi-view MIP slices).
+
 - [medimageparse_finetune](components-medimageparse_finetune)
 
 
