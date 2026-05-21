@@ -4,15 +4,15 @@
 
 Environment used for deploying model using inference server
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
-`Preview`  `DS-MII`  `VLLM : 0.10.2` 
+`Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/8](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/9](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:8
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:9
 
 ## Docker build context
 
@@ -57,7 +57,7 @@ ENV CONDA_DEFAULT_ENV=$AZUREML_CONDA_ENVIRONMENT_PATH
 
 ENV CONDA_PREFIX=$AZUREML_CONDA_ENVIRONMENT_PATH
 
-RUN python3.12 -m pip install --upgrade pip==26.0
+RUN python3.12 -m pip install --upgrade pip==26.1
 
 WORKDIR /
 
@@ -76,4 +76,5 @@ ENV SVDIR=/var/runit
 ENV WORKER_TIMEOUT=3600
 EXPOSE 5001
 CMD [ "runsvdir", "/var/runit" ]
+
 ```
