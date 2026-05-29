@@ -4,22 +4,22 @@
 
 Environment used for deploying model using inference server
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/9](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/10](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:9
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:10
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda13.1-ubuntu24.04:20260514.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda13.1-ubuntu24.04:20260528.v1
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \

@@ -976,6 +976,35 @@ RAD-DINO is described in detail in [RAD-DINO: Exploring Sca...
 
   > The Swin Transformer V2 model is a type of Vision Transformer, pre-trained on ImageNet-21k with a resolution of 192x192, is introduced in the <a href="https://arxiv.org/abs/2111.09883" target="_blank">research-paper</a> titled "Swin Transformer V2: Scaling Up Capacity and Resolution" authored by ...
 
+- [ministral-3-3b-instruct-2512](models-ministral-3-3b-instruct-2512)
+
+
+  > This model is an optimized version of Ministral-3-3B-Instruct-2512 for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each of ...
+
+- [ministral-3-3b-instruct-2512-cuda-gpu](models-ministral-3-3b-instruct-2512-cuda-gpu)
+
+
+  > This model is an optimized version of Ministral-3-3B-Instruct-2512 for local inference on CUDA GPUs. This optimized model is published here in ONNX format to run on CUDA-capable GPU devices, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the optimized configuration...
+
+- [ministral-3-3b-instruct-2512-generic-cpu](models-ministral-3-3b-instruct-2512-generic-cpu)
+
+
+  > This model is an optimized version of Ministral-3-3B-Instruct-2512 for local inference on CPU and mobile devices. This optimized model is published here in ONNX format to run on CPU and mobile targets, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the optimized co...
+
+- [ministral-3-3b-instruct-2512-generic-gpu](models-ministral-3-3b-instruct-2512-generic-gpu)
+
+
+  > This model is an optimized version of Ministral-3-3B-Instruct-2512 for local inference on WebGPU-capable devices. This optimized model is published here in ONNX format to run with the WebGPU execution provider, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the opt...
+
 - [Mistral-7B-Instruct-v0-2-openvino-gpu](models-Mistral-7B-Instruct-v0-2-openvino-gpu)
 
 
