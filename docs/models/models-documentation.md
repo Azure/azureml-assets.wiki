@@ -1471,6 +1471,32 @@ Whisper large-v3 is similar to the previous larg...
 
 > Review the [original model card](https://...
 
+- [parakeet-tdt-0.6b-v2](models-parakeet-tdt-0.6b-v2)
+
+
+  > This model is an optimized version of parakeet-tdt-0.6b-v2 for local inference. Optimized models are published here in ONNX format to run on CPU and CUDA GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs.
+
+# Model Description
+- **Developed by:** Micr...
+
+- [parakeet-tdt-0.6b-v2-cuda-gpu](models-parakeet-tdt-0.6b-v2-cuda-gpu)
+
+
+  > This model is an optimized version of parakeet-tdt-0.6b-v2 for local inference on CUDA GPUs. This optimized model is published here in ONNX format to run on CUDA-capable GPU devices, with the precision best suited to this target.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:*...
+
+- [parakeet-tdt-0.6b-v2-generic-cpu](models-parakeet-tdt-0.6b-v2-generic-cpu)
+
+
+  > This model is an optimized version of parakeet-tdt-0.6b-v2 for local inference. Optimized models are published here in ONNX format to run on CPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Mod...
+
 - [Phi-3-medium-128k-instruct](models-Phi-3-medium-128k-instruct)
 
 
