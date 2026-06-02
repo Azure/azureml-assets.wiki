@@ -15,12 +15,12 @@ This model is an optimized version of phi-3-mini-4k-instruct to enable local inf
 See Hugging Face model [phi-3-mini-4k-instruct](https://huggingface.co/microsoft/phi-3-mini-4k-instruct) for details.
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-3-mini-4k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-4k`  `directoryPath : v3`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-3-mini-4k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-4k`  `directoryPath : v4`  `promptTemplate : {"system": "<|system|>Your name is Phi, an AI math expert developed by Microsoft. {Content}<|end|>", "user": "<|user|>{Content}<|end|>", "assistant": "<|assistant|>{Content}<|end|>", "prompt": "<|user|>{Content}<|end|><|assistant|>"}`  `contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3-mini-4k-instruct-qnn-npu/version/3](https://ml.azure.com/registries/azureml/models/phi-3-mini-4k-instruct-qnn-npu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3-mini-4k-instruct-qnn-npu/version/4](https://ml.azure.com/registries/azureml/models/phi-3-mini-4k-instruct-qnn-npu/version/4)
 
 **License**: MIT

@@ -1175,6 +1175,17 @@ Here are some of the opt...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-0...
 
+- [qwen2.5-0.5b-instruct-qnn-npu](models-qwen2.5-0.5b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-0.5b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-0.5b-instruct for local inference on QNN NPU...
+
 - [qwen2.5-0.5b-instruct-trtrtx-gpu](models-qwen2.5-0.5b-instruct-trtrtx-gpu)
 
 
@@ -1531,6 +1542,17 @@ Here are some of the opt...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
 
+- [qwen2.5-coder-0.5b-instruct-qnn-npu](models-qwen2.5-coder-0.5b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-coder-0.5b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-coder-0.5b-instruct for local inferenc...
+
 - [qwen2.5-coder-0.5b-instruct-trtrtx-gpu](models-qwen2.5-coder-0.5b-instruct-trtrtx-gpu)
 
 
@@ -1611,6 +1633,17 @@ Here are some of the opt...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-0.5B-Instruct for local...
+
+- [qwen2.5-coder-1.5b-instruct-qnn-npu](models-qwen2.5-coder-1.5b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-coder-1.5b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-coder-1.5b-instruct for local inferenc...
 
 - [qwen2.5-coder-1.5b-instruct-trtrtx-gpu](models-qwen2.5-coder-1.5b-instruct-trtrtx-gpu)
 
@@ -1791,6 +1824,17 @@ Here are some of the opt...
 - **Model type:** ONNX
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen2.5-Coder-7B-Instruct for local inf...
+
+- [qwen2.5-coder-7b-instruct-qnn-npu](models-qwen2.5-coder-7b-instruct-qnn-npu)
+
+
+  > This model is an optimized version of qwen2.5-coder-7b-instruct to enable local inference on QNN NPUs.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is a conversion of the qwen2.5-coder-7b-instruct for local inference on...
 
 - [qwen2.5-coder-7b-instruct-trtrtx-gpu](models-qwen2.5-coder-7b-instruct-trtrtx-gpu)
 
