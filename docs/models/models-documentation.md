@@ -1263,6 +1263,38 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 
   > This "Multi-Source Rerank Q&A" demonstrates Q&A application, enabled by reranking data from multiple sources and powered by GPT. It utilizes indexed files and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
 
+- [nemotron-3.5-asr-streaming-0.6b](models-nemotron-3.5-asr-streaming-0.6b)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b for local inference. Optimized models are published here in ONNX format to run on CPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs.
+
+# Model Description
+- **Developed by:** Micros...
+
+- [nemotron-3.5-asr-streaming-0.6b-cuda-gpu](models-nemotron-3.5-asr-streaming-0.6b-cuda-gpu)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is an optimized version of the nem...
+
+- [nemotron-3.5-asr-streaming-0.6b-generic-cpu](models-nemotron-3.5-asr-streaming-0.6b-generic-cpu)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is an optimized version of the nem...
+
 - [nemotron-speech-streaming-en-0.6b](models-nemotron-speech-streaming-en-0.6b)
 
 

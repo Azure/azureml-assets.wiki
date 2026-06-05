@@ -444,6 +444,38 @@ Here are some of the opt...
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Mistral-7B-Instruct-v0.2 for loc...
 
+- [nemotron-3.5-asr-streaming-0.6b](models-nemotron-3.5-asr-streaming-0.6b)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b for local inference. Optimized models are published here in ONNX format to run on CPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs.
+
+# Model Description
+- **Developed by:** Micros...
+
+- [nemotron-3.5-asr-streaming-0.6b-cuda-gpu](models-nemotron-3.5-asr-streaming-0.6b-cuda-gpu)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is an optimized version of the nem...
+
+- [nemotron-3.5-asr-streaming-0.6b-generic-cpu](models-nemotron-3.5-asr-streaming-0.6b-generic-cpu)
+
+
+  > This model is an optimized version of nemotron-3.5-asr-streaming-0.6b to enable local inference on CPUs. This model uses RTN quantization.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is an optimized version of the nem...
+
 - [nemotron-speech-streaming-en-0.6b](models-nemotron-speech-streaming-en-0.6b)
 
 
