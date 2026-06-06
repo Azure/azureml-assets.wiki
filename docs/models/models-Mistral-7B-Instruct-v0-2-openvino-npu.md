@@ -15,12 +15,12 @@ This model is an optimized version of Mistral-7B-Instruct-v0.2 to enable local i
 See Hugging Face model [Mistral-7B-Instruct-v0.2](https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.2) for details.
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://www.apache.org/licenses/LICENSE-2.0.html>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : mistral-7b-v0.2`  `directoryPath : v2`  `promptTemplate : {"system": "<s>", "user": "[INST]\n{Content}\n[/INST]", "assistant": "{Content}</s>", "prompt": "[INST]\n{Content}\n[/INST]"}`  `contextLength : 4224`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://www.apache.org/licenses/LICENSE-2.0.html>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : mistral-7b-v0.2`  `directoryPath : v3`  `promptTemplate : {"system": "<s>", "user": "[INST]\n{Content}\n[/INST]", "assistant": "{Content}</s>", "prompt": "[INST]\n{Content}\n[/INST]"}`  `contextLength : 4224`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/2](https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/3](https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/3)
 
 **License**: apache-2.0

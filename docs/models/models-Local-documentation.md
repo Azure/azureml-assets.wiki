@@ -484,6 +484,18 @@ Here are some of the opt...
 # Model Description
 - **Developed by:** Micr...
 
+- [nemotron-speech-streaming-en-0.6b-cuda-gpu](models-nemotron-speech-streaming-en-0.6b-cuda-gpu)
+
+
+  > This model is an optimized version of nemotron-speech-streaming-en-0.6b to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** MIT
+- **Model Description:** This is an optimized version of the n...
+
 - [nemotron-speech-streaming-en-0.6b-generic-cpu](models-nemotron-speech-streaming-en-0.6b-generic-cpu)
 
 
@@ -495,6 +507,18 @@ Here are some of the opt...
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is an optimized version of the n...
+
+- [nemotron-speech-streaming-es-0.6b-ft-cuda-gpu](models-nemotron-speech-streaming-es-0.6b-ft-cuda-gpu)
+
+
+  > This model is a fine-tuned and optimized derivative of nemotron-speech-streaming-en-0.6b, adapted for Spanish speech recognition. The model is optimized for local inference on GPUs.
+ 
+# Model Description
+ 
+- **Developed by:** Microsoft 
+- **Model type:** ONNX 
+- **License:** MIT 
+- **Model Descri...
 
 - [nemotron-speech-streaming-es-0.6b-ft-generic-cpu](models-nemotron-speech-streaming-es-0.6b-ft-generic-cpu)
 

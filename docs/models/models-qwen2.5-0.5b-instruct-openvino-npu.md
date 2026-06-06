@@ -14,12 +14,12 @@ This model is an optimized version of Qwen2.5-0.5B-Instruct to enable local infe
 # Base Model Information
 See Hugging Face model [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct) for details.
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-0.5b`  `directoryPath : v4`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `parameterSchema : {"enabled": [{"name": "temperature", "default": 1.0}, {"name": "top_p", "default": 0.8}, {"name": "top_k", "default": 40}, {"name": "presence_penalty", "default": 1.1}]}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>`  `capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 4224`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : qwen2.5-0.5b`  `directoryPath : v5`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `parameterSchema : {"enabled": [{"name": "temperature", "default": 1.0}, {"name": "top_p", "default": 0.8}, {"name": "top_k", "default": 40}, {"name": "presence_penalty", "default": 1.1}]}`  `supportsToolCalling : true`  `toolCallStart : <tool_call>`  `toolCallEnd : </tool_call>`  `toolRegisterStart : <tools>`  `toolRegisterEnd : </tools>`  `toolResponseStart : <tool_response>`  `toolResponseEnd : </tool_response>`  `capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 4224`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-openvino-npu/version/4](https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-openvino-npu/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-openvino-npu/version/5](https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-openvino-npu/version/5)
 
 **License**: apache-2.0
