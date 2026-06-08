@@ -4,15 +4,15 @@
 
 Environment used for deploying model using inference server
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `Preview`  `DS-MII` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/10](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/11](https://ml.azure.com/registries/azureml/environments/foundation-model-serve/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:10
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-serve:11
 
 ## Docker build context
 
