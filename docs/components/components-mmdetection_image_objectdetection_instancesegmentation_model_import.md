@@ -6,9 +6,9 @@
 
 Import PyTorch / MLflow model
 
-**Version**: 0.0.22
+**Version**: 0.0.23
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_model_import/version/0.0.22](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_model_import/version/0.0.22)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_model_import/version/0.0.23](https://ml.azure.com/registries/azureml/components/mmdetection_image_objectdetection_instancesegmentation_model_import/version/0.0.23)
 
 ## Inputs 
 
@@ -43,4 +43,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/75
+azureml://registries/azureml/environments/acft-mmdetection-image-gpu/versions/85
