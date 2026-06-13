@@ -62,13 +62,13 @@ make the model finely respect guardrails, allowing for deployment in environment
 ```
 
 
-**Version**: 13
+**Version**: 14
 
 ### Tags 
 
-`Featured`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm', 'ds_mii']`  `license : apache-2.0`  `task : chat-completion`  `author : Mistral AI`  `benchmark : quality` 
+`Featured`  `SharedComputeCapacityEnabled`  `disable-batch : true`  `hiddenlayerscanned`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `inference_supported_envs : ['vllm', 'ds_mii']`  `license : apache-2.0`  `task : chat-completion`  `author : Mistral AI`  `benchmark : quality` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/13](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/13)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/14](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/14)
 
 **License**: apache-2.0
 
@@ -80,6 +80,6 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **inference-min-sku-spec**: 24|1|220|64
 
-**inference-recommended-sku**: Standard_ND40rs_v2, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
 **languages**: EN
