@@ -19,7 +19,7 @@ Environment configuration for AzureML-Designer.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260609.v2
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260614.v1
 WORKDIR /
 
 ENV CONDA_PREFIX=/azureml-envs/designer

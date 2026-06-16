@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/14](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/15](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:14
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:15
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Draft Model Training Pipeline
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
 USER root
 
 # USN-8284-1/USN-8283-1: libgnutls30/rsync; USN-8298-1: dotnet 8.0.26->8.0.27;
@@ -74,9 +74,12 @@ RUN conda run -n base python -m pip install --no-cache-dir 'aiohttp>=3.14.0' \
 #    Python envs. Pip self-upgrade leaves a stale
 #    conda-meta/pip-26.0.1-*.json record that the SCA scanner still flags; remove
 #    it explicitly after the upgrade.
+#  - PyJWT>=2.13.0 (GHSA-993g-76c3-p5m4, GHSA-jq35-7prp-9v3f): two CVEs fixed in 2.13.0;
+#    installed as transitive dep at 2.12.1 in both Python envs.
 RUN conda run -n base python -m pip install --no-cache-dir --upgrade \
         'python-dotenv>=1.2.2' 'urllib3>=2.7.0' 'idna>=3.15' 'click>=8.3.3' 'pip>=26.1' \
- && pip install --no-cache-dir --upgrade 'pip>=26.1' \
+        'PyJWT>=2.13.0' \
+ && pip install --no-cache-dir --upgrade 'pip>=26.1' 'PyJWT>=2.13.0' \
  && rm -f /opt/conda/envs/ptca/conda-meta/pip-26.0.1-*.json \
           /opt/conda/conda-meta/pip-26.0.1-*.json
 # clean conda and pip caches

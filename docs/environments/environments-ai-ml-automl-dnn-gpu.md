@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 50
+**Version**: 51
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/50](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/51](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-gpu/version/51)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:50
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-gpu:51
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20260609.v2
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20260614.v1
 
 USER root
 

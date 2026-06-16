@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 30
+**Version**: 31
 
 ### Tags 
 
 `Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/30](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/30)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/31](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/31)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:30
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:31
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Hugging Face NLP Finetune components
 
 ```dockerfile
 # openmpi image
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260609.v2
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260614.v1
 
 USER root
 
@@ -111,7 +111,8 @@ RUN pip install -r requirements.txt --no-cache-dir
 # scikit-learn: explicit pin removed — azureml-acft-contrib-hf-nlp 0.0.89 already
 #   pins `scikit-learn<1.6.0,>=1.5.1`, so the parent enforces the secure floor (>=1.5.1
 #   ships the CVE-2024-5206 fix the historical pin protected against). Pip resolves to 1.5.2.
-RUN pip install --no-cache-dir 'aiohttp>=3.14.0' 'requests>=2.33.0' 'cryptography>=46.0.7' && rm -rf /root/.cache/pip
+# pyarrow (GHSA-rgxp-2hwp-jwgg): transitive dep; bump to >=23.0.1 to fix the CVE.
+RUN pip install --no-cache-dir 'aiohttp>=3.14.0' 'requests>=2.33.0' 'cryptography>=46.0.7' 'pyarrow>=23.0.1' && rm -rf /root/.cache/pip
 
 # The below file is required for baking the code into the environment 
 COPY data_import_run.py /azureml/data_import/run.py

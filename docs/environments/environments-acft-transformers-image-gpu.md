@@ -4,15 +4,15 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 82
+**Version**: 83
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/82](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/82)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/83](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/83)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:82
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:83
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by HuggingFace Transformers Image Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
 
 USER root
 # Pull latest Ubuntu 22.04 security patches.
@@ -87,9 +87,12 @@ RUN conda install -n ptca -y -c conda-forge --freeze-installed 'pip=26.1.1' \
 #   no parent package to upgrade — explicit override required (>=8.3.3).
 # idna in base conda env: base image ships 3.11 which has GHSA-65pc-fj4g-8rjx;
 #   no parent package to upgrade — explicit override required (>=3.15).
-RUN conda run -n base python -m pip install --no-cache-dir --upgrade 'python-dotenv>=1.2.2' 'urllib3>=2.7.0' 'aiohttp>=3.14.0' 'click>=8.3.3' 'idna>=3.15'
+# PyJWT: base image ships 2.12.1 which has GHSA-jq35-7prp-9v3f and GHSA-993g-76c3-p5m4;
+#   no parent package to upgrade — explicit override required (>=2.13.0).
+RUN conda run -n base python -m pip install --no-cache-dir --upgrade 'python-dotenv>=1.2.2' 'urllib3>=2.7.0' 'aiohttp>=3.14.0' 'click>=8.3.3' 'idna>=3.15' 'PyJWT>=2.13.0'
 # aiohttp in ptca env: same CVEs as base env — GHSA-jg22-mg44-37j8 and GHSA-hg6j-4rv6-33pg.
-RUN conda run -n ptca python -m pip install --no-cache-dir --upgrade 'aiohttp>=3.14.0'
+# pyarrow in ptca env: ships 20.0.0 which has GHSA-rgxp-2hwp-jwgg; override to >=23.0.1.
+RUN conda run -n ptca python -m pip install --no-cache-dir --upgrade 'aiohttp>=3.14.0' 'pyarrow>=23.0.1'
 # The conda pip upgrade can reinstall the rattler solver. The base image does
 # not need it for runtime, and its compiled extension currently carries Rust CVEs.
 RUN conda config --system --set solver classic \

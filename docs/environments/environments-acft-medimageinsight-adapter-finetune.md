@@ -4,22 +4,22 @@
 
 AzureML ACFT MedImageInsight Adapter Image for Training
 
-**Version**: 28
+**Version**: 29
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/28](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/28)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/29](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-adapter-finetune/version/29)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:28
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-adapter-finetune:29
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
 
 USER root
 
@@ -93,6 +93,12 @@ RUN /opt/conda/bin/pip uninstall -y py-rattler conda-rattler-solver && \
 # Upgrade aiohttp to patched version in both envs (GHSA-jg22-mg44-37j8, GHSA-hg6j-4rv6-33pg)
 RUN conda run -n base python -m pip install --no-cache-dir --upgrade 'aiohttp>=3.14.0' && \
     conda run -n ptca python -m pip install --no-cache-dir --upgrade 'aiohttp>=3.14.0'
+
+# Upgrade pyarrow in ptca env to patched version (GHSA-rgxp-2hwp-jwgg)
+RUN conda run -n ptca python -m pip install --no-cache-dir --upgrade 'pyarrow>=23.0.1'
+
+# Upgrade PyJWT in base env to patched version (GHSA-jq35-7prp-9v3f, GHSA-993g-76c3-p5m4)
+RUN conda run -n base python -m pip install --no-cache-dir --upgrade 'PyJWT>=2.13.0'
 
 RUN conda clean -a -y && rm -rf /opt/miniconda/pkgs/
 
