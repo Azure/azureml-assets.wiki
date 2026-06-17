@@ -4,15 +4,15 @@
 
 Environment used by MedImageInsight Embedding Generation component
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/29](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/30](https://ml.azure.com/registries/azureml/environments/acft-medimageinsight-embedding-generator/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:29
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageinsight-embedding-generator:30
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MedImageInsight Embedding Generation component
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
 
 USER root
 

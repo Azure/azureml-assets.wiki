@@ -4,22 +4,22 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 88
+**Version**: 89
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/88](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/88)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/89](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/89)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:88
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:89
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
 
 USER root
 # Pull latest Ubuntu 22.04 security patches.

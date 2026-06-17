@@ -27,8 +27,4 @@ This model is licensed under Apache 2.0. See [license details](https://huggingfa
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-embedding-8b/version/1](https://ml.azure.com/registries/azureml/models/qwen3-embedding-8b/version/1)

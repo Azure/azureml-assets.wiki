@@ -21,8 +21,4 @@ See Hugging Face model [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-1.5b-instruct/version/1](https://ml.azure.com/registries/azureml/models/qwen2.5-1.5b-instruct/version/1)

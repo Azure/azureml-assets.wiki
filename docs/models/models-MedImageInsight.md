@@ -181,11 +181,9 @@ data =  {
 
 ### Tags 
 
-`task : embeddings`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : MIT`  `author : Microsoft`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
+`inference_supported_envs : ['hf']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight/version/13](https://ml.azure.com/registries/azureml/models/MedImageInsight/version/13)
-
-**License**: MIT
 
 #### Properties
 

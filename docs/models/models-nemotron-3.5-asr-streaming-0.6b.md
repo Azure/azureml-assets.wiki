@@ -17,8 +17,4 @@ See Hugging Face model [nemotron-3.5-asr-streaming-0.6b](https://huggingface.co/
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b/version/1](https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b/version/1)

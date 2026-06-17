@@ -21,8 +21,4 @@ See Hugging Face model [SmolLM3-3B](https://huggingface.co/HuggingFaceTB/SmolLM3
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/smollm3-3b/version/1](https://ml.azure.com/registries/azureml/models/smollm3-3b/version/1)

@@ -19,8 +19,6 @@ See Hugging Face model [DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/de
 
 ### Tags 
 
-`foundryLocal : hide`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : deepseek-r1-1.5b`  `directoryPath : v4`  `promptTemplate : {"assistant": "{Content}", "prompt": "\\u003C\\uFF5CUser\\uFF5C\\u003E{Content}\\u003C\\uFF5CAssistant\\uFF5C\\u003E"}`  `parameterSchema : {"enabled": [{"name": "temperature", "default": 0.6}, {"name": "top_p", "default": 0.95}, {"name": "top_k", "default": 40}, {"name": "presence_penalty", "default": 1.3}]}`  `capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-cuda-gpu/version/4](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-cuda-gpu/version/4)
-
-**License**: MIT

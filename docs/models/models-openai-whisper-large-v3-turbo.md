@@ -19,8 +19,4 @@ See Hugging Face model [Whisper Large V3 Turbo](https://huggingface.co/openai/wh
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo/version/1](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo/version/1)

@@ -17,8 +17,4 @@ See Hugging Face model [nemotron-speech-streaming-en-0.6b](https://huggingface.c
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b/version/1](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b/version/1)

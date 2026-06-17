@@ -18,8 +18,6 @@ See Hugging Face model [parakeet-tdt-0.6b-v2](https://huggingface.co/nvidia/para
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2#licenseterms-of-use>.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : parakeet-tdt-0.6b-v2`  `directoryPath : v1`  `promptTemplate`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.0`  `disable-maap : true` 
+`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2-cuda-gpu/version/1)
-
-**License**: MIT

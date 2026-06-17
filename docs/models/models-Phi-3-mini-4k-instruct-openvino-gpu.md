@@ -18,8 +18,6 @@ See Hugging Face model [Phi-3-Mini-4K-Instruct](https://huggingface.co/microsoft
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/Phi-3-mini-4k-instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-3-mini-4k`  `directoryPath : v2`  `promptTemplate : {"system": "<|system|>\n{Content}<|end|>", "user": "<|user|>\n{Content}<|end|>", "assistant": "<|assistant|>\n{Content}<|end|>", "prompt": "<|user|>\n{Content}<|end|>\n<|assistant|>"}`  `contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-openvino-gpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-openvino-gpu/version/2)
-
-**License**: MIT

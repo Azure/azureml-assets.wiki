@@ -16,8 +16,4 @@ See Hugging Face model [parakeet-tdt-0.6b-v2](https://huggingface.co/nvidia/para
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2/version/1](https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2/version/1)

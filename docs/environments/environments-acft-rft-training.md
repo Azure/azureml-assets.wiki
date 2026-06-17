@@ -4,22 +4,22 @@
 
 Environment used by Multi-Strategy Reinforcement Finetuning Trainer
 
-**Version**: 19
+**Version**: 20
 
 ### Tags 
 
 `Preview`  `Foundry` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/19](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/20](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/20)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:19
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:20
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
 USER root
 RUN apt-get update && \
     DEBIAN_FRONTEND=noninteractive apt-get -y upgrade --fix-missing || \

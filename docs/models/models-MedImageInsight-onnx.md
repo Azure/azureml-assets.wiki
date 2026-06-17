@@ -69,51 +69,9 @@ data =  {
 
 ### Tags 
 
-`task : embeddings`  `industry : health-and-life-sciences`  `Preview`  `inference_supported_envs : ['hf']`  `license : MIT`  `author : Microsoft`  `displayName : MedImageInsight ONNX`  `languages : en`  `evaluation : The model is optimized for inference speed using ONNX Runtime.
-
-## Datasets
-- **LTCXR**: LongtailCXR Test - 20k test samples,
-- **RSNA-M**: RSNA Mammography STD - 10k test samples
-- **MGBCXR**: 684 test samples, 80 classes used in test
-
-## Models
-- **Baseline (fp16)**: the original pytorch model.
-- **OnnxRuntime (fp16)**: ONNX conversion of original model, with optimizations specific for OnnxRuntime.
-
-## Metrics
-- **Latency**: The time taken for the model to process a single input sample in milliseconds.
-- **Speed-up**: The percentage reduction in latency compared to the baseline model.
-- **mAUC**: Mean Area Under the Curve, a measure of the model's ability to distinguish between classes.
-
-## Results
-The table below shows the inference latency, speed-up, and accuracy of the model on various datasets. The speed-up is calculated as the percentage reduction in latency compared to the baseline model.
-
-|**Dataset**        |**Model**        |**Latency** (ms) |**Speed-up** | **mAUC**    |
-|-------------------|-----------------|-----------------|-------------|-------------|
-| **LTCXR**         | **Baseline**    | 137             |  -          |   0.877     |
-|                   | OnnxRuntime     | 45              | **61.84%**  |   0.877     |
-| **RSNA-M**        | **Baseline**    | 85              |  -          |   0.888     |
-|                   | OnnxRuntime     | 34              | **60.00%**  |   0.889     |
-| **MGBCXR**        | **Baseline**    | 322             |  -          |   0.926     |
-|                   | OnnxRuntime     | 84              | **73.91%**  |   0.928     |`  `notes : ## Ethical Considerations and Limitations 
-
-Microsoft believes Responsible AI is a shared responsibility, and we have identified six principles and practices that help organizations address risks, innovate, and create value: fairness, reliability and safety, privacy and security, inclusiveness, transparency, and accountability. When downloaded or used in accordance with our terms of service, developers should work with their supporting model team to ensure this model meets requirements for the relevant use case and addresses unforeseen product misuse.
-
-While testing the model with images and/or text, ensure the data is PHI free and that there are no patient information or information that can be tracked to a patient identity.
-
-The model is not designed for the following use cases:
-* **Use by clinicians to inform clinical decision-making, as a diagnostic tool, or as a medical device** - MedImageInsight is not designed or intended to be deployed as-is in clinical settings nor is it for use in the diagnosis, cure, mitigation, treatment, or prevention of disease or other conditions (including to support clinical decision-making), or as a substitute of professional medical advice, diagnosis, treatment, or clinical judgment of a healthcare professional.
-
-
-* **Scenarios without consent for data** - Any scenario that uses health data for a purpose for which consent was not obtained.
-
-* **Use outside of health scenarios** - Any scenario that uses non-medical related image and/or serving purposes outside of the healthcare domain.
-
-Please see Microsoft's Responsible AI Principles and approach available at [https://www.microsoft.com/en-us/ai/principles-and-approach/](https://www.microsoft.com/en-us/ai/principles-and-approach/)`  `inputModalities : image, text`  `outputModalities : embeddings`  `keywords : Multimodal,Low latency`  `hiddenlayerscanned`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC4as_T4_v3', 'Standard_NC8as_T4_v3', 'Standard_NC16as_T4_v3', 'Standard_NC64as_T4_v3', 'Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND40rs_v2', 'Standard_NC40ads_H100_v5', 'Standard_NC80adis_H100_v5', 'Standard_ND96isr_H100_v5']` 
+`inference_supported_envs : ['hf']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2](https://ml.azure.com/registries/azureml/models/MedImageInsight-onnx/version/2)
-
-**License**: MIT
 
 #### Properties
 

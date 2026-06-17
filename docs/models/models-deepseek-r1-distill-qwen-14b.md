@@ -21,8 +21,4 @@ See Hugging Face model [DeepSeek-R1-Distill-Qwen-14B](https://huggingface.co/dee
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b/version/1](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-14b/version/1)

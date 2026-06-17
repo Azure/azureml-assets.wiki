@@ -268,11 +268,9 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 
 ### Tags 
 
-`SharedComputeCapacityEnabled`  `hiddenlayerscanned`  `huggingface_model_id : projecte-aina/FLOR-6.3B`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_supported_envs : ['vllm']`  `license : apache-2.0`  `disable-batch : true`  `task : text-generation` 
+`inference_supported_envs : ['vllm']`  `disable-batch : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-6-3B/version/2](https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-6-3B/version/2)
-
-**License**: apache-2.0
 
 #### Properties
 

@@ -21,8 +21,4 @@ See Hugging Face model [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct/version/1](https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct/version/1)

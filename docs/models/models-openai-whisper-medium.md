@@ -19,8 +19,4 @@ See Hugging Face model [Whisper Medium](https://huggingface.co/openai/whisper-me
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-medium/version/1](https://ml.azure.com/registries/azureml/models/openai-whisper-medium/version/1)

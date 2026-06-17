@@ -18,8 +18,6 @@ See Hugging Face model [Phi-4-reasoning](https://huggingface.co/microsoft/Phi-4-
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/microsoft/phi-4/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : phi-4-reasoning`  `directoryPath : v1`  `capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-reasoning-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/Phi-4-reasoning-cuda-gpu/version/1)
-
-**License**: MIT

@@ -196,11 +196,9 @@ If you found this work helpful or used any part of this work, please include the
 
 ### Tags 
 
-`displayName : ALLaM-2-7b-instruct`  `summary : ALLaM is a series of powerful language models designed to advance Arabic Language Technology.`  `disable-batch : true`  `maxOutputTokens : 4096`  `hiddenlayerscanned`  `languages : ar, en`  `inputModalities : text`  `outputModalities : text`  `SharedComputeCapacityEnabled`  `Featured`  `license : apache-2.0`  `task : chat-completion`  `author : SDAIA`  `inference_supported_envs : ['vllm']`  `inference_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']` 
+`disable-batch : true`  `inference_supported_envs : ['vllm']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3](https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3)
-
-**License**: apache-2.0
 
 #### Properties
 

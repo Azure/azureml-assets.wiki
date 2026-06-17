@@ -19,8 +19,4 @@ See Hugging Face model [Whisper Small](https://huggingface.co/openai/whisper-sma
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-small/version/1](https://ml.azure.com/registries/azureml/models/openai-whisper-small/version/1)

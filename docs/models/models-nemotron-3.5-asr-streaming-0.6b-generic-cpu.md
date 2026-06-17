@@ -21,8 +21,6 @@ See Hugging Face model [nemotron-3.5-asr-streaming-0.6b](https://huggingface.co/
 
 ### Tags 
 
-`foundryLocal`  `license : MIT`  `licenseDescription : This model is provided under the License Terms available at <https://github.com/microsoft/Foundry-Local/blob/main/licenses/nemotron-speech-streaming.md>.`  `author : Microsoft`  `inputModalities : audio`  `outputModalities : text`  `task : automatic-speech-recognition`  `maxOutputTokens : 2048`  `alias : nemotron-3.5-asr-streaming-0.6b`  `directoryPath : v3`  `promptTemplate`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.1`  `disable-maap : true` 
+`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.1`  `disable-maap : true` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-generic-cpu/version/3)
-
-**License**: MIT

@@ -98,11 +98,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 ### Tags 
 
-`SharedComputeCapacityEnabled`  `license : creativeml-openrail++-m`  `task : text-to-image`  `hiddenlayerscanned`  `huggingface_model_id : stabilityai/stable-diffusion-xl-base-1.0`  `author : Stability AI`  `training_dataset : LAION-5B`  `inference_compute_allow_list : ['Standard_ND40rs_v2', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']` 
+`training_dataset : LAION-5B` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7)
-
-**License**: creativeml-openrail++-m
 
 #### Properties
 

@@ -21,8 +21,4 @@ See Hugging Face model [Mistral-Nemo-Instruct-2407](https://huggingface.co/mistr
 
 **Version**: 1
 
-### Tags 
-
-`foundryLocal` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistral-nemo-12b-instruct/version/1](https://ml.azure.com/registries/azureml/models/mistral-nemo-12b-instruct/version/1)

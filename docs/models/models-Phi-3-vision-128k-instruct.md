@@ -172,11 +172,9 @@ This project may contain trademarks or logos for projects, products, or services
 
 ### Tags 
 
-`InferenceLegacyDate : 2025-06-09`  `InferenceDeprecationDate : 2025-06-30`  `InferenceRetirementDate : 2025-08-30`  `FinetuneDeprecationDate : 2025-06-30`  `FinetuneRetirementDate : 2025-08-30`  `Featured`  `license : MIT`  `disable-batch : true`  `task : chat-completion`  `hiddenlayerscanned`  `author : Microsoft`  `SharedComputeCapacityEnabled`  `inference_compute_allow_list : ['Standard_NC48ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_NC96ads_A100_v4']`  `inference_supported_envs : ['vllm']` 
+`disable-batch : true`  `inference_supported_envs : ['vllm']` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2)
-
-**License**: MIT
 
 #### Properties
 

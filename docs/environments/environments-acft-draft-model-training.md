@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/15](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/16](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/16)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:15
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:16
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by Draft Model Training Pipeline
 
 ```dockerfile
 #PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
 USER root
 
 # USN-8284-1/USN-8283-1: libgnutls30/rsync; USN-8298-1: dotnet 8.0.26->8.0.27;
