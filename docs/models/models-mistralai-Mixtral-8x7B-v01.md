@@ -61,13 +61,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 15
+**Version**: 16
 
 ### Tags 
 
 `disable-batch : true`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'max_seq_length': 2048, 'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'}` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/15](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/15)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/16](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/16)
 
 #### Properties
 
@@ -75,9 +75,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **SHA**: 985aa055896a8f943d4a9f2572e6ea1341823841
 
-**inference-min-sku-spec**: 40|8|672|2900
+**inference-min-sku-spec**: 96|8|900|2900
 
-**inference-recommended-sku**: Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+**inference-recommended-sku**: Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
 **finetune-min-sku-spec**: 40|2|440|128
 

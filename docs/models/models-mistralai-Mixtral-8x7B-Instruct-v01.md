@@ -54,13 +54,13 @@ make the model finely respect guardrails, allowing for deployment in environment
 ```
 
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `disable-batch : true`  `inference_supported_envs : ['vllm']` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/11](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/12](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/12)
 
 #### Properties
 
@@ -68,8 +68,8 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **SHA**: 5c79a376139be989ef1838f360bf4f1f256d7aec
 
-**inference-min-sku-spec**: 40|4|672|256
+**inference-min-sku-spec**: 96|4|880|256
 
-**inference-recommended-sku**: Standard_ND40rs_v2, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+**inference-recommended-sku**: Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
 **languages**: EN
