@@ -20,6 +20,6 @@ See Hugging Face model [Whisper Base](https://huggingface.co/openai/whisper-base
 
 ### Tags 
 
-`contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-base-cuda-gpu/version/3](https://ml.azure.com/registries/azureml/models/openai-whisper-base-cuda-gpu/version/3)

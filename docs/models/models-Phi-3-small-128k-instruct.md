@@ -29,7 +29,7 @@ We are focusing on the quality of data that could potentially improve the reason
 
 ### Tags 
 
-`maas-inference : true`  `disable-batch : true`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'learning_rate_min': 5e-07, 'learning_rate_max': 5e-05, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}` 
+`model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'learning_rate_min': 5e-07, 'learning_rate_max': 5e-05, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-small-128k-instruct/version/5](https://ml.azure.com/registries/azureml/models/Phi-3-small-128k-instruct/version/5)
 

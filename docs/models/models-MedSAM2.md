@@ -118,10 +118,6 @@ def process_medsam2_output(result, file_path):
 
 **Version**: 4
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedSAM2/version/4](https://ml.azure.com/registries/azureml/models/MedSAM2/version/4)
 
 #### Properties

@@ -123,10 +123,6 @@ def process_medvae_output(result, output_path):
 
 **Version**: 2
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedVAE-8-4-2d/version/2](https://ml.azure.com/registries/azureml/models/MedVAE-8-4-2d/version/2)
 
 #### Properties

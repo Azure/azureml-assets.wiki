@@ -80,7 +80,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`batch_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `model_specific_defaults : {'precision': '16', 'deepspeed_stage': '2', 'apply_deepspeed': 'true', 'apply_ort': 'true', 'apply_lora': 'true', 'ignore_mismatched_sizes': 'false'}`  `inference_supported_envs : ['vllm', 'ds_mii']` 
+`batch_compute_allow_list : ['Standard_NC24ads_A100_v4', 'Standard_NC48ads_A100_v4', 'Standard_NC96ads_A100_v4', 'Standard_ND96amsr_A100_v4', 'Standard_ND96asr_v4']`  `model_specific_defaults : {'precision': '16', 'deepspeed_stage': '2', 'apply_deepspeed': 'true', 'apply_ort': 'true', 'apply_lora': 'true', 'ignore_mismatched_sizes': 'false'}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/20](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-v01/version/20)
 

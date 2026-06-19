@@ -19,6 +19,6 @@ See Hugging Face model [DeepSeek-R1-Distill-Qwen-1.5B](https://huggingface.co/de
 
 ### Tags 
 
-`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-generic-gpu/version/4](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-qwen-1.5b-generic-gpu/version/4)

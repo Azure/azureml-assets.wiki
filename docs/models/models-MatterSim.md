@@ -28,10 +28,6 @@ Please refer to the [MatterSim](https://arxiv.org/abs/2405.04967) manuscript for
 
 **Version**: 2
 
-### Tags 
-
-`disable-batch : true` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MatterSim/version/2](https://ml.azure.com/registries/azureml/models/MatterSim/version/2)
 
 #### Properties

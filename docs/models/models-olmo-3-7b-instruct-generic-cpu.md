@@ -18,8 +18,6 @@ See Hugging Face model [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://huggingface.co/allenai/Olmo-3-7B-Instruct/blob/main/LICENSE>.`  `author : Microsoft`  `inputModalities : text`  `outputModalities : text`  `task : chat-completion`  `maxOutputTokens : 2048`  `alias : olmo-3-7b-instruct`  `directoryPath : v1`  `promptTemplate : {"system": "<|im_start|>system\n{Content}<|im_end|>", "user": "<|im_start|>user\n{Content}<|im_end|>", "assistant": "<|im_start|>assistant\n{Content}<|im_end|>", "prompt": "<|im_start|>user\n{Content}<|im_end|>\n<|im_start|>assistant"}`  `supportsToolCalling : true`  `toolCallStart : <function_calls>`  `toolCallEnd : </function_calls>`  `toolRegisterStart : <functions>`  `toolRegisterEnd : </functions>`  `toolResponseStart`  `toolResponseEnd`  `capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 65536`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 65536`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct-generic-cpu/version/1)
-
-**License**: apache-2.0

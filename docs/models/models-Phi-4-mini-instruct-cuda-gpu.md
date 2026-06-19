@@ -18,6 +18,6 @@ See Hugging Face model [Phi-4-mini-instruct](https://huggingface.co/microsoft/Ph
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 131072`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 131072`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/5](https://ml.azure.com/registries/azureml/models/Phi-4-mini-instruct-cuda-gpu/version/5)

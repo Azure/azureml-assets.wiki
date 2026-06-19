@@ -40,10 +40,6 @@ To optimise an existing compound relative to a specific protein:
 
 **Version**: 3
 
-### Tags 
-
-`disable-batch : true` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/TamGen/version/3](https://ml.azure.com/registries/azureml/models/TamGen/version/3)
 
 #### Properties

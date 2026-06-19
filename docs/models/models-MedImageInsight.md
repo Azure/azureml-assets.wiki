@@ -179,10 +179,6 @@ data =  {
 
 **Version**: 13
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageInsight/version/13](https://ml.azure.com/registries/azureml/models/MedImageInsight/version/13)
 
 #### Properties

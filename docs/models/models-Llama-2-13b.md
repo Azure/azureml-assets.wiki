@@ -37,7 +37,7 @@ Note: Use of this model is governed by the Meta license. Click on View License a
 
 ### Tags 
 
-`training_datasets : Publicly available sources`  `maas-inference : true`  `model_specific_defaults : {'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '2', 'precision': '16', 'max_seq_length': '2048', 'ignore_mismatched_sizes': 'false'}`  `inference_supported_envs : ['vllm', 'ds_mii']` 
+`training_datasets : Publicly available sources`  `model_specific_defaults : {'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '2', 'precision': '16', 'max_seq_length': '2048', 'ignore_mismatched_sizes': 'false'}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-13b/version/25](https://ml.azure.com/registries/azureml/models/Llama-2-13b/version/25)
 

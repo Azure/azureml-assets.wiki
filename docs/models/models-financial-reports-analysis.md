@@ -179,10 +179,6 @@ This project may contain trademarks or logos for projects, products, or services
 
 **Version**: 2
 
-### Tags 
-
-`inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2](https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2)
 
 #### Properties

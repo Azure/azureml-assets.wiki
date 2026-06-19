@@ -64,10 +64,6 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **Version**: 14
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm', 'ds_mii']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/14](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v01/version/14)
 
 #### Properties

@@ -65,7 +65,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 ### Tags 
 
-`disable-batch : true`  `inference_supported_envs : ['vllm']`  `model_specific_defaults : {'max_seq_length': 2048, 'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'}` 
+`model_specific_defaults : {'max_seq_length': 2048, 'apply_lora': 'true', 'apply_deepspeed': 'true', 'deepspeed_stage': '3', 'precision': '16', 'ignore_mismatched_sizes': 'false'}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/16](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-v01/version/16)
 

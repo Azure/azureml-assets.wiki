@@ -19,6 +19,6 @@ See Hugging Face model [Qwen2.5-Coder-7B-Instruct](https://huggingface.co/Qwen/Q
 
 ### Tags 
 
-`contextLength : 32768`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 32768`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-7b-instruct-trtrtx-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-7b-instruct-trtrtx-gpu/version/2)

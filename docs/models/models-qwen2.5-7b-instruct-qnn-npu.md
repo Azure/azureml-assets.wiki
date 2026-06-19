@@ -19,6 +19,6 @@ See Hugging Face model [qwen2.5-7b-instruct](https://huggingface.co/Qwen/qwen2.5
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/3](https://ml.azure.com/registries/azureml/models/qwen2.5-7b-instruct-qnn-npu/version/3)

@@ -134,10 +134,6 @@ Example input for tile description generation task:
 
 **Version**: 2
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Prism/version/2](https://ml.azure.com/registries/azureml/models/Prism/version/2)
 
 #### Properties

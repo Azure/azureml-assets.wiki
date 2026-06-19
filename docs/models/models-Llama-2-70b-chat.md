@@ -37,7 +37,7 @@ Note: Use of this model is governed by the Meta license. Click on View License a
 
 ### Tags 
 
-`disable-batch : true`  `training_datasets : Publicly available sources`  `maas-inference : true`  `inference_supported_envs : ['vllm']` 
+`training_datasets : Publicly available sources` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/22](https://ml.azure.com/registries/azureml/models/Llama-2-70b-chat/version/22)
 

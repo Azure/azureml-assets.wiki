@@ -71,10 +71,6 @@ Real time|<a href="https://aka.ms/azureml-infer-online-sdk-text-generation-dolly
 
 **Version**: 9
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/9](https://ml.azure.com/registries/azureml/models/mistralai-Mistral-7B-Instruct-v0-2/version/9)
 
 #### Properties

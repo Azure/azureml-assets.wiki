@@ -60,10 +60,6 @@ Further, this model was developed in part using the [PMC-15M](https://aka.ms/bio
 
 **Version**: 3
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/3](https://ml.azure.com/registries/azureml/models/microsoft-llava-med-v1.5-mistral-7b/version/3)
 
 #### Properties

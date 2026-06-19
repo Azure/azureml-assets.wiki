@@ -62,10 +62,6 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **Version**: 7
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/7](https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/7)
 
 #### Properties

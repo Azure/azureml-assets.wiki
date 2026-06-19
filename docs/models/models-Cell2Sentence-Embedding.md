@@ -457,10 +457,6 @@ The model returns a JSON object containing the cell embeddings for each input ce
 
 **Version**: 5
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Cell2Sentence-Embedding/version/5](https://ml.azure.com/registries/azureml/models/Cell2Sentence-Embedding/version/5)
 
 #### Properties

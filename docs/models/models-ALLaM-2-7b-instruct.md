@@ -194,10 +194,6 @@ If you found this work helpful or used any part of this work, please include the
 
 **Version**: 3
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3](https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3)
 
 #### Properties

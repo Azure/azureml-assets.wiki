@@ -37,7 +37,7 @@ Note: Use of this model is governed by the Meta license. Click on View License a
 
 ### Tags 
 
-`disable-batch : true`  `maas-inference : true`  `training_datasets : Publicly available sources`  `model_specific_defaults : {'apply_deepspeed': 'true', 'apply_lora': 'true'}`  `inference_supported_envs : ['vllm', 'ds_mii']` 
+`training_datasets : Publicly available sources`  `model_specific_defaults : {'apply_deepspeed': 'true', 'apply_lora': 'true'}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/27](https://ml.azure.com/registries/azureml/models/Llama-2-7b-chat/version/27)
 

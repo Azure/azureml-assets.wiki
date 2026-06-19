@@ -112,13 +112,7 @@ The model is licensed under the <a href="https://huggingface.co/microsoft/phi-1_
 
 **Version**: 11
 
-### Tags 
-
-`SharedComputeCapacityEnabled`  `license : other`  `task : text-generation`  `hiddenlayerscanned`  `author : Microsoft`  `evaluation_compute_allow_list : ['Standard_DS4_v2', 'Standard_DS5_v2', 'Standard_DS12_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_NC24rs_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4', 'Standard_ND96amsr_A100_v4']`  `inference_compute_allow_list : ['Standard_DS3_v2', 'Standard_DS4_v2', 'Standard_NC6s_v3', 'Standard_NC12s_v3', 'Standard_NC24s_v3', 'Standard_ND40rs_v2', 'Standard_ND96asr_v4']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/11](https://ml.azure.com/registries/azureml/models/microsoft-phi-1-5/version/11)
-
-**License**: other
 
 #### Properties
 

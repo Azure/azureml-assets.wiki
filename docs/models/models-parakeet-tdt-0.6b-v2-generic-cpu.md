@@ -18,6 +18,6 @@ See Hugging Face model [parakeet-tdt-0.6b-v2](https://huggingface.co/nvidia/para
 
 ### Tags 
 
-`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.0`  `disable-maap : true` 
+`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/parakeet-tdt-0.6b-v2-generic-cpu/version/1)

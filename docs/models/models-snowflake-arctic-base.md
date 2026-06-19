@@ -58,13 +58,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **Version**: 2
 
-### Tags 
-
-`Featured`  `huggingface_model_id : Snowflake/snowflake-arctic-base`  `license : apache-2.0`  `disable-batch : true`  `task : text-generation`  `SharedComputeCapacityEnabled`  `author : Snowflake`  `InferenceLegacyDate : 2026-03-16`  `InferenceDeprecationDate : 2026-04-16`  `InferenceRetirementDate : 2026-07-31`  `inference_compute_allow_list : ['Standard_ND96isr_H100_v5']`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-base/version/2](https://ml.azure.com/registries/azureml/models/snowflake-arctic-base/version/2)
-
-**License**: apache-2.0
 
 #### Properties
 
@@ -76,4 +70,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **inference-recommended-sku**: Standard_ND96isr_H100_v5
 
-**languages**: moe, fr, it, de, es, en
+**languages**: fr, it, de, es, en

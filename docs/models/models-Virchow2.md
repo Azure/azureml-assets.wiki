@@ -111,10 +111,6 @@ Output will be image embeddings.
 
 **Version**: 3
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Virchow2/version/3](https://ml.azure.com/registries/azureml/models/Virchow2/version/3)
 
 #### Properties

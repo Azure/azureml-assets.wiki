@@ -15,10 +15,6 @@ The adapted AI model for supply chain trade regulations analysis is a dense deco
 
 **Version**: 1
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations-v2/version/1](https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations-v2/version/1)
 
 #### Properties

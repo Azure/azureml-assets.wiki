@@ -69,10 +69,6 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 **Version**: 3
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3](https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3)
 
 #### Properties

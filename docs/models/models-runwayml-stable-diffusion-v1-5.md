@@ -179,7 +179,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 ### Tags 
 
-`training_dataset : LAION-2B (en)`  `inference_supported_envs : ['ds_mii']` 
+`training_dataset : LAION-2B (en)` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12)
 

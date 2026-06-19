@@ -18,6 +18,6 @@ See Hugging Face model [Phi-3-Mini-4K-Instruct](https://huggingface.co/microsoft
 
 ### Tags 
 
-`contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 4096`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-openvino-gpu/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-mini-4k-instruct-openvino-gpu/version/2)

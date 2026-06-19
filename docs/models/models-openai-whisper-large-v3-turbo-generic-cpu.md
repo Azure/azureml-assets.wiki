@@ -21,6 +21,6 @@ See Hugging Face model [Whisper Large V3 Turbo](https://huggingface.co/openai/wh
 
 ### Tags 
 
-`contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/4](https://ml.azure.com/registries/azureml/models/openai-whisper-large-v3-turbo-generic-cpu/version/4)

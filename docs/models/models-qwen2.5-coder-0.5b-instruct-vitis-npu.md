@@ -17,6 +17,6 @@ See Hugging Face model [Qwen2.5-Coder-0.5B-Instruct](https://huggingface.co/Qwen
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-0.5b-instruct-vitis-npu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-0.5b-instruct-vitis-npu/version/2)

@@ -130,10 +130,6 @@ def _display_embeddings(pred):
 
 **Version**: 3
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Atomica/version/3](https://ml.azure.com/registries/azureml/models/Atomica/version/3)
 
 #### Properties

@@ -22,8 +22,6 @@ See Hugging Face model [Ministral-3-3B-Instruct-2512](https://huggingface.co/mis
 
 ### Tags 
 
-`foundryLocal`  `license : apache-2.0`  `licenseDescription : This model is provided under the License Terms available at <https://www.apache.org/licenses/LICENSE-2.0.html>.`  `author : Microsoft`  `inputModalities : text,image`  `outputModalities : text`  `task : vision-language-chat`  `maxOutputTokens : 2048`  `alias : ministral-3-3b-instruct-2512`  `directoryPath : v1`  `promptTemplate : {"system": "[SYSTEM_PROMPT]{Content}[/SYSTEM_PROMPT]", "user": "[INST]{Content}[/INST]", "assistant": "{Content}</s>", "prompt": "[INST]{Content}[/INST]"}`  `supportsToolCalling : true`  `toolCallStart : [TOOL_CALLS]`  `toolCallEnd : </s>`  `toolRegisterStart : [AVAILABLE_TOOLS]`  `toolRegisterEnd : [/AVAILABLE_TOOLS]`  `toolResponseStart : [TOOL_RESULTS]`  `toolResponseEnd : [/TOOL_RESULTS]`  `capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 262144`  `minFLVersion : 1.2.0`  `disable-maap : true` 
+`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 262144`  `minFLVersion : 1.2.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-generic-gpu/version/1](https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-generic-gpu/version/1)
-
-**License**: apache-2.0

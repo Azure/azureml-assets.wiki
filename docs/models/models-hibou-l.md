@@ -133,10 +133,6 @@ def visualize_embeddings_results(original_image, embeddings, save_path=None):
 
 **Version**: 2
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/hibou-l/version/2](https://ml.azure.com/registries/azureml/models/hibou-l/version/2)
 
 #### Properties

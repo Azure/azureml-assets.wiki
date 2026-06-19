@@ -37,6 +37,6 @@ This model is licensed under Apache 2.0. See [license details](https://huggingfa
 
 ### Tags 
 
-`capabilities : embedding`  `supportsReasoning : false`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 1.1.0`  `disable-maap : true` 
+`capabilities : embedding`  `supportsReasoning : false`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 1.1.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-embedding-8b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/qwen3-embedding-8b-generic-cpu/version/1)

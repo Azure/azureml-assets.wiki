@@ -18,6 +18,6 @@ See Hugging Face model [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2
 
 ### Tags 
 
-`contextLength : 32768`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 32768`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-trtrtx-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-trtrtx-gpu/version/2)

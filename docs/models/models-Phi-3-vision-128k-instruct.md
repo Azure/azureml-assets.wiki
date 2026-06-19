@@ -170,10 +170,6 @@ This project may contain trademarks or logos for projects, products, or services
 
 **Version**: 2
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2)
 
 #### Properties

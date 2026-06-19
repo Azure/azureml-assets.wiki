@@ -145,10 +145,6 @@ Note that by default, the Phi\-3 Mini\-4K\-Instruct model uses flash attention, 
 
 **Version**: 3
 
-### Tags 
-
-`inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/3](https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/3)
 
 #### Properties

@@ -139,10 +139,6 @@ ultrasound: breast: benign tumor, malignant tumor, tumor
 
 **Version**: 17
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse/version/17](https://ml.azure.com/registries/azureml/models/MedImageParse/version/17)
 
 #### Properties

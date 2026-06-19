@@ -155,7 +155,7 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 ### Tags 
 
-`training_dataset : LAION-5B`  `inference_supported_envs : ['ds_mii']` 
+`training_dataset : LAION-5B` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/12](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-1/version/12)
 

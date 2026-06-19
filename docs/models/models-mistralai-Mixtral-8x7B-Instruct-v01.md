@@ -56,10 +56,6 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 **Version**: 12
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/12](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x7B-Instruct-v01/version/12)
 
 #### Properties

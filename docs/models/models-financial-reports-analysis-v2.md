@@ -15,10 +15,6 @@ The adapted AI model for financial reports analysis (Phi\-4) is a dense, decoder
 
 **Version**: 1
 
-### Tags 
-
-`disable-batch : true`  `inference_supported_envs : ['vllm']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/financial-reports-analysis-v2/version/1](https://ml.azure.com/registries/azureml/models/financial-reports-analysis-v2/version/1)
 
 #### Properties

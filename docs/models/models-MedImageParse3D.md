@@ -133,10 +133,6 @@ plt.show()
 
 **Version**: 6
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/6](https://ml.azure.com/registries/azureml/models/MedImageParse3D/version/6)
 
 #### Properties

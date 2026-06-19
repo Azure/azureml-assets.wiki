@@ -22,10 +22,6 @@ or reach out to the authors of the paper.
 
 **Version**: 4
 
-### Tags 
-
-`disable-batch : true` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/4](https://ml.azure.com/registries/azureml/models/Aurora/version/4)
 
 #### Properties

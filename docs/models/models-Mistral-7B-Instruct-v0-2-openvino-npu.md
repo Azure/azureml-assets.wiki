@@ -19,6 +19,6 @@ See Hugging Face model [Mistral-7B-Instruct-v0.2](https://huggingface.co/mistral
 
 ### Tags 
 
-`contextLength : 4224`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 4224`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/3](https://ml.azure.com/registries/azureml/models/Mistral-7B-Instruct-v0-2-openvino-npu/version/3)

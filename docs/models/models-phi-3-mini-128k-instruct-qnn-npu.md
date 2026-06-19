@@ -19,6 +19,6 @@ See Hugging Face model [phi-3-mini-128k-instruct](https://huggingface.co/microso
 
 ### Tags 
 
-`contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-qnn-npu/version/4](https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-qnn-npu/version/4)

@@ -150,10 +150,6 @@ For detailed guidelines on ethical use, refer to Microsoft’s [Responsible AI P
 
 **Version**: 12
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12)
 
 #### Properties

@@ -18,6 +18,6 @@ See Hugging Face model [Phi-3-Mini-128K-Instruct](https://huggingface.co/microso
 
 ### Tags 
 
-`contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-vitis-npu/version/2](https://ml.azure.com/registries/azureml/models/phi-3-mini-128k-instruct-vitis-npu/version/2)

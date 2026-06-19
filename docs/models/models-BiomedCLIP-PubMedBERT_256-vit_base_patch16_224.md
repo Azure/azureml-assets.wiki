@@ -76,10 +76,6 @@ Please refer to the corresponding paper, "Large-Scale Domain-Specific Pretrainin
 
 **Version**: 2
 
-### Tags 
-
-`inference_supported_envs : ['hf']` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/2](https://ml.azure.com/registries/azureml/models/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224/version/2)
 
 #### Properties

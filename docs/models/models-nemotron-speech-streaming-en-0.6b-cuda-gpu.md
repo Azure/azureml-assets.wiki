@@ -21,6 +21,6 @@ See Hugging Face model [nemotron-speech-streaming-en-0.6b](https://huggingface.c
 
 ### Tags 
 
-`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.1.0`  `disable-maap : true` 
+`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.1.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/1)

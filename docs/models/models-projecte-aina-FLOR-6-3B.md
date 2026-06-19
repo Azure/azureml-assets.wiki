@@ -266,10 +266,6 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 
 **Version**: 3
 
-### Tags 
-
-`inference_supported_envs : ['vllm']`  `disable-batch : true` 
-
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-6-3B/version/3](https://ml.azure.com/registries/azureml/models/projecte-aina-FLOR-6-3B/version/3)
 
 #### Properties

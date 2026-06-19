@@ -19,6 +19,6 @@ See Hugging Face model [Qwen3-VL-4B-Instruct](https://huggingface.co/Qwen/Qwen3-
 
 ### Tags 
 
-`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 262144`  `minFLVersion : 0.0.0`  `disable-maap : true` 
+`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 262144`  `minFLVersion : 0.0.0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-vl-4b-instruct-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/qwen3-vl-4b-instruct-generic-cpu/version/3)
