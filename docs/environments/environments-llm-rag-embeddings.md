@@ -19,7 +19,7 @@ An environment for standard Large Language Model Retrieval Augmented Generation 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260614.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260621.v1
 
 # Set the shared environment path
 ENV AZUREML_CONDA_ENVIRONMENT_PATH /azureml-envs/rag-embeddings

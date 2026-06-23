@@ -4,22 +4,22 @@
 
 Environment for LLM post-training and reinforcement learning workloads using the slime framework with Megatron and SGLang.
 
-**Version**: 6
+**Version**: 7
 
 ### Tags 
 
 `PyTorch : 2.9`  `GPU : Cuda12`  `CUDA : 12.8`  `OS : Ubuntu24.04`  `Training`  `Preview`  `Foundry`  `Python : 3.10`  `slime : THUDM`  `SGLang : 0.5.10.post1`  `FlashAttention : 4`  `Megatron : dev` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/6](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/7](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/7)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:6
+**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:7
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.8-ubuntu24.04:20260614.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.8-ubuntu24.04:20260621.v1
 
 USER root
 # Editable sources live under /opt so AML/Singularity jobs (uid 9000) can

@@ -4,22 +4,22 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 48
+**Version**: 49
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/48](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/48)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/49](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/49)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:48
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:49
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260614.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260621.v1
 
 # Pin OpenSSL OS packages inherited from the base image; fixes USN-8414-1 (vuln 6035833).
 RUN apt-get update \
