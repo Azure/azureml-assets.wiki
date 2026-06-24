@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 79
+**Version**: 80
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/79](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/80](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/80)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:79
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:80
 
 ## Docker build context
 
@@ -36,7 +36,6 @@ RUN apt-get -y update && apt-get -y upgrade \
 # Install required packages from pypi
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
-
 
 # transformers: fix GHSA-69w3-r845-3855 (CVE-2026-1839, arbitrary code execution in Trainer).
 # --no-deps keeps the pinned HF stack intact (transformers is a direct requirements.txt pin).
@@ -68,6 +67,10 @@ RUN /opt/conda/bin/conda install -y -n base --override-channels -c defaults -c c
 
 # py-rattler: pinned transitive dep of conda-rattler-solver brought in by base ACPT image; fixes GHSA-q53q-5r4j-5729.
 RUN /opt/conda/bin/python3.13 -m pip install --no-cache-dir --upgrade 'py-rattler>=0.24.0,<0.25'
+
+# cryptography: pinned transitive dep of base ACPT image and AzureML SDK dependencies; fixes GHSA-537c-gmf6-5ccf.
+RUN pip install --no-cache-dir --upgrade 'cryptography>=48.0.1,<49' \
+ && /opt/conda/bin/python3.13 -m pip install --no-cache-dir --upgrade 'cryptography>=48.0.1,<49'
 
 # diffusers 0.24.0 -> 0.38.0 to fix GHSA-98h9-4798-4q5v (CVE-2026-44513).
 # --no-deps keeps the pinned HF stack intact (diffusers is a direct requirements.txt pin).

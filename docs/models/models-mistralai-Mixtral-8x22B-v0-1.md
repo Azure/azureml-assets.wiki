@@ -61,9 +61,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 6
+**Version**: 7
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/6](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/6)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/7](https://ml.azure.com/registries/azureml/models/mistralai-Mixtral-8x22B-v0-1/version/7)
 
 #### Properties
 
