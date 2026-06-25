@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 53
+**Version**: 54
 
 ### Tags 
 
 `PyTorch : 2.2`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0`  `Checkpointing:Nebula : 0.16.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/53](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/53)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/54](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/54)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:53
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:54
 
 ## Docker build context
 
@@ -24,6 +24,7 @@ FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly
 # Base conda env (Python 3.13) security floors.
 # PyJWT>=2.13.0: pinned transitive dep brought in by the base image; fixes GHSA-jq35-7prp-9v3f and GHSA-993g-76c3-p5m4.
 # py-rattler>=0.24.0: pinned transitive dep of base conda tooling; brought in by base image, fixes GHSA-q53q-5r4j-5729.
+# cryptography>=48.0.1: pinned transitive dep brought in by the base image; fixes GHSA-537c-gmf6-5ccf.
 RUN conda install -n ptca -c conda-forge -y 'pip>=26.1' && \
     conda install -n base -c conda-forge -y 'pip>=26.1' 'conda=26.3.2' && \
     conda run -n base python -m pip install --upgrade --no-cache-dir \
@@ -33,10 +34,12 @@ RUN conda install -n ptca -c conda-forge -y 'pip>=26.1' && \
         'click>=8.3.3' \
         'aiohttp>=3.14.0' \
         'PyJWT>=2.13.0' \
-        'py-rattler>=0.24.0' && \
+        'py-rattler>=0.24.0' \
+        'cryptography>=48.0.1' && \
     conda run -n ptca python -m pip install --upgrade --no-cache-dir \
         'urllib3>=2.7.0' \
-        'idna>=3.15' && \
+        'idna>=3.15' \
+        'cryptography>=48.0.1' && \
     conda clean -a -y && \
     rm -rf /opt/conda/pkgs
 

@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 12
+**Version**: 13
 
 ### Tags 
 
 `PyTorch : 2.8`  `GPU : Cuda12`  `OS : Ubuntu22.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/12](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/13](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/13)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:12
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:13
 
 ## Docker build context
 
@@ -56,18 +56,20 @@ RUN apt-get update && \
 
 # Fix ptca conda env vulnerabilities (python 3.10, active).
 # pip>=26.1.1: GHSA-jp4c-xjxw-mgf9. pip is a root tool with no parent package,
-# and VCM reads the ptca conda-meta record, so conda must update it. The current
-# base plus requirements dry-run already keep urllib3 at 2.7.0.
+# and VCM reads the ptca conda-meta record, so conda must update it.
 # setuptools>=82.0.1: GHSA-58pv-8j8x-9vj2, GHSA-8rrh-rw8j-w5fx.
 # urllib3>=2.7.0: GHSA-qccp-gfcp-xxvc, GHSA-mf9v-mfxr-j63j.
 # idna>=3.15: GHSA-65pc-fj4g-8rjx.
 # aiohttp>=3.14.0: GHSA-hg6j-4rv6-33pg, GHSA-jg22-mg44-37j8.
+# cryptography>=48.0.1: pinned transitive dep of azureml-core; brought in by
+#   base image and AzureML SDK dependencies, fixes GHSA-537c-gmf6-5ccf.
 # pyarrow>=23.0.1: transitive dep of azureml-dataset-runtime in the ptca env;
 #   azureml-dataset-runtime 1.62.0 caps pyarrow<21, so this post-install
 #   security override fixes GHSA-rgxp-2hwp-jwgg.
 RUN conda install -n ptca -c conda-forge -y 'pip>=26.1.1' 'setuptools>=82.0.1' && \
     conda run -n ptca python -m pip install --upgrade \
-        'urllib3>=2.7.0' 'idna>=3.15' 'aiohttp>=3.14.0' 'pyarrow>=23.0.1'
+        'urllib3>=2.7.0' 'idna>=3.15' 'aiohttp>=3.14.0' \
+        'cryptography>=48.0.1' 'pyarrow>=23.0.1'
 
 # Fix base conda env vulnerabilities (python 3.13). Parent packages still expose
 # loose floors as of 2026-05-25, so these direct floors are required:
@@ -78,12 +80,14 @@ RUN conda install -n ptca -c conda-forge -y 'pip>=26.1.1' 'setuptools>=82.0.1' &
 # click>=8.3.3: typer 0.25.1 requires >=8.2.1; mlflow-skinny 3.12.0 requires
 #   <9,>=7.0.
 # aiohttp>=3.14.0: GHSA-hg6j-4rv6-33pg, GHSA-jg22-mg44-37j8.
+# cryptography>=48.0.1: pinned transitive dep of the base image, fixes
+#   GHSA-537c-gmf6-5ccf.
 # PyJWT>=2.13.0: transitive dep from the base image; fixes GHSA-jq35-7prp-9v3f
 #   and GHSA-993g-76c3-p5m4.
 RUN conda run -n base python -m pip install --upgrade \
     'setuptools>=82.0.1' 'python-dotenv>=1.2.2' \
     'urllib3>=2.7.0' 'idna>=3.15' 'click>=8.3.3' 'aiohttp>=3.14.0' \
-    'PyJWT>=2.13.0'
+    'cryptography>=48.0.1' 'PyJWT>=2.13.0'
 
 # pip>=26.1.1 in base env: GHSA-jp4c-xjxw-mgf9. pip is a root tool with no
 # parent package. py-rattler>=0.24.0: pinned transitive dep of conda; brought in
