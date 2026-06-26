@@ -175,13 +175,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_runwayml_stable_diffusion_v1_5.jpg" alt="runwayml_stable_diffusion_v1_5 visualization">
 
 
-**Version**: 12
+**Version**: 13
 
 ### Tags 
 
 `training_dataset : LAION-2B (en)` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/12)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/13](https://ml.azure.com/registries/azureml/models/runwayml-stable-diffusion-v1-5/version/13)
 
 #### Properties
 
@@ -195,6 +195,6 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 **finetune-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
 
-**inference-min-sku-spec**: 6|1|112|736
+**inference-min-sku-spec**: 96|8|900|2900
 
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
+**inference-recommended-sku**: Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
