@@ -4,22 +4,22 @@
 
 Environment used by HuggingFace Transformers Image Finetune components
 
-**Version**: 85
+**Version**: 86
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/85](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/85)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/86](https://ml.azure.com/registries/azureml/environments/acft-transformers-image-gpu/version/86)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:85
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-transformers-image-gpu:86
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.3
 
 USER root
 # Pull latest Ubuntu 22.04 security patches.

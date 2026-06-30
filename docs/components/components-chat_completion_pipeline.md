@@ -6,9 +6,9 @@
 
 Pipeline Component to finetune Hugging Face pretrained models for chat completion task. The component supports optimizations such as LoRA, Deepspeed and ONNXRuntime for performance enhancement. See [docs](https://aka.ms/azureml/components/chat_completion_pipeline) to learn more.
 
-**Version**: 0.0.81
+**Version**: 0.0.82
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.81](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.81)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.82](https://ml.azure.com/registries/azureml/components/chat_completion_pipeline/version/0.0.82)
 
 ## Inputs 
 
@@ -24,11 +24,13 @@ Pipeline Component to finetune Hugging Face pretrained models for chat completio
 
 Model Import parameters (See [docs](https://aka.ms/azureml/components/chat_completion_model_import) to learn more)
 
-| Name               | Description                                                                                                                                                                                                                                                                                                                                            | Type         | Default | Optional | Enum |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ------- | -------- | ---- |
-| huggingface_id     | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=text-generation&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. | string       |         | True     |      |
-| pytorch_model_path | Pytorch model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                          | custom_model |         | True     |      |
-| mlflow_model_path  | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                           | mlflow_model |         | True     |      |
+| Name                 | Description                                                                                                                                                                                                                                                                                                                                            | Type         | Default | Optional | Enum              |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ | ------- | -------- | ----------------- |
+| huggingface_id       | The string can be any valid Hugging Face id from the [Hugging Face models webpage](https://huggingface.co/models?pipeline_tag=text-generation&sort=downloads). Models from Hugging Face are subject to third party license terms available on the Hugging Face model details page. It is your responsibility to comply with the model's license terms. | string       |         | True     |                   |
+| pytorch_model_path   | Pytorch model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                          | custom_model |         | True     |                   |
+| mlflow_model_path    | MLflow model asset path. Special characters like \ and ' are invalid in the parameter value.                                                                                                                                                                                                                                                           | mlflow_model |         | True     |                   |
+| finetune_config_path | Path to a JSON finetune config (e.g. chat_special_tokens for ChatCompletion). Required when finetuning a raw Hugging Face model (huggingface_id) that does not bundle a finetune config; takes precedence over any config packaged with the model.                                                                                                     | uri_file     |         | True     |                   |
+| trust_remote_code    | If "true", allows executing model repo code when persisting the base model config in preprocess. Keep "false" unless the model requires custom code.                                                                                                                                                                                                   | string       | false   | True     | ['true', 'false'] |
 
 Data PreProcess parameters (See [docs](https://aka.ms/azureml/components/chat_completion_datapreprocess) to learn more)
 

@@ -4,22 +4,22 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 23
+**Version**: 24
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/23](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/23)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/24](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/24)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:23
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:24
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.3
 
 USER root
 # Pull in latest OS security updates on top of the base image

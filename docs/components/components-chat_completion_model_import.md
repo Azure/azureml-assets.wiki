@@ -6,9 +6,9 @@
 
 Component to import PyTorch / MLFlow model. See [docs](https://aka.ms/azureml/components/chat_completion_model_import) to learn more.
 
-**Version**: 0.0.80
+**Version**: 0.0.81
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.80](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.80)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.81](https://ml.azure.com/registries/azureml/components/chat_completion_model_import/version/0.0.81)
 
 ## Inputs 
 
@@ -38,6 +38,12 @@ Output of validation component
 | ----------------- | ------------------ | -------- | ------- | -------- | ---- |
 | validation_output | Validation status. | uri_file |         | True     |      |
 
+User-provided finetune config (e.g. chat_special_tokens for ChatCompletion)
+
+| Name                 | Description                                                                                                                                                                                                                                      | Type     | Default | Optional | Enum |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ------- | -------- | ---- |
+| finetune_config_path | Path to a JSON finetune config used to supply settings such as chat_special_tokens for ChatCompletion when finetuning a raw Hugging Face model that does not bundle a finetune config. Takes precedence over any config packaged with the model. | uri_file |         | True     |      |
+
 ## Outputs 
 
 | Name       | Description                                                                                   | Type       |
@@ -46,4 +52,4 @@ Output of validation component
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/105
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/112

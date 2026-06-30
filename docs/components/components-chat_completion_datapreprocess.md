@@ -6,9 +6,9 @@
 
 Component to preprocess data for chat completion task. See [docs](https://aka.ms/azureml/components/chat_completion_datapreprocess) to learn more.
 
-**Version**: 0.0.79
+**Version**: 0.0.80
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.79](https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.80](https://ml.azure.com/registries/azureml/components/chat_completion_datapreprocess/version/0.0.80)
 
 ## Inputs 
 
@@ -42,9 +42,10 @@ Data inputs Please note that either `train_file_path` or `train_mltable_path` ne
 
 Model input
 
-| Name                  | Description                                                                                          | Type       | Default | Optional | Enum |
-| --------------------- | ---------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- | ---- |
-| model_selector_output | output folder of model selector containing model metadata like config, checkpoints, tokenizer config | uri_folder |         | False    |      |
+| Name                  | Description                                                                                                                            | Type       | Default | Optional | Enum              |
+| --------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------- | -------- | ----------------- |
+| model_selector_output | output folder of model selector containing model metadata like config, checkpoints, tokenizer config                                   | uri_folder |         | False    |                   |
+| trust_remote_code     | If "true", allows executing model repo code when persisting the base model config. Keep "false" unless the model requires custom code. | string     | false   | True     | ['true', 'false'] |
 
 ## Outputs 
 
@@ -54,4 +55,4 @@ Model input
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/105
+azureml://registries/azureml/environments/acft-hf-nlp-gpu/versions/112

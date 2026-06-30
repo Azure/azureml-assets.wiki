@@ -4,22 +4,22 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 17
+**Version**: 18
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/17](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/17)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/18](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/18)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:17
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:18
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.2.v1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.3
 USER root
 
 # USN-8284-1/USN-8283-1: libgnutls30/rsync; USN-8298-1: dotnet 8.0.26->8.0.27;
