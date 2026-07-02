@@ -23,13 +23,3 @@ or reach out to the authors of the paper.
 **Version**: 4
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Aurora/version/4](https://ml.azure.com/registries/azureml/models/Aurora/version/4)
-
-#### Properties
-
-**languages**: EN
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4
-
-**SharedComputeCapacityEnabled**: True

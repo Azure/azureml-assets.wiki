@@ -277,14 +277,4 @@ Batch |[	text-generation-batch-endpoint.ipynb](https://aka.ms/azureml-infer-batc
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 1ac454ba769556f37b085b1ab5d171945884d1fa
-
-**datasets**:
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
-**languages**: en, es, ca

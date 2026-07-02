@@ -93,12 +93,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 10c31ce02b006ae5ceb774dcafdc3a0bcba992ef
-
-**datasets**: LAION-v2
-
-**inference-min-sku-spec**: 4|1|28|176
-
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC16as_T4_v3, Standard_NC4as_T4_v3, Standard_NC64as_T4_v3, Standard_NC8as_T4_v3, Standard_NC96ads_A100_v4, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4

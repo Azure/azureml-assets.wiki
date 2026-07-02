@@ -146,13 +146,3 @@ Note that by default, the Phi\-3 Mini\-4K\-Instruct model uses flash attention, 
 **Version**: 3
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/3](https://ml.azure.com/registries/azureml/models/supply-chain-trade-regulations/version/3)
-
-#### Properties
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
-**languages**: en
-
-**SharedComputeCapacityEnabled**: True

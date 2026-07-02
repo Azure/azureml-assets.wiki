@@ -101,11 +101,3 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 `training_dataset : LAION-5B` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**inference-min-sku-spec**: 40|8|672|2900
-
-**inference-recommended-sku**: Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4

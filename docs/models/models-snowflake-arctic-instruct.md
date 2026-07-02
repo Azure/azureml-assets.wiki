@@ -70,11 +70,3 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 **Version**: 3
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3](https://ml.azure.com/registries/azureml/models/snowflake-arctic-instruct/version/3)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**inference-min-sku-spec**: 96|8|1900|1024
-
-**inference-recommended-sku**: Standard_ND96isr_H100_v5

@@ -23,19 +23,3 @@ Phi-3.5-mini is a static model trained on an offline dataset with 3.4T tokens an
 `_aml_system_vanity_registry : azureml-phi`  `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 2, 'apply_lora': 'true', 'apply_ort': 'false', 'precision': 16, 'max_seq_length': 16384, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 1, 'per_device_eval_batch_size': 1, 'gradient_accumulation_steps': 1, 'learning_rate': 2e-05, 'learning_rate_min': 2e-06, 'learning_rate_max': 0.0002, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3.5-mini-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3.5-mini-instruct/version/6)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**languages**: en
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4
-
-**finetuning-tasks**: chat-completion
-
-**finetune-min-sku-spec**: 24|1|220|64
-
-**finetune-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4

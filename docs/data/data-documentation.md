@@ -25,11 +25,6 @@
 
   > This sample dataset is derived from Open Image Dataset and includes 3 animal categories (cat, dog, frog). Each category contains 10 images.
 
-- [ask-wikipedia](data-ask-wikipedia)
-
-
-  > Data asset to evaluate Ask Wikipedia sample.
-
 - [automobile_price_raw](data-automobile_price_raw)
 
 
@@ -49,11 +44,6 @@
 
 
   > BrowseComp - Web browsing agent benchmark with encrypted problems
-
-- [chat-with-wikipedia](data-chat-with-wikipedia)
-
-
-  > Data asset to evaluate Chat With Wikipedia sample.
 
 - [chembench](data-chembench)
 
@@ -154,11 +144,6 @@
 
 
   > Weather Dataset
-
-- [web-classification](data-web-classification)
-
-
-  > Data asset to evaluate Web Classification sample.
 
 - [wikipedia_sp_500](data-wikipedia_sp_500)
 

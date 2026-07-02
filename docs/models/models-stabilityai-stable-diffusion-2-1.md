@@ -161,16 +161,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 5cae40e6a2745ae2b01ad92ae5043f95f23644d6
-
-**finetuning-tasks**: text-to-image
-
-**finetune-min-sku-spec**: 6|1|112|736
-
-**finetune-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
-
-**inference-min-sku-spec**: 96|8|900|2900
-
-**inference-recommended-sku**: Standard_ND96amsr_A100_v4, Standard_ND96asr_v4

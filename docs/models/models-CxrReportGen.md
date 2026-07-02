@@ -151,13 +151,3 @@ For detailed guidelines on ethical use, refer to Microsoft’s [Responsible AI P
 **Version**: 12
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12](https://ml.azure.com/registries/azureml/models/CxrReportGen/version/12)
-
-#### Properties
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_NC40ads_H100_v5, Standard_NC80adis_H100_v5, Standard_ND96isr_H100_v5
-
-**languages**: en
-
-**SharedComputeCapacityEnabled**: True

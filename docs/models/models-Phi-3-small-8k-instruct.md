@@ -35,19 +35,3 @@ We are focusing on the quality of data that could potentially improve the reason
 `model_specific_defaults : {'apply_deepspeed': 'true', 'deepspeed_stage': 3, 'apply_lora': 'false', 'apply_ort': 'false', 'precision': 16, 'ignore_mismatched_sizes': 'false', 'num_train_epochs': 1, 'per_device_train_batch_size': 4, 'per_device_eval_batch_size': 4, 'gradient_accumulation_steps': 4, 'learning_rate': 5e-06, 'lr_scheduler_type': 'cosine', 'logging_strategy': 'steps', 'logging_steps': 10, 'save_total_limit': 1, 'max_seq_length': 4096}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-small-8k-instruct/version/6](https://ml.azure.com/registries/azureml/models/Phi-3-small-8k-instruct/version/6)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**languages**: en
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4
-
-**finetuning-tasks**: chat-completion
-
-**finetune-min-sku-spec**: 96|4|880|256
-
-**finetune-recommended-sku**: Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4

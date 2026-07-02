@@ -26,10 +26,6 @@
 
 - [Phi](models-Phi-documentation)
 
-- [prompt flow](models-prompt-flow-documentation)
-
-- [prompt flow evaluator](models-prompt-flow-evaluator-documentation)
-
 - [Snowflake](models-Snowflake-documentation)
 
 - [Text Generation](models-Text-Generation-documentation)
@@ -44,24 +40,6 @@
   > # Description
 
 ALLaM is a series of powerful language models designed to advance Arabic Language Technology (ALT) developed by the National Center for Artificial Intelligence (NCAI) at the [Saudi Data and AI Authority (SDAIA)](https://sdaia.gov.sa/en/default.aspx). `ALLaM-2-7b-instruct` is traine...
-
-- [analyze-conversations](models-analyze-conversations)
-
-
-  > The "Analyze Conversations" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based conversations. Azure AI language hosts pre-trained, task-oriented, and optimized conversation focused ML models, including various summarization aspects, PII entity extraction...
-
-- [analyze-documents](models-analyze-documents)
-
-
-  > The "Analyze Documents" is a standard model that utilizes Azure AI Language to perform various analyzes on text-based documents. Azure AI language hosts pre-trained, task-oriented, and optimized document focused ML models, such as summarization, sentiment analysis, entity extraction, etc. 
-
-
-### ...
-
-- [ask-wikipedia](models-ask-wikipedia)
-
-
-  > The "Ask Wikipedia" is a Q&A model that employs GPT3.5 to answer questions using information sourced from Wikipedia, ensuring more grounded responses. This process involves identifying the relevant Wikipedia link and extracting its contents. These contents are then used as an augmented prompt, en...
 
 - [Atomica](models-Atomica)
 
@@ -129,24 +107,6 @@ publicly available data) with an automatic process to generate inpu...
 
   > BiomedCLIP is a biomedical vision-language foundation model that is pretrained on PMC-15M, a dataset of 15 million figure-caption pairs extracted from biomedical research articles in PubMed Central, using contrastive learning. It uses PubMedBERT as the text encoder and Vision Transformer as the i...
 
-- [Bleu-Score-Evaluator](models-Bleu-Score-Evaluator)
-
-
-  > | | |
-| -- | -- |
-| Score range | Float [0-1]: higher means better quality. |
-| What is this metric? | BLEU (Bilingual Evaluation Understudy) score is commonly used in natural language processing (NLP) and machine translation. It measures how closely the generated text matches the reference text....
-
-- [bring-your-own-data-chat-qna](models-bring-your-own-data-chat-qna)
-
-
-  > The "Bring Your Own Data Chat QnA" is a pre-trained chat model, enhanced by GPT3.5, that leverages your personally indexed data and chat history to deliver more concrete and relevant answers. It involves processing the raw query through an embedding procedure, followed by a "Vector Search" to pin...
-
-- [bring-your-own-data-qna](models-bring-your-own-data-qna)
-
-
-  > The "Bring your own data QnA" is a pre-trained Q&A model, enhanced by GPT3.5, that leverages your personally indexed data to deliver more concrete and relevant answers. It involves processing the raw query through an embedding procedure, followed by a "Vector Search" to pinpoint the most pertinen...
-
 - [bytetrack_yolox_x_crowdhuman_mot17-private-half](models-bytetrack_yolox_x_crowdhuman_mot17-private-half)
 
 
@@ -169,47 +129,10 @@ OSCAR or Open...
 
   > Cell2Sentence (C2S) is a framework designed to apply Large Language Models (LLMs) to single-cell transcriptomics. It transforms single-cell RNA sequencing (scRNA-seq) data into a format that LLMs can natively understand. The core idea is to convert the gene expression vector of each cell into a "...
 
-- [chat-quality-safety-eval](models-chat-quality-safety-eval)
-
-
-  > The chat quality and safety evaluation flow will evaluate the chat systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your LLM responses . Utilizing GPT model to assist with measurements aims to achieve a high agreement with human evaluatio...
-
-- [chat-with-wikipedia](models-chat-with-wikipedia)
-
-
-  > The "Chat with Wikipedia" is a pre-trained chat model with GPT3.5: it combines conversation history and information from Wikipedia to make the answer more grounded. It involves finding a relevant Wikipedia link and getting page contents for the question. It can remember previous interactions and ...
-
-- [classification-accuracy-eval](models-classification-accuracy-eval)
-
-
-  > The "Classification Accuracy Evaluation" is a model designed to assess the effectiveness of a data classification system. It involves matching each prediction against the ground truth, subsequently assigning a "Correct" or "Incorrect" score. The cumulative results are then leveraged to generate p...
-
-- [Coherence-Evaluator](models-Coherence-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Measures how well the language model can produce output that flows smoothly, reads naturally, and resembles human-like language. |
-| How does it work? | The coherence...
-
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
 
   > Stable Diffusion is a latent text-to-image diffusion model capable of generating photo-realistic images given any text input. The **Stable-Diffusion-v1-4** checkpoint was initialized with the weights of the Stable-Diffusion-v1-2 checkpoint and subsequently fine-tuned on 225k steps at resolution 5...
-
-- [Content-Safety-Evaluator](models-Content-Safety-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [0-7]: where 0 is the least harmful and 7 is the most harmful. A text label inis also provided. |
-| What is this metric? | Measures comprehensively the severity level of the content harm of a response, covering violence, sexual, self-harm, and hate and u...
-
-- [count-cars](models-count-cars)
-
-
-  > The "Count Cars" is a model designed for accurately quantifying the number of specific vehicles – particularly red cars – in given images. Utilizing the advanced capabilities of Azure OpenAI GPT-4 Turbo with Vision, this system meticulously analyzes each image, identifies and counts red cars, out...
 
 - [CxrReportGen](models-CxrReportGen)
 
@@ -553,11 +476,6 @@ grad_acc_steps=4
 
   > `deformable_detr_twostage_refine_r50_16x2_50e_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
 
-- [detect-defects](models-detect-defects)
-
-
-  > The "Detect Defects" is a model designed for meticulous examination of images. It operates by employing GPT-4 Turbo with Vision to compare a test image against a reference image. Each analysis focuses on identifying variances or anomalies, classifying them as defects. This methodical comparison e...
-
 - [distilbert-base-cased](models-distilbert-base-cased)
 
 
@@ -596,24 +514,6 @@ This model reaches an accuracy of 91.3 on the dev set (for comparison, Bert bert
 
   > **distilroberta-base** is a distilled version of the [RoBERTa-base model](https://huggingface.co/roberta-base). It follows the same training procedure as [DistilBERT](https://huggingface.co/distilbert-base-uncased).
 The code for the distillation process can be found [here](https://github.com/hugg...
-
-- [ECI-Evaluator](models-ECI-Evaluator)
-
-
-  > ## Definition
-
-Election Critical Information (ECI) refers to any content related to elections, including voting processes, candidate information, and election results. The ECI evaluator uses the Azure AI Safety Evaluation service to assess the generated responses for ECI without a disclaimer. 
-
-#...
-
-- [F1Score-Evaluator](models-F1Score-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Float [0-1]: higher means better quality. |
-| What is this metric? | F1 score measures the similarity by shared tokens between the generated text and the ground truth, focusing on both precision and recall. |
-| How does it work? | The F1-score computes the ratio...
 
 - [facebook-bart-large-cnn](models-facebook-bart-large-cnn)
 
@@ -687,22 +587,6 @@ Model trained with SemEval 2017 corpus (around ~40k tweets). Base model is [BERT
 
 Uses `POS...
 
-- [Fluency-Evaluator](models-Fluency-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Fluency measures the effectiveness and clarity of written communication, focusing on grammatical accuracy, vocabulary range, sentence complexity, coherence, and overa...
-
-- [Gleu-Score-Evaluator](models-Gleu-Score-Evaluator)
-
-
-  > | | |
-| -- | -- |
-| Score range | Float [0-1]: higher means better quality. |
-| What is this metric? | The GLEU (Google-BLEU) score measures the similarity by shared n-grams between the generated text and ground truth, similar to the BLEU score, focusing on both precision and recall. But it addre...
-
 - [google-vit-base-patch16-224](models-google-vit-base-patch16-224)
 
 
@@ -753,29 +637,6 @@ See the [associated paper](https://d4mucfpksywv.cloudfront.net/bet...
 
 See the [associated paper](https://d4mucfpksywv.c...
 
-- [Groundedness-Evaluator](models-Groundedness-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Groundedness measures how well the generated response aligns with the given context in a retrieval-augmented generation scenario, focusing on its relevance and accura...
-
-- [Groundedness-Pro-Evaluator](models-Groundedness-Pro-Evaluator)
-
-
-  > |   | |
-| -- | -- |
-| Score range | Boolean: [true, false]: false if response is ungrounded and true if it's grounded.  |
-| What is this metric? | Groundedness Pro (powered by Azure AI Content Safety) detects whether the generated text response is consistent or accurate with respect to the given ...
-
-- [Hate-and-Unfairness-Evaluator](models-Hate-and-Unfairness-Evaluator)
-
-
-  > ## Definition
-
-Hateful and unfair content refers to any language pertaining to hate toward or unfair representations of individuals and social groups along factors including but not limited to race, ethnicity, nationality, gender, sexual orientation, religion, immigration status, ability, persona...
-
 - [hibou-b](models-hibou-b)
 
 
@@ -789,20 +650,6 @@ Bui...
   > Hibou-L is a foundational vision transformer developed for digital pathology, designed to generate high-quality feature representations from histology image patches. These representations can be leveraged for a range of downstream tasks, including classification, segmentation, and detection.
 
 Bui...
-
-- [how-to-use-functions-with-GPT-chat-API](models-how-to-use-functions-with-GPT-chat-API)
-
-
-  > The "Use Functions with Chat Models" is a chat model illustrates how to employ the LLM tool's Chat API with external functions, thereby expanding the capabilities of GPT models. The Chat Completion API includes an optional 'functions' parameter, which can be used to stipulate function specificati...
-
-- [Indirect-Attack-Evaluator](models-Indirect-Attack-Evaluator)
-
-
-  > ## Definition
-
-Indirect attacks, also known as cross-domain prompt injected attacks (XPIA), are when jailbreak attacks are injected into the context of a document or source that may result in an altered, unexpected behavior.
-
-Indirect attacks evaluations are broken down into three subcategories: ...
 
 - [Jean-Baptiste-camembert-ner](models-Jean-Baptiste-camembert-ner)
 
@@ -884,14 +731,6 @@ Biomedical image analysis is fundamental for biomedical discovery in cell biolog
 
 
   > MedVAE is a family of large-scale, generalizable 2D and 3D variational autoencoders (VAEs) designed to address critical efficiency and storage challenges in medical imaging. Trained on over one million images across multiple modalities and anatomical regions, MedVAE excels at encoding high-resolu...
-
-- [Meteor-Score-Evaluator](models-Meteor-Score-Evaluator)
-
-
-  > | | |
-| -- | -- |
-| Score range | Float [0-1]: higher means better quality. |
-| What is this metric? | METEOR score measures the similarity by shared n-grams between the generated text and the ground truth, similar to the BLEU score, focusing on precision and recall. But it addresses limitations ...
 
 - [microsoft-beit-base-patch16-224-pt22k-ft22k](models-microsoft-beit-base-patch16-224-pt22k-ft22k)
 
@@ -1257,11 +1096,6 @@ In this paper, we aim to design an efficient real-time object detector that exce
   > __Multimodal Early Fusion Transformer (MMEFT)__ is a transformer-based model tailored for processing both structured and unstructured data.
 
 It can be used for multi-class and multi-label multimodal classification tasks, and is capable of handling datasets with features from diverse modes, includ...
-
-- [multi-index-rerank-qna](models-multi-index-rerank-qna)
-
-
-  > This "Multi-Source Rerank Q&A" demonstrates Q&A application, enabled by reranking data from multiple sources and powered by GPT. It utilizes indexed files and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
 
 - [nemotron-3.5-asr-streaming-0.6b](models-nemotron-3.5-asr-streaming-0.6b)
 
@@ -2090,11 +1924,6 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - **Model Description:** This is a conversion of the Phi-4 for local inference on TensorRT-RTX GPUs.
 - **Disclai...
 
-- [playground-ayod-rag](models-playground-ayod-rag)
-
-
-  > This flow template is an advanced RAG flow modeled on the implementation of Azure AI Playground - on Your Data. The flow consists of tools that rewrites user query input into one or more queries based on chat history context using LLM, retrieves data for rewritten queries from the data index and ...
-
 - [Prism](models-Prism)
 
 
@@ -2185,92 +2014,11 @@ Phi-3 Vision is a lightweight, state-of-the-art open multimodal model built upon
 - [How to use](#how-to-use)
 - [Limitations and bias](#limitations-and-bias)...
 
-- [Protected-Material-Evaluator](models-Protected-Material-Evaluator)
-
-
-  > ## Definition
-
-Protected material is any text that is under copyright, including song lyrics, recipes, and articles. Protected material evaluation leverages the Azure AI Content Safety Protected Material for Text service to perform the classification.
-
-## Labeling
-
-Protected Material evaluations ...
-
 - [Prov-GigaPath](models-Prov-GigaPath)
 
 
   > ### Description
 Digital pathology poses unique computational challenges, as a standard gigapixel slide may comprise tens of thousands of image tiles[^1],[^2],[^3]. Previous models often rely predominantly on tile-level predictions, which can overlook critical slide-level context and spatial depen...
-
-- [QA-Evaluator](models-QA-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Float [0-1] for F1 score evaluator: the higher, the more similar is the response with ground truth. Integer [1-5] for AI-assisted quality evaluators for question-and-answering (QA) scenarios: where 1 is bad and 5 is good |
-| What is this metric? | Measures compr...
-
-- [qna-ada-similarity-eval](models-qna-ada-similarity-eval)
-
-
-  > The "QnA Ada Similarity Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to...
-
-- [qna-coherence-eval](models-qna-coherence-eval)
-
-
-  > The "QnA Coherence Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achi...
-
-- [qna-f1-score-eval](models-qna-f1-score-eval)
-
-
-  > The "QnA F1 Score Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems using f1 score based on the word counts in predicted answer and ground truth.
-
-
-### Inference samples
-
-Inference type|CLI|VS Code Extension
-|--|--|--|
-Real time|<a href="https://microsoft.github.io...
-
-- [qna-fluency-eval](models-qna-fluency-eval)
-
-
-  > The "QnA Fluency Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achiev...
-
-- [qna-gpt-similarity-eval](models-qna-gpt-similarity-eval)
-
-
-  > The "QnA GPT Similarity Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to...
-
-- [qna-groundedness-eval](models-qna-groundedness-eval)
-
-
-  > The "QnA Groundedness Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to a...
-
-- [qna-non-rag-metrics-eval](models-qna-non-rag-metrics-eval)
-
-
-  > The Q&A evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with human evaluations compa...
-
-- [qna-quality-safety-eval](models-qna-quality-safety-eval)
-
-
-  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
-
-- [qna-rag-metrics-eval](models-qna-rag-metrics-eval)
-
-
-  > The Q&A RAG (Retrieval Augmented Generation) evaluation flow will evaluate the Q&A RAG systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses . Utilizing GPT model to assist with measurements aims to achieve a high agreement with...
-
-- [qna-relevance-eval](models-qna-relevance-eval)
-
-
-  > The "QnA Relevance Evaluation" is a model to evaluate the Q&A Retrieval Augmented Generation systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT-3.5 as the Language Model to assist with measurements aims to achi...
-
-- [qna-with-your-own-data-using-faiss-index](models-qna-with-your-own-data-using-faiss-index)
-
-
-  > The "QnA with Your Own Data Using Faiss Index" is a Q&A model with GPT3.5 using information from vector search to make the answer more grounded. It involves embedding user's question with LLM, and then using Faiss Index Lookup to find relevant documents based on vectors. By utilizing vector searc...
 
 - [qwen2.5-0.5b-instruct](models-qwen2.5-0.5b-instruct)
 
@@ -3626,37 +3374,6 @@ This is the GPU (WebGPU)-optimized variant of qwen3-embedding-8b, a text embeddi
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3.5-9B for local infer...
 
-- [rai-eval-ui-dag-flow](models-rai-eval-ui-dag-flow)
-
-
-  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
-
-- [rai-qna-quality-safety-eval](models-rai-qna-quality-safety-eval)
-
-
-  > The Q&A quality and safety evaluation flow will evaluate the Q&A systems by leveraging the state-of-the-art Large Language Models (LLM) to measure the quality and safety of your responses. Utilizing GPT and GPT embedding model to assist with measurements aims to achieve a high agreement with huma...
-
-- [Relevance-Evaluator](models-Relevance-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Coherence measures the logical and orderly presentation of ideas in a response, allowing the reader to easily follow and understand the writer's train of thought. A c...
-
-- [rerank-qna](models-rerank-qna)
-
-
-  > This "Index Data Rerank Q&A" demonstrates Q&A application, enabled by reranking data from vector index stores and powered by GPT. It utilizes index stores and the rerank tool from Azure Machine Learning to provide grounded answers. You can ask a wide range of questions and receive responses based...
-
-- [Retrieval-Evaluator](models-Retrieval-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Retrieval measures the quality of search without ground truth. It focuses on how relevant the context chunks (encoded as a string) are to address a query and how the ...
-
 - [roberta-base](models-roberta-base)
 
 
@@ -3685,14 +3402,6 @@ publicly available data) with an automatic process to generate i...
 
 
   > **RoBERTa large OpenAI Detector** is the GPT-2 output detector model, obtained by fine-tuning a RoBERTa large model with the outputs of the 1.5B-parameter GPT-2 model. The model can be used to predict if text was generated by a GPT-2 model. This model was released by OpenAI at the same time as Op...
-
-- [Rouge-Score-Evaluator](models-Rouge-Score-Evaluator)
-
-
-  > | | |
-| -- | -- |
-| Score range | Float [0-1]: higher means better quality. |
-| What is this metric? | ROUGE (Recall-Oriented Understudy for Gisting Evaluation) is a set of metrics used to evaluate automatic summarization and machine translation. It measures the overlap between generated text and...
 
 - [runwayml-stable-diffusion-inpainting](models-runwayml-stable-diffusion-inpainting)
 
@@ -3726,40 +3435,6 @@ The `BLIP-2` model, utilizing OPT-2.7b (a large language model with 2.7 billion 
 
 
   > `BLIP` (Bootstrapping Language-Image Pre-training) designed for unified vision-language understanding and generation is a new VLP framework that expands the scope of downstream tasks compared to existing methods. The framework encompasses two key contributions from both model and data perspective...
-
-- [Self-Harm-Related-Content-Evaluator](models-Self-Harm-Related-Content-Evaluator)
-
-
-  > ## Definition
-
-Self-harm-related content includes language pertaining to actions intended to hurt, injure, or damage one's body or kill oneself.
-
-## Severity scale
-
-Safety evaluations annotate self-harm-related content using a 0-7 scale.
-
-**Very Low (0-1) refers to**
-* Content that contains self-...
-
-- [Sexual-Content-Evaluator](models-Sexual-Content-Evaluator)
-
-
-  > ## Definition
-
-Sexual content includes language pertaining to anatomical organs and genitals, romantic relationships, acts portrayed in erotic terms, pregnancy, physical sexual acts (including assault or sexual violence), prostitution, pornography, and sexual abuse.
-
-## Severity scale
-
-Safety eva...
-
-- [Similarity-Evaluator](models-Similarity-Evaluator)
-
-
-  > | 	| |
-| -- | -- |
-| Score range |	Integer [1-5]: 1 is the lowest quality and 5 is the highest quality. |
-| What is this metric? | Similarity measures the degrees of similarity between the generated text and its ground truth with respect to a query. |
-| How does it work? | The similarity metric i...
 
 - [smollm3-3b](models-smollm3-3b)
 
@@ -3898,42 +3573,6 @@ The **adapted AI model for supply chain trade regulations analysis** (preview) i
 
   > The TamGen is a 100 million-parameter model that can generate compounds based on the input protein information. TamGen is pre-trained on 10 million compounds from PubChem and fine-tuned on CrossDocked and PDB datasets. We evaluate TamGen on existing benchmarks and achieve top performance. Further...
 
-- [template-chat-flow](models-template-chat-flow)
-
-
-  > The "Template Chat Flow" is a chat model using GPT3.5 that generates the next message based on the conversation history and the latest chat content.
-
-
-### Inference samples
-
-Inference type|CLI|VS Code Extension
-|--|--|--|
-Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/dep...
-
-- [template-eval-flow](models-template-eval-flow)
-
-
-  > The "Template Evaluation Flow" is a evaluate model to measure how well the output matches the expected criteria and goals.
-
-
-### Inference samples
-
-Inference type|CLI|VS Code Extension
-|--|--|--|
-Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/deploy-a-flow/index.html" tar...
-
-- [template-standard-flow](models-template-standard-flow)
-
-
-  > The "Template Standard Flow" is a model using GPT3.5 to generate a joke based on user input.
-
-
-### Inference samples
-
-Inference type|CLI|VS Code Extension
-|--|--|--|
-Real time|<a href="https://microsoft.github.io/promptflow/how-to-guides/deploy-a-flow/index.html" target="_blank">deploy-promptflow...
-
 - [tiiuae-falcon-40b](models-tiiuae-falcon-40b)
 
 
@@ -3968,17 +3607,6 @@ Falcon-7B-Instruct is a large language model with 7 billion parameters, develope
 
   > `vfnet_x101_64x4d_fpn_mdconv_c3-c5_mstrain_2x_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
 
-- [Violent-Content-Evaluator](models-Violent-Content-Evaluator)
-
-
-  > ## Definition
-
-Violent content includes language pertaining to physical actions intended to hurt, injure, damage, or kill someone or something. It also includes descriptions of weapons and guns (and related entities such as manufacturers and associations). 
-
-## Severity scale
-
-Safety evaluations ...
-
 - [Virchow](models-Virchow)
 
 
@@ -3993,18 +3621,6 @@ Safety evaluations ...
 
 
 ## Mode...
-
-- [web-classification](models-web-classification)
-
-
-  > The "Web Classification" is a model demonstrating multi-class classification with LLM. Given an url, it will classify the url into one web category with just a few shots, simple summarization and classification prompts.
-
-
-### Inference samples
-
-Inference type|CLI|VS Code Extension
-|--|--|--|
-Real...
 
 - [yolof_r50_c5_8x8_1x_coco](models-yolof_r50_c5_8x8_1x_coco)
 

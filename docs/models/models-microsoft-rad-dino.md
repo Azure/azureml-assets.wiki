@@ -206,13 +206,3 @@ Real time|<a href="https://aka.ms/azureml-infer-sdk-image-embeddings" target="_b
 **Version**: 3
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/3](https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/3)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**datasets**:
-
-**inference-min-sku-spec**: 6|1|112|64
-
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC24ads_A100_v4, Standard_NC12s_v3, Standard_NC48ads_A100_v4, Standard_NC64as_T4_v3, Standard_NC24s_v3,Standard_ND40rs_v2, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4

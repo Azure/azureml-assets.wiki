@@ -57,12 +57,4 @@ Real time|<a href="https://aka.ms/azureml-infer-online-sdk-text-generation-dolly
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 514d47be2925f7b5d845bbb34a29d5c73ccf53d8
-
-**inference-min-sku-spec**: 96|8|1800|2900
-
-**inference-recommended-sku**: Standard_ND96amsr_A100_v4
-
-**languages**: fr, it, de, es, en

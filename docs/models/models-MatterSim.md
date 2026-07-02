@@ -29,13 +29,3 @@ Please refer to the [MatterSim](https://arxiv.org/abs/2405.04967) manuscript for
 **Version**: 2
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MatterSim/version/2](https://ml.azure.com/registries/azureml/models/MatterSim/version/2)
-
-#### Properties
-
-**inference-min-sku-spec**: 6|1|112|64
-
-**inference-recommended-sku**: Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
-**languages**: en
-
-**SharedComputeCapacityEnabled**: True

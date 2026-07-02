@@ -180,13 +180,3 @@ This project may contain trademarks or logos for projects, products, or services
 **Version**: 2
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2](https://ml.azure.com/registries/azureml/models/financial-reports-analysis/version/2)
-
-#### Properties
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
-**languages**: en
-
-**SharedComputeCapacityEnabled**: True

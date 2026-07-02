@@ -43,16 +43,4 @@ Note: Use of this model is governed by the Meta license. Click on View License a
 
 #### Properties
 
-**languages**: EN
-
-**evaluation-min-sku-spec**: 12|2|224|1474
-
-**inference-min-sku-spec**: 24|4|448|2900
-
-**evaluation-recommended-sku**: Standard_NC12s_v3, Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
-**inference-recommended-sku**: Standard_NC24s_v3, Standard_ND40rs_v2, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4
-
 **azureml.copyRegistryFilesToWorkspace**: True
-
-**SharedComputeCapacityEnabled**: True

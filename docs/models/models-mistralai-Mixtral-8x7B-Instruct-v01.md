@@ -60,12 +60,4 @@ make the model finely respect guardrails, allowing for deployment in environment
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 5c79a376139be989ef1838f360bf4f1f256d7aec
-
-**inference-min-sku-spec**: 96|4|880|256
-
-**inference-recommended-sku**: Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4
-
-**languages**: EN

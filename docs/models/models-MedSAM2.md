@@ -119,13 +119,3 @@ def process_medsam2_output(result, file_path):
 **Version**: 4
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/MedSAM2/version/4](https://ml.azure.com/registries/azureml/models/MedSAM2/version/4)
-
-#### Properties
-
-**inference-min-sku-spec**: 4|1|28|64
-
-**inference-recommended-sku**: Standard_NC4as_T4_v3, Standard_NC8as_T4_v3, Standard_NC16as_T4_v3, Standard_NC64as_T4_v3, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2, Standard_NC40ads_H100_v5, Standard_NC80adis_H100_v5, Standard_ND96isr_H100_v5
-
-**languages**: en
-
-**SharedComputeCapacityEnabled**: True

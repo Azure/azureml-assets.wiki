@@ -67,12 +67,4 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 
 #### Properties
 
-**SharedComputeCapacityEnabled**: True
-
 **SHA**: 76fa59362cd95eb633a4e419c24364c90674966c
-
-**inference-min-sku-spec**: 96|8|1800|2900
-
-**inference-recommended-sku**: Standard_ND96amsr_A100_v4
-
-**languages**: fr, it, de, es, en

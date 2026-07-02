@@ -171,13 +171,3 @@ This project may contain trademarks or logos for projects, products, or services
 **Version**: 2
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2](https://ml.azure.com/registries/azureml/models/Phi-3-vision-128k-instruct/version/2)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**languages**: en
-
-**inference-min-sku-spec**: 48|2|440|128
-
-**inference-recommended-sku**: Standard_NC48ads_A100_v4, Standard_NC96ads_A100_v4, Standard_ND96amsr_A100_v4

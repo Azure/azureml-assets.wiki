@@ -124,17 +124,3 @@ Note: "video_link" should be a publicly accessible url.
 `model_specific_defaults : {'apply_deepspeed': 'false', 'apply_ort': 'false'}` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/7](https://ml.azure.com/registries/azureml/models/bytetrack_yolox_x_crowdhuman_mot17-private-half/version/7)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**finetuning-tasks**: video-multi-object-tracking
-
-**finetune-min-sku-spec**: 4|1|28|176
-
-**finetune-recommended-sku**: Standard_NC4as_T4_v3, Standard_NC6s_v3, Standard_NC8as_T4_v3, Standard_NC12s_v3, Standard_NC16as_T4_v3, Standard_NC24s_v3, Standard_NC64as_T4_v3, Standard_NC96ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_ND40rs_v2
-
-**inference-min-sku-spec**: 4|1|28|176
-
-**inference-recommended-sku**: Standard_NC4as_T4_v3, Standard_NC6s_v3, Standard_NC12s_v3, Standard_NC24s_v3, Standard_NC16as_T4_v3, Standard_NC64as_T4_v3, Standard_NC8as_T4_v3, Standard_NC96ads_A100_v4, Standard_ND40rs_v2, Standard_ND96amsr_A100_v4, Standard_ND96asr_v4

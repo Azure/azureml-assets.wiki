@@ -195,13 +195,3 @@ If you found this work helpful or used any part of this work, please include the
 **Version**: 3
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3](https://ml.azure.com/registries/azureml/models/ALLaM-2-7b-instruct/version/3)
-
-#### Properties
-
-**SharedComputeCapacityEnabled**: True
-
-**languages**: AR, EN
-
-**inference-min-sku-spec**: 24|1|220|64
-
-**inference-recommended-sku**: Standard_NC24ads_A100_v4, Standard_NC48ads_A100_v4, Standard_ND96asr_v4, Standard_ND96amsr_A100_v4, Standard_NC96ads_A100_v4
