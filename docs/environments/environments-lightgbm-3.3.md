@@ -19,7 +19,7 @@ An environment for tasks such as regression, clustering, and classification with
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260621.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260707.v1
 
 WORKDIR /
 
