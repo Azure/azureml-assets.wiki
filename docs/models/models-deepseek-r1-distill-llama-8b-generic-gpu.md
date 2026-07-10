@@ -19,6 +19,6 @@ See Hugging Face model [DeepSeek-R1-Distill-Llama-8B](https://huggingface.co/dee
 
 ### Tags 
 
-`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 131072`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning`  `supportsReasoning : true`  `contextLength : 131072` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-llama-8b-generic-gpu/version/4](https://ml.azure.com/registries/azureml/models/deepseek-r1-distill-llama-8b-generic-gpu/version/4)

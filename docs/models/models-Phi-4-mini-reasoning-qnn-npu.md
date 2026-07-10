@@ -18,6 +18,6 @@ See Hugging Face model [Phi-4-mini-reasoning](https://huggingface.co/microsoft/P
 
 ### Tags 
 
-`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart`  `reasoningEnd`  `contextLength : 4096`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning`  `supportsReasoning : true`  `contextLength : 4096` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-qnn-npu/version/2](https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-qnn-npu/version/2)

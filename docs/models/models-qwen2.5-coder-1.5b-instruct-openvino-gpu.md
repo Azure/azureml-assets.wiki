@@ -18,6 +18,6 @@ See Hugging Face model [Qwen2.5-Coder-0.5B-Instruct](https://huggingface.co/Qwen
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 32768` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-1.5b-instruct-openvino-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-1.5b-instruct-openvino-gpu/version/2)

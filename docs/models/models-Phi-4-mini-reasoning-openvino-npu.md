@@ -17,6 +17,6 @@ See Hugging Face model [Phi-4-mini-reasoning](https://huggingface.co/microsoft/P
 
 ### Tags 
 
-`capabilities : reasoning`  `supportsReasoning : true`  `reasoningStart`  `reasoningEnd`  `contextLength : 4224`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning`  `supportsReasoning : true`  `contextLength : 4224` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-openvino-npu/version/4](https://ml.azure.com/registries/azureml/models/Phi-4-mini-reasoning-openvino-npu/version/4)

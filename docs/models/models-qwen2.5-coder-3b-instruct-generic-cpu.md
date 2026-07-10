@@ -18,6 +18,6 @@ See Hugging Face model [Qwen2.5-Coder-3B-Instruct](https://huggingface.co/Qwen/Q
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 32768` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/2)

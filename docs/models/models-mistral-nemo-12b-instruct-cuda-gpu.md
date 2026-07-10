@@ -18,6 +18,6 @@ See Hugging Face model [Mistral-Nemo-Instruct-2407](https://huggingface.co/mistr
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 131072`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 131072` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/mistral-nemo-12b-instruct-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/mistral-nemo-12b-instruct-cuda-gpu/version/1)

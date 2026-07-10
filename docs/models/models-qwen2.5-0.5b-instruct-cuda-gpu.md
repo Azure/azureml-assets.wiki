@@ -18,6 +18,6 @@ See Hugging Face model [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 32768`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 32768` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-cuda-gpu/version/4](https://ml.azure.com/registries/azureml/models/qwen2.5-0.5b-instruct-cuda-gpu/version/4)

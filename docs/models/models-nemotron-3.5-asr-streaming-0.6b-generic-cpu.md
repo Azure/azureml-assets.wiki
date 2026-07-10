@@ -21,6 +21,6 @@ See Hugging Face model [nemotron-3.5-asr-streaming-0.6b](https://huggingface.co/
 
 ### Tags 
 
-`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.2.1` 
+`capabilities`  `supportsReasoning`  `contextLength : 0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-generic-cpu/version/3)

@@ -19,6 +19,6 @@ See Hugging Face model [Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-
 
 ### Tags 
 
-`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 262144`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 262144` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-vl-2b-instruct-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen3-vl-2b-instruct-cuda-gpu/version/2)

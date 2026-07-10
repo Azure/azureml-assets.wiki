@@ -19,6 +19,6 @@ See Hugging Face model [phi-3.5-mini-instruct](https://huggingface.co/microsoft/
 
 ### Tags 
 
-`contextLength : 131072`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
+`contextLength : 131072`  `capabilities`  `supportsReasoning` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-3.5-mini-instruct-qnn-npu/version/3](https://ml.azure.com/registries/azureml/models/phi-3.5-mini-instruct-qnn-npu/version/3)

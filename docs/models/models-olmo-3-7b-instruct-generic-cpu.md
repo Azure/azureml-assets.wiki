@@ -18,6 +18,6 @@ See Hugging Face model [Olmo-3-7B-Instruct](https://huggingface.co/allenai/Olmo-
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 65536`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 65536` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/olmo-3-7b-instruct-generic-cpu/version/1)

@@ -18,6 +18,6 @@ See Hugging Face model [SmolLM3-3B](https://huggingface.co/HuggingFaceTB/SmolLM3
 
 ### Tags 
 
-`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 65536`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 65536` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/smollm3-3b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/smollm3-3b-generic-cpu/version/1)

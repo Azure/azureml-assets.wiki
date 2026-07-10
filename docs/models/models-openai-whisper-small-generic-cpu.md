@@ -20,6 +20,6 @@ See Hugging Face model [Whisper Small](https://huggingface.co/openai/whisper-sma
 
 ### Tags 
 
-`contextLength : 448`  `capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
+`contextLength : 448`  `capabilities`  `supportsReasoning` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-small-generic-cpu/version/4](https://ml.azure.com/registries/azureml/models/openai-whisper-small-generic-cpu/version/4)

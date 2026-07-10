@@ -21,6 +21,6 @@ See Hugging Face model https://huggingface.co/nvidia/nemotron-speech-streaming-e
 
 ### Tags 
 
-`capabilities`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 0`  `minFLVersion : 1.1.0` 
+`capabilities`  `supportsReasoning`  `contextLength : 0` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-es-0.6b-ft-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-es-0.6b-ft-generic-cpu/version/1)

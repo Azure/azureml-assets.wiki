@@ -22,6 +22,6 @@ See Hugging Face model [Ministral-3-3B-Instruct-2512](https://huggingface.co/mis
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 262144`  `minFLVersion : 1.2.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 262144` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/1)

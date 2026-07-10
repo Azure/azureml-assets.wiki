@@ -19,6 +19,6 @@ See Hugging Face model [Qwen3-1.7B](https://huggingface.co/Qwen/Qwen3-1.7B) for 
 
 ### Tags 
 
-`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 40960`  `minFLVersion : 0.0.0` 
+`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 40960` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3-1.7b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/qwen3-1.7b-cuda-gpu/version/2)

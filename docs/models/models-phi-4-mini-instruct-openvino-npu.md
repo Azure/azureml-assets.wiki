@@ -18,6 +18,6 @@ See Hugging Face model [Phi-4-mini-instruct](https://huggingface.co/microsoft/Ph
 
 ### Tags 
 
-`capabilities : tool-calling`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `contextLength : 4224`  `minFLVersion : 0.0.0` 
+`capabilities : tool-calling`  `supportsReasoning`  `contextLength : 4224` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-openvino-npu/version/4](https://ml.azure.com/registries/azureml/models/phi-4-mini-instruct-openvino-npu/version/4)

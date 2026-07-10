@@ -19,6 +19,6 @@ See Azure AI Foundry model [gpt-oss-20b](https://ai.azure.com/catalog/models/gpt
 
 ### Tags 
 
-`contextLength : 131072`  `capabilities : reasoning`  `supportsReasoning`  `reasoningStart`  `reasoningEnd`  `minFLVersion : 0.0.0` 
+`contextLength : 131072`  `capabilities : reasoning`  `supportsReasoning` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/gpt-oss-20b-generic-cpu/version/1](https://ml.azure.com/registries/azureml/models/gpt-oss-20b-generic-cpu/version/1)

@@ -19,6 +19,6 @@ See Hugging Face model [Qwen3.5-0.8B](https://huggingface.co/Qwen/Qwen3.5-0.8B) 
 
 ### Tags 
 
-`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `reasoningStart : <think>`  `reasoningEnd : </think>`  `contextLength : 262144`  `minFLVersion : 1.1.0` 
+`capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 262144` 
 
 **View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/qwen3.5-0.8b-generic-cpu/version/2)
