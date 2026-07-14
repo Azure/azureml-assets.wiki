@@ -150,13 +150,13 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image-inpain
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_gridviz_stabilityai_stable_diffusion_2_inpainting.png" alt="stabilityai_stable_diffusion_2_inpainting input image mask image and output visualization">
 
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `training_dataset : LAION-5B` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-inpainting/version/10](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-inpainting/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-inpainting/version/11](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-2-inpainting/version/11)
 
 #### Properties
 

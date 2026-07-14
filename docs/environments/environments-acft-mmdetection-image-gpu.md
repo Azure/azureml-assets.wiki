@@ -19,7 +19,7 @@ Environment used by MMDetection Image Finetune components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202606.3
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202607.1
 
 USER root
 # Pull latest Ubuntu 22.04 security patches.
