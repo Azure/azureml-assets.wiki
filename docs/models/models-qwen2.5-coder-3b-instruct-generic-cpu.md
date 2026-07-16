@@ -14,10 +14,10 @@ This model is an optimized version of Qwen2.5-Coder-3B-Instruct to enable local 
 # Base Model Information
 See Hugging Face model [Qwen2.5-Coder-3B-Instruct](https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct) for details.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `capabilities : tool-calling`  `supportsReasoning`  `contextLength : 32768` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/qwen2.5-coder-3b-instruct-generic-cpu/version/3)

@@ -4,15 +4,15 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/18](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/19](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/19)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:18
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:19
 
 ## Docker build context
 
@@ -21,8 +21,9 @@ Environment used by Draft Model Training Pipeline
 ```dockerfile
 FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202607.1
 USER root
+ENV PIP_PROGRESS_BAR=off
 
-# USN-8284-1/USN-8283-1: libgnutls30/rsync; USN-8298-1: dotnet 8.0.26->8.0.27;
+# USN-8284-1/USN-8283-1: libgnutls30/rsync; USN-8298-1: dotnet 8.0.26->8.0.27.
 # USN-8319-1: libgcrypt20; USN-8362-1: liblzma5/xz-utils.
 RUN apt-get update && apt-get install -y --no-install-recommends \
         libgnutls30 rsync \

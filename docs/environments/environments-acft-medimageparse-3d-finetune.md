@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageParse 3d Image for Training
 
-**Version**: 4
+**Version**: 5
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/4](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/5](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/5)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:4
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:5
 
 ## Docker build context
 
@@ -23,7 +23,7 @@ AzureML ACFT MedImageParse 3d Image for Training
 # AML training infra reads $AZUREML_CONDA_ENVIRONMENT_PATH at startup, so this
 # env-path layout is required for curated envs.
 
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20260707.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20260715.v1
 
 USER root
 
@@ -56,12 +56,6 @@ RUN apt-get update && \
         libxrender1 \
     && apt-get clean && \
     rm -rf /var/lib/apt/lists/*
-
-# idna and cryptography are brought in by the base Miniconda Python; fixes
-# GHSA-65pc-fj4g-8rjx and GHSA-537c-gmf6-5ccf.
-RUN /opt/miniconda/bin/python -m pip install --no-cache-dir --upgrade \
-        "idna>=3.15" \
-        "cryptography==48.0.1"
 
 # Step 1: minimal conda env with python 3.10 (matches azureml-acft-image-components compat).
 # Keep this step pure conda-channel — the SAT solver OOMs on ACR Standard build
