@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `PyTorch : 2.8`  `GPU : Cuda12`  `OS : Ubuntu22.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/14](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/15](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:14
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:15
 
 ## Docker build context
 
@@ -21,13 +21,20 @@ Recommended environment for Deep Learning in public preview with PyTorch on Azur
 ```dockerfile
 FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202607.1
 
+ENV PIP_PROGRESS_BAR=off
+
 # Install pip dependencies
 COPY requirements.txt .
 RUN pip install -r requirements.txt --no-cache-dir
 
 # Inference requirements
 COPY --from=mcr.microsoft.com/azureml/o16n-base/python-assets:20230419.v1 /artifacts /var/
-RUN apt-get update && \
+RUN printf 'Acquire::Retries "5";\n' > /etc/apt/apt.conf.d/80-retries && \
+    sed -i \
+        -e 's|http://archive.ubuntu.com|https://archive.ubuntu.com|g' \
+        -e 's|http://security.ubuntu.com|https://security.ubuntu.com|g' \
+        /etc/apt/sources.list && \
+    apt-get update && \
     apt-get install -y --no-install-recommends \
         libcurl4 \
         liblttng-ust1 \
@@ -65,6 +72,9 @@ RUN apt-get update && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # Fix ptca conda env vulnerabilities (python 3.10, active).
+# torch==2.10.0+cu126: inherited from the ACPT torch280 base image; fixes
+# GHSA-vgrw-7cvw-pwgx and GHSA-qfhq-4f3w-5fph. torchvision and torchaudio
+# are upgraded with torch for CUDA compatibility.
 # pip>=26.1.1: GHSA-jp4c-xjxw-mgf9. pip is a root tool with no parent package,
 # and VCM reads the ptca conda-meta record, so conda must update it.
 # setuptools>=82.0.1: GHSA-58pv-8j8x-9vj2, GHSA-8rrh-rw8j-w5fx.
@@ -77,12 +87,17 @@ RUN apt-get update && \
 #   azureml-dataset-runtime 1.62.0 caps pyarrow<21, so this post-install
 #   security override fixes GHSA-rgxp-2hwp-jwgg.
 RUN conda install -n ptca -c conda-forge -y 'pip>=26.1.1' 'setuptools>=82.0.1' && \
-    conda run -n ptca python -m pip install --upgrade \
+    conda run -n ptca python -m pip install --upgrade --no-cache-dir \
         'urllib3>=2.7.0' 'idna>=3.15' 'aiohttp>=3.14.0' \
-        'cryptography>=48.0.1' 'pyarrow>=23.0.1'
+        'cryptography>=48.0.1' 'pyarrow>=23.0.1' && \
+    conda run -n ptca python -m pip install --upgrade --no-cache-dir \
+        --index-url https://download.pytorch.org/whl/cu126 \
+        'torch==2.10.0+cu126' \
+        'torchvision==0.25.0+cu126' \
+        'torchaudio==2.10.0+cu126'
 
 # Fix base conda env vulnerabilities (python 3.13). Parent packages still expose
-# loose floors as of 2026-05-25, so these direct floors are required:
+# loose vulnerable floors, so these direct floors are required:
 # setuptools>=82.0.1: conda 26.3.2 requires setuptools>=60.0.0 only.
 # python-dotenv>=1.2.2: pydantic-settings 2.14.1 requires >=0.21.0.
 # urllib3>=2.7.0: requests 2.34.2 requires <3,>=1.26.
