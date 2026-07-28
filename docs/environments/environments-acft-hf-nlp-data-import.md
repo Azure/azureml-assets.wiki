@@ -4,15 +4,15 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 33
+**Version**: 34
 
 ### Tags 
 
 `Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/33](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/33)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/34](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/34)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:33
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:34
 
 ## Docker build context
 
@@ -48,16 +48,24 @@ RUN apt-get update && ACCEPT_EULA=Y apt-get -y upgrade && \
 apt-get install -y sudo locales libssl-dev sqlite3 && \
 apt-get install -y --only-upgrade \
     curl \
-    libcurl4t64 \
-    libcurl3t64-gnutls \
     gzip \
-    libgnutls30t64 \
+    libcurl3t64-gnutls \
+    libcurl4t64 \
     libgcrypt20 \
+    libgnutls30t64 \
+    libgssapi-krb5-2 \
+    libk5crypto3 \
+    libkrb5-3 \
+    libkrb5support0 \
+    libsqlite3-0 \
     nginx \
-        nginx-common \
-        nginx-light \
-        liblzma5 \
-        xz-utils \
+    nginx-common \
+    nginx-light \
+    sqlite3 \
+    tar \
+    wget \
+    liblzma5 \
+    xz-utils \
     && \
     apt-get clean && rm -rf /var/lib/apt/lists/*
 
