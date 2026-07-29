@@ -4,11 +4,11 @@
 
 System environment with docker tools including Oras, Trivy.
 
-**Version**: 40
+**Version**: 41
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/40](https://ml.azure.com/registries/azureml/environments/docker-tools/version/40)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/docker-tools/version/41](https://ml.azure.com/registries/azureml/environments/docker-tools/version/41)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:40
+**Docker image**: mcr.microsoft.com/azureml/curated/docker-tools:41
 
 ## Docker build context
 
@@ -131,7 +131,7 @@ FROM trivy-${TRIVY_MODE} AS trivy-final
 # =========================================
 # Runtime: AzureML base + Docker + Trivy + conda
 # =========================================
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260715.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260727.v1
 ENV DEBIAN_FRONTEND=noninteractive
 
 # Docker APT repo + minimal install (no recommends) + cleanup

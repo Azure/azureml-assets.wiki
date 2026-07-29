@@ -4,22 +4,22 @@
 
 AzureML Designer Recommender image
 
-**Version**: 112
+**Version**: 113
 
 ### Tags 
 
 `Python : 3.12.8`  `OS : Ubuntu24.04` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-recommender/version/112](https://ml.azure.com/registries/azureml/environments/designer-recommender/version/112)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/designer-recommender/version/113](https://ml.azure.com/registries/azureml/environments/designer-recommender/version/113)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/designer-recommender:112
+**Docker image**: mcr.microsoft.com/azureml/curated/designer-recommender:113
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260715.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260727.v1
 
 WORKDIR /
 
