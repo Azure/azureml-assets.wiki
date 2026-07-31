@@ -94,10 +94,10 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-safe-text-to-image" targe
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/output_stabilityai_stable_diffusion_xl_base-1-0.png" alt="stabilityai_stable_diffusion_xl_base-1-0 visualization">
 
 
-**Version**: 7
+**Version**: 8
 
 ### Tags 
 
 `training_dataset : LAION-5B` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/7)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/8](https://ml.azure.com/registries/azureml/models/stabilityai-stable-diffusion-xl-base-1-0/version/8)

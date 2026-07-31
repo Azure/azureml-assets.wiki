@@ -60,9 +60,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-text-generation" target="
 ```
 
 
-**Version**: 9
+**Version**: 10
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/9](https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/10](https://ml.azure.com/registries/azureml/models/mistral-community-Mixtral-8x22B-v0-1/version/10)
 
 #### Properties
 

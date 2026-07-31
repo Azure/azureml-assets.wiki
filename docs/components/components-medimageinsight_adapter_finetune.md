@@ -6,9 +6,9 @@
 
 Component to finetune the model using the medical image data
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_adapter_finetune/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_adapter_finetune/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_adapter_finetune/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimageinsight_adapter_finetune/version/0.0.2)
 
 ## Inputs 
 
@@ -37,4 +37,4 @@ Component to finetune the model using the medical image data
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageinsight-adapter-finetune/versions/8
+azureml://registries/azureml/environments/acft-medimageinsight-adapter-finetune/versions/34

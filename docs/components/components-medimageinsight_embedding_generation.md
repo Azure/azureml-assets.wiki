@@ -6,18 +6,18 @@
 
 To generate embeddings for medical images.
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimageinsight_embedding_generation/version/0.0.2)
 
 ## Inputs 
 
-| Name                                         | Description                                       | Type       | Default | Optional | Enum |
-| -------------------------------------------- | ------------------------------------------------- | ---------- | ------- | -------- | ---- |
-| image_tsv                                    | Path to the image TSV file.                       | uri_file   |         | False    |      |
-| mlflow_model_path                            | Path to the MLflow model to be imported.          | uri_folder |         | False    |      |
-| image_standardization_jpeg_compression_ratio | JPEG compression ratio for image standardization. | integer    | 75      | True     |      |
-| image_standardization_image_size             | Image size for standardization.                   | integer    | 512     | True     |      |
+| Name                                         | Description                                       | Type         | Default | Optional | Enum |
+| -------------------------------------------- | ------------------------------------------------- | ------------ | ------- | -------- | ---- |
+| image_tsv                                    | Path to the image TSV file.                       | uri_file     |         | False    |      |
+| mlflow_model_path                            | Path to the MLflow model to be imported.          | mlflow_model |         | False    |      |
+| image_standardization_jpeg_compression_ratio | JPEG compression ratio for image standardization. | integer      | 75      | True     |      |
+| image_standardization_image_size             | Image size for standardization.                   | integer      | 512     | True     |      |
 
 ## Outputs 
 
@@ -27,4 +27,4 @@ To generate embeddings for medical images.
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/9
+azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/31

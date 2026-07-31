@@ -6,9 +6,9 @@
 
 Integrate labels and generates classification model
 
-**Version**: 0.0.1
+**Version**: 0.0.2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.1](https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.2](https://ml.azure.com/registries/azureml/components/medimageinsight_classification_model/version/0.0.2)
 
 ## Inputs 
 
@@ -32,4 +32,4 @@ Continual-Finetuning model path
 
 ### Environment
 
-azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/9
+azureml://registries/azureml/environments/acft-medimageinsight-embedding-generator/versions/31

@@ -114,10 +114,10 @@ Note: Please refer to instance segmentation output <a href="https://learn.micros
 
 <img src="https://automlcesdkdataresources.blob.core.windows.net/finetuning-image-models/images/Model_Result_Visualizations(Do_not_delete)/markrcnn_resnet50_fpn_tao_vis.png" alt="is visualization">
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `training_dataset : COCO` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/8](https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/9](https://ml.azure.com/registries/azureml/models/AutoML-Image-Instance-Segmentation/version/9)
