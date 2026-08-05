@@ -95,6 +95,11 @@
 
   > GPQA Diamond
 
+- [healthbench](data-healthbench)
+
+
+  > HealthBench - 5000 multi-turn healthcare conversations with physician-written evaluation rubrics
+
 - [ifeval](data-ifeval)
 
 
