@@ -15,10 +15,10 @@ This model is an optimized version of Qwen3.5-9B to enable local inference on CP
 See Hugging Face model [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) for details.
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 262144` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-9b-generic-cpu/version/2](https://ml.azure.com/registries/azureml/models/qwen3.5-9b-generic-cpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-9b-generic-cpu/version/3](https://ml.azure.com/registries/azureml/models/qwen3.5-9b-generic-cpu/version/3)
