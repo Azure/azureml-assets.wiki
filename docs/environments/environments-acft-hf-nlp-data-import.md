@@ -19,7 +19,7 @@ Environment used by Hugging Face NLP Finetune components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260727.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260810.v1
 
 USER root
 

@@ -4,22 +4,22 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 51
+**Version**: 52
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/51](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/51)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/52](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/52)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:51
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:52
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260727.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260810.v1
 
 # Upgrade base-image OS packages that are still vulnerable in the rendered base image.
 RUN apt-get update \

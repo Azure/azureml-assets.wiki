@@ -587,6 +587,37 @@ Model trained with SemEval 2017 corpus (around ~40k tweets). Base model is [BERT
 
 Uses `POS...
 
+- [gemma-4-e2b-it](models-gemma-4-e2b-it)
+
+
+  > This model is an optimized version of Gemma 4 E2B IT for local inference. Optimized models are published here in ONNX format to run on CPU and GPU across devices, including server platforms, Windows, Linux and Mac desktops, and mobile CPUs, with the precision best suited to each target.
+
+# ONNX M...
+
+- [gemma-4-e2b-it-cuda-gpu](models-gemma-4-e2b-it-cuda-gpu)
+
+
+  > This model is an optimized version of Gemma 4 E2B IT for local inference on CUDA GPUs. This optimized model is published here in ONNX format to run on CUDA-capable GPU devices, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the optimized configurations we have adde...
+
+- [gemma-4-e2b-it-generic-cpu](models-gemma-4-e2b-it-generic-cpu)
+
+
+  > This model is an optimized version of Gemma 4 E2B IT for local inference on CPU and mobile devices. This optimized model is published here in ONNX format to run on CPU and mobile targets, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the optimized configurations w...
+
+- [gemma-4-e2b-it-generic-gpu](models-gemma-4-e2b-it-generic-gpu)
+
+
+  > This model is an optimized version of Gemma 4 E2B IT for local inference on WebGPU-capable devices. This optimized model is published here in ONNX format to run with the WebGPU execution provider, with the precision best suited to this target.
+
+# ONNX Models
+Here are some of the optimized configu...
+
 - [google-vit-base-patch16-224](models-google-vit-base-patch16-224)
 
 
