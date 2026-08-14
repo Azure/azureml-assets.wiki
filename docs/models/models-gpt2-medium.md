@@ -81,13 +81,13 @@ Real time|[text-generation-online-endpoint.ipynb](https://aka.ms/text-generation
 ```
 
 
-**Version**: 18
+**Version**: 19
 
 ### Tags 
 
 `model_specific_defaults : {'apply_deepspeed': 'true', 'apply_lora': 'true', 'apply_ort': 'true'}` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/gpt2-medium/version/18](https://ml.azure.com/registries/azureml/models/gpt2-medium/version/18)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/gpt2-medium/version/19](https://ml.azure.com/registries/azureml/models/gpt2-medium/version/19)
 
 #### Properties
 
