@@ -203,6 +203,6 @@ Real time|<a href="https://aka.ms/azureml-infer-sdk-image-embeddings" target="_b
 ```
 
 
-**Version**: 3
+**Version**: 4
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/3](https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/4](https://ml.azure.com/registries/azureml/models/microsoft-rad-dino/version/4)
