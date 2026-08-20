@@ -4,22 +4,22 @@
 
 Environment used by Group Relative Policy Optimization component
 
-**Version**: 27
+**Version**: 28
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/27](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/27)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/28](https://ml.azure.com/registries/azureml/environments/acft-group-relative-policy-optimization/version/28)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:27
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-group-relative-policy-optimization:28
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202607.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.1
 
 USER root
 ENV PIP_PROGRESS_BAR=off

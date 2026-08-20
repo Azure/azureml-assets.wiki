@@ -4,22 +4,22 @@
 
 AzureML ACFT MedImageParse Image for Training
 
-**Version**: 20
+**Version**: 21
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-finetune/version/20](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-finetune/version/20)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-finetune/version/21](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-finetune/version/21)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-finetune:20
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-finetune:21
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202607.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.1
 
 USER root
 
