@@ -19,7 +19,7 @@ Recommended environment for Deep Learning in public preview with PyTorch on Azur
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.2
 
 ENV PIP_PROGRESS_BAR=off
 
