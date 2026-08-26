@@ -38,6 +38,6 @@ To optimise an existing compound relative to a specific protein:
 3. Channel the output into the decoder to generate an optimised SMILES string for the compound.
 
 
-**Version**: 4
+**Version**: 5
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/TamGen/version/4](https://ml.azure.com/registries/azureml/models/TamGen/version/4)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/TamGen/version/5](https://ml.azure.com/registries/azureml/models/TamGen/version/5)
