@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 52
+**Version**: 53
 
 ### Tags 
 
 `Scikit-learn : 1.5`  `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/52](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/52)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/53](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/53)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:52
+**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:53
 
 ## Docker build context
 
@@ -74,11 +74,12 @@ RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir \
     rm conda_dependencies.yaml
 
 # Security vulnerability fixes for transitive dependencies.
-# cryptography>=50.0.0: pinned transitive dep of azureml-mlflow / azureml-core; fixes GHSA-g6cj-pr64-35w5 and GHSA-537c-gmf6-5ccf.
+# cryptography>=50.0.0: pinned transitive dep of azureml-mlflow / azureml-core; fixes GHSA-537c-gmf6-5ccf and GHSA-g6cj-pr64-35w5.
 # GitPython>=3.1.55: pinned transitive dep of azureml-mlflow; fixes GHSA-fjr4-x663-mwxc, GHSA-6p8h-3wgx-97gf, GHSA-r9mr-m37c-5fr3, GHSA-94p4-4cq8-9g67.
 # pyarrow>=23.0.1: pinned transitive dep of azureml-dataset-runtime; fixes GHSA-rgxp-2hwp-jwgg.
+# sqlparse>=0.6.0: pinned transitive dep of azureml-mlflow / mlflow; fixes GHSA-f2ff-p2ww-7p4p, GHSA-prg7-hcfm-mfcr, GHSA-3496-9g83-7v6x, GHSA-pwgv-4x5q-6m9f.
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir --upgrade \
-    'aiohttp>=3.14.0' 'cryptography>=50.0.0' 'distributed>=2026.1.0' 'GitPython>=3.1.55' 'pyarrow>=23.0.1'
+    'aiohttp>=3.14.0' 'cryptography>=50.0.0' 'distributed>=2026.1.0' 'GitPython>=3.1.55' 'pyarrow>=23.0.1' 'sqlparse>=0.6.0'
 
 # idna>=3.15 (GHSA-65pc-fj4g-8rjx) and cryptography>=50.0.0 (GHSA-g6cj-pr64-35w5): base-image miniconda pins; drop once base image updates.
 RUN /opt/miniconda/bin/pip install --no-cache-dir --upgrade 'idna>=3.15' 'cryptography>=50.0.0'
