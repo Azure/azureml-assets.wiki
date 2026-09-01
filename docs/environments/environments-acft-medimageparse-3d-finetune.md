@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageParse 3d Image for Training
 
-**Version**: 8
+**Version**: 9
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/8](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/8)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/9](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/9)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:8
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:9
 
 ## Docker build context
 
@@ -76,12 +76,6 @@ RUN conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip install --no-cache-dir -r r
 # cryptography is pinned as a transitive dep of azureml-mlflow/AzureML SDK;
 # azureml-mlflow metadata caps it below the patched release, fixes GHSA-g6cj-pr64-35w5.
 RUN conda run -p $AZUREML_CONDA_ENVIRONMENT_PATH pip install --no-cache-dir --no-deps --upgrade \
-        "cryptography==50.0.0"
-
-# The base miniconda prefix ships its own cryptography, which the conda env above
-# never touches; the scanner reports it separately, so patch it directly for
-# GHSA-g6cj-pr64-35w5.
-RUN /opt/miniconda/bin/pip install --no-cache-dir --no-deps --upgrade \
         "cryptography==50.0.0"
 
 ```
