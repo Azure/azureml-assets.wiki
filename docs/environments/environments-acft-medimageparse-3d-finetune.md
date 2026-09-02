@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageParse 3d Image for Training
 
-**Version**: 9
+**Version**: 10
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/9](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/9)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/10](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/10)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:9
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:10
 
 ## Docker build context
 
@@ -23,7 +23,7 @@ AzureML ACFT MedImageParse 3d Image for Training
 # AML training infra reads $AZUREML_CONDA_ENVIRONMENT_PATH at startup, so this
 # env-path layout is required for curated envs.
 
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20260810.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20260901.v1
 
 USER root
 

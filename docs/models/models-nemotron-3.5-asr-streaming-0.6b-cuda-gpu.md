@@ -17,10 +17,10 @@ This model is an optimized version of nemotron-3.5-asr-streaming-0.6b to enable 
 See Hugging Face model [nemotron-3.5-asr-streaming-0.6b](https://huggingface.co/nvidia/nemotron-3.5-asr-streaming-0.6b) for details.
 
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `capabilities`  `supportsReasoning`  `contextLength : 0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-cuda-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-cuda-gpu/version/3](https://ml.azure.com/registries/azureml/models/nemotron-3.5-asr-streaming-0.6b-cuda-gpu/version/3)

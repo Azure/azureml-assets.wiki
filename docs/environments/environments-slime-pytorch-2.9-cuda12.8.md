@@ -4,22 +4,22 @@
 
 Environment for LLM post-training and reinforcement learning workloads using the slime framework with Megatron and SGLang.
 
-**Version**: 10
+**Version**: 11
 
 ### Tags 
 
 `PyTorch : 2.9`  `GPU : Cuda12`  `CUDA : 12.8`  `OS : Ubuntu24.04`  `Training`  `Preview`  `Foundry`  `Python : 3.10`  `slime : THUDM`  `SGLang : 0.5.11`  `FlashAttention : 4`  `Megatron : dev`  `Mamba : 2` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/10](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/10)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/11](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/11)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:10
+**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:11
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.8-ubuntu24.04:20260810.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.8-ubuntu24.04:20260901.v1
 
 USER root
 # Editable sources live under /opt so AML/Singularity jobs (uid 9000) can
@@ -201,19 +201,24 @@ RUN cd /opt/slime/slime/backends/megatron_utils/kernels/int4_qat && \
 # Upgrade vulnerable Ubuntu packages inherited from or installed by this image.
 RUN apt-get update && \
     apt-get install -y --no-install-recommends --only-upgrade \
+        curl \
         libgssapi-krb5-2 \
         libk5crypto3 \
         libkrb5-3 \
         libkrb5support0 \
         libarchive13t64 \
+        libcurl3t64-gnutls \
+        libcurl4t64 \
         libpam-modules \
         libpam-modules-bin \
         libpam-runtime \
         libpam0g \
+        libssl3t64 \
         libsqlite3-0 \
         nginx \
         nginx-common \
         nginx-light \
+        openssl \
         rsyslog \
         tar \
         wget && \

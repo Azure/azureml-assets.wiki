@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 57
+**Version**: 58
 
 ### Tags 
 
 `PyTorch : 2.2`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0`  `Checkpointing:Nebula : 0.16.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/57](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/57)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/58](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.2-cuda12.1/version/58)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:57
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.2-cuda12.1:58
 
 ## Docker build context
 
@@ -79,16 +79,22 @@ RUN apt-get update && \
         dotnet-host-8.0 \
         dotnet-hostfxr-8.0 \
         dotnet-runtime-8.0 \
+        curl \
         libasound2 \
         libasound2-data \
         libc-bin \
         libc-dev-bin \
         libc6 \
         libc6-dev \
+        libcurl3-gnutls \
+        libcurl4 \
         libgssapi-krb5-2 \
         libk5crypto3 \
         libkrb5-3 \
         libkrb5support0 \
+        libperl5.34 \
+        libssl-dev \
+        libssl3 \
         libsystemd0 \
         libudev1 \
         libpam-modules \
@@ -97,6 +103,10 @@ RUN apt-get update && \
         libpam0g \
         libsqlite3-0 \
         locales \
+        openssl \
+        perl \
+        perl-base \
+        perl-modules-5.34 \
         tar \
         udev \
         wget && \
@@ -110,6 +120,8 @@ RUN apt-get update && \
         rsyslog \
         runit \
         unzip && \
+    DEBIAN_FRONTEND=noninteractive apt-get install -y --only-upgrade --no-install-recommends \
+        libpng16-16 && \
     apt-get clean && rm -rf /var/lib/apt/lists/* && \
     cp /var/configuration/rsyslog.conf /etc/rsyslog.conf && \
     cp /var/configuration/nginx.conf /etc/nginx/sites-available/app && \

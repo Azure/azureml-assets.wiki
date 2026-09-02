@@ -19,7 +19,7 @@ AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260810.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20260901.v1
 
 RUN mkdir -p /opt/miniconda/
 RUN mkdir -p etc/nginx/sites-available

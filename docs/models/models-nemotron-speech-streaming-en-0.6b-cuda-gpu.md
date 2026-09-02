@@ -17,10 +17,10 @@ This model is an optimized version of nemotron-speech-streaming-en-0.6b to enabl
 See Hugging Face model [nemotron-speech-streaming-en-0.6b](https://huggingface.co/nvidia/nemotron-speech-streaming-en-0.6b) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `capabilities`  `supportsReasoning`  `contextLength : 0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/nemotron-speech-streaming-en-0.6b-cuda-gpu/version/2)
