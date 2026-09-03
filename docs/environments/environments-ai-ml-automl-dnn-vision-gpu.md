@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 54
+**Version**: 55
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/54](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/54)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/55](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/55)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:54
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:55
 
 ## Docker build context
 
@@ -110,7 +110,7 @@ RUN conda create -p $AZUREML_CONDA_ENVIRONMENT_PATH \
 # Install pip dependencies. azureml-inference-server-http stays on the 1.4.x line
 # required by azureml-defaults to avoid resolving newer inference server extras.
 RUN pip install --no-cache-dir --use-deprecated=legacy-resolver \
-                azureml-mlflow==1.62.0.post5 \
+                azureml-mlflow==1.62.0.post6 \
                 azureml-dataset-runtime==1.62.0.post1 \
                 azureml-telemetry==1.62.0 \
                 azureml-responsibleai==1.62.0 \

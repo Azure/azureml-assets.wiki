@@ -4,15 +4,15 @@
 
 Environment for LLM post-training and reinforcement learning workloads using the slime framework with Megatron and SGLang.
 
-**Version**: 11
+**Version**: 12
 
 ### Tags 
 
 `PyTorch : 2.9`  `GPU : Cuda12`  `CUDA : 12.8`  `OS : Ubuntu24.04`  `Training`  `Preview`  `Foundry`  `Python : 3.10`  `slime : THUDM`  `SGLang : 0.5.11`  `FlashAttention : 4`  `Megatron : dev`  `Mamba : 2` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/11](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/11)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/12](https://ml.azure.com/registries/azureml/environments/slime-pytorch-2.9-cuda12.8/version/12)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:11
+**Docker image**: mcr.microsoft.com/azureml/curated/slime-pytorch-2.9-cuda12.8:12
 
 ## Docker build context
 
