@@ -18,10 +18,10 @@ Here are some of the optimized configurations we have added:
 # Base Model Information
 See Hugging Face model [Gemma 4 E2B IT](https://huggingface.co/google/gemma-4-e2b-it) for details.
 
-**Version**: 2
+**Version**: 3
 
 ### Tags 
 
 `capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 131072` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/gemma-4-e2b-it-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/gemma-4-e2b-it-cuda-gpu/version/2)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/gemma-4-e2b-it-cuda-gpu/version/3](https://ml.azure.com/registries/azureml/models/gemma-4-e2b-it-cuda-gpu/version/3)

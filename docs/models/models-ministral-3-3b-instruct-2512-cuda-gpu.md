@@ -18,10 +18,10 @@ Here are some of the optimized configurations we have added:
 # Base Model Information
 See Hugging Face model [Ministral-3-3B-Instruct-2512](https://huggingface.co/mistralai/Ministral-3-3B-Instruct-2512) for details.
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `capabilities : tool-calling`  `supportsReasoning`  `contextLength : 262144` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/ministral-3-3b-instruct-2512-cuda-gpu/version/2)
