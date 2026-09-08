@@ -4,22 +4,22 @@
 
 Environment used by Draft Model Training Pipeline
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/24](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/25](https://ml.azure.com/registries/azureml/environments/acft-draft-model-training/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:24
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-draft-model-training:25
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202609.1
 USER root
 ENV PIP_PROGRESS_BAR=off
 

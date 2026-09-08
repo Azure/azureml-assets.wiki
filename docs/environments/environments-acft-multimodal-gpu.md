@@ -4,22 +4,22 @@
 
 Environment used by Multimodal classification Finetune components
 
-**Version**: 82
+**Version**: 83
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/82](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/82)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/83](https://ml.azure.com/registries/azureml/environments/acft-multimodal-gpu/version/83)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:82
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-multimodal-gpu:83
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202608.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202609.1
 
 USER root
 # Apply Ubuntu security updates, including inherited base-image packages with
