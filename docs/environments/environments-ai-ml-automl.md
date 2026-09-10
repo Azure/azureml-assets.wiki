@@ -19,7 +19,7 @@ An environment used by Azure ML AutoML for training models.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260901.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260908.v1
 
 ENV AZUREML_CONDA_ENVIRONMENT_PATH=/azureml-envs/azureml-automl
 ENV PATH=$AZUREML_CONDA_ENVIRONMENT_PATH/bin:$PATH

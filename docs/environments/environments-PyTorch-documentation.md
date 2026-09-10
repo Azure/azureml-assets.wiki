@@ -62,7 +62,7 @@
 - [acft-rft-training](environments-acft-rft-training)
 
 
-  > Environment used by Multi-Strategy Reinforcement Finetuning Trainer
+  > Environment used by Multi-Strategy Reinforcement Finetuning Trainer, with a validated CUDA 12.9 Torch and vLLM runtime for A100 v4 compute.
 
 - [acft-transformers-image-gpu](environments-acft-transformers-image-gpu)
 
