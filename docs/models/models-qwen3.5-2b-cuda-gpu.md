@@ -15,10 +15,10 @@ This model is an optimized version of Qwen3.5-2B to enable local inference on CU
 See Hugging Face model [Qwen3.5-2B](https://huggingface.co/Qwen/Qwen3.5-2B) for details.
 
 
-**Version**: 3
+**Version**: 4
 
 ### Tags 
 
 `capabilities : reasoning,tool-calling`  `supportsReasoning : true`  `contextLength : 262144` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-2b-cuda-gpu/version/3](https://ml.azure.com/registries/azureml/models/qwen3.5-2b-cuda-gpu/version/3)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/qwen3.5-2b-cuda-gpu/version/4](https://ml.azure.com/registries/azureml/models/qwen3.5-2b-cuda-gpu/version/4)
