@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 55
+**Version**: 56
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/55](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/55)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/56](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-vision-gpu/version/56)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:55
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-vision-gpu:56
 
 ## Docker build context
 
@@ -127,7 +127,7 @@ RUN pip install --no-cache-dir --use-deprecated=legacy-resolver \
 RUN pip install --no-cache-dir --use-deprecated=legacy-resolver \
                 azureml-train-automl-client==1.62.0 \
                 azureml-train-automl-runtime==1.62.0 \
-                azureml-automl-dnn-vision==1.62.0
+                azureml-automl-dnn-vision==1.62.0.post1
 
 # Vulnerability patches for conda environment
 # NOTE: cryptography>=48.0.1 (GHSA-537c-gmf6-5ccf): azureml-mlflow==1.62.0.post2
