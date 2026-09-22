@@ -19,7 +19,7 @@ Environment used by proxy AOAI components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260908.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20260920.v1
 
 # Upgrade OS packages to pull current Ubuntu security patches.
 # The current openmpi5.0-ubuntu24.04 base plus apt upgrade contains the required
