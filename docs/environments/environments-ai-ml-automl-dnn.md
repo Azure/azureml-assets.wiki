@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 49
+**Version**: 50
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/49](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/49)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/50](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/50)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:49
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:50
 
 ## Docker build context
 
@@ -33,7 +33,7 @@ ENV ENABLE_METADATA=true
 # Upgrade vulnerable Ubuntu packages inherited from the base image when installed.
 RUN set -eux; \
     apt-get update; \
-    os_security_packages="coreutils curl diffutils libattr1 libc-bin libc-dev-bin libc6 libc6-dev libcurl3t64-gnutls libcurl4t64 libgcrypt20 libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0 libp11-kit0 libperl5.38t64 libpython3.12-minimal libpython3.12-stdlib libsqlite3-0 libssh-4 libssl3t64 nginx nginx-common nginx-light openssh-client openssh-server openssh-sftp-server openssl perl perl-base perl-modules-5.38 python3.12 python3.12-minimal tar wget zlib1g"; \
+    os_security_packages="coreutils curl diffutils gir1.2-glib-2.0 libattr1 libc-bin libc-dev-bin libc6 libc6-dev libcurl3t64-gnutls libcurl4t64 libexpat1 libgcrypt20 libglib2.0-0t64 libglib2.0-data libgssapi-krb5-2 libk5crypto3 libkrb5-3 libkrb5support0 libp11-kit0 libperl5.38t64 libpython3.12-minimal libpython3.12-stdlib libsqlite3-0 libssh-4 libssl3t64 libxml2 nginx nginx-common nginx-light openssh-client openssh-server openssh-sftp-server openssl perl perl-base perl-modules-5.38 python3.12 python3.12-minimal rsyslog tar wget zlib1g"; \
     installed_os_packages=""; \
     for package in $os_security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \

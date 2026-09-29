@@ -4,11 +4,11 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 79
+**Version**: 80
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/79](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/79)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/80](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/80)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:79
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:80
 
 ## Docker build context
 
@@ -56,6 +56,9 @@ ENV ENABLE_METADATA=true
 RUN apt-get update && \
     apt-get install --only-upgrade -y --no-install-recommends \
         tar \
+        libexpat1 \
+        libglib2.0-0 \
+        libglib2.0-data \
         libxml2 \
         curl \
         libcurl3-gnutls \

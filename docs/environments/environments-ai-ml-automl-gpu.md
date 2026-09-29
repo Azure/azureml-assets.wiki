@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 50
+**Version**: 51
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/50](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/50)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/51](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-gpu/version/51)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-gpu:50
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-gpu:51
 
 ## Docker build context
 
@@ -37,7 +37,12 @@ RUN mkdir -p /etc/OpenCL/vendors && echo "libnvidia-opencl.so.1" > /etc/OpenCL/v
 # Patch Ubuntu packages still vulnerable in the base image; install build deps for LightGBM/XGBoost.
 RUN apt-get update && \
     apt-get install -y --only-upgrade \
-        libgcrypt20 && \
+        libexpat1 \
+        libgcrypt20 \
+        libglib2.0-0 \
+        libglib2.0-data \
+        libxml2 \
+        rsyslog && \
     apt-get install -y --no-install-recommends \
         cmake \
         libboost-dev \
