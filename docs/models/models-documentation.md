@@ -717,6 +717,12 @@ Bui...
 
   > Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 70 billion parameters. Our fine-tuned LLMs, called Llama-2-Chat, are optimized for dialogue use cases. L...
 
+- [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
+
+
+  > MAI Code 1.1 Flash
+
+
 - [mask_rcnn_swin-t-p4-w7_fpn_1x_coco](models-mask_rcnn_swin-t-p4-w7_fpn_1x_coco)
 
 

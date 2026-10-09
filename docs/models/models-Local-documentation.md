@@ -330,6 +330,12 @@ Here are some of the optimized configu...
 - **License:** Apache-2.0
 - **License Description:** Use of this model is subject to the terms of the Ap...
 
+- [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
+
+
+  > MAI Code 1.1 Flash
+
+
 - [ministral-3-3b-instruct-2512](models-ministral-3-3b-instruct-2512)
 
 

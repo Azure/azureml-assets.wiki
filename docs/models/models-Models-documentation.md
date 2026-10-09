@@ -34,6 +34,12 @@
 
   > Summary: camembert-ner is a NER model fine-tuned from camemBERT on the Wikiner-fr dataset and was validated on email/chat data. It shows better performance on entities that do not start with an uppercase. The model has four classes: O, MISC, PER, ORG and LOC. The model can be loaded using Hugging...
 
+- [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
+
+
+  > MAI Code 1.1 Flash
+
+
 - [microsoft-phi-1-5](models-microsoft-phi-1-5)
 
 

@@ -19,6 +19,12 @@
 
   > DeciLM-7B-instruct is a model for short-form instruction following, built by LoRA fine-tuning on the SlimOrca dataset. It is a derivative of the recently released DeciLM-7B language model, a pre-trained, high-efficiency generative text model with 7 billion parameters. DeciLM-7B-instruct is one of...
 
+- [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
+
+
+  > MAI Code 1.1 Flash
+
+
 - [microsoft-Orca-2-13b](models-microsoft-Orca-2-13b)
 
 
