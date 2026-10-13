@@ -333,8 +333,13 @@ Here are some of the optimized configu...
 - [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
 
 
-  > MAI Code 1.1 Flash
+  > # MAI Code 1.1 Flash, optimized for on-device inference
 
+## Overview
+
+MAI Code 1.1 Flash is a coding-optimized mixture-of-experts model from Microsoft AI, designed for agentic software development workflows.
+
+The model is optimized for efficient local inference while supporting long-context codin...
 
 - [ministral-3-3b-instruct-2512](models-ministral-3-3b-instruct-2512)
 
