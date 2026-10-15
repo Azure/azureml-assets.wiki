@@ -4,22 +4,22 @@
 
 Environment used by proxy AOAI components
 
-**Version**: 54
+**Version**: 55
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/54](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/54)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/55](https://ml.azure.com/registries/azureml/environments/aoai-data-upload-finetune/version/55)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:54
+**Docker image**: mcr.microsoft.com/azureml/curated/aoai-data-upload-finetune:55
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261007.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261013.v1
 
 # Upgrade OS packages to pull current Ubuntu security patches.
 # libgcrypt20 is inherited from the openmpi base image; pin to the

@@ -15,7 +15,7 @@ Python environment for running promptflow-evals based evaluators.
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261007.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261013.v1
 
 # Pull current Ubuntu security updates for packages inherited from the base image.
 RUN apt-get update && \
