@@ -72,6 +72,18 @@ publicly available data) with an automatic process to generate input...
 was pretrained on the raw texts only, with no humans labelling them in any way (which is why it can use lots of
 publicly available data) with an automatic process to generate inpu...
 
+- [bge-small-en-v1.5-onnx-q](models-bge-small-en-v1.5-onnx-q)
+
+
+  > # BGE Small English v1.5 (quantized ONNX)
+
+This asset contains Qdrant's quantized ONNX export of
+[BAAI/bge-small-en-v1.5](https://huggingface.co/BAAI/bge-small-en-v1.5).
+It produces normalized, 384-dimensional English text embeddings on CPU, with
+inputs truncated to 512 tokens.
+
+These are the sam...
+
 - [BiomedCLIP-PubMedBERT_256-vit_base_patch16_224](models-BiomedCLIP-PubMedBERT_256-vit_base_patch16_224)
 
 
