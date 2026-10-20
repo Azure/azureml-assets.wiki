@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 56
+**Version**: 57
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/56](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/56)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/57](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu-ptca/version/57)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:56
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu-ptca:57
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202610.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202610.2
 
 USER root:root
 

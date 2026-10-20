@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 85
+**Version**: 86
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/85](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/85)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/86](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/86)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:85
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:86
 
 ## Docker build context
 
@@ -20,7 +20,7 @@ Environment used by MMTracking Video Finetune components
 
 ```dockerfile
 # PTCA image
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202610.1
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202610.2
 
 USER root
 # Upgrade inherited OS packages to current Ubuntu 22.04 security archive versions.
