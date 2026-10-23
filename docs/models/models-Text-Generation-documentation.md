@@ -19,6 +19,17 @@
 
   > DeciLM-7B-instruct is a model for short-form instruction following, built by LoRA fine-tuning on the SlimOrca dataset. It is a derivative of the recently released DeciLM-7B language model, a pre-trained, high-efficiency generative text model with 7 billion parameters. DeciLM-7B-instruct is one of...
 
+- [Flint-NVFP4](models-Flint-NVFP4)
+
+
+  > # Flint NVFP4 for local inference
+
+## Overview
+
+Flint is a mixture-of-experts language model from Recursive, built for coding agents. It is designed to investigate codebases, fix bugs, implement features, and write tests, and it supports reasoning and multi-turn tool use.
+
+This variant provides F...
+
 - [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
 
 

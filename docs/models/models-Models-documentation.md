@@ -29,6 +29,17 @@
 
   > `deformable_detr_twostage_refine_r50_16x2_50e_coco` model is from <a href="https://github.com/open-mmlab/mmdetection/tree/v2.28.2" target="_blank">OpenMMLab's MMDetection library</a>. This model is reported to obtain <a href="https://github.com/open-mmlab/mmdetection/blob/e9cae2d0787cd5c2fc6165a6...
 
+- [Flint-NVFP4](models-Flint-NVFP4)
+
+
+  > # Flint NVFP4 for local inference
+
+## Overview
+
+Flint is a mixture-of-experts language model from Recursive, built for coding agents. It is designed to investigate codebases, fix bugs, implement features, and write tests, and it supports reasoning and multi-turn tool use.
+
+This variant provides F...
+
 - [Jean-Baptiste-camembert-ner](models-Jean-Baptiste-camembert-ner)
 
 

@@ -599,6 +599,17 @@ Model trained with SemEval 2017 corpus (around ~40k tweets). Base model is [BERT
 
 Uses `POS...
 
+- [Flint-NVFP4](models-Flint-NVFP4)
+
+
+  > # Flint NVFP4 for local inference
+
+## Overview
+
+Flint is a mixture-of-experts language model from Recursive, built for coding agents. It is designed to investigate codebases, fix bugs, implement features, and write tests, and it supports reasoning and multi-turn tool use.
+
+This variant provides F...
+
 - [gemma-4-e2b-it](models-gemma-4-e2b-it)
 
 
