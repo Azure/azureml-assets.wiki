@@ -4,15 +4,15 @@
 
 An environment for deep learning with Tensorflow containing the Azure ML SDK and additional python packages.
 
-**Version**: 35
+**Version**: 36
 
 ### Tags 
 
 `Tensorflow : 2.16`  `GPU : Cuda12`  `OS : Ubuntu20.04`  `Training`  `Preview`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/35](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/35)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/36](https://ml.azure.com/registries/azureml/environments/tensorflow-2.16-cuda12/version/36)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:35
+**Docker image**: mcr.microsoft.com/azureml/curated/tensorflow-2.16-cuda12:36
 
 ## Docker build context
 
@@ -315,7 +315,7 @@ ENV TF_USE_LEGACY_KERAS=1
 # Refresh packages for the latest Ubuntu security advisories.
 RUN set -eux; \
     apt-get update; \
-    security_packages="libssl3 openssl"; \
+    security_packages="curl libcurl3-gnutls libcurl3t64-gnutls libcurl4 libcurl4t64 libssl3 libx11-6 libx11-data libx11-xcb1 openssh-client openssh-server openssh-sftp-server openssl"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \
