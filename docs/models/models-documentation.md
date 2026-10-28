@@ -646,6 +646,17 @@ Here are some of the optimized configu...
 
   > The Vision Transformer (ViT) model, as introduced in the <a href="https://arxiv.org/abs/2010.11929" target="_blank">paper</a> "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale" by Dosovitskiy et al., underwent pre-training on ImageNet-21k with a resolution of 224x224. Su...
 
+- [gpt-oss-20b-cuda-gpu](models-gpt-oss-20b-cuda-gpu)
+
+
+  > This model is an optimized version of gpt-oss-20b to enable local inference on GPUs. This model uses RTN quantization.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** Apache-2.0
+- **License Description:** Use of this model is subject to the terms of the Ap...
+
 - [gpt-oss-20b-generic-cpu](models-gpt-oss-20b-generic-cpu)
 
 

@@ -19,7 +19,7 @@ An environment for built-in component that can dynamically evaluate python expre
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261018.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261026.v1
 
 WORKDIR /
 
@@ -35,5 +35,7 @@ RUN conda env create -p $CONDA_PREFIX -f conda_dependencies.yaml -q && \
     rm conda_dependencies.yaml && \
     conda run -p $CONDA_PREFIX pip cache purge && \
     conda clean -a -y
+
+RUN find /opt/miniconda $CONDA_PREFIX -path '*/pip/_vendor/bom.cdx.json' -delete
 
 ```

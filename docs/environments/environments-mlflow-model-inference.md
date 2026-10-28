@@ -4,22 +4,22 @@
 
 AzureML MLflow/Ubuntu 22.04/Python 3.12 cpu environment.
 
-**Version**: 24
+**Version**: 25
 
 ### Tags 
 
 `OS : Ubuntu22.04`  `Inferencing`  `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/24](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/24)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/25](https://ml.azure.com/registries/azureml/environments/mlflow-model-inference/version/25)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:24
+**Docker image**: mcr.microsoft.com/azureml/curated/mlflow-model-inference:25
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20261018.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20261026.v1
 
 RUN mkdir -p /opt/miniconda/
 RUN mkdir -p etc/nginx/sites-available
