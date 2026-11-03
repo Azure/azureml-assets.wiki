@@ -2589,6 +2589,25 @@ This is the GPU (WebGPU)-optimized variant of qwen3-embedding-8b, a text embeddi
 - **License:** apache-2.0
 - **Model Description:** This is a conversion of the Qwen3.5-9B for local infer...
 
+- [qwen3.8-27b](models-qwen3.8-27b)
+
+
+  > This model is an optimized version of Qwen3.8-27B for local text inference on CUDA GPUs. The optimized model is published in ONNX format using RTN quantization.
+
+# ONNX Models
+Here are some of the optimized configurations we have added:
+1. ONNX model for CUDA GPU using RTN quantization with DFlas...
+
+- [qwen3.8-27b-cuda-gpu](models-qwen3.8-27b-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.8-27B to enable local text inference on CUDA GPUs. This model uses RTN quantization with DFlash2 speculative decoding and requires Foundry Local 2.2.1 or later.
+
+# Model Description
+- **Developed by:** Microsoft
+- **Model type:** ONNX
+- **License:** apa...
+
 - [smollm3-3b](models-smollm3-3b)
 
 

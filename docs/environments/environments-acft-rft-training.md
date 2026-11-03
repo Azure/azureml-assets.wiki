@@ -4,22 +4,22 @@
 
 Environment used by Multi-Strategy Reinforcement Finetuning Trainer, with a validated CUDA 12.9 Torch and vLLM runtime for A100 v4 compute.
 
-**Version**: 29
+**Version**: 30
 
 ### Tags 
 
 `Preview`  `Foundry` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/29](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/29)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/30](https://ml.azure.com/registries/azureml/environments/acft-rft-training/version/30)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:29
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-rft-training:30
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202610.2
+FROM mcr.microsoft.com/aifx/acpt/stable-ubuntu2204-cu126-py310-torch280:biweekly.202611.1
 ARG VLLM_WHEEL=https://github.com/vllm-project/vllm/releases/download/v0.30.0/vllm-0.30.0%2Bcu129-cp38-abi3-manylinux_2_28_x86_64.whl
 USER root
 RUN apt-get update && \
