@@ -4,18 +4,18 @@
 
 An environment for automl inferencing (part of demand forecasting).
 
-**Version**: 83
+**Version**: 84
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/83](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/83)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/automl-gpu/version/84](https://ml.azure.com/registries/azureml/environments/automl-gpu/version/84)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:83
+**Docker image**: mcr.microsoft.com/azureml/curated/automl-gpu:84
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20261026.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.4-ubuntu22.04:20261108.v1
 
 # IMPORTANT (2026-10-26): Python was upgraded from 3.10 to 3.11 for Pillow 13 security fixes.
 # Downstream users must update interpreter-specific paths, wheels, and compiled dependencies for Python 3.11.

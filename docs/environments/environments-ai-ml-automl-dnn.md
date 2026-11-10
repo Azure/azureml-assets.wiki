@@ -4,22 +4,22 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 53
+**Version**: 54
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/53](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/53)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/54](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn/version/54)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:53
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn:54
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261026.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261108.v1
 
 # IMPORTANT (2026-10-26): Python was upgraded from 3.10 to 3.11 for Pillow 13 security fixes.
 # Downstream users must update interpreter-specific paths, wheels, and compiled dependencies for Python 3.11.

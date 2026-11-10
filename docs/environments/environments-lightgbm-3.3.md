@@ -4,22 +4,22 @@
 
 An environment for tasks such as regression, clustering, and classification with LightGBM. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 91
+**Version**: 92
 
 ### Tags 
 
 `LightGBM : 4.6`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.10` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/91](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/91)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/92](https://ml.azure.com/registries/azureml/environments/lightgbm-3.3/version/92)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:91
+**Docker image**: mcr.microsoft.com/azureml/curated/lightgbm-3.3:92
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261026.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261108.v1
 
 # IMPORTANT (2026-10-26): Python was upgraded from 3.10 to 3.11 for Pillow 13 security fixes.
 # Downstream users must update interpreter-specific paths, wheels, and compiled dependencies for Python 3.11.
