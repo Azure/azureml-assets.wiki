@@ -4,15 +4,15 @@
 
 Recommended environment for Deep Learning in public preview with PyTorch on Azure containing the Azure ML SDK with the latest compatible versions of Ubuntu, Python, PyTorch, CUDA\RocM, combined with optimizers like ORT Training,+DeepSpeed+MSCCL+ORT MoE and more. The image introduces newly released PyTorch 2.1 for early testing, and preview of new fastcheckpointing capability called Nebula.  Azure Container Registry:acptdev.azurecr.io/test/public/aifx/acpt/stable-ubuntu2004-cu121-py310-torch212
 
-**Version**: 21
+**Version**: 22
 
 ### Tags 
 
 `PyTorch : 2.8`  `GPU : Cuda12`  `OS : Ubuntu22.04`  `Training`  `Preview`  `Python : 3.10`  `DeepSpeed : 0.13.1`  `ONNXRuntime : 1.17.1`  `torch_ORT : 1.17.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/21](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/21)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/22](https://ml.azure.com/registries/azureml/environments/acpt-pytorch-2.8-cuda12.6/version/22)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:21
+**Docker image**: mcr.microsoft.com/azureml/curated/acpt-pytorch-2.8-cuda12.6:22
 
 ## Docker build context
 
@@ -246,7 +246,7 @@ RUN /opt/conda/envs/ptca/bin/python -m pip install --no-cache-dir --upgrade 'ope
 # Reassert November 2026 OS-package floors for installed packages only.
 RUN set -eux; \
     apt-get update; \
-    security_packages="dotnet-hostfxr-8.0 libbrotli1 libnginx-mod-http-echo"; \
+    security_packages="dotnet-hostfxr-8.0 libbrotli1 libnginx-mod-http-echo libpcre2-8-0"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \
