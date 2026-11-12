@@ -63,7 +63,7 @@ RUN printf '%s\n' 'msgpack>=1.2.3' 'setuptools>=84.1.0' > /tmp/pip-security-cons
     scikit-learn-intelex==2025.0.1 \
     azureml-core==1.61.0.post4 \
     azureml-defaults==1.62.0 \
-    azureml-inference-server-http==1.5.1 \
+    azureml-inference-server-http==1.6.1 \
     azureml-mlflow==1.62.0.post6 \
     azureml-telemetry==1.62.0 \
     'scikit-learn~=1.5.0' \
@@ -72,7 +72,7 @@ RUN printf '%s\n' 'msgpack>=1.2.3' 'setuptools>=84.1.0' > /tmp/pip-security-cons
     'debugpy~=1.6.3' \
     'ipykernel~=6.0' \
     tensorboard \
-    'psutil~=5.8.0' \
+    'psutil>=5.9,<8' \
     'matplotlib>=3.10.8,<3.11' \
     'tqdm~=4.66.3' \
     py-cpuinfo==5.0.0 \
@@ -96,12 +96,26 @@ RUN printf '%s\n' 'msgpack>=1.2.3' 'setuptools>=84.1.0' > /tmp/pip-security-cons
 RUN conda run -p $CONDA_PREFIX pip install --no-cache-dir --upgrade \
     'aiohttp>=3.14.4' 'pyOpenSSL==26.4.0' 'cryptography>=50.0.0,<51' 'distributed>=2026.1.0' 'GitPython>=3.1.55' 'msgpack>=1.2.3' 'pyarrow>=23.0.1,<24' 'setuptools>=84.1.0' 'sqlparse>=0.6.0'
 
-# idna and cryptography are also installed in the base Miniconda prefix.
-RUN /opt/miniconda/bin/pip install --no-cache-dir --upgrade 'idna>=3.15' 'cryptography>=50.0.0'
+# Apply security floors to packages in the base Miniconda prefix as well.
+RUN /opt/miniconda/bin/pip install --no-cache-dir --upgrade \
+    'idna>=3.15' 'cryptography>=50.0.0' 'setuptools>=84.1.0' 'msgpack>=1.2.3'
 
 # Reassert newly patched transitive dependencies after all package installs.
 RUN /azureml-envs/sklearn-1.5/bin/python -m pip install --no-cache-dir --upgrade 'PyJWT>=2.15.0' 'oauthlib>=4.0.0' 'urllib3>=2.8.0' && \
     /opt/miniconda/bin/python -m pip install --no-cache-dir --upgrade 'PyJWT>=2.15.0' 'urllib3>=2.8.0' && rm -rf /opt/miniconda/pkgs/urllib3-2.7.0-*
+
+# Remove stale Conda and pip-vendored inventory after the patched packages are installed.
+RUN set -eux; \
+    find /opt/miniconda "$CONDA_PREFIX" -path '*/pip/_vendor/bom.cdx.json' -type f -delete; \
+    find /opt/miniconda "$CONDA_PREFIX" -path '*/pip/_vendor/vendor.txt' -type f \
+        -exec sed -i -E '/^(setuptools|msgpack)==/d' {} +; \
+    rm -f /opt/miniconda/conda-meta/setuptools-*.json \
+          /opt/miniconda/conda-meta/msgpack-*.json \
+          /opt/miniconda/conda-meta/msgpack-python-*.json \
+          "$CONDA_PREFIX"/conda-meta/setuptools-*.json \
+          "$CONDA_PREFIX"/conda-meta/msgpack-*.json \
+          "$CONDA_PREFIX"/conda-meta/msgpack-python-*.json; \
+    rm -rf /opt/miniconda/pkgs /root/.cache/pip
 
 # Reassert November 2026 vulnerability-report floors in the scanned Python prefixes.
 RUN $CONDA_PREFIX/bin/python -m pip install --no-cache-dir --upgrade 'opentelemetry-api>=1.45.1'

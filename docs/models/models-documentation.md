@@ -141,6 +141,53 @@ OSCAR or Open...
 
   > Cell2Sentence (C2S) is a framework designed to apply Large Language Models (LLMs) to single-cell transcriptomics. It transforms single-cell RNA sequencing (scRNA-seq) data into a format that LLMs can natively understand. The core idea is to convert the gene expression vector of each cell into a "...
 
+- [clm-v0.1-8b](models-clm-v0.1-8b)
+
+
+  > CLM-v0.1-8B is a contrastive language model for local candidate ranking. Foundry Local variants are available for CPU, CUDA GPU, and WebGPU with mixed FP16 and INT4 precision.
+
+# Model Description
+- **Developed by:** Contrastive-LM
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:...
+
+- [clm-v0.1-8b-cuda-gpu](models-clm-v0.1-8b-cuda-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of CLM-v0.1-8B for local candidate ranking on CUDA GPUs. It requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Contrastive-LM
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Descriptio...
+
+- [clm-v0.1-8b-generic-cpu](models-clm-v0.1-8b-generic-cpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of CLM-v0.1-8B for local candidate ranking on CPUs. It requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Contrastive-LM
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description:** ...
+
+- [clm-v0.1-8b-generic-gpu](models-clm-v0.1-8b-generic-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of CLM-v0.1-8B for local candidate ranking with WebGPU. It requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Contrastive-LM
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- **Model Description...
+
 - [compvis-stable-diffusion-v1-4](models-compvis-stable-diffusion-v1-4)
 
 
@@ -720,6 +767,95 @@ Bui...
 
 
   > Summary: camembert-ner is a NER model fine-tuned from camemBERT on the Wikiner-fr dataset and was validated on email/chat data. It shows better performance on entities that do not start with an uppercase. The model has four classes: O, MISC, PER, ORG and LOC. The model can be loaded using Hugging...
+
+- [kev-0.8b](models-kev-0.8b)
+
+
+  > KEV-0.8B is a compact non-generative decision model for local predicate, choice, and score evaluation. Foundry Local variants are available for CPU, CUDA GPU, and WebGPU with mixed FP16 and INT4 precision.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Mod...
+
+- [kev-0.8b-cuda-gpu](models-kev-0.8b-cuda-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of KEV-0.8B for local typed decisions on CUDA GPUs. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **Li...
+
+- [kev-0.8b-generic-cpu](models-kev-0.8b-generic-cpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of KEV-0.8B for local typed decisions on CPUs. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License...
+
+- [kev-0.8b-generic-gpu](models-kev-0.8b-generic-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of KEV-0.8B for local typed decisions with WebGPU. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **Lic...
+
+- [kev-4b](models-kev-4b)
+
+
+  > KEV-4B is a non-generative decision model for local predicate, choice, and score evaluation. Foundry Local variants are available for CPU, CUDA GPU, and WebGPU.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+- *...
+
+- [kev-4b-cuda-gpu](models-kev-4b-cuda-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of KEV-4B for local typed decisions on CUDA GPUs. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **Lice...
+
+- [kev-4b-generic-cpu](models-kev-4b-generic-cpu)
+
+
+  > This is the FP32 ONNX version of KEV-4B for local typed decisions on CPUs. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:** apache-2.0
+...
+
+- [kev-4b-generic-gpu](models-kev-4b-generic-gpu)
+
+
+  > This is a mixed FP16 and INT4 ONNX version of KEV-4B for local typed decisions with WebGPU. It supports noul, choice, and score questions and requires Foundry Local 2.4.0 or later.
+
+# Model Description
+- **Developed by:** Jared Palmer
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **Licen...
 
 - [Llama-2-13b](models-Llama-2-13b)
 
