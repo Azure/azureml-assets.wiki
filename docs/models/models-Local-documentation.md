@@ -488,6 +488,25 @@ Here are some of the optimized configu...
 - **Model type:** ONNX
 - **Licen...
 
+- [ling-3.0-tiny](models-ling-3.0-tiny)
+
+
+  > Ling-3.0-tiny is a hybrid reasoning mixture-of-experts language model with 7.9 billion total parameters and 1.3 billion active parameters per token. This optimized ONNX version enables local text inference on CUDA GPUs with a 131,072-token context window.
+
+# ONNX Models
+The available configuratio...
+
+- [ling-3.0-tiny-cuda-gpu](models-ling-3.0-tiny-cuda-gpu)
+
+
+  > This model is an optimized ONNX version of Ling-3.0-tiny for local text inference on CUDA GPUs. The export supports a 131,072-token context window, reasoning, and tool calling.
+
+# Model Description
+- **Developed by:** inclusionAI
+- **Optimized by:** Microsoft
+- **Model type:** ONNX
+- **License:**...
+
 - [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
 
 
