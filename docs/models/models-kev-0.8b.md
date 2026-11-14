@@ -16,6 +16,6 @@ KEV-0.8B is a compact non-generative decision model for local predicate, choice,
 See Hugging Face model [KEV-0.8B](https://huggingface.co/jaredpalmer/kev-0.8b) for details.
 
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-0.8b/version/1](https://ml.azure.com/registries/azureml/models/kev-0.8b/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-0.8b/version/2](https://ml.azure.com/registries/azureml/models/kev-0.8b/version/2)

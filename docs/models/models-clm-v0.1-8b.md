@@ -16,6 +16,6 @@ CLM-v0.1-8B is a contrastive language model for local candidate ranking. Foundry
 See Hugging Face model [CLM-v0.1-8B](https://huggingface.co/Contrastive-LM/CLM-v0.1-8B) for details.
 
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/clm-v0.1-8b/version/1](https://ml.azure.com/registries/azureml/models/clm-v0.1-8b/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/clm-v0.1-8b/version/2](https://ml.azure.com/registries/azureml/models/clm-v0.1-8b/version/2)

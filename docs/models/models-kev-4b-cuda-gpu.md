@@ -16,10 +16,10 @@ This is a mixed FP16 and INT4 ONNX version of KEV-4B for local typed decisions o
 See Hugging Face model [KEV-4B](https://huggingface.co/jaredpalmer/kev-4b) for details.
 
 
-**Version**: 1
+**Version**: 2
 
 ### Tags 
 
 `capabilities : noul,choice,score,structured-input`  `contextLength : 262144` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-4b-cuda-gpu/version/1](https://ml.azure.com/registries/azureml/models/kev-4b-cuda-gpu/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-4b-cuda-gpu/version/2](https://ml.azure.com/registries/azureml/models/kev-4b-cuda-gpu/version/2)

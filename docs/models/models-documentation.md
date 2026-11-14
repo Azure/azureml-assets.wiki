@@ -906,6 +906,28 @@ The available configuratio...
 
   > Meta has developed and publicly released the Llama 2 family of large language models (LLMs), a collection of pretrained and fine-tuned generative text models ranging in scale from 7 billion to 70 billion parameters. Our fine-tuned LLMs, called Llama-2-Chat, are optimized for dialogue use cases. L...
 
+- [mai-code-1.1-flash](models-mai-code-1.1-flash)
+
+
+  > This model is an optimized ONNX export of MAI Code 1.1 Flash for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA export includes mixed-precision RTN weight quantization, paged attention, sliding-window attention, and a DFlash2 speculative decoder.
+
+# Model Description
+- **Developed by:...
+
+- [mai-code-1.1-flash-cuda-gpu](models-mai-code-1.1-flash-cuda-gpu)
+
+
+  > This model is an optimized ONNX export of MAI Code 1.1 Flash for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA export includes mixed-precision RTN weight quantization, paged attention, sliding-window attention, and a DFlash2 speculative decoder.
+
+# Model Description
+- **Developed by:...
+
 - [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
 
 
@@ -1359,6 +1381,22 @@ It can be used for multi-class and multi-label multimodal classification tasks, 
 - **Model type:** ONNX
 - **License:** MIT
 - **Model Description:** This is an optimized version of the nem...
+
+- [nemotron-3.5-bolt-74b-a9b](models-nemotron-3.5-bolt-74b-a9b)
+
+
+  > This model is an optimized ONNX export of NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA variant is cataloged with RTN quantization; its source configuration declares ModelOpt mixed precision. The CUDA export includes packed expert weights, Ma...
+
+- [nemotron-3.5-bolt-74b-a9b-cuda-gpu](models-nemotron-3.5-bolt-74b-a9b-cuda-gpu)
+
+
+  > This model is an optimized ONNX export of NVIDIA Nemotron 3.5 Bolt 74B-A9B 24GB for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA variant is cataloged with RTN quantization; its source configuration declares ModelOpt mixed precision. The CUDA export includes packed expert weights, Ma...
 
 - [nemotron-speech-streaming-en-0.6b](models-nemotron-speech-streaming-en-0.6b)
 
@@ -3623,6 +3661,22 @@ Here are some of the optimized configurations we have added:
 - **Developed by:** Microsoft
 - **Model type:** ONNX
 - **License:** apa...
+
+- [qwen3.8-flash-next](models-qwen3.8-flash-next)
+
+
+  > This model is an optimized version of Qwen3.8-Flash-Next for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA package includes mixed-precision 2-, 3-, and 4-bit expert weights using RTN quantization, embedding and n-gram tables, FP16 and INT8 cache variants, and a DFlash2 speculative de...
+
+- [qwen3.8-flash-next-cuda-gpu](models-qwen3.8-flash-next-cuda-gpu)
+
+
+  > This model is an optimized version of Qwen3.8-Flash-Next for local text inference on CUDA GPUs.
+
+# ONNX Models
+The CUDA package includes mixed-precision 2-, 3-, and 4-bit expert weights using RTN quantization, embedding and n-gram tables, FP16 and INT8 cache variants, and a DFlash2 speculative de...
 
 - [roberta-base](models-roberta-base)
 

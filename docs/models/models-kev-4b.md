@@ -16,6 +16,6 @@ KEV-4B is a non-generative decision model for local predicate, choice, and score
 See Hugging Face model [KEV-4B](https://huggingface.co/jaredpalmer/kev-4b) for details.
 
 
-**Version**: 1
+**Version**: 2
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-4b/version/1](https://ml.azure.com/registries/azureml/models/kev-4b/version/1)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/kev-4b/version/2](https://ml.azure.com/registries/azureml/models/kev-4b/version/2)
