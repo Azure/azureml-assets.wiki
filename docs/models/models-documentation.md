@@ -912,10 +912,7 @@ The available configuratio...
   > This model is an optimized ONNX export of MAI Code 1.1 Flash for local text inference on CUDA GPUs.
 
 # ONNX Models
-The CUDA export includes mixed-precision RTN weight quantization, paged attention, sliding-window attention, and a DFlash2 speculative decoder.
-
-# Model Description
-- **Developed by:...
+The CUDA export includes mixed-precision RTN weight quantization with 2-bit experts, INT4 dense projections, and an INT8 output head. It uses INT8 per-channel KV caches, paged attent...
 
 - [mai-code-1.1-flash-cuda-gpu](models-mai-code-1.1-flash-cuda-gpu)
 
@@ -923,10 +920,7 @@ The CUDA export includes mixed-precision RTN weight quantization, paged attentio
   > This model is an optimized ONNX export of MAI Code 1.1 Flash for local text inference on CUDA GPUs.
 
 # ONNX Models
-The CUDA export includes mixed-precision RTN weight quantization, paged attention, sliding-window attention, and a DFlash2 speculative decoder.
-
-# Model Description
-- **Developed by:...
+The CUDA export includes mixed-precision RTN weight quantization with 2-bit experts, INT4 dense projections, and an INT8 output head. It uses INT8 per-channel KV caches, paged attent...
 
 - [MAI-Code-1.1-Flash-On-Device](models-MAI-Code-1.1-Flash-On-Device)
 
