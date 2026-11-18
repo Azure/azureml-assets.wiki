@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 60
+**Version**: 61
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/60](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/60)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/61](https://ml.azure.com/registries/azureml/environments/ai-ml-automl-dnn-text-gpu/version/61)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:60
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl-dnn-text-gpu:61
 
 ## Docker build context
 
@@ -131,7 +131,7 @@ RUN find $AZUREML_CONDA_ENVIRONMENT_PATH/lib/python3.11/site-packages/pmdarima -
 RUN pip install --no-cache-dir --use-deprecated=legacy-resolver \
                 # begin pypi dependencies
                 azureml-core==1.61.0.post4 \
-                azureml-mlflow==1.62.0.post6 \
+                azureml-mlflow==1.62.0.post7 \
                 azureml-automl-core==1.62.0.post3 \
                 azureml-automl-runtime==1.62.0.post1 \
                 azureml-defaults==1.62.0 \

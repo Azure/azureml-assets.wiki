@@ -4,15 +4,15 @@
 
 An environment for tasks such as regression, clustering, and classification with Scikit-learn. Contains the Azure ML SDK and additional python packages.
 
-**Version**: 58
+**Version**: 59
 
 ### Tags 
 
 `Scikit-learn : 1.5`  `OS : Ubuntu24.04`  `Training`  `Preview`  `OpenMpi : 5.0`  `Python : 3.11` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/58](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/58)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/59](https://ml.azure.com/registries/azureml/environments/sklearn-1.5/version/59)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:58
+**Docker image**: mcr.microsoft.com/azureml/curated/sklearn-1.5:59
 
 ## Docker build context
 
@@ -64,7 +64,7 @@ RUN printf '%s\n' 'msgpack>=1.2.3' 'setuptools>=84.1.0' > /tmp/pip-security-cons
     azureml-core==1.61.0.post4 \
     azureml-defaults==1.62.0 \
     azureml-inference-server-http==1.6.1 \
-    azureml-mlflow==1.62.0.post6 \
+    azureml-mlflow==1.62.0.post7 \
     azureml-telemetry==1.62.0 \
     'scikit-learn~=1.5.0' \
     'joblib~=1.2.0' \

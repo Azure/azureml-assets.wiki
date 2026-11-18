@@ -4,15 +4,15 @@
 
 An environment used by Azure ML AutoML for training models.
 
-**Version**: 65
+**Version**: 66
 
 ### Tags 
 
 `OS : Ubuntu20.04`  `Training`  `Preview`  `OpenMpi : 4.1.0`  `Python : 3.9` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/65](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/65)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/66](https://ml.azure.com/registries/azureml/environments/ai-ml-automl/version/66)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:65
+**Docker image**: mcr.microsoft.com/azureml/curated/ai-ml-automl:66
 
 ## Docker build context
 
@@ -99,7 +99,7 @@ RUN printf '%s\n' \
                 'msgpack>=1.2.3' \
                 'setuptools>=84.1.0' \
                 azureml-core==1.61.0.post4 \
-                azureml-mlflow==1.62.0.post6 \
+                azureml-mlflow==1.62.0.post7 \
                 azureml-pipeline-core==1.62.0 \
                 azureml-telemetry==1.62.0 \
                 azureml-interpret==1.62.0 \
