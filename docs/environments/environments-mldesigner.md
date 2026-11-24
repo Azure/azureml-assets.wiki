@@ -19,7 +19,7 @@ CPU based environment for pipelines (ML Designer).
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20261108.v1
+FROM mcr.microsoft.com/azureml/openmpi4.1.0-ubuntu22.04:20261122.v1
 
 WORKDIR /
 
