@@ -4,15 +4,15 @@
 
 Environment used by MMDetection Image Finetune components
 
-**Version**: 101
+**Version**: 102
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/101](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/101)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/102](https://ml.azure.com/registries/azureml/environments/acft-mmdetection-image-gpu/version/102)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:101
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmdetection-image-gpu:102
 
 ## Docker build context
 
@@ -141,7 +141,7 @@ RUN /opt/conda/bin/python -m pip install --no-cache-dir --upgrade \
 # Reassert November 2026 OS-package floors for installed packages only.
 RUN set -eux; \
     apt-get update; \
-    security_packages="dotnet-host-8.0 libbrotli1 dotnet-hostfxr-8.0"; \
+    security_packages="apt libapt-pkg6.0 libpcre2-8-0 dotnet-host-8.0 libbrotli1 dotnet-hostfxr-8.0"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \

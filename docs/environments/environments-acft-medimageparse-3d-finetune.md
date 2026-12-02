@@ -4,15 +4,15 @@
 
 AzureML ACFT MedImageParse 3d Image for Training
 
-**Version**: 14
+**Version**: 15
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/14](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/14)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/15](https://ml.azure.com/registries/azureml/environments/acft-medimageparse-3d-finetune/version/15)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:14
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-medimageparse-3d-finetune:15
 
 ## Docker build context
 
@@ -23,7 +23,7 @@ AzureML ACFT MedImageParse 3d Image for Training
 # AML training infra reads $AZUREML_CONDA_ENVIRONMENT_PATH at startup, so this
 # env-path layout is required for curated envs.
 
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20261122.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda12.6-ubuntu24.04:20261130.v1
 
 USER root
 
@@ -131,7 +131,7 @@ RUN /opt/miniconda/bin/python -m pip install --no-cache-dir --upgrade 'certifi>=
 # Reassert November 2026 OS-package floors for installed packages only.
 RUN set -eux; \
     apt-get update; \
-    security_packages="nginx libbrotli1"; \
+    security_packages="nginx nginx-common nginx-light libbrotli1"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \

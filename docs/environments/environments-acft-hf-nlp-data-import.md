@@ -4,22 +4,22 @@
 
 Environment used by Hugging Face NLP Finetune components
 
-**Version**: 41
+**Version**: 42
 
 ### Tags 
 
 `Preview`  `MaaS`  `DataImport` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/41](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/41)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/42](https://ml.azure.com/registries/azureml/environments/acft-hf-nlp-data-import/version/42)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:41
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-hf-nlp-data-import:42
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261122.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261130.v1
 
 USER root
 
@@ -129,7 +129,7 @@ RUN /opt/miniconda/bin/python -m pip install --no-cache-dir --upgrade 'certifi>=
 # Reassert November 2026 OS-package floors for installed packages only.
 RUN set -eux; \
     apt-get update; \
-    security_packages="nginx libbrotli1"; \
+    security_packages="nginx nginx-common nginx-light libbrotli1"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \

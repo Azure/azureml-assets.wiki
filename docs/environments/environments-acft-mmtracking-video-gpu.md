@@ -4,15 +4,15 @@
 
 Environment used by MMTracking Video Finetune components
 
-**Version**: 87
+**Version**: 88
 
 ### Tags 
 
 `Preview` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/87](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/87)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/88](https://ml.azure.com/registries/azureml/environments/acft-mmtracking-video-gpu/version/88)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:87
+**Docker image**: mcr.microsoft.com/azureml/curated/acft-mmtracking-video-gpu:88
 
 ## Docker build context
 
@@ -161,7 +161,7 @@ RUN /opt/conda/bin/python -m pip install --no-cache-dir --upgrade \
 # Reassert November 2026 OS-package floors for installed packages only.
 RUN set -eux; \
     apt-get update; \
-    security_packages="libbrotli1 dotnet-hostfxr-8.0"; \
+    security_packages="apt libapt-pkg6.0 libpcre2-8-0 libbrotli1 dotnet-hostfxr-8.0"; \
     installed_packages=""; \
     for package in $security_packages; do \
         if dpkg-query -W -f='${Status}' "$package" 2>/dev/null | grep -q "install ok installed"; then \
