@@ -39,9 +39,9 @@ Batch |<a href="https://aka.ms/azureml-infer-batch-sdk-asr" target="_blank">asr-
 ```
 
 
-**Version**: 19
+**Version**: 20
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/19](https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/19)
+**View in Studio**: [https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/20](https://ml.azure.com/registries/azureml/models/openai-whisper-large/version/20)
 
 #### Properties
 
