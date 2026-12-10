@@ -4,22 +4,22 @@
 
 Environment used for deploying model to use DS-MII or vLLM for inference
 
-**Version**: 98
+**Version**: 99
 
 ### Tags 
 
 `Preview`  `DS-MII`  `VLLM : 0.27.0` 
 
-**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/98](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/98)
+**View in Studio**: [https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/99](https://ml.azure.com/registries/azureml/environments/foundation-model-inference/version/99)
 
-**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:98
+**Docker image**: mcr.microsoft.com/azureml/curated/foundation-model-inference:99
 
 ## Docker build context
 
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-cuda13.1-ubuntu24.04:20261130.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-cuda13.1-ubuntu24.04:20261209.v2
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \

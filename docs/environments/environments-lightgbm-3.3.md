@@ -19,7 +19,7 @@ An environment for tasks such as regression, clustering, and classification with
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261130.v1
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261209.v2
 
 # IMPORTANT (2026-10-26): Python was upgraded from 3.10 to 3.11 for Pillow 13 security fixes.
 # Downstream users must update interpreter-specific paths, wheels, and compiled dependencies for Python 3.11.
