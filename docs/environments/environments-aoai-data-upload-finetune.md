@@ -19,7 +19,7 @@ Environment used by proxy AOAI components
 ### Dockerfile
 
 ```dockerfile
-FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261209.v2
+FROM mcr.microsoft.com/azureml/openmpi5.0-ubuntu24.04:20261221.v1
 
 # Upgrade OS packages to pull current Ubuntu security patches.
 # libgcrypt20 is inherited from the openmpi base image; pin to the
